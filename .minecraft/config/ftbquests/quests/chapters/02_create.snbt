@@ -1311,7 +1311,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Nem tudo que sai quebrado das Cavernas de Alex precisa"
 				"§7ser terminado à mão. Uma prensa e um misturador bem"
@@ -1385,7 +1385,7 @@
 			y: -8.0d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Redstone sem fio de verdade. Um elo transmite o sinal,"
 				"§7o outro recebe — não importa a distância, contanto que"
@@ -1419,7 +1419,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Filtro comum separa por item exato. O de atributos"
 				"§7separa por categoria inteira — todo item enchantado,"
@@ -1459,7 +1459,7 @@
 			y: 5.55d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Gira sozinha seguindo a posição do sol e da lua."
 				"§7Um relógio-contraption de verdade, sem precisar"
@@ -1492,7 +1492,7 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Estica o alcance da sua mão bem além do normal."
 				"§7Ótimo pra alimentar máquinas sem precisar chegar perto."
@@ -1536,7 +1536,7 @@
 			y: 13.4d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Um tanque de ar comprimido nas costas. Debaixo d'água"
 				"§7vira fôlego extra; na superfície, vira propulsão."
@@ -1570,7 +1570,7 @@
 			y: 14.5d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Controla o fluxo de fluido manualmente ou por redstone."
 				"§7O tubo inteligente decide sozinho pra onde mandar o líquido"
@@ -1611,7 +1611,7 @@
 			y: 13.4d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Mostra números direto do chão de fábrica: quantos itens"
 				"§7passaram, quanto estoque sobrou, o que está travado."
@@ -1650,7 +1650,7 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Conecta um inventário, um trem ou uma dobradiça direto"
 				"§7num painel — sem fio, sem redstone, só proximidade e vínculo."
@@ -1682,7 +1682,7 @@
 			y: 5.55d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Uma contraption pode andar sozinha por um trilho horizontal —"
 				"§7sem trem, sem vagão, só engrenagem pura puxando estrutura."
@@ -1722,7 +1722,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7A arma mais ridícula e mais eficaz do Create. Atira"
 				"§7qualquer coisa empilhável — batata, cenoura, pólvora."
@@ -1768,7 +1768,7 @@
 			y: -5.55d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Capacete e botas de mergulho em netherite. Visão limpa"
 				"§7debaixo d'água e peso o suficiente pra andar no fundo"
@@ -1826,7 +1826,7 @@
 			y: -10.25d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Ninguém no time de desenvolvimento explicou o que esse"
 				"§7sino faz de tão peculiar assim. Toca normal. Só isso mesmo."
@@ -1852,7 +1852,7 @@
 			y: -13.4d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Um controle remoto de verdade — até 4 canais de redstone"
 				"§7sem fio, ativados na palma da mão, de qualquer lugar do mapa."
@@ -1884,7 +1884,7 @@
 			y: -14.5d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Empacota itens automaticamente pra transporte por trem"
 				"§7ou entrega. A fábrica moderna não solta item avulso —"
@@ -1926,7 +1926,7 @@
 			y: -13.4d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Acompanha o estoque de uma rede de pacotes em tempo real."
 				"§7A peça que fecha o ciclo logístico do Create moderno."
@@ -1958,7 +1958,7 @@
 			y: -10.25d
 		}
 		{
-			dependencies: ["0A88116A5831A8C4"]
+			dependencies: ["62A4BC97F8BFD8FA"]
 			description: [
 				"§7Chave inglesa pra desmontar, óculos pra ver o fluxo de"
 				"§7energia e fluido, caixa de ferramentas pra carregar tudo."

@@ -58,7 +58,7 @@
 				{
 					count: 3
 					id: "2323B7690E8E66F4"
-					item: "minecraft:fire_resistance"
+					item: "minecraft:magma_cream"
 					type: "item"
 				}
 				{
@@ -82,8 +82,8 @@
 				type: "advancement"
 			}]
 			title: "Entre Mundos"
-			x: 0.0d
-			y: -10.0d
+			x: -8.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -104,7 +104,7 @@
 				{
 					count: 16
 					id: "6DE3BA40710E8DDB"
-					item: "minecraft:nether_quartz"
+					item: "minecraft:quartz"
 					type: "item"
 				}
 				{
@@ -127,8 +127,8 @@
 				type: "advancement"
 			}]
 			title: "As Profundezas Flamejantes"
-			x: -2.5d
-			y: -2.5d
+			x: -5.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -187,8 +187,8 @@
 				type: "advancement"
 			}]
 			title: "O Conquistador do Castelo"
-			x: -10.0d
-			y: 0.0d
+			x: -2.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -231,8 +231,8 @@
 				type: "advancement"
 			}]
 			title: "Dunas do Inferno"
-			x: -2.5d
-			y: 2.5d
+			x: 1.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -283,8 +283,8 @@
 				type: "advancement"
 			}]
 			title: "Explorador do Nether"
-			x: 0.0d
-			y: 10.0d
+			x: 4.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -336,8 +336,8 @@
 				}
 			]
 			title: "A Fortaleza do Nether"
-			x: 2.5d
-			y: 2.5d
+			x: 7.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -394,8 +394,8 @@
 				}
 			]
 			title: "Bastião dos Piglins"
-			x: 10.0d
-			y: 0.0d
+			x: 8.0d
+			y: -11.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -439,8 +439,8 @@
 				type: "advancement"
 			}]
 			title: "Wither — O Chefe do Nether"
-			x: 2.5d
-			y: -2.5d
+			x: 8.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -495,8 +495,8 @@
 				}
 			]
 			title: "Netherrite — O Material Supremo"
-			x: 0.0d
-			y: -5.5d
+			x: 8.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -540,8 +540,8 @@
 				type: "advancement"
 			}]
 			title: "Templos das Quartz Flats"
-			x: -1.5d
-			y: -1.5d
+			x: 8.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -593,8 +593,8 @@
 				}
 			]
 			title: "A Floresta Murcha"
-			x: -5.5d
-			y: 0.0d
+			x: 8.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -639,8 +639,8 @@
 				type: "advancement"
 			}]
 			title: "O Inferno das Dunas Ardentes"
-			x: -1.5d
-			y: 1.0d
+			x: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -678,8 +678,8 @@
 				type: "advancement"
 			}]
 			title: "Beacon — A Torre de Luz"
-			x: 0.0d
-			y: 5.5d
+			x: 8.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -726,8 +726,8 @@
 				type: "item"
 			}]
 			title: "Netherite Dourada"
-			x: 1.0d
-			y: 1.5d
+			x: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -797,8 +797,8 @@
 				}
 			]
 			title: "Ruínas do Nether Antigo"
-			x: 5.5d
-			y: 0.0d
+			x: 8.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -865,8 +865,8 @@
 				}
 			]
 			title: "Curiosidades do Nether Antigo"
-			x: 1.5d
-			y: -1.5d
+			x: 5.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -901,8 +901,8 @@
 				type: "advancement"
 			}]
 			title: "Aparições da Floresta Murcha"
-			x: 0.0d
-			y: -3.5d
+			x: 2.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -937,8 +937,8 @@
 				type: "advancement"
 			}]
 			title: "Caçador de Cofres"
-			x: -3.5d
-			y: 0.0d
+			x: -1.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -973,8 +973,8 @@
 				type: "advancement"
 			}]
 			title: "Estourador de Ghasts"
-			x: 0.0d
-			y: 3.5d
+			x: -4.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1011,8 +1011,364 @@
 				type: "advancement"
 			}]
 			title: "Não é Bem um Blaze"
-			x: 3.5d
-			y: 0.0d
+			x: -7.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["041D84286D528FFC"]
+			description: [
+				"§7Vilarejos inteiros brotaram em meio ao carmesim e ao"
+				"§7distorcido — casas construídas com o material local,"
+				"§7moradores que aprenderam a viver cercados de lava."
+				""
+				"§eEncontre uma Vila Carmesim e uma Vila Distorcida."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:crimson_planks"
+			id: "58253A54FE603D5B"
+			rewards: [
+				{
+					count: 16
+					id: "29D93D6F635DD9D1"
+					item: "minecraft:crimson_planks"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "55668FCD1989C583"
+					item: "minecraft:warped_planks"
+					type: "item"
+				}
+				{
+					id: "3926D74DC492C169"
+					type: "xp"
+					xp: 350
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "765C304AAFDC76E4"
+					structure: "repurposed_structures:village_crimson"
+					type: "structure"
+				}
+				{
+					id: "62EDC58BC6AEF705"
+					structure: "repurposed_structures:village_warped"
+					type: "structure"
+				}
+			]
+			title: "Vilas Ardentes"
+			x: -8.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["041D84286D528FFC"]
+			description: [
+				"§7Uma Cidade Antiga cresceu debaixo do Nether — o mesmo"
+				"§7silêncio do Warden, só que com lava batendo nas paredes."
+				"§7A versão comum de cidade também ganhou seu próprio reflexo"
+				"§7em chamas."
+				""
+				"§eEncontre uma Cidade Antiga e uma Metrópole, ambas do Nether."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:sculk"
+			id: "20B1EF12818A72B6"
+			rewards: [
+				{
+					count: 2
+					id: "4C6B12CE8CF70259"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "190D7A7D83C81FC7"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "10BAA57FA8A324CF"
+					structure: "repurposed_structures:ancient_city_nether"
+					type: "structure"
+				}
+				{
+					id: "043EFF7F0699020E"
+					structure: "repurposed_structures:city_nether"
+					type: "structure"
+				}
+			]
+			title: "Cidade e Metrópole em Chamas"
+			x: -8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["041D84286D528FFC"]
+			description: [
+				"§7Cinco variações do mesmo templo, cada uma erguida num"
+				"§7material diferente: basalto, carmesim, alma, distorcido"
+				"§7e as terras baldias do Nether. Achar todos é praticamente"
+				"§7uma expedição arqueológica só sua."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:basalt"
+			id: "08491530D44F7DDA"
+			rewards: [
+				{
+					count: 2
+					id: "3F42EAFAFAC157F4"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+				{
+					id: "75DC0D9405FCED02"
+					type: "xp"
+					xp: 500
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "2D2644D66F9551EA"
+					structure: "repurposed_structures:temple_nether_basalt"
+					type: "structure"
+				}
+				{
+					id: "3C57C1DCBF5A334B"
+					structure: "repurposed_structures:temple_nether_crimson"
+					type: "structure"
+				}
+				{
+					id: "50B8D72D28730816"
+					structure: "repurposed_structures:temple_nether_soul"
+					type: "structure"
+				}
+				{
+					id: "6A04740068893DFE"
+					structure: "repurposed_structures:temple_nether_warped"
+					type: "structure"
+				}
+				{
+					id: "3353EDA4EEE6EBCC"
+					structure: "repurposed_structures:temple_nether_wasteland"
+					type: "structure"
+				}
+			]
+			title: "Templos do Fogo Eterno"
+			x: -8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["041D84286D528FFC"]
+			description: [
+				"§7Ruínas comuns e destroços de navio não deveriam existir"
+				"§7no Nether — e mesmo assim aqui estão, meio afundados em"
+				"§7lava, como se um mar de fogo já tivesse existido ali."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:netherrack"
+			id: "3D8AAC78540CAE3E"
+			rewards: [
+				{
+					count: 8
+					id: "1CD9F7C233F6DB1F"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+				{
+					id: "20B823CCB4A73AB9"
+					type: "xp"
+					xp: 350
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "737CF6AF0551F5FA"
+					structure: "repurposed_structures:ruins_nether"
+					type: "structure"
+				}
+				{
+					id: "58CD430BEE98832D"
+					structure: "repurposed_structures:shipwreck_crimson"
+					type: "structure"
+				}
+				{
+					id: "688A457DD21A7760"
+					structure: "repurposed_structures:shipwreck_nether_bricks"
+					type: "structure"
+				}
+				{
+					id: "71E18BE915E33458"
+					structure: "repurposed_structures:shipwreck_warped"
+					type: "structure"
+				}
+			]
+			title: "Ruínas e Naufrágios na Lava"
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["041D84286D528FFC"]
+			description: [
+				"§7Postos avançados de illager — os mesmos torreões, só que"
+				"§7reconstruídos com tijolo de nether e madeira de fungo"
+				"§7gigante. Os moradores continuam tão hostis quanto sempre."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:nether_bricks"
+			id: "192154D06ED9BCF0"
+			rewards: [
+				{
+					count: 4
+					id: "5C7B6A0E14A05871"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "056020ED9F6BB2A1"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "6B39EA3FF2447EBA"
+					structure: "repurposed_structures:outpost_crimson"
+					type: "structure"
+				}
+				{
+					id: "4C70C0EF3A8C2233"
+					structure: "repurposed_structures:outpost_nether_brick"
+					type: "structure"
+				}
+				{
+					id: "57D05DD4FDC8F80F"
+					structure: "repurposed_structures:outpost_warped"
+					type: "structure"
+				}
+			]
+			title: "Postos Avançados Vermelhos"
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["041D84286D528FFC"]
+			description: [
+				"§7Um monumento inteiro, do tipo que normalmente fica"
+				"§7afundado no oceano — só que aqui está mergulhado em lava,"
+				"§7guardado por quem sabe o que no lugar dos guardiões comuns."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:prismarine"
+			id: "1C7E3A23A891C21B"
+			rewards: [
+				{
+					count: 6
+					id: "5E28A30E4174CA6F"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+				{
+					id: "0251682AA2EA0D78"
+					type: "xp"
+					xp: 450
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "429C9BC204DC9A52"
+				structure: "repurposed_structures:monument_nether"
+				type: "structure"
+			}]
+			title: "Monumento Afogado em Magma"
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["041D84286D528FFC"]
+			description: [
+				"§7Fortalezas normalmente ficam enterradas fundo debaixo da"
+				"§7pedra comum. Essa aqui achou um jeito de se formar direto"
+				"§7dentro do próprio Nether — biblioteca, masmorra e tudo mais."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:stone_bricks"
+			id: "72741319051E0D00"
+			rewards: [
+				{
+					count: 6
+					id: "0FD5517EA69B648E"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "627B29E6CD9D7B70"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "46DF0EC57379B8E0"
+				structure: "repurposed_structures:stronghold_nether"
+				type: "structure"
+			}]
+			title: "Fortaleza Enterrada em Brasa"
+			x: -8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["041D84286D528FFC"]
+			description: [
+				"§7Túneis de mineração abandonados, cheios de trilho"
+				"§7quebrado e teia de aranha — só que talhados em netherrack,"
+				"§7carmesim ou distorcido, dependendo de onde você cavar."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:rail"
+			id: "2BE94BE7DF13806E"
+			rewards: [
+				{
+					count: 16
+					id: "7AFAF9B36C6CB8F3"
+					item: "minecraft:rail"
+					type: "item"
+				}
+				{
+					id: "4DAEFA8CBBC4C536"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "16DE4ED0D01E9F58"
+					structure: "repurposed_structures:mineshaft_crimson"
+					type: "structure"
+				}
+				{
+					id: "4748554E2E161ED7"
+					structure: "repurposed_structures:mineshaft_nether"
+					type: "structure"
+				}
+				{
+					id: "3073AC75C953793B"
+					structure: "repurposed_structures:mineshaft_warped"
+					type: "structure"
+				}
+			]
+			title: "Minas nas Profundezas Vermelhas"
+			x: -8.0d
+			y: -10.0d
 		}
 	]
 	title: "§4§lO Nether e Suas Profundezas"

@@ -1,5 +1,5 @@
 {
-	default_hide_dependency_lines: false
+	default_hide_dependency_lines: true
 	default_quest_shape: "circle"
 	filename: "01_primeiros_passos"
 	group: "65468EFE603FC446"
@@ -9,97 +9,78 @@
 	quests: [
 		{
 			description: [
-				"§7Bem-vindo a este mundo vasto e perigoso."
+				"§7Este mundo é de liberdade, fantasia, civilizações, tecnologia e exploração."
+				"§7Nada aqui é obrigatório e nenhum caminho é o certo: as quests são um"
+				"§7tutorial curto dos sistemas e uma recompensa justa por usá-los."
 				""
-				"§7Você acordou sem nada. O primeiro passo é simples:"
-				"§eConstrua uma mesa de trabalho e forne de pedra."
+				"§7O Livro Guia do modpack chega com você no primeiro login."
+				"§7Os outros capítulos já estão abertos. Siga o que te chamar."
 				""
-				"§6Dica: §7Colete madeira, faça tábuas, depois a mesa."
-				"§7Com a forne, você poderá fundir minerais."
-				"§7Graças ao §eFallingTree§7, basta cortar a base de uma árvore"
-				"§7e o resto cai automaticamente — corte rápido garantido!"
+				"§eFabrique uma Traveler's Backpack, a mochila com tanques e slots de"
+				"§eferramenta, pra sair carregando o que for preciso."
+				""
+				"§6Dica: §7existem dezenas de estilos de mochila. Cada um tem tema próprio."
 			]
-			icon: "minecraft:crafting_table"
-			id: "1A00000000000002"
+			icon: "travelersbackpack:standard"
+			id: "1A00000000000032"
 			rewards: [
 				{
-					count: 16
-					id: "1A00000000000003"
-					item: "minecraft:torch"
+					id: "0045ADE76C7FEE90"
+					item: "travelersbackpack:pickup_upgrade"
+					type: "item"
+				}
+				{
+					id: "33B0925F53E48BB0"
+					item: "travelersbackpack:tanks_upgrade"
 					type: "item"
 				}
 				{
 					count: 8
-					id: "1A00000000000004"
+					id: "37CB05A45EED53EC"
 					item: "minecraft:bread"
 					type: "item"
 				}
 				{
-					id: "1A00000000000005"
+					id: "556AEF19863C7ADA"
 					type: "xp"
-					xp: 10
+					xp: 40
 				}
 			]
-			shape: "gear"
-			size: 1.5d
-			tasks: [
-				{
-					id: "1A00000000000006"
-					item: "minecraft:crafting_table"
-					type: "item"
-				}
-				{
-					id: "1A00000000000007"
-					item: "minecraft:furnace"
-					type: "item"
-				}
-			]
-			title: "Do Zero ao Fogo"
+			shape: "diamond"
+			size: 2.5d
+			tasks: [{
+				id: "686AFAFF7FA4D220"
+				item: "travelersbackpack:standard"
+				type: "item"
+			}]
+			title: "Bem-vindo ao Mundo"
 			x: 0.0d
-			y: -10.0d
+			y: 0.0d
 		}
 		{
 			description: [
-				"§7Pedra quebra pedra, mas §6ferro §7quebra tudo."
-				"§7É o primeiro material que separa quem sobrevive"
-				"§7de quem simplesmente resiste."
+				"§7Aventureiro de verdade não depende de uma cama fixa. Os sacos de dormir"
+				"§7e redes do Comforts deixam você descansar sem refazer seu ponto de"
+				"§7respawn e sem voltar pra base."
 				""
-				"§eMine ao menos 16 ferros brutos e funda-os na fornalha."
-				"§eCrie uma picareta de ferro."
-				""
-				"§6Dica: §7Y=-16 a Y=-58 é a faixa mais rica para ferro."
-				"§7Leve tochas — minas escuras escondem surpresas desagradáveis."
-				""
-				"§8§o(245 mods instalados e você ainda vai cavar com pá de madeira.)"
+				"§eFabrique um Saco de Dormir (Sleeping Bag) branco e uma Rede (Hammock) vermelha."
 			]
-			icon: {
-				Count: 1
-				id: "minecraft:iron_pickaxe"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "1A00000000000008"
+			icon: "comforts:sleeping_bag_white"
+			id: "1A00000000000058"
 			rewards: [
 				{
-					id: "1A00000000000009"
-					item: {
-						Count: 1
-						id: "minecraft:iron_pickaxe"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "25C921AD2FD20E59"
+					item: "sleep_tight:night_bag"
 					type: "item"
 				}
 				{
 					count: 8
-					id: "1A0000000000000A"
-					item: "minecraft:cooked_beef"
+					id: "33A7834E91771DC4"
+					item: "comforts:rope_and_nail"
 					type: "item"
 				}
 				{
-					id: "1A0000000000000B"
+					id: "198891E34AF37049"
 					type: "xp"
 					xp: 30
 				}
@@ -107,41 +88,264 @@
 			size: 1.5d
 			tasks: [
 				{
-					count: 16L
-					id: "1A0000000000000C"
-					item: "minecraft:iron_ingot"
+					id: "1CB1A6A996268A90"
+					item: "comforts:sleeping_bag_white"
 					type: "item"
 				}
 				{
-					id: "1A0000000000000D"
+					id: "30ACD496EF63CC13"
+					item: "comforts:hammock_red"
+					type: "item"
+				}
+			]
+			title: "Dormir em Qualquer Lugar"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"§7O mod Camping traz barracas que você carrega nas costas e monta onde quiser,"
+				"§7mais mochilas pequenas e grandes que se juntam à barraca."
+				""
+				"§eFabrique uma Barraca (Tent) cinza e uma Mochila Pequena (Small Backpack)."
+				""
+				"§6Dica: §7o Capítulo de Exploração continua daqui, com sacos de dormir e grelha."
+			]
+			icon: "camping:tent_gray"
+			id: "38094FCB09FA7186"
+			rewards: [
+				{
+					count: 8
+					id: "60EDB84631A2FDA9"
+					item: "camping:marshmallow"
+					type: "item"
+				}
+				{
+					id: "1AC393A3AA63C3F5"
 					item: {
 						Count: 1
-						id: "minecraft:iron_pickaxe"
+						id: "camping:multitool"
 						tag: {
 							Damage: 0
 						}
 					}
 					type: "item"
 				}
+				{
+					id: "33E94B6D39AB6B62"
+					type: "xp"
+					xp: 60
+				}
 			]
-			title: "A Era do Ferro"
-			x: -2.5d
-			y: -6.0d
+			size: 1.5d
+			tasks: [
+				{
+					id: "2655F28E8BB278D8"
+					item: "camping:tent_gray"
+					type: "item"
+				}
+				{
+					id: "693B464BFE9CB1AC"
+					item: "camping:small_backpack"
+					type: "item"
+				}
+			]
+			title: "Casa Dobrável"
+			x: 2.0d
+			y: -2.5d
 		}
 		{
 			description: [
-				"§7As noites aqui não perdoam os despreparados."
-				"§7Algumas criaturas por aí são muito mais perigosas e"
-				"§7distorcidas do que qualquer coisa vanilla."
+				"§7Farmer's Delight transforma a cozinha em um sistema de verdade: pratos"
+				"§7preparados dão mais fome, buffs e regeneração."
 				""
-				"§eCrie pelo menos uma peça de armadura de ferro."
+				"§eCrie uma Panela de Cozinheiro (Cooking Pot) e prepare Fish Stew, Vegetable"
+				"§eSoup e Pasta with Meatballs."
 				""
-				"§6Dica: §7O combate tem combos únicos por arma — ative-os!"
-				"§7Clique com ritmo — não só spam. Cada arma tem seu tempo."
+				"§6Dica: §7a faca prepara ingredientes especiais na Tábua de Corte."
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "1A00000000000019"
+			rewards: [
+				{
+					id: "2ECD87772622FBA3"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+				{
+					id: "58C41839D3A22A8F"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1C5AD069E12AB299"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					id: "08DDBAC5C081C907"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "5F864238895F5682"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "52544004BF2119C3"
+					item: "farmersdelight:fish_stew"
+					type: "item"
+				}
+				{
+					id: "7374A33A46C312C5"
+					item: "farmersdelight:vegetable_soup"
+					type: "item"
+				}
+				{
+					id: "371A13D3AB21BCBD"
+					item: "farmersdelight:pasta_with_meatballs"
+					type: "item"
+				}
+			]
+			title: "Arte Culinária"
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			description: [
+				"§7Com as estações do ano, nem toda planta cresce em qualquer época."
+				"§7Uma fazenda de verdade planta, colhe e guarda estoque para o inverno."
+				""
+				"§eTenha 16 Arroz (Rice), 8 Cebola (Onion), 8 Tomate (Tomato) e 8 Repolho (Cabbage)."
+				""
+				"§6Dica: §7os quatro crescem nos biomas selvagens. Procure e replante."
+			]
+			icon: "farmersdelight:rice"
+			id: "1A0000000000001F"
+			rewards: [
+				{
+					id: "40043D4689052B51"
+					item: "farmersdelight:rice_bale"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4EC8A30B5CF07E9C"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "302949D3E416F942"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+				{
+					id: "20FBF9BAFAA52548"
+					type: "xp"
+					xp: 70
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "7D21640C0B69F28E"
+					item: "farmersdelight:rice"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "32FD76DB48108E38"
+					item: "farmersdelight:onion"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "43F30703C311B423"
+					item: "farmersdelight:tomato"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1902F6CAE4746730"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+			]
+			title: "Fazenda de Estação"
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			description: [
+				"§7Existem estações de verdade: primavera, verão, outono e inverno"
+				"§7afetam colheitas, temperatura e até a neve."
+				""
+				"§eFabrique um Calendar e um Season Sensor."
+			]
+			icon: "sereneseasons:calendar"
+			id: "287B0932EA86A9C7"
+			rewards: [
+				{
+					count: 2
+					id: "689EC250991896D6"
+					item: "sereneseasons:season_sensor"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4338670B9D33E8B8"
+					item: "farmersdelight:organic_compost"
+					type: "item"
+				}
+				{
+					id: "5B10E369F44DD7D2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "6CA60B558E912A24"
+					item: "sereneseasons:calendar"
+					type: "item"
+				}
+				{
+					id: "4E2900AD67B373E3"
+					item: "sereneseasons:season_sensor"
+					type: "item"
+				}
+			]
+			title: "As Quatro Estações"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"§7Epic Fight e Better Combat mudam o combate: cada tipo de arma tem os"
+				"§7próprios golpes e combos, e o simples clique vira outra coisa."
+				""
+				"§eFabrique uma Iron Longsword e uma Iron Tachi (Epic Fight) e uma Iron Katana"
+				"§e(Simple Weapons)."
+				""
+				"§6Dica: §7cada arma tem estilo próprio. Teste todas antes de escolher a favorita."
 			]
 			icon: {
 				Count: 1
-				id: "minecraft:iron_chestplate"
+				id: "epicfight:iron_longsword"
 				tag: {
 					Damage: 0
 				}
@@ -149,10 +353,10 @@
 			id: "1A0000000000000E"
 			rewards: [
 				{
-					id: "1A0000000000000F"
+					id: "00709590BB72D19F"
 					item: {
 						Count: 1
-						id: "minecraft:shield"
+						id: "epicfight:glove"
 						tag: {
 							Damage: 0
 						}
@@ -160,628 +364,180 @@
 					type: "item"
 				}
 				{
-					count: 3
-					id: "1A00000000000010"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "1A00000000000011"
-					type: "xp"
-					xp: 40
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "1A00000000000012"
-				item: {
-					Count: 1
-					id: "minecraft:iron_chestplate"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			title: "Forjado para Sobreviver"
-			x: 2.5d
-			y: -6.0d
-		}
-		{
-			description: [
-				"§7Sobreviver é fácil. Prosperar é outra história."
-				""
-				"§eCrie uma cama e durma em um ponto seguro."
-				"§eConstrua um abrigo com pelo menos 4 paredes e teto."
-				"§eInstale uma porta e pelo menos 4 tochas."
-				""
-				"§7O abrigo será sua base de operações. Cuide bem dele!"
-				""
-				"§6Atenção: §7com §eSleep Tight§7, monstros podem espiar pela"
-				"§7janela e te dar pesadelos se virem você dormindo!"
-				"§7Tochas do lado de fora ajudam a mantê-los afastados."
-			]
-			icon: "minecraft:white_bed"
-			id: "1A00000000000014"
-			rewards: [
-				{
-					count: 2
-					id: "1A00000000000016"
-					item: "minecraft:chest"
-					type: "item"
-				}
-				{
-					id: "1A00000000000017"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "6A0B873FED8CA10B"
-					item: "minecraft:smoker"
-					type: "item"
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				advancement: "minecraft:adventure/sleep_in_bed"
-				criterion: ""
-				id: "1A00000000000018"
-				type: "advancement"
-			}]
-			title: "Lar Doce Lar"
-			x: -5.0d
-			y: -2.0d
-		}
-		{
-			description: [
-				"§7Farmer's Delight transforma a culinária neste mundo."
-				"§7Com a §ePanela de Cozinheiro §7você prepara refeições"
-				"§7que concedem buffs poderosos e regeneram mais fome."
-				""
-				"§eCrie uma Panela de Cozinheiro (Cooking Pot)"
-				"§ee uma Tábua de Corte (Cutting Board)."
-				"§ePrepare pelo menos 3 pratos diferentes."
-				""
-				"§6Dica: §7A faca prepara ingredientes especiais na Tábua!"
-			]
-			icon: "farmersdelight:cooking_pot"
-			id: "1A00000000000019"
-			rewards: [
-				{
-					id: "1A0000000000001A"
-					item: "farmersdelight:cutting_board"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "1A0000000000001B"
-					item: "minecraft:cooked_beef"
-					type: "item"
-				}
-				{
-					id: "1A0000000000001C"
-					type: "xp"
-					xp: 30
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "54654192DFACF32C"
-					item: "farmersdelight:cooking_pot"
-					type: "item"
-				}
-				{
-					id: "3B65FA2C56742E56"
-					item: "farmersdelight:fish_stew"
-					type: "item"
-				}
-				{
-					id: "37AAFB1E1C2A4BEE"
-					item: "farmersdelight:vegetable_soup"
-					type: "item"
-				}
-				{
-					id: "666D8D78E8B1B3F0"
-					item: "farmersdelight:pasta_with_meatballs"
-					type: "item"
-				}
-			]
-			title: "Arte Culinária"
-			x: 0.0d
-			y: -2.0d
-		}
-		{
-			description: [
-				"§7Para longas expedições, você precisará de comida"
-				"§7que reponha muita fome e dê resistência."
-				""
-				"§ePlante uma semente pela primeira vez e tenha em estoque"
-				"§epelo menos 16 Wheat, 8 Carrot e 8 Potato — o sinal de"
-				"§euma fazenda funcionando de verdade."
-				""
-				"§6Dica: §7plante os 3 numa área de Farmland. Serene Seasons faz as"
-				"§7estações mudarem — plante na primavera para colheitas"
-				"§7maiores no verão. Arroz precisa de Rich Soil molhado —"
-				"§7vira Rice Bale quando empacotado."
-			]
-			icon: "minecraft:wheat_seeds"
-			id: "1A0000000000001F"
-			rewards: [
-				{
-					count: 16
-					id: "1A00000000000020"
-					item: "minecraft:bone_meal"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "1A00000000000021"
-					item: "farmersdelight:rice_bale"
-					type: "item"
-				}
-				{
-					id: "1A00000000000022"
-					type: "xp"
-					xp: 50
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					advancement: "minecraft:husbandry/plant_seed"
-					criterion: ""
-					id: "43B0C7A85EAD6291"
-					type: "advancement"
-				}
-				{
-					count: 16L
-					id: "1A00000000000023"
-					item: "minecraft:wheat"
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "1A00000000000024"
-					item: "minecraft:carrot"
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "1A00000000000025"
-					item: "minecraft:potato"
-					type: "item"
-				}
-			]
-			title: "Fazenda Sustentável"
-			x: 5.0d
-			y: -2.0d
-		}
-		{
-			description: [
-				"§7Diamante é o próximo passo para se tornar mais poderoso."
-				""
-				"§eMine ao menos 8 diamantes."
-				"§eCrie uma picareta e uma espada de diamante."
-				""
-				"§6Dica: §7Y=-58 é o melhor nível para diamante!"
-				"§7Use Fortune III para triplicar seu rendimento."
-			]
-			icon: "minecraft:diamond"
-			id: "1A00000000000026"
-			rewards: [
-				{
-					count: 4
-					id: "1A00000000000027"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1A00000000000028"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "1A00000000000029"
-					type: "xp"
-					xp: 50
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					count: 8L
-					id: "1A0000000000002A"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "1A0000000000002B"
+					id: "35F05CF3E0F07B5B"
 					item: {
 						Count: 1
-						id: "minecraft:diamond_pickaxe"
+						id: "epicfight:golden_dagger"
 						tag: {
 							Damage: 0
 						}
 					}
 					type: "item"
 				}
-			]
-			title: "Olhos de Diamante"
-			x: -7.0d
-			y: 2.0d
-		}
-		{
-			description: [
-				"§7O encantamento é o próximo salto de poder."
-				"§7Este modpack usa o §eImmersive Enchanting§7,"
-				"§7que torna a mesa interativa e mais satisfatória."
-				""
-				"§eCrie uma mesa de encantamentos."
-				"§eEncante sua espada ou picareta de diamante."
-				""
-				"§6Dica: §7Cerque a mesa com estantes de livros!"
-				"{image: width:100 height:100 align:center}"
-			]
-			icon: "minecraft:enchanting_table"
-			id: "1A0000000000002C"
-			rewards: [
 				{
-					count: 32
-					id: "1A0000000000002D"
-					item: "minecraft:lapis_lazuli"
-					type: "item"
-				}
-				{
-					id: "1A0000000000002E"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:unbreaking"
-								lvl: 2
-							}]
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "1BE4C080FE4C10CC"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:efficiency"
-								lvl: 2
-							}]
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "1A0000000000002F"
-					type: "xp"
-					xp: 60
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "1A00000000000030"
-					item: "minecraft:enchanting_table"
-					type: "item"
-				}
-				{
-					advancement: "minecraft:story/enchant_item"
-					criterion: ""
-					id: "1A00000000000031"
-					type: "advancement"
-				}
-			]
-			title: "Palavras de Poder"
-			x: 0.0d
-			y: 2.0d
-		}
-		{
-			description: [
-				"§7Para explorar o mundo enorme deste modpack,"
-				"§7você vai precisar carregar muito mais do que uma mochila normal."
-				""
-				"§eCrie uma Traveler's Backpack."
-				"§7Ela tem slots de fluido e ferramenta dedicados."
-				""
-				"§6Dica: §7Diferentes mochilas têm temas visuais únicos!"
-				"§7Explore os tipos — vulcânica, gelada, da floresta..."
-			]
-			icon: {
-				Count: 1
-				id: "travelersbackpack:standard"
-				tag: {
-					Tier: 1
-				}
-			}
-			id: "1A00000000000032"
-			rewards: [
-				{
-					count: 16
-					id: "1A00000000000033"
-					item: "minecraft:leather"
-					type: "item"
-				}
-				{
-					id: "1A00000000000034"
-					item: "travelersbackpack:pickup_upgrade"
-					type: "item"
-				}
-				{
-					id: "3F8B2A6E51D9C704"
-					item: "travelersbackpack:tanks_upgrade"
-					type: "item"
-				}
-				{
-					id: "1A00000000000035"
-					type: "xp"
-					xp: 40
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "travelersbackpack:standard"
-					tag: { }
-				}
-				id: "1A00000000000036"
-				item: {
-					Count: 1
-					id: "travelersbackpack:standard"
-					tag: { }
-				}
-				type: "item"
-			}]
-			title: "Bagagem do Aventureiro"
-			x: 7.0d
-			y: 2.0d
-		}
-		{
-			description: [
-				"§7Obsidiana é a porta para outros mundos."
-				"§7Com 10 obsidianas e um isqueiro, você abre o caminho."
-				""
-				"§eConsiga pelo menos 12 obsidianas."
-				"§eCrie um isqueiro (Flint \\& Steel)."
-				""
-				"§6Dica: §7Obsidiana se forma onde água encontra lava!"
-			]
-			icon: "minecraft:obsidian"
-			id: "1A00000000000037"
-			rewards: [
-				{
-					id: "1A00000000000038"
-					item: {
-						Count: 1
-						id: "minecraft:potion"
-						tag: {
-							Potion: "minecraft:long_fire_resistance"
-						}
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "1A00000000000039"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "1A0000000000003A"
-					type: "xp"
-					xp: 40
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					count: 12L
-					id: "1A0000000000003B"
-					item: "minecraft:obsidian"
-					type: "item"
-				}
-				{
-					id: "1A0000000000003C"
-					item: {
-						Count: 1
-						id: "minecraft:flint_and_steel"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			title: "Porta para o Desconhecido"
-			x: -9.5d
-			y: 6.0d
-		}
-		{
-			description: [
-				"§7Nem tudo precisa ser minerado ou craftado por você."
-				"§7Os aldeões deste mundo têm nomes próprios graças ao"
-				"§7Os aldeões agora têm nome — são pessoas, não NPCs genéricos."
-				""
-				"§eEncontre uma aldeia e faça sua primeira troca."
-				""
-				"§6Dica: §7Trocas repetidas melhoram o preço e a reputação com"
-				"§7o aldeão. §e§eGoblin Traders §7aparecem à noite na floresta"
-				"§7e vendem itens raros de mods por preços... interessantes."
-			]
-			icon: "minecraft:emerald"
-			id: "1A00000000000042"
-			rewards: [
-				{
-					count: 8
-					id: "1A00000000000043"
-					item: "minecraft:emerald"
-					type: "item"
-				}
-				{
-					id: "1A00000000000044"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "1A00000000000045"
-					type: "xp"
-					xp: 30
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				advancement: "minecraft:adventure/trade"
-				criterion: "villager"
-				id: "1A00000000000046"
-				type: "advancement"
-			}]
-			title: "Redes de Comércio"
-			x: -3.0d
-			y: 6.0d
-		}
-		{
-			description: [
-				"§7Netherite é o material mais avançado do Overworld."
-				"§7Para obtê-lo, você precisa explorar o Nether e encontrar"
-				"§7Minério Antigo nos níveis mais baixos."
-				""
-				"§eConsiga ao menos 4 fragmentos de netherite."
-				"§eCrie pelo menos 1 lingote de netherite."
-				""
-				"§6Dica: §7Use camas para explodir blocos no Nether!"
-			]
-			icon: "minecraft:netherite_ingot"
-			id: "1A00000000000047"
-			rewards: [
-				{
-					count: 2
-					id: "1A00000000000048"
-					item: "minecraft:netherite_ingot"
-					type: "item"
-				}
-				{
-					count: 5
-					id: "1A00000000000049"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "1A0000000000004A"
-					type: "xp"
-					xp: 100
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					count: 4L
-					id: "1A0000000000004B"
-					item: "minecraft:netherite_scrap"
-					type: "item"
-				}
-				{
-					id: "1A0000000000004C"
-					item: "minecraft:netherite_ingot"
-					type: "item"
-				}
-			]
-			title: "Além do Ferro e Diamante"
-			x: 3.0d
-			y: 6.0d
-		}
-		{
-			description: [
-				"§7Um aventureiro experiente precisa de mobilidade."
-				"§7O Elytra te permite voar pelo mundo — mas é difícil de obter,"
-				"§7escondido nos baús de uma End City, guardada por Shulkers."
-				""
-				"§eEncontre uma End City no End."
-				""
-				"§6Dica: §7Leve Ender Pearls e cuidado com Shulkers — o dano deles"
-				"§7te faz levitar, o que é perigoso perto das bordas flutuantes."
-				"§7O slot de Elytra do mod §ecaelus §7permite usar Elytra E armadura"
-				"§7ao mesmo tempo depois que você conseguir a sua!"
-			]
-			icon: {
-				Count: 1
-				id: "minecraft:elytra"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "1A0000000000004D"
-			rewards: [
-				{
-					id: "1A0000000000004E"
-					item: "create_jetpack:jetpack"
-					type: "item"
-				}
-				{
-					count: 64
-					id: "1A0000000000004F"
-					item: "minecraft:firework_rocket"
-					type: "item"
-				}
-				{
-					id: "1A00000000000050"
+					id: "11BCA6BCB8F30942"
 					type: "xp"
 					xp: 80
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				id: "1A00000000000051"
-				item: {
-					Count: 1
-					id: "minecraft:elytra"
-					tag: {
-						Damage: 0
+			tasks: [
+				{
+					id: "4FCDC1C98395968E"
+					item: {
+						Count: 1
+						id: "epicfight:iron_longsword"
+						tag: {
+							Damage: 0
+						}
 					}
+					type: "item"
 				}
-				type: "item"
-			}]
-			title: "Asas de Liberdade"
-			x: 9.5d
-			y: 6.0d
+				{
+					id: "18237435F9220F68"
+					item: {
+						Count: 1
+						id: "epicfight:iron_tachi"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7880E82AD423861A"
+					item: {
+						Count: 1
+						id: "simple_weapons:iron_katana"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Estilo de Luta"
+			x: 1.0d
+			y: 1.5d
 		}
 		{
 			description: [
-				"§7Mystical Agriculture permite cultivar quase qualquer recurso."
-				"§7Desde minérios até mob drops — tudo vira semente!"
+				"§7Este modpack usa o Immersive Enchanting, que deixa a mesa de encantamento"
+				"§7mais interativa, e também tem a Enchanting Infuser."
 				""
-				"§eCrie pelo menos 3 tipos de sementes místicas."
-				"§eHarveste pelo menos 32 essências de inferium que é a mais básica."
+				"§eFabrique uma Mesa de Encantamentos e uma Enchanting Infuser, e encante um item."
 				""
-				"§6Dica: §7Comece pelas sementes mais simples: §eInferium!"
-				"§7Com Inferium você cria essências superiores."
+				"§6Dica: §7estantes de livros ao redor da mesa aumentam o nível disponível."
 			]
-			icon: "mysticalagriculture:apatite_essence"
-			id: "1A00000000000052"
+			icon: "enchantinginfuser:enchanting_infuser"
+			id: "1A0000000000002C"
 			rewards: [
 				{
-					count: 8
-					id: "1A00000000000053"
-					item: "mysticalagriculture:inferium_essence"
+					id: "54759506FF4FD35A"
+					item: "immersiveenchanting:ancient_book"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7E72FD940175BBD4"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "77F448315B89E7CE"
+					type: "xp"
+					xp: 80
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "5B690EDB5A3D373E"
+					item: "minecraft:enchanting_table"
+					type: "item"
+				}
+				{
+					id: "0C2BAB178B4250CE"
+					item: "enchantinginfuser:enchanting_infuser"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+					id: "311919BA42438EC3"
+					type: "advancement"
+				}
+			]
+			title: "Palavras de Poder"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"§7Existe uma magia baseada em livros por aqui. Mesmo quem prefere"
+				"§7tecnologia ganha com um feitiço de cura ou de escudo de reserva."
+				""
+				"§eConsiga um Scroll (Iron's Spells)."
+				""
+				"§6Dica: §7o Scroll também pode vir de baús de estruturas."
+			]
+			icon: "irons_spellbooks:scroll"
+			id: "1A0000000000005C"
+			rewards: [
+				{
+					count: 4
+					id: "52D795B71DBEF595"
+					item: "irons_spellbooks:arcane_essence"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "1A00000000000054"
+					id: "7A475E918EABC2A1"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+				{
+					id: "6B71771F29EDCBE8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "7B80F779DFD06160"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
+			title: "Primeiras Palavras Arcanas"
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"§7Mystical Agriculture cultiva quase qualquer recurso: minérios, drops"
+				"§7de mobs, tudo vira semente e depois essência."
+				""
+				"§eColha 32 Essências de Inferium, a mais básica."
+				""
+				"§6Dica: §7Inferium é a base: com ela você cria as essências superiores."
+			]
+			icon: "mysticalagriculture:inferium_essence"
+			id: "1A00000000000052"
+			rewards: [
+				{
+					count: 8
+					id: "7465223939D0BFB8"
 					item: "mysticalagriculture:prudentium_essence"
 					type: "item"
 				}
 				{
-					id: "1A00000000000055"
+					count: 16
+					id: "3CBEE696F1DA2D29"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "2EA5EB213B15C3F6"
 					type: "xp"
 					xp: 60
 				}
@@ -789,97 +545,68 @@
 			size: 1.5d
 			tasks: [{
 				count: 32L
-				id: "1A00000000000057"
+				id: "2EDC8FE9D8F67378"
 				item: "mysticalagriculture:inferium_essence"
 				type: "item"
 			}]
 			title: "Agricultura Mística"
-			x: -12.0d
-			y: 10.0d
+			x: -5.5d
+			y: 3.0d
 		}
 		{
 			description: [
-				"§7Um aventureiro de verdade não precisa de uma cama fixa."
-				"§7O §eSleeping Bag §7do Comforts permite dormir em qualquer lugar"
-				"§7sem redefinir seu ponto de respawn — perfeito para expedições."
+				"§7Nem tudo precisa ser minerado ou fabricado por você. Os aldeões"
+				"§7deste mundo têm nome próprio, e comércio bom rende itens que seriam"
+				"§7caríssimos de outra forma."
 				""
-				"§eCrie um §eSleeping Bag §7e durma em campo aberto."
+				"§eEncontre uma aldeia e faça sua primeira troca."
 				""
-				"§6Aviso: §7Monstros agora espiam pela janela"
-				"§7enquanto você dorme. Iluminação externa é vital."
-				"§7Sente-se — literalmente — antes de dormir."
+				"§6Dica: §7trocas repetidas melhoram o preço. Goblin Traders aparecem à noite"
+				"§7na floresta e vendem itens raros."
 			]
-			icon: "comforts:sleeping_bag_white"
-			id: "1A00000000000058"
+			icon: "minecraft:emerald"
+			id: "1A00000000000042"
 			rewards: [
 				{
-					id: "1A00000000000059"
-					item: "minecraft:white_wool"
+					count: 16
+					id: "3815E4569F0DF5B1"
+					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
-					id: "1A0000000000005A"
-					type: "xp"
-					xp: 20
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "1A0000000000005B"
-				item: "comforts:sleeping_bag_white"
-				type: "item"
-			}]
-			title: "Nômade das Noites"
-			x: -6.0d
-			y: 10.0d
-		}
-		{
-			description: [
-				"§7Existe uma magia baseada em livros por aqui."
-				"§7Mesmo que você prefira tecnologia, aprender feitiços básicos"
-				"§7pode salvar sua vida em momentos críticos."
-				""
-				"§eCrie um §eScroll §7ou §eSpell Book§7."
-				"§eUse pelo menos 1 feitiço em combate."
-				""
-				"§6Dica: §7Feitiços de cura e escudo são os mais úteis no início!"
-			]
-			icon: "irons_spellbooks:scroll"
-			id: "1A0000000000005C"
-			rewards: [
-				{
-					count: 8
-					id: "1D8EB93246AF3324"
-					item: "minecraft:experience_bottle"
+					id: "144EAD0F06B5E374"
+					item: "supplementaries:sack"
 					type: "item"
 				}
 				{
-					id: "5BD3E4D1C8D9BFC1"
+					id: "2B4629EB5F1DF77C"
 					type: "xp"
 					xp: 40
 				}
 			]
 			size: 1.5d
 			tasks: [{
-				id: "1A0000000000005F"
-				item: "irons_spellbooks:scroll"
-				type: "item"
+				advancement: "minecraft:adventure/trade"
+				criterion: ""
+				id: "108B4549F168E5B0"
+				type: "advancement"
 			}]
-			title: "Primeiras Palavras Arcanas"
-			x: 0.0d
-			y: 10.0d
+			title: "Aldeões com Nome"
+			x: -3.5d
+			y: 0.5d
 		}
 		{
 			description: [
-				"§7Você tem ferro, diamante e Netherite."
-				"§7Você aprendeu a comer, a lutar e a sobreviver às noites."
+				"§7Você já sabe dormir fora de casa, cozinhar, plantar, lutar e encantar."
 				"§7Agora começa a parte boa."
 				""
-				"§7Os outros capítulos estão abertos — siga o que te chama:"
-				"§a⚙ Tecnologia §7— Automatize tudo com engrenagens e força motriz"
-				"§d✦ Magia §7— Domine as artes arcanas"
-				"§b✈ Exploração §7— Descubra o mundo com aeronaves e mapas"
-				"§2⚒ Civilizações §7— Construa impérios inteiros"
+				"§7Os outros capítulos estão abertos. Siga o que te chama:"
+				"§a⚙ Tecnologia §7— engrenagens, força motriz e automação"
+				"§d✦ Magia §7— as artes arcanas"
+				"§b✈ Exploração §7— mapas, estruturas e aeronaves"
+				"§2⚒ Civilizações §7— construa impérios inteiros"
+				""
+				"§eEntregue 3 Pães (Bread) pra marcar o começo da jornada."
 				""
 				"§6Não há caminho certo. Só o seu."
 			]
@@ -887,72 +614,45 @@
 			id: "1A00000000000060"
 			rewards: [
 				{
-					count: 5
-					id: "1A00000000000061"
-					item: "minecraft:experience_bottle"
+					id: "6EE5C8B8601E7310"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2606310AC5104E4E"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					count: 16
-					id: "1A00000000000062"
+					id: "0E82C2B737482C2E"
 					item: "minecraft:emerald"
 					type: "item"
 				}
 				{
-					id: "1A00000000000063"
+					id: "175C8D870C81DA89"
 					type: "xp"
 					xp: 100
 				}
 			]
 			size: 1.5d
 			tasks: [{
-				id: "1A00000000000064"
-				item: "minecraft:netherite_ingot"
+				consume_items: true
+				count: 3L
+				id: "36D67C69CA31EECA"
+				item: "minecraft:bread"
 				type: "item"
 			}]
-			title: "§aO Mundo é Seu"
-			x: 6.0d
-			y: 10.0d
-		}
-		{
-			description: [
-				"§7Existem estações do ano de verdade agora —"
-				"§7primavera, verão, outono e inverno afetam colheitas,"
-				"§7temperatura e até a neve."
-				""
-				"§eCrie um Calendar e um Season Sensor."
-			]
-			icon: "sereneseasons:calendar"
-			id: "287B0932EA86A9C7"
-			rewards: [
-				{
-					count: 8
-					id: "305A7B51E0154DD9"
-					item: "minecraft:wheat_seeds"
-					type: "item"
-				}
-				{
-					id: "343631CF59F68577"
-					type: "xp"
-					xp: 20
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "5EF2828989F6AB07"
-					item: "sereneseasons:calendar"
-					type: "item"
-				}
-				{
-					id: "582A46E41E8534C5"
-					item: "sereneseasons:season_sensor"
-					type: "item"
-				}
-			]
-			title: "As Quatro Estações"
-			x: 12.0d
-			y: 10.0d
+			title: "O Mundo é Seu"
+			x: -2.0d
+			y: -2.5d
 		}
 	]
 	title: "§aPrimeiros Passos"

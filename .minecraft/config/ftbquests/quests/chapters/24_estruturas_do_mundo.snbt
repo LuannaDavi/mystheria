@@ -117,12 +117,7 @@
 			id: "2178A6CCBB8E31EA"
 			rewards: [
 				{
-					id: "47687DF5CA826C69"
-					item: "minecraft:ominous_banner"
-					type: "item"
-				}
-				{
-					count: 6
+					count: 12
 					id: "0718A1D0148FBC0C"
 					item: "minecraft:emerald"
 					type: "item"

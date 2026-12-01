@@ -719,16 +719,16 @@
 					Damage: 0
 				}
 			}
-			id: "EC032EBC1F4F5B95"
+			id: "4502B6B38FB28366"
 			rewards: [
 				{
 					count: 8
-					id: "FBD6967B60410B85"
+					id: "60012F7BA6FE7D92"
 					item: "blue_skies:horizonite_ingot"
 					type: "item"
 				}
 				{
-					id: "C07EE1C0FA00C75B"
+					id: "2E29CB1968D44118"
 					type: "xp"
 					xp: 700
 				}
@@ -736,7 +736,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "D2C7F76ED685D659"
+					id: "34CF0764A4729D4F"
 					item: {
 						Count: 1
 						id: "blue_skies:horizonite_leggings"
@@ -747,7 +747,7 @@
 					type: "item"
 				}
 				{
-					id: "E795DBE56D874A6A"
+					id: "273C74496934AE28"
 					item: {
 						Count: 1
 						id: "blue_skies:horizonite_boots"
@@ -777,7 +777,7 @@
 					Damage: 0
 				}
 			}
-			id: "B9AA8C0522573A18"
+			id: "2D7D6ABA22A1090F"
 			rewards: [
 				{
 					count: 4
@@ -794,7 +794,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "CBDA021D08727CAF"
+					id: "57E536FA5B43113F"
 					item: {
 						Count: 1
 						id: "blue_skies:diopside_sword"
@@ -833,12 +833,12 @@
 			rewards: [
 				{
 					count: 8
-					id: "E30B7C5E503A4D8D"
+					id: "5BA052FDE4DBFB84"
 					item: "minecraft:sugar"
 					type: "item"
 				}
 				{
-					id: "A442203B94991D32"
+					id: "23B9CE454E0F81F8"
 					type: "xp"
 					xp: 200
 				}
@@ -866,7 +866,7 @@
 			rewards: [
 				{
 					count: 4
-					id: "E042B8630DFB0B0E"
+					id: "3F740FDDFEDC643E"
 					item: "blue_skies:horizonite_ingot"
 					type: "item"
 				}

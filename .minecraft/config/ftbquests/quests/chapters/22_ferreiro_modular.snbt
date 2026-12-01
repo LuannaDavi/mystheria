@@ -3,28 +3,23 @@
 	default_quest_shape: "circle"
 	filename: "22_ferreiro_modular"
 	group: "69F31F625754AE1E"
-	id: "9F08617DB2FF6B91"
+	id: "573558817664916A"
 	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"§7Ferramentas modulares: cabo, cabeça e extra, cada peça"
-				"§7trocável, cada material com propriedades próprias."
-				"§7Combine errado e a ferramenta é ruim. Combine certo e"
-				"§7ela supera qualquer coisa feita numa bigorna comum."
-				""
-				"§eDa primeira fundição ao Manyullyn, passando por bronze,"
-				"§eaço e uma escória de slime que ninguém pediu pra existir."
-				""
-				"§6Dica: §7monte a Fundição antes de mais nada — sem ela,"
-				"§7nenhuma liga desse capítulo é possível."
+				"§7Ferramentas modulares: cada peça é trocável e cada material"
+				"§7tem propriedades próprias. Escolha direito e ela supera qualquer"
+				"§7coisa feita numa bigorna comum."
 				""
 				"§7Esse capítulo começa trancado até você decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
+				"§7Entregue 4 Padrões (Pattern) pra revelar todas as missões."
+				""
+				"§6Dica: §7Padrão = tábuas e gravetos em X, na mesa de trabalho."
 			]
 			icon: "tconstruct:pattern"
-			id: "811C8E414BA8B2A0"
+			id: "6C63AE28DE959775"
 			rewards: [{
 				id: "0280355A7EBD1607"
 				type: "xp"
@@ -34,115 +29,77 @@
 			size: 2.0d
 			tasks: [{
 				consume_items: true
-				count: 4
-				id: "841F0F5DB9869E7B"
+				count: 4L
+				id: "7B4BC42321BA1DB3"
 				item: "tconstruct:pattern"
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: -2.0d
+			x: -13.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
-				"§7Uma estrutura oca de tijolos vitrificados, com um dreno na base"
-				"§7e uma torneira apontando pra fora. Derreta minério aqui e o metal"
-				"§7líquido sai pronto pro molde — sem forja, sem martelo, só calor."
+				"§7O Tinkers' Construct tem livro pra tudo, e vale ler antes de"
+				"§7derreter qualquer coisa."
 				""
-				"§6Dica: §7quanto maior a fundição, mais metal derrete de uma vez. Comece pequeno — 3x3x3 já funciona."
+				"§eFaça os livros Materials and You e Puny Smelting."
+				""
+				"§6Dica: §7Materials and You = livro + Padrão. Puny Smelting ="
+				"§7livro + Grout (cascalho, areia e argila)."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:smeltery_controller"
-			id: "519C0833EC3FECAF"
+			icon: "tconstruct:materials_and_you"
+			id: "13927B2F7303CB2E"
 			rewards: [
 				{
-					count: 16
-					id: "15C82A6519757C36"
-					item: "tconstruct:seared_bricks"
-					type: "item"
-				},
-				{
-					id: "D29D64B14464B555"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "1BF77ECFF7383DCB"
-					item: "tconstruct:smeltery_controller"
-					type: "item"
-				},
-				{
-					count: 32
-					id: "9F78153516E5B1AC"
-					item: "tconstruct:seared_bricks"
-					type: "item"
-				},
-				{
-					id: "D333AF7EB33BB598"
-					item: "tconstruct:seared_drain"
-					type: "item"
-				},
-				{
-					id: "5AADE48327AE1611"
-					item: "tconstruct:seared_faucet"
-					type: "item"
-				}
-			]
-			title: "A Fundição"
-			x: -15d
-			y: -8d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7Ferramentas modulares não nascem prontas — nascem em peças."
-				""
-				"§6Dica: §7use um Padrão de madeira pra desenhar a peça, depois substitua pelo material de verdade."
-			]
-			hide_until_deps_complete: true
-			icon: "tconstruct:part_builder"
-			id: "D1D6C1B44438F64B"
-			rewards: [
-				{
-					count: 4
-					id: "DE5037B6E07BD520"
+					count: 8
+					id: "5C84167758EBCC2C"
 					item: "tconstruct:pattern"
 					type: "item"
-				},
+				}
 				{
-					id: "DAA5C784DCD31E59"
+					id: "63FFF84E2027318E"
 					type: "xp"
-					xp: 200
+					xp: 100
 				}
 			]
 			size: 1.5d
 			tasks: [
 				{
-					id: "4567D9041DC85852"
-					item: "tconstruct:part_builder"
+					id: "7F26E7D5A4C18498"
+					item: "tconstruct:materials_and_you"
+					type: "item"
+				}
+				{
+					id: "0D609ED9FF6CA321"
+					item: "tconstruct:puny_smelting"
 					type: "item"
 				}
 			]
-			title: "Bancada de Peças"
-			x: -11d
-			y: -9.5d
+			title: "Manual do Ferreiro"
+			x: -10.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
-				"§7É aqui que cabo, cabeça e extra viram uma ferramenta de verdade —"
-				"§7e onde modificadores são aplicados depois."
+				"§7Ferramenta modular nasce em duas etapas: a Bancada de Peças"
+				"§7(Part Builder) faz as peças, a Estação do Ferreiro (Tinker Station)"
+				"§7monta a ferramenta."
+				""
+				"§eConstrua as duas."
 			]
 			hide_until_deps_complete: true
 			icon: "tconstruct:tinker_station"
-			id: "1264805BD64F70F6"
+			id: "38190B8DDE013516"
 			rewards: [
 				{
-					id: "6D1AA7EAFA90D9CB"
+					id: "445446EA2E4DEB94"
+					item: "tconstruct:part_chest"
+					type: "item"
+				}
+				{
+					id: "186A5CA22FE9DCD9"
 					type: "xp"
 					xp: 200
 				}
@@ -150,113 +107,53 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "1776265FC9BABBCE"
-					item: "tconstruct:tinker_station"
-					type: "item"
+					advancement: "tconstruct:tools/part_builder"
+					criterion: ""
+					id: "763669CB9E2FFCFB"
+					type: "advancement"
+				}
+				{
+					advancement: "tconstruct:tools/tinker_station"
+					criterion: ""
+					id: "5CC1C517204C4535"
+					type: "advancement"
 				}
 			]
-			title: "Estação do Ferreiro"
-			x: -8d
-			y: -10.5d
+			title: "Bancada e Estação"
+			x: -7.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: ["38190B8DDE013516"]
 			description: [
-				"§7Areia comum faz molde de uso único. Areia vermelha aguenta mais"
-				"§7calor. Molde de ouro é permanente — investimento caro, mas nunca"
-				"§7mais precisa refazer o mesmo molde duas vezes."
+				"§7Faça uma peça na Bancada de Peças e depois monte uma"
+				"§7ferramenta de várias peças na Estação."
+				""
+				"§eCrie qualquer ferramenta modular (picareta, espada, machado de"
+				"§emão... vale tudo que tenha mais de uma peça)."
+				""
+				"§6Dica: §7madeira e pedra servem de primeiro material. Ninguém"
+				"§7nasce sabendo escolher cabeça de picareta."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:ingot_cast"
-			id: "E500735AA354FF67"
-			rewards: [
-				{
-					count: 2
-					id: "4C8BC44268EB5DB5"
-					item: "tconstruct:blank_cast"
-					type: "item"
-				},
-				{
-					id: "C870B1D79ADB3940"
-					type: "xp"
-					xp: 250
+			icon: {
+				Count: 1
+				id: "tconstruct:pickaxe"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
 				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "0F0287ED5B2C5621"
-					item: "tconstruct:ingot_cast"
-					type: "item"
-				},
-				{
-					id: "7EA40031F4697364"
-					item: "tconstruct:pick_head_cast"
-					type: "item"
-				}
-			]
-			title: "Moldes de Areia e Ouro"
-			x: -8d
-			y: -11.5d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7A ferramenta mais básica de todas — e ainda assim, feita do jeito"
-				"§7certo, já supera uma picareta de diamante comum."
-			]
-			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:pickaxe", tag: {Damage: 0}}
-			id: "3FBE02C1A2A8A82A"
-			rewards: [
-				{
-					count: 2
-					id: "0D7BD10886D696F4"
-					item: "minecraft:diamond"
-					type: "item"
-				},
-				{
-					id: "63F4521FEE7F45A1"
-					type: "xp"
-					xp: 250
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "F8C695B9B349CDD3"
-					item: "{
-						Count: 1
-						id: "tconstruct:pickaxe"
-						tag: {
-							Damage: 0
-						}
-					}"
-					type: "item"
-				}
-			]
-			title: "Primeira Picareta"
-			x: -4d
-			y: -12d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7Corte de verdade depende mais do material da lâmina do que"
-				"§7qualquer encantamento consegue compensar."
-			]
-			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:sword", tag: {Damage: 0}}
-			id: "6A28A2F7BF90347C"
+			}
+			id: "6F1E3EAEFF99FD52"
 			rewards: [
 				{
 					count: 4
-					id: "64787F21799B2A15"
-					item: "minecraft:iron_ingot"
+					id: "2384B13088E18370"
+					item: "tconstruct:iron_reinforcement"
 					type: "item"
-				},
+				}
 				{
-					id: "AEF941EB03098A96"
+					id: "2B7B983B32BFA54C"
 					type: "xp"
 					xp: 250
 				}
@@ -264,443 +161,386 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "EB807701349C166A"
-					item: "{
-						Count: 1
-						id: "tconstruct:sword"
-						tag: {
-							Damage: 0
-						}
-					}"
-					type: "item"
+					advancement: "tconstruct:tools/make_part"
+					criterion: ""
+					id: "75D40741DD3B450B"
+					type: "advancement"
+				}
+				{
+					advancement: "tconstruct:tools/tinker_tool"
+					criterion: ""
+					id: "78ACAC624D743224"
+					type: "advancement"
 				}
 			]
-			title: "Lâmina Modular"
-			x: 0d
-			y: -12d
+			title: "Primeira Ferramenta"
+			x: -4.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: ["6F1E3EAEFF99FD52"]
 			description: [
-				"§7Rápido, leve, corta madeira quase tão bem quanto um machado de"
-				"§7verdade — e ainda serve como arma decente no aperto."
+				"§7Sete ferramentas básicas, uma de cada tipo. A graça é"
+				"§7descobrir qual material combina com qual."
+				""
+				"§eFaça: Pickaxe, Mattock, Pickadze, Hand Axe, Kama, Dagger e"
+				"§eSword (todas modulares)."
 			]
 			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:hand_axe", tag: {Damage: 0}}
-			id: "6D4807D826B88A82"
+			icon: {
+				Count: 1
+				id: "tconstruct:kama"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "5EC4191E44483FFF"
 			rewards: [
 				{
 					count: 16
-					id: "03A9687E81AE73D6"
-					item: "minecraft:oak_log"
+					id: "41CCADE0D6DA3E11"
+					item: "tconstruct:blank_sand_cast"
 					type: "item"
-				},
+				}
 				{
-					id: "0807E279BEEA2440"
+					id: "3CA92A1401D149EE"
 					type: "xp"
-					xp: 200
+					xp: 500
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "76F76B89D5820CDC"
-					item: {
-						Count: 1
-						id: "tconstruct:hand_axe"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			title: "Machado de Mão"
-			x: 4d
-			y: -12d
+			tasks: [{
+				advancement: "tconstruct:tools/tool_smith"
+				criterion: ""
+				id: "38D4731626CCA132"
+				type: "advancement"
+			}]
+			title: "Ferramentas de Ofício"
+			x: -1.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: ["6F1E3EAEFF99FD52"]
 			description: [
-				"§7Mattock: metade pá, metade enxada. Cava terra e planta ao mesmo"
-				"§7tempo — economiza um slot inteiro do cinturão de ferramentas."
+				"§7Ferramenta pronta ainda tem espaço pra melhorar. Cada"
+				"§7melhoria ocupa um slot de modificador, então escolha bem."
+				""
+				"§eAplique pelo menos um modificador numa ferramenta na"
+				"§eEstação do Ferreiro."
 			]
 			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:mattock", tag: {Damage: 0}}
-			id: "EF4734F69F266234"
+			icon: "tconstruct:modifier_worktable"
+			id: "129AAB431838F109"
 			rewards: [
 				{
-					count: 16
-					id: "8F44FBAEE4F0290F"
-					item: "minecraft:wheat_seeds"
-					type: "item"
-				},
-				{
-					id: "103CD6085E590A17"
-					type: "xp"
-					xp: 200
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "A74B732BB249D96D"
-					item: {
-						Count: 1
-						id: "tconstruct:mattock"
-						tag: {
-							Damage: 0
-						}
-					}
+					count: 2
+					id: "49F12810C2BEDF42"
+					item: "tconstruct:obsidian_reinforcement"
 					type: "item"
 				}
-			]
-			title: "Enxada Dupla"
-			x: 7d
-			y: -11.5d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7Pá com área de efeito — cava um bloco de terra ou areia e os"
-				"§7vizinhos vêm junto. Terraformar deixou de ser sofrimento."
-			]
-			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:excavator", tag: {Damage: 0}}
-			id: "136AD6BE8B6A4E75"
-			rewards: [
 				{
-					count: 16
-					id: "403FA1D8D7F795A6"
-					item: "minecraft:gravel"
-					type: "item"
-				},
-				{
-					id: "445EB4286DCFB73F"
-					type: "xp"
-					xp: 250
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "FE05506C3057B4F5"
-					item: {
-						Count: 1
-						id: "tconstruct:excavator"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			title: "Escavadeira"
-			x: 7.5d
-			y: -10d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7War Pick: dano de picareta e de arma na mesma peça, sem trocar"
-				"§7de mão no meio da masmorra. Kama: rápida, área pequena, ótima"
-				"§7pra colher plantação inteira num só golpe."
-			]
-			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:war_pick", tag: {Damage: 0}}
-			id: "CD5CE3FA15377AFC"
-			rewards: [
-				{
-					count: 16
-					id: "7FE46FE33FCE38DE"
-					item: "minecraft:wheat"
-					type: "item"
-				},
-				{
-					id: "DC613A5C12948474"
+					id: "5534FBFD426166DA"
 					type: "xp"
 					xp: 300
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "EBD688EEC1E294F5"
-					item: {
-						Count: 1
-						id: "tconstruct:war_pick"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				},
-				{
-					id: "65A9CD67451F7ADF"
-					item: {
-						Count: 1
-						id: "tconstruct:kama"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			title: "Picareta de Guerra e Foice"
-			x: 3.5d
-			y: -7d
+			tasks: [{
+				advancement: "tconstruct:tools/modified"
+				criterion: ""
+				id: "5E1F4A9BA54696E4"
+				type: "advancement"
+			}]
+			title: "Upgrade de Respeito"
+			x: 2.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: ["6F1E3EAEFF99FD52"]
 			description: [
-				"§7Pesado, lento, devastador contra mobs grandes. O tipo de arma"
-				"§7que faz você repensar se realmente precisa de mais mobilidade."
+				"§7Armadura leve, modular e com modificadores. Não protege como"
+				"§7placa, mas é a única que acompanha seu estilo."
+				""
+				"§eFaça as 4 peças: Capacete, Colete (Vest), Calças e Botas"
+				"§ede Viajante (Traveler's)."
 			]
 			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:cleaver", tag: {Damage: 0}}
-			id: "3EE9CC4E266FA723"
+			icon: {
+				Count: 1
+				id: "tconstruct:travelers_chestplate"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "59B32D1C3C5D01A7"
 			rewards: [
 				{
-					count: 16
-					id: "1CD65971EBE8A0F7"
-					item: "minecraft:rotten_flesh"
-					type: "item"
-				},
-				{
-					id: "3FA9D88A6F05F5BE"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "8A5BB07F0845B2B0"
-					item: {
-						Count: 1
-						id: "tconstruct:cleaver"
-						tag: {
-							Damage: 0
-						}
-					}
+					count: 8
+					id: "01A87ADFB8EA470D"
+					item: "tconstruct:pattern"
 					type: "item"
 				}
-			]
-			title: "Cutelo"
-			x: 3.5d
-			y: -3d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7Broad Axe corta uma árvore inteira de uma vez, direto na raiz."
-				"§7Sledge Hammer mina em área — e a Vein Hammer, ainda mais forte,"
-				"§7pega o veio de minério inteiro se você acertar o bloco certo."
-			]
-			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:sledge_hammer", tag: {Damage: 0}}
-			id: "D761A94FFC425E83"
-			rewards: [
 				{
-					count: 6
-					id: "AAD72EC49CC340A6"
-					item: "minecraft:iron_ingot"
-					type: "item"
-				},
-				{
-					id: "3AFFBA44F17BB1AC"
+					id: "180C127A0DCB9A84"
 					type: "xp"
 					xp: 350
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "05C8EC5A2C53C1AF"
-					item: {
-						Count: 1
-						id: "tconstruct:broad_axe"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				},
-				{
-					id: "D35AE9A3D846B7ED"
-					item: {
-						Count: 1
-						id: "tconstruct:sledge_hammer"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			title: "Machado Largo e Marreta"
-			x: 3.5d
-			y: 0d
+			tasks: [{
+				advancement: "tconstruct:tools/travelers_gear"
+				criterion: ""
+				id: "7EE49AD242C69EBD"
+				type: "advancement"
+			}]
+			title: "Roupa de Viajante"
+			x: 5.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
-				"§7Longbow: distância e precisão. Crossbow: menos alcance, mas"
-				"§7dispara sem precisar segurar o botão puxando a corda pra sempre."
-			]
-			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:longbow", tag: {Damage: 0}}
-			id: "B857DDFB954EE390"
-			rewards: [
-				{
-					count: 32
-					id: "EDCB0E739C32B717"
-					item: "minecraft:arrow"
-					type: "item"
-				},
-				{
-					id: "121F10CDBB628909"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "4C78C657D54D1437"
-					item: {
-						Count: 1
-						id: "tconstruct:longbow"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				},
-				{
-					id: "E63E2A1DD2B5FB66"
-					item: {
-						Count: 1
-						id: "tconstruct:crossbow"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			title: "Arco e Besta Modulares"
-			x: 6d
-			y: 2d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7Metade escudo, metade estandarte de guerra — bloqueia dano e"
-				"§7ainda dá pra golpear com ele quando a paciência acaba."
+				"§7Uma estrutura oca de tijolos de Seared com um controlador,"
+				"§7dreno e torneira. Derreta minério aqui e o metal líquido sai"
+				"§7pronto pro molde."
 				""
-				"§8§o(Sim, é um escudo que também é uma placa de rua. Não perguntem.)"
+				"§eConstrua a Fundição (Smeltery) e abra a interface dela"
+				"§epelo menos uma vez."
+				""
+				"§6Dica: §7quanto maior a estrutura, mais metal por vez. 3x3x3"
+				"§7já funciona pra começar."
 			]
 			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:battlesign", tag: {Damage: 0}}
-			id: "EEB111E1227DACA0"
+			icon: "tconstruct:smeltery_controller"
+			id: "159162E3F87BE648"
 			rewards: [
 				{
-					id: "F21DB242DEA66983"
-					item: "minecraft:shield"
-					type: "item"
-				},
-				{
-					id: "E2D6029ED6CCB75D"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "6CA42D6F6BB5EB09"
-					item: {
-						Count: 1
-						id: "tconstruct:battlesign"
-						tag: {
-							Damage: 0
-						}
-					}
+					count: 16
+					id: "7B515E3170BE1D61"
+					item: "tconstruct:seared_bricks"
 					type: "item"
 				}
-			]
-			title: "Estandarte de Batalha"
-			x: 7.5d
-			y: 4d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7Pig Iron mistura ferro com sangue de porco — sim, literalmente."
-				"§7Rose Gold é ouro com cobre. Amethyst Bronze é bronze comum com"
-				"§7ametista. Todas mais fortes que seus componentes separados."
-			]
-			hide_until_deps_complete: true
-			icon: "tconstruct:pig_iron_ingot"
-			id: "46682254C784651D"
-			rewards: [
 				{
-					count: 2
-					id: "0B169254A5A23A8E"
-					item: "tconstruct:cobalt_ingot"
+					count: 16
+					id: "38A2FE6969550F78"
+					item: "tconstruct:grout"
 					type: "item"
-				},
+				}
 				{
-					id: "275B2283AE23DAA9"
+					id: "66071B6FD30E0C30"
 					type: "xp"
 					xp: 400
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					count: 4
-					id: "4CF318714C3BF58A"
-					item: "tconstruct:pig_iron_ingot"
-					type: "item"
-				},
-				{
-					count: 4
-					id: "D2C6C01DD358DEA2"
-					item: "tconstruct:rose_gold_ingot"
-					type: "item"
-				},
-				{
-					count: 4
-					id: "EEDB672BAD96BC4C"
-					item: "tconstruct:amethyst_bronze_ingot"
-					type: "item"
-				}
-			]
-			title: "Ligas do Ferreiro"
-			x: 7.5d
-			y: 6.5d
+			tasks: [{
+				advancement: "tconstruct:smeltery/structure"
+				criterion: ""
+				id: "4B7DBE2E76D3C8CC"
+				type: "advancement"
+			}]
+			title: "A Fundição"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: ["159162E3F87BE648"]
 			description: [
-				"§7Cobalt não se encontra em qualquer caverna — é preciso ir fundo,"
-				"§7bem fundo, antes de achar o brilho azulado característico dele."
+				"§7Molde de areia serve uma vez só. Molde de ouro é"
+				"§7permanente: investimento caro, mas você nunca refaz o mesmo"
+				"§7molde duas vezes."
+				""
+				"§eFaça um molde de areia e um molde de ouro."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:cobalt_ingot"
-			id: "4FE810B065B1D579"
+			icon: "tconstruct:ingot_cast"
+			id: "7FF98B887DEE7E9C"
 			rewards: [
 				{
-					count: 2
-					id: "7BDE6FA42B6ED5BF"
-					item: "tconstruct:hepatizon_ingot"
+					count: 8
+					id: "299551727D663CD2"
+					item: "tconstruct:blank_sand_cast"
 					type: "item"
-				},
+				}
 				{
-					id: "09DBB0429FC8E99A"
+					count: 2
+					id: "0E27C05338F9FC9E"
+					item: "tconstruct:blank_cast"
+					type: "item"
+				}
+				{
+					id: "467CCBC5AAAFD38F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "tconstruct:smeltery/sand_casting"
+					criterion: ""
+					id: "08269C52D8A977DE"
+					type: "advancement"
+				}
+				{
+					advancement: "tconstruct:smeltery/gold_casting"
+					criterion: ""
+					id: "50CFF0B1F0934C57"
+					type: "advancement"
+				}
+			]
+			title: "Moldes de Areia e Ouro"
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["159162E3F87BE648"]
+			description: [
+				"§7A Bigorna é onde ferramentas pesadas e modificadores"
+				"§7mais fortes ganham forma."
+				""
+				"§eFabrique uma Bigorna de Ferreiro (Tinkers' Anvil)"
+				"§eou a versão Escaldada (Scorched Anvil)."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:tinkers_anvil"
+			id: "61AEBF102BF1E191"
+			rewards: [
+				{
+					id: "3624EEC18C8C3F8C"
+					item: "tconstruct:modifier_worktable"
+					type: "item"
+				}
+				{
+					id: "6D962E46FEC90A71"
+					type: "xp"
+					xp: 350
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "tconstruct:smeltery/tinkers_anvil"
+				criterion: ""
+				id: "3EABFF7D80D53953"
+				type: "advancement"
+			}]
+			title: "Bigorna do Ferreiro"
+			x: 11.0d
+			y: -5.0d
+		}
+		{
+			description: [
+				"§7Ferramentas grandes não cabem na Estação: só a Forja de"
+				"§7Ferramentas (Tool Forge) aguenta o peso delas."
+				""
+				"§eFaça as oito: Sledge Hammer, Vein Hammer, Excavator, Broad Axe,"
+				"§eScythe, Cleaver, Longbow e Javelin."
+				""
+				"§6Dica: §7nem tudo precisa ser do mesmo material. Arco e azagaia"
+				"§7combinam melhor com peças leves."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "tconstruct:sledge_hammer"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "66E91A5C70DE54B2"
+			rewards: [
+				{
+					count: 4
+					id: "2E97C5AB2D38169B"
+					item: "tconstruct:cobalt_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "46FDC93FA31ED46E"
+					item: "tconstruct:blank_cast"
+					type: "item"
+				}
+				{
+					id: "0C5902A99CA4CD90"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				advancement: "tconstruct:smeltery/tool_forge"
+				criterion: ""
+				id: "322A7FD758913C1B"
+				type: "advancement"
+			}]
+			title: "Forja Pesada"
+			x: 13.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7FF98B887DEE7E9C"]
+			description: [
+				"§7Cada peça de ferramenta tem o próprio molde. Quem faz"
+				"§7todos nunca mais precisa passar na Bancada de Peças."
+				""
+				"§eFaça os 24 moldes de ouro: lingote, pepita, gema, bastão, kit de"
+				"§ereparo, todas as peças de ferramenta (cabeças, lâminas, ligações,"
+				"§ecabos, arco) e as de armadura de placa (incluindo malha)."
+				""
+				"§6Dica: §7molde de ouro é permanente, uma vez feito não some."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:pick_head_cast"
+			id: "1E99EE15F34D1D4A"
+			rewards: [
+				{
+					count: 8
+					id: "42E151E1BDBD7321"
+					item: "tconstruct:blank_red_sand_cast"
+					type: "item"
+				}
+				{
+					id: "09EAC8E210A7477A"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "tconstruct:smeltery/cast_collector"
+				criterion: ""
+				id: "17C0BB6792B67AAB"
+				type: "advancement"
+			}]
+			title: "Coleção de Moldes"
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["159162E3F87BE648"]
+			description: [
+				"§7A Fundição mistura metais líquidos:"
+				"§7Ouro Rosa = cobre + ouro. Bronze de Ametista = cobre + ametista."
+				"§7Pig Iron = ferro + sopa de carne + mel (sim, sopa)."
+				""
+				"§eTenha 4 lingotes de cada: Pig Iron, Ouro Rosa e Bronze de"
+				"§eAmetista."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:pig_iron_ingot"
+			id: "68A76716C3DF44F6"
+			rewards: [
+				{
+					count: 4
+					id: "2A2A001D3B7AEB1F"
+					item: "tconstruct:raw_cobalt"
+					type: "item"
+				}
+				{
+					id: "6C174B8392BFFC65"
 					type: "xp"
 					xp: 450
 				}
@@ -708,36 +548,58 @@
 			size: 1.5d
 			tasks: [
 				{
-					count: 4
-					id: "EA383BD2255E8936"
-					item: "tconstruct:cobalt_ingot"
+					count: 4L
+					id: "5C066A14470A0524"
+					item: "tconstruct:pig_iron_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4EE130D58EABB2AF"
+					item: "tconstruct:rose_gold_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6A51D58175002EC2"
+					item: "tconstruct:amethyst_bronze_ingot"
 					type: "item"
 				}
 			]
-			title: "Minério das Profundezas"
-			x: 4d
-			y: 7.5d
+			title: "Ligas do Ferreiro"
+			x: 10.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: ["159162E3F87BE648"]
 			description: [
-				"§7A liga mais cobiçada da forja modular. Roxo, quase preto, com"
-				"§7propriedades que nenhum material comum consegue igualar."
+				"§7A Fundição aceita metal de qualquer mod que use as tags"
+				"§7comuns: Create, Mekanism e companhia derretem junto."
 				""
-				"§6Dica: §7Manyullyn é frágil sozinho, mas praticamente indestrutível como reforço numa ferramenta mista."
+				"§eTenha 8 lingotes de Latão (Create) e 2 de Obsidiana"
+				"§eRefinada (Mekanism)."
+				""
+				"§6Dica: §7a Obsidiana Refinada também sai da Fundição, com"
+				"§7obsidiana, diamante e ósmio líquidos."
 			]
 			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:sword", tag: {Damage: 0}}
-			id: "B3E88EB4BF32E5DD"
+			icon: "mekanism:ingot_refined_obsidian"
+			id: "52D4B916B599F1F0"
 			rewards: [
 				{
 					count: 2
-					id: "79D40B11C97B5C63"
-					item: "tconstruct:manyullyn_ingot"
+					id: "24378693BAA27E4A"
+					item: "mekanism:ingot_osmium"
 					type: "item"
-				},
+				}
 				{
-					id: "E01C630C9E8A8387"
+					count: 2
+					id: "72389B70F7694CEC"
+					item: "tconstruct:amethyst_bronze_ingot"
+					type: "item"
+				}
+				{
+					id: "0B1BCF3BFD59FFA0"
 					type: "xp"
 					xp: 600
 				}
@@ -745,160 +607,303 @@
 			size: 1.5d
 			tasks: [
 				{
-					count: 4
-					id: "B8E586CB826F8A1B"
-					item: "tconstruct:manyullyn_ingot"
+					count: 8L
+					id: "7E8AD1BC6638D601"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "460875B3E3783328"
+					item: "mekanism:ingot_refined_obsidian"
 					type: "item"
 				}
 			]
-			title: "Manyullyn — O Ápice"
-			x: 0d
-			y: 7.8d
+			title: "Metais de Outros Mundos"
+			x: 7.5d
+			y: 1.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
-				"§7Forjado com almas presas em vez de carvão comum — o resultado"
-				"§7é um metal que parece sussurrar enquanto é trabalhado."
+				"§7Metal azul-escuro, vem das profundezas do Nether. A porta"
+				"§7pra quase todo material de ponta do Tinkers."
+				""
+				"§eTenha 8 lingotes de Cobalto (Cobalt)."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:soulsteel_ingot"
-			id: "C75C5444F6E01747"
+			icon: "tconstruct:cobalt_ingot"
+			id: "5BCBF4CE9CDF4825"
 			rewards: [
 				{
-					count: 8
-					id: "D93DE0B5D9698E5B"
-					item: "minecraft:soul_sand"
+					count: 2
+					id: "4F5399A216DCF8BB"
+					item: "minecraft:ancient_debris"
 					type: "item"
-				},
+				}
 				{
-					id: "25722182BF286698"
+					id: "1F1DEFFD5128E190"
 					type: "xp"
-					xp: 400
+					xp: 600
 				}
 			]
 			size: 1.5d
-			tasks: [
+			tasks: [{
+				count: 8L
+				id: "6DCE1191E62B86CE"
+				item: "tconstruct:cobalt_ingot"
+				type: "item"
+			}]
+			title: "Cobalto"
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"159162E3F87BE648"
+				"5BCBF4CE9CDF4825"
+			]
+			description: [
+				"§7Cobre, cobalto e quartzo líquidos, fundidos juntos."
+				"§7Resistente, caro e com cara de metal de tesouro."
+				""
+				"§eTenha 4 lingotes de Hepatizon."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:hepatizon_ingot"
+			id: "24EC6D528446A091"
+			rewards: [
 				{
-					count: 4
-					id: "CF8BD31E0F4A217D"
-					item: "tconstruct:soulsteel_ingot"
+					count: 2
+					id: "11AB0F8E5A9F461A"
+					item: "tconstruct:cobalt_reinforcement"
 					type: "item"
 				}
+				{
+					id: "075D38A6C6C9AC18"
+					type: "xp"
+					xp: 700
+				}
 			]
-			title: "Aço da Alma"
-			x: -4d
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "795AED16235C93C4"
+				item: "tconstruct:hepatizon_ingot"
+				type: "item"
+			}]
+			title: "Hepatizon"
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"159162E3F87BE648"
+				"5BCBF4CE9CDF4825"
+			]
+			description: [
+				"§7Cobalto com detritos antigos derretidos: a liga mais"
+				"§7cobiçada da forja modular. Roxa, quase preta, e muito"
+				"§7mais forte que qualquer coisa vanilla."
+				""
+				"§eTenha 4 lingotes de Manyullyn."
+				""
+				"§6Dica: §7frágil sozinha, ótima como reforço em ferramenta mista."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:manyullyn_ingot"
+			id: "23F0B44394B130CB"
+			rewards: [
+				{
+					count: 2
+					id: "58370CDDC1C09B2C"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "67D5D9AAD2A68751"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+				{
+					id: "6FD7703FF1B7EE8D"
+					type: "xp"
+					xp: 900
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "45EA275514C801F7"
+				item: "tconstruct:manyullyn_ingot"
+				type: "item"
+			}]
+			title: "Manyullyn — O Ápice"
+			x: 6.5d
 			y: 7.5d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: [
+				"159162E3F87BE648"
+				"5BCBF4CE9CDF4825"
+			]
 			description: [
-				"§7Quatro bastões, quatro tipos de slime: terra, fim, éter e céu."
-				"§7Cada um teleporta o portador de um jeito diferente — nenhum"
-				"§7deles totalmente seguro na primeira tentativa."
+				"§7Slimesteel: ferro + gosma do céu + pedra Seared."
+				"§7Queen's Slime: cobalto + ouro + magma."
 				""
-				"§8§o(O bastão do Fim tem uma taxa de sucesso de teleporte curiosamente similar à do ender pearl comum.)"
-			]
-			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:ender_staff", tag: {Damage: 0}}
-			id: "FFEFE4EF950D863A"
-			rewards: [
-				{
-					count: 16
-					id: "08353C412F4FB362"
-					item: "minecraft:slime_ball"
-					type: "item"
-				},
-				{
-					id: "859A8E6531268511"
-					type: "xp"
-					xp: 400
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "91F6C993B5B96E7D"
-					item: {
-						Count: 1
-						id: "tconstruct:earth_staff"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				},
-				{
-					id: "FE71CD7DDD0BF56B"
-					item: {
-						Count: 1
-						id: "tconstruct:ender_staff"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
-			title: "Bastões de Escória Viva"
-			x: -7.5d
-			y: 6.5d
-		}
-		{
-			dependencies: ["811C8E414BA8B2A0"]
-			description: [
-				"§7Ninguém sabe ao certo de qual rainha — só que o material rosa"
-				"§7brilhante que sobra depois de derreter esse slime específico"
-				"§7é bom o suficiente pra virar arma de ponta."
+				"§eTenha 4 lingotes de Slimesteel e 4 de Queen's Slime."
 			]
 			hide_until_deps_complete: true
 			icon: "tconstruct:queens_slime_ingot"
-			id: "8E2D32E2CA86F39D"
+			id: "54FD33907F570FB3"
 			rewards: [
 				{
-					count: 2
-					id: "E00091E47104DA92"
-					item: "tconstruct:queens_slime_ingot"
+					count: 4
+					id: "4B8B5D54509E1282"
+					item: "tconstruct:sky_congealed_slime"
 					type: "item"
-				},
+				}
 				{
-					id: "FB2142A037F973F1"
+					id: "198EC86C8B6B4B5A"
 					type: "xp"
-					xp: 550
+					xp: 900
 				}
 			]
 			size: 1.5d
 			tasks: [
 				{
-					count: 4
-					id: "BBE0C6F779619670"
+					count: 4L
+					id: "2A5AD9CDCB88834D"
+					item: "tconstruct:slimesteel_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "008D8930A1FD2263"
 					item: "tconstruct:queens_slime_ingot"
 					type: "item"
 				}
 			]
-			title: "Escória da Rainha"
-			x: -7.5d
-			y: 4d
+			title: "Gosma Metálica"
+			x: 7.0d
+			y: 9.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: ["6F1E3EAEFF99FD52"]
 			description: [
-				"§7A fusão final: Queen's Slime com metal de cavaleiro esquecido."
+				"§7Uma ferramenta Tinkers que cava no nível do Netherite,"
+				"§7sem precisar de netherite. Material certo, peça certa."
 				""
-				"§6Dica: §7essa é a liga mais rara do mod inteiro — Queen's Slime já é raro, e Knightslime precisa de mais."
+				"§eTenha no inventário uma ferramenta Tinkers com nível de"
+				"§emineração Netherite."
 			]
 			hide_until_deps_complete: true
-			icon: {Count: 1, id: "tconstruct:knightslime_ingot", tag: {Damage: 0}}
-			id: "15BF6B109A236EBE"
+			icon: {
+				Count: 1
+				id: "tconstruct:pickaxe"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "19234173F54ECB6F"
 			rewards: [
 				{
-					count: 2
-					id: "57894D78DA7099DA"
+					count: 4
+					id: "41CB7533D5E8786E"
 					item: "minecraft:netherite_scrap"
 					type: "item"
-				},
+				}
 				{
-					id: "9E84DFB2D90E7EAC"
+					id: "3709DC4B2B885DB0"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "tconstruct:tools/netherite_tier"
+				criterion: ""
+				id: "09CF68472CAD4AD3"
+				type: "advancement"
+			}]
+			title: "Nível Netherite"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["19234173F54ECB6F"]
+			description: [
+				"§7Ferramenta de dano absurdo: o inimigo nem vê a ficha"
+				"§7caindo."
+				""
+				"§eTenha no inventário uma ferramenta Tinkers com 20 ou mais de"
+				"§edano de ataque."
+				""
+				"§6Dica: §7Cutelo ou espada com material forte e modificadores"
+				"§7de dano resolvem."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "tconstruct:cleaver"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "131E865F10953217"
+			rewards: [
+				{
+					id: "2A8E64AF565AED6D"
+					item: "tconstruct:manyullyn_ingot"
+					type: "item"
+				}
+				{
+					id: "04C0337EA374FE06"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "tconstruct:tools/one_shot"
+				criterion: ""
+				id: "1DD1C1DE95C038D7"
+				type: "advancement"
+			}]
+			title: "Um Golpe Só"
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"§7O Overworld esconde ilhas de gosma: terra, céu e argila."
+				"§7Cada uma com bichos e materiais próprios."
+				""
+				"§eEncontre a Ilha de Gosma da Terra, a Ilha de Gosma do Céu"
+				"§ee a Ilha de Argila."
+				""
+				"§6Dica: §7a Bússola do Explorador pode ajudar a localizar."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:sky_slime_sapling"
+			id: "2A4F5FDFA0CD073E"
+			rewards: [
+				{
+					count: 8
+					id: "54EFE8710A7F4B10"
+					item: "tconstruct:earth_congealed_slime"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "39AC8A983070588E"
+					item: "tconstruct:sky_congealed_slime"
+					type: "item"
+				}
+				{
+					id: "0CF833416542482C"
 					type: "xp"
 					xp: 700
 				}
@@ -906,81 +911,359 @@
 			size: 1.5d
 			tasks: [
 				{
-					count: 4
-					id: "77BFFAD18F904205"
-					item: "tconstruct:knightslime_ingot"
-					type: "item"
+					advancement: "tconstruct:world/earth_island"
+					criterion: ""
+					id: "0FB96600AD8FCBBC"
+					type: "advancement"
+				}
+				{
+					advancement: "tconstruct:world/sky_island"
+					criterion: ""
+					id: "1840E81BC2CCC536"
+					type: "advancement"
+				}
+				{
+					advancement: "tconstruct:world/clay_island"
+					criterion: ""
+					id: "6DBC342BF2CAE586"
+					type: "advancement"
 				}
 			]
-			title: "Knightslime — A Armadura Impossível"
-			x: -6d
-			y: 2d
+			title: "Ilhas de Gosma"
+			x: -2.0d
+			y: 9.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
-				"§7A Fantastic Foundry substitui a fundição comum quando o volume"
-				"§7de metal derretido já não é mais suficiente. Menos tijolos,"
-				"§7mais capacidade, e um controlador que aguenta o fluxo constante."
+				"§7Duas ilhas fora do Overworld: a de sangue, no Nether, e a"
+				"§7de ender, nas ilhas do Fim."
+				""
+				"§eEncontre a Ilha de Sangue e a Ilha de Ender."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:foundry_controller"
-			id: "77B223A7ABBB6404"
+			icon: "tconstruct:blood_slime_sapling"
+			id: "158EBA6156D5258E"
+			rewards: [
+				{
+					count: 8
+					id: "7805E73A64B9CE2C"
+					item: "tconstruct:ichor_congealed_slime"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "125BEB54301EB785"
+					item: "tconstruct:ender_congealed_slime"
+					type: "item"
+				}
+				{
+					id: "7190482D5A264620"
+					type: "xp"
+					xp: 900
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "tconstruct:world/blood_island"
+					criterion: ""
+					id: "57DB42242C707596"
+					type: "advancement"
+				}
+				{
+					advancement: "tconstruct:world/ender_island"
+					criterion: ""
+					id: "565A01D19A83EA2C"
+					type: "advancement"
+				}
+			]
+			title: "Ilhas Raras"
+			x: -5.0d
+			y: 9.0d
+		}
+		{
+			description: [
+				"§7Cinco gosmas diferentes: terra, céu, ichor, ender e magma."
+				""
+				"§eTenha cada tipo no inventário: Bola de Gosma da Terra,"
+				"§edo Céu, de Ichor, de Ender e Creme de Magma."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:ichor_slime_ball"
+			id: "1D6DC590059EE52E"
+			rewards: [
+				{
+					count: 4
+					id: "200753040BACC9BF"
+					item: "tconstruct:ichor_congealed_slime"
+					type: "item"
+				}
+				{
+					id: "4E78BB270C1039B0"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "tconstruct:world/slime_collector"
+				criterion: ""
+				id: "1A33E14D804650F3"
+				type: "advancement"
+			}]
+			title: "Coletor de Gosma"
+			x: -7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6F1E3EAEFF99FD52"]
+			description: [
+				"§7Sim, existe uma mochila de porco. Não, ele não tem escolha."
+				""
+				"§eUse a Mochila de Porco (Piggy Backpack) em um porco."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:piggy_backpack"
+			id: "6FE5D76EEBFC592B"
 			rewards: [
 				{
 					count: 16
-					id: "7CF458010808EEAF"
-					item: "tconstruct:scorched_bricks"
+					id: "45B67C15111D4A59"
+					item: "minecraft:golden_carrot"
 					type: "item"
-				},
+				}
 				{
-					id: "7B0888C79B8E5D39"
+					id: "190B19E14BAD4B7B"
 					type: "xp"
-					xp: 500
+					xp: 250
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "7F756A09AAB15807"
-					item: "tconstruct:foundry_controller"
-					type: "item"
-				}
-			]
-			title: "A Fundição Avançada"
-			x: -3.5d
-			y: 0d
+			tasks: [{
+				advancement: "tconstruct:world/piggybackpack"
+				criterion: ""
+				id: "02A1FDF43BD0792E"
+				type: "advancement"
+			}]
+			title: "Porquinho de Carga"
+			x: -5.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
+			dependencies: ["1D6DC590059EE52E"]
 			description: [
-				"§7Uma ferramenta pronta ainda pode melhorar — a Bigorna do"
-				"§7Ferreiro aplica modificadores: reparo automático, luminescência,"
-				"§7redirecionamento de dano, e muito mais, direto na ferramenta."
+				"§7Armadura de gosma: pula alto, cai bem e ainda dá pra planar."
 				""
-				"§6Dica: §7cada slot de modificador na ferramenta é limitado — escolha bem o que aplicar primeiro."
+				"§eFaça as 4 peças da Armadura de Gosma (Slime Armor). O"
+				"§epeitoral é a Slimelytra, uma elytra de gosma."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:tinkers_anvil"
-			id: "8DA36D53E433CD81"
+			icon: {
+				Count: 1
+				id: "tconstruct:slime_chestplate"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "2E2A9D51B2914725"
 			rewards: [
 				{
-					id: "12D0DE8463227997"
+					count: 4
+					id: "6516E2341EE9C324"
+					item: "tconstruct:ender_congealed_slime"
+					type: "item"
+				}
+				{
+					id: "18E71AD81A3EC8AE"
 					type: "xp"
-					xp: 400
+					xp: 800
 				}
 			]
 			size: 1.5d
-			tasks: [
+			tasks: [{
+				advancement: "tconstruct:world/slimesuit"
+				criterion: ""
+				id: "6499DE7C0FE68902"
+				type: "advancement"
+			}]
+			title: "Armadura de Gosma"
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"159162E3F87BE648"
+				"5BCBF4CE9CDF4825"
+			]
+			description: [
+				"§7A Fundição de Cobre fica pequena rápido. A Fantastic Foundry"
+				"§7(tijolos escaldados) aguenta fluxo constante e metais do Nether."
+				""
+				"§eConstrua a Foundry e abra a interface pelo menos uma vez."
+				""
+				"§6Dica: §7exige Nether. Livro de referência: Fantastic Foundry."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:foundry_controller"
+			id: "093511B0D7573DB5"
+			rewards: [
 				{
-					id: "5060B3C333DC183A"
-					item: "tconstruct:tinkers_anvil"
+					count: 32
+					id: "0CD5ED756F94FC26"
+					item: "tconstruct:scorched_bricks"
 					type: "item"
 				}
+				{
+					id: "76BC83B04EA5C1A2"
+					type: "xp"
+					xp: 800
+				}
 			]
-			title: "Bigorna de Modificadores"
-			x: -3.5d
-			y: -4d
+			size: 1.5d
+			tasks: [{
+				advancement: "tconstruct:foundry/structure"
+				criterion: ""
+				id: "1B97876517223540"
+				type: "advancement"
+			}]
+			title: "A Fantastic Foundry"
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["093511B0D7573DB5"]
+			description: [
+				"§7A Foundry funciona melhor com sangue de blaze."
+				""
+				"§eTenha no inventário um Tanque ou Medidor de Combustível (Seared"
+				"§eou Scorched) com 4000 mB de Sangue de Blaze dentro."
+				""
+				"§6Dica: §7quebrar o tanque cheio não perde o conteúdo."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:scorched_fuel_tank"
+			id: "2ECADC28C6F6E866"
+			rewards: [
+				{
+					count: 16
+					id: "23B50FD82366462B"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5297D1ACC76B9631"
+					item: "tconstruct:nether_grout"
+					type: "item"
+				}
+				{
+					id: "3BA502A6DF36E530"
+					type: "xp"
+					xp: 800
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "tconstruct:foundry/blaze"
+				criterion: ""
+				id: "1752EF8A354BB593"
+				type: "advancement"
+			}]
+			title: "Combustível de Sangue"
+			x: -8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"093511B0D7573DB5"
+				"23F0B44394B130CB"
+			]
+			description: [
+				"§7Pesada, lenta e quase impossível de furar."
+				""
+				"§eFaça as 4 peças de Armadura de Placa (Plate Armor)."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "tconstruct:plate_chestplate"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "4C9207C48234576B"
+			rewards: [
+				{
+					count: 2
+					id: "4EAB60F1053F67C2"
+					item: "tconstruct:manyullyn_ingot"
+					type: "item"
+				}
+				{
+					id: "589EFA121C72E3A4"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "tconstruct:foundry/plate_armor"
+				criterion: ""
+				id: "2F023EC3F25BBAA0"
+				type: "advancement"
+			}]
+			title: "Armadura de Placa"
+			x: -11.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"093511B0D7573DB5"
+				"23F0B44394B130CB"
+			]
+			description: [
+				"§7A decoração mais cara do pack: 64 lanternas, cada uma"
+				"§7com 50 mB de Manyullyn líquido dentro."
+				""
+				"§eTenha no inventário 64 Lanternas (Seared ou Scorched), cada"
+				"§euma com 50 mB de Manyullyn."
+				""
+				"§6Dica: §7nenhum material de mod resolve. É paciência pura."
+			]
+			hide_until_deps_complete: true
+			icon: "tconstruct:scorched_lantern"
+			id: "73DC270C6E903BF1"
+			rewards: [
+				{
+					count: 2
+					id: "406369226797AC11"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "764576AF84CDE05A"
+					item: "tconstruct:manyullyn_ingot"
+					type: "item"
+				}
+				{
+					id: "580B0B6E1FF5FB77"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				advancement: "tconstruct:foundry/manyullyn_lanterns"
+				criterion: ""
+				id: "76E946B10F75FB4D"
+				type: "advancement"
+			}]
+			title: "Lanternas de Manyullyn"
+			x: -13.0d
+			y: -2.0d
 		}
 	]
 	title: "§6Ferreiro Modular"

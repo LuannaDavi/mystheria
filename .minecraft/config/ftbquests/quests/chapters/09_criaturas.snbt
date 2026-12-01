@@ -1001,61 +1001,6 @@
 		{
 			dependencies: ["0028DC3943F492EA"]
 			description: [
-				"§7Existem relíquias que concedem habilidades"
-				"§7passivas únicas — algumas sutis, outras absurdas."
-				""
-				"§7§eBastion Ring §7— escudo ativo on-demand."
-				"§7§eSpace Dissector §7— projéteis que fragmentam ao atingir."
-				"§7§eShadow Glaive §7— ricocheteante e letal."
-				"§7§eEnders Hand §7— teleporte instantâneo."
-				""
-				"§eColete a §eResearching Table §7e pesquise"
-				"§epelo menos §e2 relíquias §7de combate diferentes."
-				""
-				"§6Dica: §7Relíquias são obtidas em baús de dungeon"
-				"§7e derrotando bosses — explora mais, encontra mais."
-			]
-			hide_until_deps_complete: true
-			icon: "relics:space_dissector"
-			id: "5E00000000000301"
-			rewards: [
-				{
-					count: 2
-					id: "79FD99E51FD92A4B"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					id: "5E00000000000302"
-					item: "relics:bastion_ring"
-					type: "item"
-				}
-				{
-					id: "5E00000000000303"
-					type: "xp"
-					xp: 500
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "5D510253C44900B6"
-					item: "relics:bastion_ring"
-					type: "item"
-				}
-				{
-					id: "144E7D7687EBEAD5"
-					item: "relics:space_dissector"
-					type: "item"
-				}
-			]
-			title: "Relíquias do Combate"
-			x: -8.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["0028DC3943F492EA"]
-			description: [
 				"§7Depois de derrotar Malkuth no Despertar de Qliphoth, o troféu"
 				"§7dele guarda um segredo: serve de ingrediente pra receitas"
 				"§7culinárias especiais do Farmer's Delight Bosses."

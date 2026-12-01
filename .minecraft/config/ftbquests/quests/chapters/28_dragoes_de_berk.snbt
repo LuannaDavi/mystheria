@@ -1,0 +1,1311 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "circle"
+	filename: "28_dragoes_de_berk"
+	group: "69F31F625754AE1E"
+	id: "348561FD85B0D5F8"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"§7Dragões de verdade: com livro de campo, apito, cajado, ninhos, voo,"
+				"§7vínculo e até uma colônia que emprega dragão."
+				""
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue 4 Bacalhaus (Cod) pra revelar todas as missões."
+				""
+				"§6Dica: §7dragão gosta de peixe. Guarde uns extras."
+			]
+			icon: "bookofdragons:book_of_dragons"
+			id: "1BD773E0385B0D2A"
+			rewards: [{
+				id: "662295C8223BB9A0"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "47BF6143B292AC0E"
+				item: "minecraft:cod"
+				type: "item"
+			}]
+			title: "Abrir Capitulo"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BD773E0385B0D2A"]
+			description: [
+				"§7Os Hooligans são vikings nômades que vendem de tudo, inclusive"
+				"§7o livro que explica o que os dragões são (e o que eles não são)."
+				""
+				"§eEncontre um Hooligan, negocie com ele e consiga o Book of Dragons."
+				""
+				"§6Dica: §7Shift + botão direito num dragão domado abre os detalhes dele no livro."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:book_of_dragons"
+			id: "0E8B999A2F191CC4"
+			rewards: [
+				{
+					count: 2
+					id: "2E759FD82B842F12"
+					item: "draggletailutils:dragon_nip"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1994B9AE39B2A5F6"
+					item: "draggletailutils:cloth"
+					type: "item"
+				}
+				{
+					id: "5072245B421FE9A9"
+					item: "bookofdragons:fish_plush"
+					type: "item"
+				}
+				{
+					id: "7B61ADBB82EB543D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:root"
+					criterion: ""
+					id: "3375817C90925C27"
+					type: "advancement"
+				}
+				{
+					advancement: "bookofdragons:meet_hooligan"
+					criterion: ""
+					id: "6B30956AD5D0E277"
+					type: "advancement"
+				}
+			]
+			title: "Um Viking com Livros"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"§7O livro só enche com o que você aprende na prática."
+				""
+				"§eRegistre o seu primeiro fato no Book of Dragons."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:writable_book"
+			id: "51BF677A7A1E370F"
+			rewards: [
+				{
+					count: 2
+					id: "6FB3F9211D64307B"
+					item: "draggletailutils:dragon_root_remedy"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3A9024AE7F1AC17E"
+					item: "draggletailutils:sagefruit"
+					type: "item"
+				}
+				{
+					id: "4966056805B83524"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "bookofdragons:everything_we_know"
+				criterion: ""
+				id: "1384E091648414CD"
+				type: "advancement"
+			}]
+			title: "Tudo Que Sabemos Está Errado"
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1BD773E0385B0D2A"]
+			description: [
+				"§7Dragão selvagem não aparece no seu jardim por educação."
+				"§7Ele vive em ninhos, e você precisa chegar perto de um."
+				""
+				"§eVeja um dragão e aproxime-se de um ninho (roost)."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:cliff_roost_map"
+			id: "2D57C79B6DEAFB43"
+			rewards: [
+				{
+					count: 2
+					id: "32EDACC161CF7174"
+					item: "draggletailutils:dragon_tooth"
+					type: "item"
+				}
+				{
+					id: "466E54274882CDED"
+					item: "draggletailutils:chisel"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5D14720F24048089"
+					item: "bookofdragons:gronckle_scales"
+					type: "item"
+				}
+				{
+					id: "0099609CD70E7DB3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:we_have_dragons"
+					criterion: ""
+					id: "1645B5B8D00B50B5"
+					type: "advancement"
+				}
+				{
+					advancement: "bookofdragons:trail_tracker"
+					criterion: ""
+					id: "19CAB8005CCEBA8E"
+					type: "advancement"
+				}
+			]
+			title: "Rastro de Escamas"
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			description: [
+				"§7Existem cinco tipos de ninho: Cliff, Cave, Glade, Wetland e Barrens."
+				"§7Os Hooligans vendem mapas que apontam pra cada um."
+				""
+				"§eEntre em um ninho de cada tipo."
+				""
+				"§6Dica: §7clique direito num mapa de ninho pra ele mostrar onde fica o"
+				"§7mais próximo. Leve peixe, comida e muita paciência."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:wetland_roost_map"
+			id: "513ED1D2EEBAC240"
+			rewards: [
+				{
+					id: "459510093AFB5FF1"
+					item: "draggletailutils:archipelago_map"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "38EFF6A682B33E20"
+					item: "draggletailutils:dragon_sandwich"
+					type: "item"
+				}
+				{
+					id: "1E06CB9663EC6AFA"
+					type: "xp"
+					xp: 700
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "7724B9A6EC067E78"
+					structure: "bookofdragons:roost_cliff"
+					type: "structure"
+				}
+				{
+					id: "01A76660A7A685A2"
+					structure: "bookofdragons:roost_cave"
+					type: "structure"
+				}
+				{
+					id: "402F80564B0BE6E1"
+					structure: "bookofdragons:roost_glade"
+					type: "structure"
+				}
+				{
+					id: "38F43AD9CB1CEC7F"
+					structure: "bookofdragons:roost_wetland"
+					type: "structure"
+				}
+				{
+					id: "3CBCB2E1C8B8F88E"
+					structure: "bookofdragons:roost_barrens"
+					type: "structure"
+				}
+			]
+			title: "Cinco Ninhos"
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"§7Todo dragão pertence a uma de seis classes: Strike, Tracker, Boulder,"
+				"§7Stoker, Mystery e Sharp."
+				""
+				"§eVeja pelo menos um dragão de cada classe."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:nightfury_scales"
+			id: "5BBEF6A27B0B6AF5"
+			rewards: [
+				{
+					count: 2
+					id: "22CC645863D65B77"
+					item: "draggletailutils:cooked_strike"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2A9BE7AEE65B9903"
+					item: "draggletailutils:cooked_stoker"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "502A66A0419B5938"
+					item: "draggletailutils:cooked_mystery"
+					type: "item"
+				}
+				{
+					id: "22DD9A1116D36D50"
+					type: "xp"
+					xp: 500
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "bookofdragons:class_collector"
+				criterion: ""
+				id: "3DED4DE327A53A2A"
+				type: "advancement"
+			}]
+			title: "Strike, Stoker, Mystery..."
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			description: [
+				"§7Alguns dragões fogem do padrão. Um deles baba fogo e come até"
+				"§7comida estragada."
+				""
+				"§eVeja um Hobgobbler e um dragão de variante diferente do resto da espécie."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:hobgobbler_scales"
+			id: "51D5839D5CC969F5"
+			rewards: [
+				{
+					count: 4
+					id: "010DE95C7255B3A7"
+					item: "bookofdragons:glow_paintball"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6C2A2032F645B88B"
+					item: "bookofdragons:paintball"
+					type: "item"
+				}
+				{
+					id: "4AE84DCF5BC9DD46"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:bad_omen"
+					criterion: ""
+					id: "4DB6FB5B39746D3D"
+					type: "advancement"
+				}
+				{
+					advancement: "bookofdragons:hide_and_pray"
+					criterion: ""
+					id: "4028F33F685E344F"
+					type: "advancement"
+				}
+			]
+			title: "Fauna Estranha"
+			x: 12.5d
+			y: -5.0d
+		}
+		{
+			description: [
+				"§7Dragão selvagem sempre pede algo. Se você entregar o que ele quer,"
+				"§7ele descobre que você tem menos gosto de refeição do que parecia."
+				""
+				"§eDê a um dragão selvagem o que ele pede."
+				""
+				"§6Dica: §7o que ele pede aparece na tela quando você chega perto."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:salmon"
+			id: "00EE9509F8ECE4F4"
+			rewards: [
+				{
+					count: 4
+					id: "71BC04C71BD35744"
+					item: "draggletailutils:dragon_tooth"
+					type: "item"
+				}
+				{
+					id: "748BDFF735F3A605"
+					item: "bookofdragons:terror_plush"
+					type: "item"
+				}
+				{
+					id: "075201D06CB34948"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "bookofdragons:sworn_you_had_teeth"
+				criterion: ""
+				id: "15D8AD1A4EBC559A"
+				type: "advancement"
+			}]
+			title: "Dentes à Mostra"
+			x: 13.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"§7Amigos novos precisam de confiança. E de uma viagem arrancando"
+				"§7os cabelos."
+				""
+				"§eDome o seu primeiro dragão e aguente firme até um dragão selvagem"
+				"§eparar de se debater com você nas costas."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:terror_plush"
+			id: "0B20315021851FDD"
+			rewards: [
+				{
+					count: 4
+					id: "07B1CDB3829116DE"
+					item: "draggletailutils:sagefruit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4AC7EE32805BF597"
+					item: "draggletailutils:dragon_nip"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1F5E5D24F1F0B98D"
+					item: "draggletailutils:dragon_sandwich"
+					type: "item"
+				}
+				{
+					id: "042670A04618ED1F"
+					type: "xp"
+					xp: 500
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_tamer"
+					criterion: ""
+					id: "460A88A5532431FC"
+					type: "advancement"
+				}
+				{
+					advancement: "bookofdragons:dragon_rider"
+					criterion: ""
+					id: "1A39BB881AED4362"
+					type: "advancement"
+				}
+			]
+			title: "Domador de Primeira Viagem"
+			x: 10.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"§7Duas formas de mandar em dragão: o Apito chama o seu dragão"
+				"§7de longe (só funciona na superfície do Overworld) e o Cajado"
+				"§7comanda vários de uma vez."
+				""
+				"§eFabrique um Dragon Whistle e um Rattle-Staff."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:dragon_whistle"
+			id: "01686565EAB124F7"
+			rewards: [
+				{
+					id: "5603A9B58E593A95"
+					item: "draggletailutils:roaring_horn"
+					type: "item"
+				}
+				{
+					id: "2ED1ADAB1E4291C3"
+					item: "draggletailutils:dragon_feeder"
+					type: "item"
+				}
+				{
+					id: "0A5D280CA41C81DB"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "49F5BB22C542071D"
+					item: "bookofdragons:dragon_whistle"
+					type: "item"
+				}
+				{
+					id: "1B4D21C078A81634"
+					item: "bookofdragons:rattlestaff"
+					type: "item"
+				}
+			]
+			title: "Apito e Cajado"
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"§7Dragão que confia em você aguenta mais, voa mais longe e atende"
+				"§7de mais longe também."
+				""
+				"§eFaça um vínculo com um dragão e prenda um dragão a um Apito ou Cajado."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:rattlestaff"
+			id: "4836A97CEBF18F46"
+			rewards: [
+				{
+					count: 8
+					id: "1DAE7BCFAE72E714"
+					item: "draggletailutils:dragon_sandwich"
+					type: "item"
+				}
+				{
+					id: "38414A8D1A39698C"
+					item: "bookofdragons:ball_plush"
+					type: "item"
+				}
+				{
+					id: "16825E17AA34DA40"
+					type: "xp"
+					xp: 700
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:true_bond"
+					criterion: ""
+					id: "5AF00571CE025AC1"
+					type: "advancement"
+				}
+				{
+					advancement: "bookofdragons:i_alone_control"
+					criterion: ""
+					id: "0459C0F18BD109F3"
+					type: "advancement"
+				}
+			]
+			title: "Mais que Montaria"
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			description: [
+				"§7Voar é a parte fácil. Fazer manobra com um dragão debaixo de você"
+				"§7é a que custa o almoço."
+				""
+				"§eDecole montado num dragão, solte o fogo dele de cima das costas"
+				"§ee desvie de algo no ar."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:firework_rocket"
+			id: "73D15795F2E7497D"
+			rewards: [
+				{
+					id: "69A69D6629143EB8"
+					item: "bookofdragons:fireproof_scalemail"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4BE8454905BF6DD0"
+					item: "bookofdragons:nightfury_scales"
+					type: "item"
+				}
+				{
+					id: "0F45CAF4FAC5ECCC"
+					type: "xp"
+					xp: 800
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:nice_and_slow"
+					criterion: ""
+					id: "42C0328DA02BA11B"
+					type: "advancement"
+				}
+				{
+					advancement: "bookofdragons:not_so_fireproof"
+					criterion: ""
+					id: "2FC0CE00E23FA212"
+					type: "advancement"
+				}
+				{
+					advancement: "bookofdragons:position_four"
+					criterion: ""
+					id: "62775D703379F3BF"
+					type: "advancement"
+				}
+			]
+			title: "Treino de Cavaleiro"
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			description: [
+				"§7O livro diz: nunca enfrente. A única chance é se esconder e rezar."
+				"§7Você vai fazer o contrário."
+				""
+				"§eDome um Night Fury."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:nightfury_scales"
+			id: "2B56FC549601812F"
+			rewards: [
+				{
+					count: 8
+					id: "268B301F96EA88BB"
+					item: "bookofdragons:nightfury_scales"
+					type: "item"
+				}
+				{
+					id: "7ECAD75390C560A4"
+					item: "bookofdragons:fury_plush"
+					type: "item"
+				}
+				{
+					id: "3EA4DCE59EED2CFB"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "bookofdragons:lightning_and_death"
+				criterion: ""
+				id: "738E988E0D05C775"
+				type: "advancement"
+			}]
+			title: "Filho do Raio e da Morte"
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			description: [
+				"§7São dez espécies, cada uma com seus truques, mau humor e dieta."
+				""
+				"§eDome um dragão de cada espécie."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:speed_stinger_egg"
+			id: "4C70E9DEC8440955"
+			rewards: [
+				{
+					id: "382D76C9CAE888D5"
+					item: "draggletailutils:dragon_heart"
+					type: "item"
+				}
+				{
+					id: "228220D464A71DBF"
+					item: "draggletailutils:dragon_eye_lens"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "50A6BAA9F31650A2"
+					item: "draggletailutils:dragon_blood"
+					type: "item"
+				}
+				{
+					id: "5496FF41EE9017C8"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "bookofdragons:soul_of_a_dragon"
+				criterion: ""
+				id: "76E3E716D22AD834"
+				type: "advancement"
+			}]
+			title: "A Alma de um Dragão"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1BD773E0385B0D2A"]
+			description: [
+				"§7Bigorna viking e armadura de escamas à prova de fogo, pra quem"
+				"§7prefere ficar do lado certo do bafo."
+				""
+				"§eFabrique uma Viking Anvil e uma Fireproof Scalemail."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:viking_anvil"
+			id: "2D0B5303FC521123"
+			rewards: [
+				{
+					count: 8
+					id: "1CCA19C191AD6229"
+					item: "bookofdragons:gronckle_iron"
+					type: "item"
+				}
+				{
+					id: "76F53DB9488B2C48"
+					item: {
+						Count: 1
+						id: "draggletailutils:gronckle_iron_mace"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "29CE839C8B189EEF"
+					type: "xp"
+					xp: 450
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "7638095264C5D8BA"
+					item: "bookofdragons:viking_anvil"
+					type: "item"
+				}
+				{
+					id: "5EA82FAE7D361CFE"
+					item: "bookofdragons:fireproof_scalemail"
+					type: "item"
+				}
+			]
+			title: "Ferraria de Berk"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1BD773E0385B0D2A"]
+			description: [
+				"§7Dragão que vai à guerra precisa de visual."
+				""
+				"§eFabrique um Paintball e um Glow Paintball."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:paintball"
+			id: "300A7329DC4EEDA5"
+			rewards: [
+				{
+					count: 16
+					id: "3CA59B1E74E2654A"
+					item: "bookofdragons:paintball"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "719B5470D21A3845"
+					item: "bookofdragons:glow_paintball"
+					type: "item"
+				}
+				{
+					id: "5A3711D7E7C68B7D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "3C09A82F3BC193E6"
+					item: "bookofdragons:paintball"
+					type: "item"
+				}
+				{
+					id: "396F8D73B0891232"
+					item: "bookofdragons:glow_paintball"
+					type: "item"
+				}
+			]
+			title: "Pintura de Guerra"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			description: [
+				"§7Cada espécie deixa uma escama diferente. Pegar todas sem virar"
+				"§7petisco exige estratégia (ou muita cara de pau)."
+				""
+				"§eTenha uma escama de cada espécie de dragão no inventário."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:gronckle_scales"
+			id: "4E012790D0410DD0"
+			rewards: [
+				{
+					count: 8
+					id: "141E70D2DF75850F"
+					item: "bookofdragons:placeable_gronckle_scales"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3BE80E808A42054B"
+					item: "bookofdragons:placeable_nadder_scales"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "739091220A79C0D8"
+					item: "bookofdragons:placeable_skrill_scales"
+					type: "item"
+				}
+				{
+					id: "1C00C2F68FBB4635"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "bookofdragons:scale_collector"
+				criterion: ""
+				id: "12FB4D19D5EF227A"
+				type: "advancement"
+			}]
+			title: "Colecionador de Escamas"
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1BD773E0385B0D2A"]
+			description: [
+				"§7Uma pelúcia de dragão, de graça no inventário, e de repente você"
+				"§7já tem a coleção inteira."
+				""
+				"§eConsiga sua primeira pelúcia e depois todas as pelúcias de dragão."
+				""
+				"§6Dica: §7algumas receitas só aparecem depois que você conhece o dragão."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:fury_plush"
+			id: "57C8DF70E351417B"
+			rewards: [
+				{
+					id: "4B7FF06AAC450A0E"
+					item: "bookofdragons:nightmare_plush_gold"
+					type: "item"
+				}
+				{
+					id: "328BBCABE70DA4BC"
+					item: "bookofdragons:terror_plush_blue"
+					type: "item"
+				}
+				{
+					id: "1429F0876A4261CA"
+					item: "bookofdragons:skrill_plush"
+					type: "item"
+				}
+				{
+					id: "5A5007D7D5951E37"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:first_plush"
+					criterion: ""
+					id: "12D9C8DD44F62BB1"
+					type: "advancement"
+				}
+				{
+					advancement: "bookofdragons:plush_collector"
+					criterion: ""
+					id: "1F645D35DB5D63B5"
+					type: "advancement"
+				}
+			]
+			title: "Um Amigo pra Abraçar"
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["51BF677A7A1E370F"]
+			description: [
+				"§7O livro tem um capítulo por espécie. Cada capítulo só enche"
+				"§7se você realmente observar o bicho."
+				""
+				"§eAprenda quase tudo sobre uma espécie de dragão."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:book_of_dragons"
+			id: "765EE15C16C33C55"
+			rewards: [
+				{
+					count: 8
+					id: "130972DE444D852C"
+					item: "draggletailutils:dragon_stone_deco_1"
+					type: "item"
+				}
+				{
+					id: "1A0694CDE0076A23"
+					item: "draggletailutils:dragon_skull_1"
+					type: "item"
+				}
+				{
+					id: "6F1D1E259434909A"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "bookofdragons:kill_on_sight"
+				criterion: ""
+				id: "377A493273645E8D"
+				type: "advancement"
+			}]
+			title: "Tudo que Sabemos"
+			x: -6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["765EE15C16C33C55"]
+			description: ["§eAprenda quase tudo sobre todas as espécies de dragão."]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:book_of_dragons"
+			id: "3FBB7017F983E1B1"
+			rewards: [
+				{
+					id: "1B2F58D68D77C63A"
+					item: "bookofdragons:speedstinger_plush"
+					type: "item"
+				}
+				{
+					id: "0A3113BC25CFADE1"
+					item: "bookofdragons:nightmare_plush_orange"
+					type: "item"
+				}
+				{
+					id: "08C5ECD68E7E93FF"
+					item: "bookofdragons:terror_plush_red"
+					type: "item"
+				}
+				{
+					id: "28FA0470891795A5"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "bookofdragons:every_dragon_we_know_of"
+				criterion: ""
+				id: "6474DC32A90F8AEF"
+				type: "advancement"
+			}]
+			title: "Todos os Dragões que Conhecemos"
+			x: -8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3FBB7017F983E1B1"]
+			description: [
+				"§7A enciclopédia completa. Nenhuma página em branco."
+				""
+				"§ePreencha a entrada de todos os dragões no Book of Dragons."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:book_of_dragons"
+			id: "085B947FE113D5F1"
+			rewards: [
+				{
+					id: "2D68489617F7930B"
+					item: "bookofdragons:roost_controller"
+					type: "item"
+				}
+				{
+					id: "29A7354655B01C61"
+					item: "draggletailutils:elder_staff"
+					type: "item"
+				}
+				{
+					id: "06914BE2F6A0DE73"
+					item: "draggletailutils:dragon_heart"
+					type: "item"
+				}
+				{
+					id: "058897C871F5D134"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "bookofdragons:dragon_master"
+				criterion: ""
+				id: "5531E7EA6DFB4A32"
+				type: "advancement"
+			}]
+			title: "Mestre dos Dragões"
+			x: -10.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1BD773E0385B0D2A"]
+			description: [
+				"§7Onde tem dragão, tem gente querendo caçá-lo. Caçadores de dragão"
+				"§7e seus brutamontes aparecem armados e sem educação."
+				""
+				"§eDerrote 6 Dragon Hunters e 1 Dragon Hunter Brute."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "draggletailutils:dragon_hunter_bow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4C6DEF3B3B25B046"
+			rewards: [
+				{
+					id: "2597A0546BB19AAE"
+					item: {
+						Count: 1
+						id: "draggletailutils:dragon_proof_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0A676D2913DA5BFC"
+					item: "draggletailutils:dragon_hunter_arrow"
+					type: "item"
+				}
+				{
+					id: "0B358DEA6AA7A115"
+					type: "xp"
+					xp: 700
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					entity: "draggletailutils:dragon_hunter"
+					id: "3963A947CA68717E"
+					type: "kill"
+					value: 6L
+				}
+				{
+					entity: "draggletailutils:dragon_hunter_brute"
+					id: "1646E81298231E89"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Os Caçadores Chegaram"
+			x: -13.0d
+			y: -3.0d
+		}
+		{
+			description: [
+				"§7Quando conversa não resolve, tem rede. O Draggletail Utils traz"
+				"§7a rede e dois lançadores."
+				""
+				"§eFabrique uma Net, um Small Iron Net Thrower e um Big Net Thrower."
+			]
+			hide_until_deps_complete: true
+			icon: "draggletailutils:net_item"
+			id: "2041CF45A7C1591B"
+			rewards: [
+				{
+					count: 16
+					id: "51A086BA2A6F1732"
+					item: "draggletailutils:net_item"
+					type: "item"
+				}
+				{
+					id: "5A2ACDC6DDEBA168"
+					item: "draggletailutils:compact_net_thrower"
+					type: "item"
+				}
+				{
+					id: "39CD135707D287BC"
+					type: "xp"
+					xp: 350
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "07A3ACD6AD015690"
+					item: "draggletailutils:net_item"
+					type: "item"
+				}
+				{
+					id: "77F09442F665F50C"
+					item: "draggletailutils:small_iron_net_thrower"
+					type: "item"
+				}
+				{
+					id: "0A9040F2F21DA8FF"
+					item: "draggletailutils:big_net_thrower"
+					type: "item"
+				}
+			]
+			title: "Redes e Lançadores"
+			x: -12.5d
+			y: -5.0d
+		}
+		{
+			description: [
+				"§7Viking e dragão comem bem. Pelo menos quando tem sanduíche,"
+				"§7torta e enguia defumada."
+				""
+				"§eFabrique Dragon Sandwich, Stoker Pie, Smoked Eel e um Dragon Feeder."
+			]
+			hide_until_deps_complete: true
+			icon: "draggletailutils:stoker_pie"
+			id: "799AE72605113F2E"
+			rewards: [
+				{
+					count: 8
+					id: "01DAC9E4ACD366B2"
+					item: "draggletailutils:boulder_meatballs"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7D0EB84507963F35"
+					item: "draggletailutils:gel_roasted_mutton"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "342DF8B16B6650C2"
+					item: "draggletailutils:dragon_sandwich"
+					type: "item"
+				}
+				{
+					id: "0D0CBF037DE6C8FB"
+					type: "xp"
+					xp: 350
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "46CBF74515FB53D0"
+					item: "draggletailutils:dragon_sandwich"
+					type: "item"
+				}
+				{
+					id: "79F97DE54C406622"
+					item: "draggletailutils:stoker_pie"
+					type: "item"
+				}
+				{
+					id: "3CE34A0D37F012D2"
+					item: "draggletailutils:smoked_eel"
+					type: "item"
+				}
+				{
+					id: "1D8813392807BC80"
+					item: "draggletailutils:dragon_feeder"
+					type: "item"
+				}
+			]
+			title: "Cozinha de Berk"
+			x: -10.0d
+			y: -7.0d
+		}
+		{
+			description: [
+				"§7No MineColonies, o Dragon Roost é o centro da defesa aérea da"
+				"§7colônia: Beastmasters cuidam dos dragões e Dragon Riders patrulham."
+				""
+				"§eFunde uma colônia (Town Hall) e construa um Dragon Roost."
+			]
+			hide_until_deps_complete: true
+			icon: "dragoncolonies:blockhutdragonroost"
+			id: "0DA499715ECAEBE5"
+			rewards: [
+				{
+					id: "5FAD6FED964CE92A"
+					item: "dragoncolonies:roost_pointer"
+					type: "item"
+				}
+				{
+					id: "563B864FC3256E59"
+					item: "bookofdragons:dragon_whistle"
+					type: "item"
+				}
+				{
+					id: "4232527D4D9D229C"
+					type: "xp"
+					xp: 800
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "2275A3225E6A60E8"
+					item: "minecolonies:blockhuttownhall"
+					type: "item"
+				}
+				{
+					id: "2F9C0069D95298BC"
+					item: "dragoncolonies:blockhutdragonroost"
+					type: "item"
+				}
+			]
+			title: "Dragão com Carteira Assinada"
+			x: -7.5d
+			y: -7.5d
+		}
+		{
+			description: [
+				"§7O Dragon Bond tem um menu próprio (tecla \"Open Bond Menu\"): ali você vê"
+				"§7o nível de vínculo, chama, renomeia e libera a reprodução de cada dragão."
+				""
+				"§7Com o vínculo alto o bastante, ligue \"Breed\" no menu e alimente o dragão"
+				"§7com a comida favorita dele. Ele procura o par da mesma espécie mais perto"
+				"§7e a postura vira um ovo."
+				""
+				"§eConsiga um Dragon Egg do Dragon Bond de pais domados e coloque-o pra chocar."
+				""
+				"§6Dica: §7cada espécie exige uma condição pro ovo (escuridão ou luz). O ovo"
+				"§7mostra o progresso do choque no tooltip."
+			]
+			hide_until_deps_complete: true
+			icon: "dragonbond:dragon_egg"
+			id: "066EFF398C184685"
+			rewards: [
+				{
+					count: 4
+					id: "6E960D9A23234BD0"
+					item: "draggletailutils:dragon_root_remedy"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "78A43763A4C66D69"
+					item: "draggletailutils:sagefruit"
+					type: "item"
+				}
+				{
+					id: "17F4327B7F7B45DF"
+					item: "draggletailutils:dragon_feeder"
+					type: "item"
+				}
+				{
+					id: "4CCE66413D2B8BEC"
+					type: "xp"
+					xp: 900
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "03F76DE80A2CF059"
+				item: "dragonbond:dragon_egg"
+				type: "item"
+			}]
+			title: "Ovo de Família"
+			x: -4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["765EE15C16C33C55"]
+			description: [
+				"§7Dizem que na lua cheia aparecem dragões brancos, raríssimos. Albinos têm"
+				"§7a mesma genética dos originais, só que muito mais difíceis de achar."
+				""
+				"§eEncontre um Night Fury albino."
+				""
+				"§6Dica: §7procure durante a lua cheia. Opcional e sem pressa."
+			]
+			hide_until_deps_complete: true
+			icon: "bookofdragons:book_of_dragons"
+			id: "293ACBBE95BF5060"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "6543A988B7788C15"
+					item: "bookofdragons:placeable_nightfury_scales"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "109405D47AF621CA"
+					item: "bookofdragons:glow_paintball"
+					type: "item"
+				}
+				{
+					id: "40EB31AEA872E50B"
+					item: "bookofdragons:nightmare_plush_cyan"
+					type: "item"
+				}
+				{
+					id: "42158E046CDBA87D"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "morealbinos:discover/night_fury"
+				criterion: ""
+				id: "4F7D98EC8FA633E5"
+				type: "advancement"
+			}]
+			title: "Luz da Lua Cheia"
+			x: -2.0d
+			y: -5.5d
+		}
+	]
+	title: "§6Dragões de Berk"
+}

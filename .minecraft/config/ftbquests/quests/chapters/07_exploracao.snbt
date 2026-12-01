@@ -82,8 +82,8 @@
 				type: "item"
 			}]
 			title: "O Mundo Chama"
-			x: 0.0d
-			y: -18.0d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -126,8 +126,8 @@
 				type: "advancement"
 			}]
 			title: "Colecionador de Paisagens"
-			x: -3.5d
-			y: -8.5d
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -170,8 +170,8 @@
 				type: "item"
 			}]
 			title: "Profundezas do Mar"
-			x: -8.5d
-			y: 3.5d
+			x: -3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -213,8 +213,8 @@
 				type: "item"
 			}]
 			title: "Rede de Teletransporte"
-			x: -3.5d
-			y: 8.5d
+			x: 0.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -266,9 +266,9 @@
 				item: "immersive_aircraft:biplane"
 				type: "item"
 			}]
-			title: "Conquistador dos Céus"
-			x: 8.5d
-			y: 3.5d
+			title: "Aviador de Biplano"
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -311,8 +311,8 @@
 				type: "advancement"
 			}]
 			title: "Cartógrafo do Mundo"
-			x: 18.0d
-			y: 0.0d
+			x: -2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -375,7 +375,7 @@
 				}
 			]
 			title: "Os Sete Mares"
-			x: -4.5d
+			x: -2.0d
 			y: -2.0d
 		}
 		{
@@ -425,8 +425,8 @@
 				}
 			]
 			title: "Cavaleiro Errante"
-			x: -10.0d
-			y: 0.0d
+			x: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -477,8 +477,8 @@
 				type: "item"
 			}]
 			title: "Escalador de Montanhas"
-			x: -4.5d
-			y: 2.0d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -524,8 +524,8 @@
 				type: "item"
 			}]
 			title: "Olhos no Horizonte"
-			x: -7.0d
-			y: 7.0d
+			x: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -570,8 +570,8 @@
 				}
 			]
 			title: "Paraíso Tropical"
-			x: -2.0d
-			y: 4.5d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -613,7 +613,7 @@
 			]
 			title: "Pontes Decentes"
 			x: 0.0d
-			y: 10.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -652,8 +652,8 @@
 				}
 			]
 			title: "Acampamento de Verdade"
-			x: 2.0d
-			y: 4.5d
+			x: 4.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -699,8 +699,8 @@
 				}
 			]
 			title: "Um Mundo de Biomas"
-			x: 7.0d
-			y: 7.0d
+			x: -4.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -740,8 +740,8 @@
 				}
 			]
 			title: "Herbário Impossível"
-			x: 4.5d
-			y: 2.0d
+			x: -4.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -781,8 +781,8 @@
 				}
 			]
 			title: "Estábulo Completo"
-			x: 10.0d
-			y: 0.0d
+			x: 4.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -828,8 +828,8 @@
 				}
 			]
 			title: "Peças de Aeronave"
-			x: 4.5d
-			y: -2.0d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -874,8 +874,8 @@
 				}
 			]
 			title: "Aquário do Pescador"
-			x: 7.0d
-			y: -7.0d
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -909,8 +909,8 @@
 				type: "item"
 			}]
 			title: "Aviador Amador"
-			x: 2.0d
-			y: -4.5d
+			x: -9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -949,7 +949,7 @@
 			}]
 			title: "Base Avançada"
 			x: 0.0d
-			y: -6.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1023,8 +1023,8 @@
 				}
 			]
 			title: "Mochilas pra Todo Gosto"
-			x: -1.5d
-			y: -2.5d
+			x: 5.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1098,8 +1098,8 @@
 				}
 			]
 			title: "Ferramentas de Trilha"
-			x: -4.0d
-			y: -4.0d
+			x: -5.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1143,8 +1143,8 @@
 				}
 			]
 			title: "Explorador Preparado"
-			x: -2.5d
-			y: 1.0d
+			x: -5.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1195,8 +1195,8 @@
 				}
 			]
 			title: "Explore os Biomas Perdidos"
-			x: -4.0d
-			y: 4.0d
+			x: 5.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1260,8 +1260,8 @@
 				}
 			]
 			title: "Sabores Esquecidos"
-			x: -1.5d
-			y: 2.5d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1318,7 +1318,7 @@
 			]
 			title: "Perigos e Curiosidades"
 			x: 0.0d
-			y: 6.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1366,8 +1366,8 @@
 				type: "advancement"
 			}]
 			title: "Primeira Pescaria"
-			x: 1.0d
-			y: 2.5d
+			x: -12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1427,8 +1427,8 @@
 				}
 			]
 			title: "Pesca Fora do Comum"
-			x: 4.0d
-			y: 4.0d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1468,8 +1468,8 @@
 				type: "advancement"
 			}]
 			title: "Arsenal de Varas"
-			x: 2.5d
-			y: 1.5d
+			x: 15.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1522,8 +1522,8 @@
 				}
 			]
 			title: "Preservação e Ciência"
-			x: 6.0d
-			y: 0.0d
+			x: 0.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1562,8 +1562,8 @@
 				type: "advancement"
 			}]
 			title: "Diário Aquático pela Metade"
-			x: 2.5d
-			y: -1.0d
+			x: -15.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1609,8 +1609,8 @@
 				type: "advancement"
 			}]
 			title: "§6Um em um Milhão"
-			x: 4.0d
-			y: -4.0d
+			x: 0.0d
+			y: -15.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1678,8 +1678,8 @@
 				}
 			]
 			title: "§b§lO Círculo Completo"
-			x: 1.0d
-			y: -2.5d
+			x: 11.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1726,14 +1726,19 @@
 			]
 			size: 1.5d
 			tasks: [{
-				advancement: "vc_gliders:recipes/transportation/paraglider_wood"
-				criterion: ""
 				id: "3189639A092660BA"
-				type: "advancement"
+				item: {
+					Count: 1
+					id: "vc_gliders:paraglider_wood"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
 			}]
 			title: "Primeiro Voo"
-			x: 0.0d
-			y: -4.0d
+			x: 9.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1779,29 +1784,14 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "vc_gliders:recipes/transportation/paraglider_netherite"
-					criterion: ""
-					id: "41B40E0EC8B78394"
-					type: "advancement"
-				}
-				{
-					advancement: "vc_gliders:recipes/misc/copper_upgrade"
-					criterion: ""
-					id: "6A9EEDECA5A9072C"
-					type: "advancement"
-				}
-				{
-					advancement: "vc_gliders:recipes/misc/nether_upgrade"
-					criterion: ""
-					id: "68464E567BDE59E7"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				id: "30F4E724B99CD38E"
+				item: "vc_gliders:paraglider_netherite_combined_upgrades"
+				type: "item"
+			}]
 			title: "Vento e Fogo"
-			x: -4.0d
-			y: 0.0d
+			x: 6.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1847,8 +1837,8 @@
 				}
 			]
 			title: "Bússolas do Sábio"
-			x: 0.0d
-			y: 4.0d
+			x: 2.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -1924,8 +1914,8 @@
 				}
 			]
 			title: "O Relicário"
-			x: 4.0d
-			y: 0.0d
+			x: -2.0d
+			y: 11.0d
 		}
 	]
 	title: "§3O Mundo e seus Biomas"

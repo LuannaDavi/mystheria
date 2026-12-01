@@ -54,7 +54,7 @@
 				{
 					count: 3
 					id: "4D00000000000018"
-					item: "irons_spellbooks:scroll"
+					item: "irons_spellbooks:arcane_essence"
 					type: "item"
 				}
 				{
@@ -94,7 +94,7 @@
 				{
 					count: 4
 					id: "4D00000000000091"
-					item: "irons_spellbooks:scroll"
+					item: "irons_spellbooks:arcane_essence"
 					type: "item"
 				}
 				{
@@ -146,7 +146,7 @@
 				{
 					count: 5
 					id: "4D0000000000001C"
-					item: "irons_spellbooks:scroll"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -317,53 +317,53 @@
 		{
 			dependencies: ["0138F0FE80024B05"]
 			description: [
-				"§7Existem dezenas de itens usáveis nos slots de Curios,"
-				"§7cada um com um efeito passivo único."
+				"§7O mod Artifacts esconde relíquias em acampamentos, dungeons e baús, e"
+				"§7ainda tem baús que mordem."
 				""
-				"§eConsiga 3 Artifacts diferentes: Obsidian Skull, Golden Hook e Running Shoes."
+				"§eEncontre qualquer Artifact (aparecem só como loot, não dá pra craftar)"
+				"§ee derrote um Mimic, o baú que te ataca."
 				""
-				"§6Dica: §7Equipe-os nos slots de Curios pra ativar os efeitos — só ter no"
-				"§7inventário não faz nada!"
+				"§6Dica: §7artifacts vão em slots de Curios. Só ter no inventário não faz efeito."
 			]
 			hide_until_deps_complete: true
-			icon: "artifacts:obsidian_skull"
+			icon: "artifacts:golden_hook"
 			id: "4D00000000000049"
+			optional: true
 			rewards: [
 				{
-					id: "4D0000000000004A"
-					item: "artifacts:obsidian_skull"
+					count: 8
+					id: "02A1406685CC8B1E"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "4D0000000000004B"
-					item: "artifacts:golden_hook"
+					count: 2
+					id: "401981C023EDB180"
+					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "4D000000000000B2"
+					id: "5DCCDB27F550C4E6"
 					type: "xp"
-					xp: 400
+					xp: 500
 				}
 			]
 			size: 1.5d
 			tasks: [
 				{
-					id: "4D0000000000004C"
-					item: "artifacts:obsidian_skull"
-					type: "item"
+					advancement: "artifacts:amateur_archaeologist"
+					criterion: ""
+					id: "4CBE54BBD9E215A5"
+					type: "advancement"
 				}
 				{
-					id: "3E4250FC19D3EAF2"
-					item: "artifacts:golden_hook"
-					type: "item"
-				}
-				{
-					id: "24472716216C86DE"
-					item: "artifacts:running_shoes"
-					type: "item"
+					advancement: "artifacts:chest_slayer"
+					criterion: ""
+					id: "0E1D060BC0AEF762"
+					type: "advancement"
 				}
 			]
-			title: "Colecionador de Artefatos"
+			title: "Arqueólogo Amador"
 			x: -2.0d
 			y: 0.0d
 		}
@@ -946,51 +946,6 @@
 			title: "O Poder Supernal"
 			x: 0.0d
 			y: -5.0d
-		}
-		{
-			dependencies: ["0138F0FE80024B05"]
-			description: [
-				"§7Feitiço sem equipamento é só metade do combo."
-				"§7Artifacts e Relics dão vantagens passivas que combinam"
-				"§7muito bem com builds de mago — mais mana, mais mobilidade."
-				""
-				"§eTenha um Novice Spell Book (Ars Nouveau) e um Artifact"
-				"§eequipado ao mesmo tempo."
-				""
-				"§6Dica: §7Crystal Heart + Ars Nouveau é uma combinação clássica —"
-				"§7mais vida pra sobreviver enquanto conjura feitiços de perto."
-			]
-			hide_until_deps_complete: true
-			icon: "artifacts:crystal_heart"
-			id: "0A0FD9F82BE91778"
-			rewards: [
-				{
-					id: "1519E8954616CA33"
-					item: "ars_nouveau:amulet_of_mana_boost"
-					type: "item"
-				}
-				{
-					id: "0B8E43AC7E175F27"
-					type: "xp"
-					xp: 250
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "54B30432A359B682"
-					item: "ars_nouveau:novice_spell_book"
-					type: "item"
-				}
-				{
-					id: "1B89DB8942AD50F1"
-					item: "artifacts:crystal_heart"
-					type: "item"
-				}
-			]
-			title: "Mago Equipado"
-			x: 0.0d
-			y: -8.0d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]

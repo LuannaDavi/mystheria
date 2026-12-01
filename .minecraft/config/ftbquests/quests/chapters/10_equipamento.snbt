@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: -5.0d
-			y: -10.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -148,8 +148,8 @@
 				}
 			]
 			title: "Arsenal de Ferro"
-			x: -2.5d
-			y: -10.0d
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -218,8 +218,8 @@
 				type: "item"
 			}]
 			title: "Arsenal Expandido"
-			x: 0.0d
-			y: -10.0d
+			x: -8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -296,61 +296,8 @@
 				}
 			]
 			title: "Mestre dos Combos"
-			x: 2.5d
-			y: -10.0d
-		}
-		{
-			dependencies: ["1C60DB2B8E20699D"]
-			description: [
-				"§7Nem todo Artifact é básico. Alguns exigem mais esforço pra conseguir"
-				"§7— e entregam efeitos bem mais fortes em troca."
-				""
-				"§eConsiga 3 Artifacts avançados: Crystal Heart, Vampiric Glove e Umbrella."
-				""
-				"§6Dica: §7Crystal Heart dá corações extras de verdade — não é só decoração."
-			]
-			hide_until_deps_complete: true
-			icon: "artifacts:cross_necklace"
-			id: "6A00000000000014"
-			rewards: [
-				{
-					count: 3
-					id: "6A00000000000015"
-					item: "minecraft:netherite_scrap"
-					type: "item"
-				}
-				{
-					id: "6A00000000000016"
-					type: "xp"
-					xp: 300
-				}
-				{
-					id: "6A00000000000017"
-					type: "xp"
-					xp: 350
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "6A00000000000018"
-					item: "artifacts:crystal_heart"
-					type: "item"
-				}
-				{
-					id: "7BAE2CFB84CF0B5A"
-					item: "artifacts:vampiric_glove"
-					type: "item"
-				}
-				{
-					id: "451CAC1171039269"
-					item: "artifacts:umbrella"
-					type: "item"
-				}
-			]
-			title: "Curios e Relíquias"
-			x: 5.0d
-			y: -10.0d
+			x: -5.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -433,8 +380,8 @@
 				type: "item"
 			}]
 			title: "Encantamentos Incomuns"
-			x: -6.5d
-			y: -6.5d
+			x: -3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -499,8 +446,8 @@
 				type: "item"
 			}]
 			title: "Infusão de Poder"
-			x: -4.0d
-			y: -6.5d
+			x: 3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -574,8 +521,8 @@
 				}
 			]
 			title: "Arte da Defesa"
-			x: -2.0d
-			y: -6.5d
+			x: 5.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -626,8 +573,8 @@
 				type: "item"
 			}]
 			title: "O Arqueiro"
-			x: 0.0d
-			y: -6.5d
+			x: 8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -679,8 +626,8 @@
 				}
 			]
 			title: "Pólvora e Chumbo"
-			x: 2.0d
-			y: -6.5d
+			x: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -723,8 +670,8 @@
 				type: "item"
 			}]
 			title: "Sniper do Mundo"
-			x: 4.0d
-			y: -6.5d
+			x: -1.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -767,8 +714,8 @@
 				}
 			]
 			title: "Caçador de Criaturas"
-			x: 6.5d
-			y: -6.5d
+			x: 1.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -827,8 +774,8 @@
 				type: "item"
 			}]
 			title: "Asas de Pano"
-			x: -8.0d
-			y: -3.5d
+			x: -1.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -872,8 +819,8 @@
 				type: "item"
 			}]
 			title: "Mochila Suprema"
-			x: -6.0d
-			y: -3.5d
+			x: 1.5d
+			y: -9.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -919,8 +866,8 @@
 				type: "item"
 			}]
 			title: "Cofre Portátil"
-			x: -4.0d
-			y: -3.5d
+			x: -1.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -964,8 +911,8 @@
 				type: "item"
 			}]
 			title: "Carregador de Mundos"
-			x: -2.0d
-			y: -3.5d
+			x: 1.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1017,8 +964,8 @@
 				type: "item"
 			}]
 			title: "Especialização Máxima"
-			x: 0.0d
-			y: -3.5d
+			x: -1.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1078,8 +1025,8 @@
 				type: "item"
 			}]
 			title: "Um Golpe Decisivo"
-			x: 2.0d
-			y: -3.5d
+			x: 1.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1171,8 +1118,8 @@
 				}
 			]
 			title: "§6§lGuerreiro Lendário"
-			x: 4.0d
-			y: -3.5d
+			x: -1.5d
+			y: -18.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1263,8 +1210,8 @@
 				}
 			]
 			title: "Arsenal e Ferramentas Alternativas"
-			x: 6.0d
-			y: -3.5d
+			x: 1.5d
+			y: -18.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1309,8 +1256,8 @@
 				type: "item"
 			}]
 			title: "Arsenal Fantástico"
-			x: 8.0d
-			y: -3.5d
+			x: -1.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1368,8 +1315,8 @@
 				}
 			]
 			title: "Ferro e Katana"
-			x: -7.0d
-			y: 0.0d
+			x: 1.5d
+			y: -21.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1433,8 +1380,8 @@
 				}
 			]
 			title: "Escudos de Verdade"
-			x: -4.5d
-			y: 0.0d
+			x: -1.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1479,8 +1426,8 @@
 				type: "item"
 			}]
 			title: "Escavação em Massa"
-			x: -2.5d
-			y: 0.0d
+			x: 1.5d
+			y: -24.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1525,8 +1472,8 @@
 				type: "item"
 			}]
 			title: "Escudo da Deusa"
-			x: 0.0d
-			y: 0.0d
+			x: -1.5d
+			y: -27.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1566,8 +1513,8 @@
 				}
 			]
 			title: "Fábrica de Armas"
-			x: 2.5d
-			y: 0.0d
+			x: 1.5d
+			y: -27.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1607,8 +1554,8 @@
 				}
 			]
 			title: "Braços Mecânicos"
-			x: 4.5d
-			y: 0.0d
+			x: -1.5d
+			y: -30.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1641,8 +1588,8 @@
 				type: "item"
 			}]
 			title: "Acampamento Portátil"
-			x: 7.0d
-			y: 0.0d
+			x: 1.5d
+			y: -30.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1705,8 +1652,8 @@
 				}
 			]
 			title: "Varas de Verdade"
-			x: -5.0d
-			y: 3.5d
+			x: -1.5d
+			y: -33.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1764,98 +1711,8 @@
 				}
 			]
 			title: "Arsenal Alternativo II"
-			x: -2.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["1C60DB2B8E20699D"]
-			description: [
-				"§7Magia e pólvora não precisam ser inimigas. Um Relic"
-				"§7passivo combinado com uma arma de fogo cobre tanto"
-				"§7ataque à distância quanto sobrevivência."
-				""
-				"§eTenha um Relic equipado e uma arma do TACZ ao mesmo tempo."
-				""
-				"§6Dica: §7Elytra Booster (Relics) + rifle de longo alcance é"
-				"§7uma combinação de hit-and-run muito forte contra bosses."
-			]
-			hide_until_deps_complete: true
-			icon: "pointblank:ak47"
-			id: "7A4DECD398087627"
-			rewards: [
-				{
-					count: 16
-					id: "6B875C9ACFB6B83D"
-					item: "minecraft:iron_ingot"
-					type: "item"
-				}
-				{
-					id: "56223E58FAC7C92D"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "426D5564821EC2DB"
-					item: "relics:elytra_booster"
-					type: "item"
-				}
-				{
-					id: "264B45E83737AEA7"
-					item: "pointblank:ak47"
-					type: "item"
-				}
-			]
-			title: "Combatente Híbrido"
-			x: 0.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["1C60DB2B8E20699D"]
-			description: [
-				"§7Enfrentar bosses de mods pede mais que uma espada boa —"
-				"§7pede proteção passiva também. Artifacts e Relics dão"
-				"§7vantagens que fazem toda diferença numa arena de boss."
-				""
-				"§eTenha um Elytra Chestplate (Elytraslot) e um Artifact"
-				"§eequipado ao mesmo tempo, prontos pra caçar bosses."
-				""
-				"§6Dica: §7Curios + Elytraslot deixam você equipar praticamente"
-				"§7tudo ao mesmo tempo sem abrir mão de nada essencial."
-			]
-			hide_until_deps_complete: true
-			icon: "relics:enders_hand"
-			id: "5ABA3194FFCAE78C"
-			rewards: [
-				{
-					id: "7F55D75D8DB15D2F"
-					item: "minecraft:totem_of_undying"
-					type: "item"
-				}
-				{
-					id: "2AE0EC3254180BC1"
-					type: "xp"
-					xp: 350
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "3BE70C52F34911FA"
-					item: "artifacts:everlasting_beef"
-					type: "item"
-				}
-				{
-					id: "5EFD143438A5668A"
-					item: "relics:enders_hand"
-					type: "item"
-				}
-			]
-			title: "Caçador Blindado"
-			x: 2.5d
-			y: 3.5d
+			x: 1.5d
+			y: -33.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1902,8 +1759,8 @@
 				type: "advancement"
 			}]
 			title: "Escudo em Camadas"
-			x: 5.0d
-			y: 3.5d
+			x: -1.5d
+			y: -36.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1950,52 +1807,8 @@
 				type: "advancement"
 			}]
 			title: "Escudo Lendário"
-			x: -2.5d
-			y: 6.5d
-		}
-		{
-			dependencies: ["1C60DB2B8E20699D"]
-			description: [
-				"§7Existe uma rede de armazenamento"
-				"§7centralizada — todos os baús acessíveis de um terminal só!"
-				"§7Chega de procurar em 40 baús sem etiqueta."
-				""
-				"§eCrie um Storage Terminal e conecte pelo menos 1 baú a ele."
-				""
-				"§6Dica: §7Inventory Cables transmitem a rede entre andares!"
-				"§7Combine com Create para armazenar output automaticamente."
-			]
-			hide_until_deps_complete: true
-			icon: "toms_storage:ts.storage_terminal"
-			id: "3C00000000000041"
-			rewards: [
-				{
-					count: 4
-					id: "3C00000000000042"
-					item: "ironchest:iron_chest"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "3C00000000000043"
-					item: "toms_storage:ts.storage_terminal"
-					type: "item"
-				}
-				{
-					id: "3C00000000000044"
-					type: "xp"
-					xp: 400
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "3C00000000000045"
-				item: "toms_storage:ts.storage_terminal"
-				type: "item"
-			}]
-			title: "Rede de Armazenamento"
-			x: 0.0d
-			y: 6.5d
+			x: 1.5d
+			y: -36.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -2046,46 +1859,8 @@
 				}
 			]
 			title: "Sophisticated Backpacks"
-			x: 2.5d
-			y: 6.5d
-		}
-		{
-			dependencies: ["1C60DB2B8E20699D"]
-			description: [
-				"§7Depois de ter sua rede básica, o próximo passo é o"
-				"§7§eCrafting Terminal §7— ele permite craftar usando materiais"
-				"§7de TODOS os baús da rede, sem precisar levar nada com você."
-				""
-				"§eConstrua um Crafting Terminal."
-				""
-				"§6Dica: §7Ele também mostra receitas de auto-crafting se você"
-				"§7tiver máquinas conectadas — praticamente um AE2 de bolso."
-			]
-			hide_until_deps_complete: true
-			icon: "toms_storage:ts.crafting_terminal"
-			id: "3D8D03545F315F7E"
-			rewards: [
-				{
-					count: 4
-					id: "7E3350E0153395D4"
-					item: "toms_storage:ts.inventory_connector"
-					type: "item"
-				}
-				{
-					id: "5085D362181AC19B"
-					type: "xp"
-					xp: 400
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "125804E82BD2D5E6"
-				item: "toms_storage:ts.crafting_terminal"
-				type: "item"
-			}]
-			title: "Tom's Simple Storage"
 			x: 0.0d
-			y: 10.0d
+			y: -39.0d
 		}
 	]
 	title: "§7Arsenal e Equipamento"

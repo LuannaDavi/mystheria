@@ -32,7 +32,7 @@
 			}]
 			title: "Abrir Capitulo"
 			x: 0.0d
-			y: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -79,8 +79,8 @@
 				type: "advancement"
 			}]
 			title: "A Floresta Encantada"
-			x: -10d
-			y: 11d
+			x: 0.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -129,8 +129,8 @@
 				type: "advancement"
 			}]
 			title: "A Serpente da Floresta"
-			x: 0d
-			y: 8d
+			x: 0.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -178,8 +178,8 @@
 				type: "advancement"
 			}]
 			title: "O Lich Eterno"
-			x: 0d
-			y: 5d
+			x: 0.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -222,8 +222,8 @@
 				type: "advancement"
 			}]
 			title: "A Rainha do Gelo"
-			x: 0d
-			y: -7d
+			x: 0.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -271,8 +271,8 @@
 				type: "advancement"
 			}]
 			title: "O Urghast das Sombras"
-			x: 0d
-			y: -4d
+			x: 2.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -330,8 +330,8 @@
 				type: "advancement"
 			}]
 			title: "A Hidra das Chamas"
-			x: 0d
-			y: -1d
+			x: -2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -370,8 +370,8 @@
 				type: "advancement"
 			}]
 			title: "Cavaleiros Fantasmas"
-			x: 0d
-			y: 2d
+			x: -2.0d
+			y: -11.0d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -409,8 +409,8 @@
 				type: "advancement"
 			}]
 			title: "O Yeti das Geleiras"
-			x: 0d
-			y: -10d
+			x: 2.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -466,8 +466,8 @@
 				type: "advancement"
 			}]
 			title: "O Gigante das Cavernas"
-			x: 0d
-			y: -13d
+			x: -1.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -572,8 +572,8 @@
 				}
 			]
 			title: "§2Senhor da Floresta Crepuscular"
-			x: -3d
-			y: -17d
+			x: -5.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -702,8 +702,8 @@
 				}
 			]
 			title: "§2§lO Fim da Floresta"
-			x: 3d
-			y: -17d
+			x: -4.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -818,8 +818,8 @@
 				}
 			]
 			title: "§6§l✦ O Lendário ✦"
-			x: 0d
-			y: -20d
+			x: 1.5d
+			y: -14.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -858,8 +858,8 @@
 				type: "advancement"
 			}]
 			title: "O Mapa Mágico"
-			x: -5d
-			y: 11d
+			x: 5.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -902,8 +902,8 @@
 				type: "item"
 			}]
 			title: "O Labirinto e o Minoshroom"
-			x: -8d
-			y: -12d
+			x: 4.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -965,8 +965,8 @@
 				}
 			]
 			title: "Armadura Fiery"
-			x: -4d
-			y: -14d
+			x: -8.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -1035,8 +1035,8 @@
 				}
 			]
 			title: "Armas da Floresta"
-			x: 0d
-			y: 11d
+			x: -8.5d
+			y: -11.0d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -1080,8 +1080,8 @@
 				type: "advancement"
 			}]
 			title: "A Progressão da Floresta"
-			x: 5d
-			y: 11d
+			x: -5.0d
+			y: -15.5d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -1116,8 +1116,8 @@
 				type: "advancement"
 			}]
 			title: "Pé de Feijão Gigante"
-			x: 4d
-			y: -14d
+			x: 0.5d
+			y: -17.0d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -1157,8 +1157,8 @@
 				type: "advancement"
 			}]
 			title: "Terra dos Gigantes"
-			x: 8d
-			y: -12d
+			x: 6.5d
+			y: -15.0d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -1192,8 +1192,8 @@
 				type: "item"
 			}]
 			title: "Vilas do Crepúsculo"
-			x: 10d
-			y: 11d
+			x: 9.0d
+			y: -9.5d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1231,8 +1231,8 @@
 				type: "item"
 			}]
 			title: "O Mercador Itinerante"
-			x: 12d
-			y: 8.5d
+			x: 7.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1274,8 +1274,8 @@
 				type: "item"
 			}]
 			title: "Picareta de Musgo"
-			x: 9d
-			y: 8.5d
+			x: 2.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1307,8 +1307,8 @@
 				type: "item"
 			}]
 			title: "Guarda-chuva Fungoide"
-			x: 10.5d
-			y: 6.5d
+			x: -4.0d
+			y: -1.5d
 		}
 	]
 	title: "§a§lFloresta Crepuscular"

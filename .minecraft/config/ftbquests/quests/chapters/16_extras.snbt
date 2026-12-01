@@ -79,51 +79,6 @@
 		{
 			dependencies: ["2CD27B3D08B629F3"]
 			description: [
-				"§7Cada passo agora tem um som diferente dependendo do chão."
-				"§7Pedra, grama, madeira, água..."
-				""
-				"§7Existem efeitos de câmera cinematográficos"
-				"§7enquanto você corre e se move."
-				""
-				"§eCrie um par de §eRunning Shoes §7(Artifacts) e sinta"
-				"§ea diferença ao correr — combine com os efeitos visuais"
-				"§eda câmera para uma experiência completa."
-			]
-			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "minecraft:leather_boots"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "505059FCD9D184A2"
-			rewards: [
-				{
-					count: 4
-					id: "356699B12CA6F74B"
-					item: "minecraft:leather"
-					type: "item"
-				}
-				{
-					id: "1812E6B2F8125405"
-					type: "xp"
-					xp: 100
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "4BFFA6CF6507F031"
-				item: "artifacts:running_shoes"
-				type: "item"
-			}]
-			title: "A Leveza dos Passos"
-			x: -2.5d
-			y: -8.5d
-		}
-		{
-			dependencies: ["2CD27B3D08B629F3"]
-			description: [
 				"§7Seu personagem ganhou emotes animados de verdade!"
 				"§7Dance, cumprimente, comemore suas vitórias."
 				""
@@ -557,7 +512,7 @@
 				"§7ao contrário daquele baú que você esqueceu em algum lugar"
 				"§7há três sessões de jogo e nunca mais encontrou."
 				""
-				"§eCrie uma §eLuggage §7e viaje com ela por pelo menos 1000 blocos."
+				"§eCrie uma §eLuggage §7e deixe ela carregar o resto."
 				""
 				"§6Dica: §7Luggage pode ser equipada com upgrades de velocidade!"
 			]
@@ -616,7 +571,7 @@
 				{
 					count: 5
 					id: "2C087F9A70079D99"
-					item: "minecraft:potion"
+					item: "minecraft:blaze_powder"
 					type: "item"
 				}
 				{
@@ -628,7 +583,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "524AF46DB1FBA486"
+					id: "44BBB08CECA88AA7"
 					item: {
 						Count: 1
 						id: "minecraft:splash_potion"
@@ -636,10 +591,11 @@
 							Potion: "minecraft:harming"
 						}
 					}
+					match_nbt: true
 					type: "item"
 				}
 				{
-					id: "524AF46DB1FBA4A1"
+					id: "4A342C9F00D71523"
 					item: {
 						Count: 1
 						id: "minecraft:splash_potion"
@@ -647,10 +603,11 @@
 							Potion: "minecraft:poison"
 						}
 					}
+					match_nbt: true
 					type: "item"
 				}
 				{
-					id: "524AF46DB1FBA4A2"
+					id: "5C797CC987CDB693"
 					item: {
 						Count: 1
 						id: "minecraft:splash_potion"
@@ -658,6 +615,7 @@
 							Potion: "minecraft:weakness"
 						}
 					}
+					match_nbt: true
 					type: "item"
 				}
 			]
@@ -746,6 +704,7 @@
 			hide_until_deps_complete: true
 			icon: "lucky:lucky_block"
 			id: "473CEB784BA320A4"
+			optional: true
 			rewards: [
 				{
 					id: "23295051F52C4F4B"
@@ -798,6 +757,7 @@
 			hide_until_deps_complete: true
 			icon: "minecraft:suspicious_gravel"
 			id: "22841C4864C77BFD"
+			optional: true
 			rewards: [
 				{
 					id: "147306AFDED89C72"
@@ -1102,13 +1062,11 @@
 		{
 			dependencies: ["2CD27B3D08B629F3"]
 			description: [
-				"§7Cipreste pro pântano, Carvalho Enlameado pra floresta baixa —"
-				"§7duas madeiras novas com todo o conjunto de móveis. E as"
-				"§7plantas locais (taboa, algas, ninféias, flores silvestres)"
-				"§7rendem corantes que a natureza simplesmente não te dava antes."
+				"§7Cipreste pro pântano, Carvalho Enlameado pra floresta baixa — duas madeiras"
+				"§7novas com todo o conjunto de móveis. E as plantas locais (taboa, algas,"
+				"§7ninféias) rendem corantes que a natureza não te dava antes."
 				""
-				"§eConstrua um barco de Cypress e um de Muddy Oak, e descubra"
-				"§ea receita de corante marrom a partir da taboa (Cattail)."
+				"§eConstrua um barco de Cypress e um de Muddy Oak."
 			]
 			hide_until_deps_complete: true
 			icon: "goodending:cypress_boat"
@@ -1148,12 +1106,6 @@
 					id: "191B59A832B01125"
 					item: "goodending:muddy_oak_boat"
 					type: "item"
-				}
-				{
-					advancement: "goodending:recipes/brown_dye_from_cattail"
-					criterion: ""
-					id: "030348D77DE7B8DB"
-					type: "advancement"
 				}
 			]
 			title: "Flora Nova do Pântano"
@@ -1820,6 +1772,316 @@
 			title: "Guardando a Coleção"
 			x: 4.0d
 			y: -6.5d
+		}
+		{
+			dependencies: ["2CD27B3D08B629F3"]
+			description: [
+				"§7Fornalha de Cobre, Prata, Ouro, Diamante e Esmeralda —"
+				"§7cada tier funde mais rápido e economiza mais combustível"
+				"§7que o anterior. Uma escada inteira antes de chegar na"
+				"§7fornalha de ferro comum virar piada."
+			]
+			hide_until_deps_complete: true
+			icon: "ironfurnaces:copper_furnace"
+			id: "67B25AFA29F5AF94"
+			rewards: [
+				{
+					count: 8
+					id: "4D2D7E2803F836A7"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "3CD7A085DA6F8152"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "60F75411CD7F1E75"
+					item: "ironfurnaces:copper_furnace"
+					type: "item"
+				}
+				{
+					id: "426C76DD94D5CA62"
+					item: "ironfurnaces:silver_furnace"
+					type: "item"
+				}
+				{
+					id: "19153F2CC12EFE84"
+					item: "ironfurnaces:gold_furnace"
+					type: "item"
+				}
+			]
+			title: "Fornalhas de Metal Precioso"
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2CD27B3D08B629F3"]
+			description: [
+				"§7Diamante e Esmeralda derretem minério tão rápido que"
+				"§7alimentar de combustível vira o verdadeiro gargalo."
+			]
+			hide_until_deps_complete: true
+			icon: "ironfurnaces:diamond_furnace"
+			id: "182782243D8C6AE5"
+			rewards: [
+				{
+					count: 4
+					id: "7D059519B9DC58CD"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "295492D1C360CDCE"
+					type: "xp"
+					xp: 350
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "78C0AC391C6076E3"
+					item: "ironfurnaces:diamond_furnace"
+					type: "item"
+				}
+				{
+					id: "78AE9A92B007DEAA"
+					item: "ironfurnaces:emerald_furnace"
+					type: "item"
+				}
+			]
+			title: "Fornalhas de Gema"
+			x: -1.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2CD27B3D08B629F3"]
+			description: [
+				"§7Obsidiana resiste ao calor absurdo. Cristal focaliza o"
+				"§7calor num ponto só. Juntas, praticamente derretem"
+				"§7qualquer coisa antes mesmo de você piscar."
+			]
+			hide_until_deps_complete: true
+			icon: "ironfurnaces:crystal_furnace"
+			id: "31137341E70CD260"
+			rewards: [
+				{
+					count: 4
+					id: "51B63B6C174C3FF1"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "6FFD49369B4B15B2"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "55F467E17B5FD80C"
+					item: "ironfurnaces:obsidian_furnace"
+					type: "item"
+				}
+				{
+					id: "75F2848956C61B28"
+					item: "ironfurnaces:crystal_furnace"
+					type: "item"
+				}
+			]
+			title: "Fornalhas de Obsidiana e Cristal"
+			x: 1.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2CD27B3D08B629F3"]
+			description: [
+				"§7O topo absoluto da linha. Nada funde mais rápido, nada"
+				"§7economiza mais combustível — só falta ela cozinhar sozinha."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ironfurnaces:netherite_furnace"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "73B86C31D2D137F6"
+			rewards: [
+				{
+					count: 2
+					id: "3377D20478A11EE5"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "4831A4F92C80C397"
+					type: "xp"
+					xp: 500
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "40869511A137CE6B"
+				item: "ironfurnaces:netherite_furnace"
+				type: "item"
+			}]
+			title: "A Fornalha Suprema"
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2CD27B3D08B629F3"]
+			description: [
+				"§7Augments encaixam dentro da fornalha e mudam o que ela"
+				"§7faz: velocidade extra, economia de combustível, geração"
+				"§7de energia, ou até virar uma fábrica automática sozinha."
+				""
+				"§6Dica: §7cada fornalha só aceita um augment por vez —"
+				"§7escolha o que combina com o que você mais precisa."
+			]
+			hide_until_deps_complete: true
+			icon: "ironfurnaces:augment_speed"
+			id: "26F2182093830004"
+			rewards: [
+				{
+					count: 4
+					id: "5740C686AF00CF01"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "25985730FF5A37FB"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "6EF193671255883D"
+					item: "ironfurnaces:augment_speed"
+					type: "item"
+				}
+				{
+					id: "327EC3C7B92535CF"
+					item: "ironfurnaces:augment_fuel"
+					type: "item"
+				}
+				{
+					id: "35A5ADAB8C8820C3"
+					item: "ironfurnaces:augment_generator"
+					type: "item"
+				}
+			]
+			title: "Augments de Fornalha"
+			x: -2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["2CD27B3D08B629F3"]
+			description: [
+				"§7Um aquecedor portátil — não funde nada, mas mantém você"
+				"§7aquecido em biomas gelados sem precisar ficar perto de"
+				"§7fogueira nenhuma."
+			]
+			hide_until_deps_complete: true
+			icon: "ironfurnaces:heater"
+			id: "7DDB403C6FE3B592"
+			rewards: [
+				{
+					count: 6
+					id: "1DB755497A7650E9"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "741C756BD50F2A1D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "52828DBBF85B9FBE"
+				item: "ironfurnaces:heater"
+				type: "item"
+			}]
+			title: "Aquecedor Portátil"
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["2CD27B3D08B629F3"]
+			description: [
+				"§7Escolha exatamente qual encantamento você quer aplicar,"
+				"§7sem depender da sorte de uma mesa comum e um punhado de"
+				"§7lápis-lazúli jogado ao vento."
+			]
+			hide_until_deps_complete: true
+			icon: "enchantment_custom_table:enchanting_custom_table"
+			id: "6288400D2F313D6D"
+			rewards: [
+				{
+					count: 8
+					id: "4ADA27653BD4C72C"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					id: "0C7E1B47060BC641"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "61C02DB7F04A5136"
+				item: "enchantment_custom_table:enchanting_custom_table"
+				type: "item"
+			}]
+			title: "Mesa de Encantamento Customizada"
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["2CD27B3D08B629F3"]
+			description: [
+				"§7Errou o encantamento? Item veio de um baú com bônus que"
+				"§7você não queria? A Mesa de Conversão transfere encantamento"
+				"§7de um item pro outro, sem gastar um livro novo."
+			]
+			hide_until_deps_complete: true
+			icon: "enchantment_custom_table:enchantment_conversion_table"
+			id: "4C841C19E64C8259"
+			rewards: [
+				{
+					count: 4
+					id: "3323F02D7F3F087C"
+					item: "minecraft:book"
+					type: "item"
+				}
+				{
+					id: "0C0E227556DF0BA8"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "0D3452A7FB564344"
+				item: "enchantment_custom_table:enchantment_conversion_table"
+				type: "item"
+			}]
+			title: "Mesa de Conversão de Encantamentos"
+			x: 3.0d
+			y: 16.0d
 		}
 	]
 	title: "§6§oExtras"

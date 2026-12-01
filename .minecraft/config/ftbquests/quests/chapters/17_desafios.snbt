@@ -9,83 +9,74 @@
 	quests: [
 		{
 			dependencies: [
-				"3C00000000000064"
-				"01266555EE478B0B"
-				"4D0000000000005B"
-				"7B0000000000005A"
-				"6A00000000000055"
+				"27D6869413D8EC41"
+				"0A88116A5831A8C4"
+				"3C920300B6A9D28B"
+				"2E21F047DE9F3D6C"
+				"205C4837B58D3D64"
+				"13D9802DC15EAA76"
+				"23D93D55895F8A87"
+				"0313EFE76C02B451"
+				"22E867D162C7F5E3"
+				"4FEDC1805FD7A4EC"
+				"4D318280A5B02A56"
+				"11CCA5F5CCD41117"
+				"38705423082D2A12"
+				"62510A2B1B14CD1C"
+				"2F6EBF249ABC6480"
+				"20ED11B102105931"
+				"286CF65093240206"
+				"017D17526152D145"
+				"6A908B823E6BC4ED"
+				"0D7F11468539B38A"
+				"3F00000000000023"
+				"39DF9D5A74251DAA"
+				"3F00000000000025"
+				"3E044BD1CD24C664"
+				"3F00000000000027"
 			]
 			description: [
-				"§c§lVocê chegou até aqui."
+				"§7Você concluiu todos os outros capítulos."
+				"§7Aqui ficam os desafios mais difíceis do modpack: horas de preparo,"
+				"§7bosses, recursos raros e sistemas dominados de verdade."
 				""
-				"§7Dominou a engenharia mecânica, as leis da física quântica,"
-				"§7a magia arcana, construiu um império e forjou o arsenal"
-				"§7de um guerreiro lendário."
+				"§7Nenhum desafio é obrigatório e você escolhe a ordem. Só o último"
+				"§7exige que todos os outros estejam feitos."
 				""
-				"§7Isso por si só já diz muito."
-				"§7Mas chegar não é suficiente."
-				""
-				"§7Estes desafios não foram feitos para serem rápidos."
-				"§7Cada um exige horas de preparação, recursos raros"
-				"§7e domínio real dos sistemas deste modpack."
-				""
-				"§7Não existe atalho. Não existe sorte."
-				"§7Só trabalho, paciência e vontade."
-				""
-				"§c§lProve que você merece o título."
+				"§eEntregue 1 Estrela do Nether pra revelar os desafios."
 			]
-			hide_until_deps_complete: true
 			icon: "minecraft:nether_star"
 			id: "459BE27BE8C6B6F9"
 			rewards: [
 				{
-					id: "03E4BECD0D626570"
+					id: "6745020C67039FED"
 					item: "minecraft:totem_of_undying"
 					type: "item"
 				}
 				{
-					count: 4
-					id: "1A9F5E2C4B7D0331"
-					item: "minecraft:diamond_block"
-					type: "item"
-				}
-				{
-					id: "56BFECFD60B07DA1"
+					id: "4E92D44108B68CB3"
 					type: "xp"
-					xp: 15000
+					xp: 5000
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "diamond"
+			size: 2.5d
 			tasks: [{
-				advancement: "minecraft:adventure/kill_all_mobs"
-				criterion: ""
-				id: "727E75622EEB7326"
-				type: "advancement"
+				consume_items: true
+				id: "54194BC1D414EEEC"
+				item: "minecraft:nether_star"
+				type: "item"
 			}]
-			title: "§c§lO Caminho do Lendário"
+			title: "O Caminho do Lendário"
 			x: 0.0d
-			y: -9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§c§lDesafio I: O Armeiro Supremo"
+				"§7Mystical Agriculture termina em Awakened Supremium."
 				""
-				"§7§eAwakened Supremium §7é o fim da linha do"
-				"§7Mystical Agriculture. Para chegar até ele,"
-				"§7você precisa cultivar, processar e despertar"
-				"§7essências por uma cadeia inteira de materiais."
-				""
-				"§eConsiga um set completo de Awakened Supremium:"
-				"§e- Awakened Supremium Helmet"
-				"§e- Awakened Supremium Chestplate"
-				"§e- Awakened Supremium Leggings"
-				"§e- Awakened Supremium Boots"
-				""
-				"§6Ordem: §7Inferium → Prudentium → Intermedium"
-				"§7→ Superium → Supremium → §6Awakened Supremium§7."
-				"§7Cada estágio exige essências do anterior."
+				"§eTenha o set completo Awakened Supremium (4 peças)."
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -98,37 +89,26 @@
 			id: "5010FC4E5854B6EF"
 			rewards: [
 				{
-					id: "47FA43371F4F604B"
+					id: "394C899199929AC9"
 					item: "mysticalagriculture:awakened_supremium_sword"
 					type: "item"
 				}
 				{
-					id: "43C3AB54F0F9001F"
-					item: "mysticalagriculture:awakened_supremium_pickaxe"
-					type: "item"
-				}
-				{
 					count: 16
-					id: "0E898B93810886C2"
+					id: "6C2ADDA07EE6C10A"
 					item: "mysticalagriculture:supremium_essence"
 					type: "item"
 				}
 				{
-					count: 40
-					id: "24734BFB78C05B49"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "7F739F75B7E6ED12"
+					id: "779642E357F9B0D0"
 					type: "xp"
 					xp: 15000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					id: "3450D1DB8677007B"
+					id: "31026B0441BD5D9E"
 					item: {
 						Count: 1
 						id: "mysticalagriculture:awakened_supremium_helmet"
@@ -139,7 +119,7 @@
 					type: "item"
 				}
 				{
-					id: "0F5B226E2F95763C"
+					id: "4DE314B10774AF5E"
 					item: {
 						Count: 1
 						id: "mysticalagriculture:awakened_supremium_chestplate"
@@ -150,7 +130,7 @@
 					type: "item"
 				}
 				{
-					id: "7C2F0B0CBCCDF092"
+					id: "2515EB6E2A234559"
 					item: {
 						Count: 1
 						id: "mysticalagriculture:awakened_supremium_leggings"
@@ -161,7 +141,7 @@
 					type: "item"
 				}
 				{
-					id: "0BDCEF326778326B"
+					id: "07F4E36E6AAA8195"
 					item: {
 						Count: 1
 						id: "mysticalagriculture:awakened_supremium_boots"
@@ -172,86 +152,53 @@
 					type: "item"
 				}
 			]
-			title: "§6O Armeiro Supremo"
-			x: -2.0d
-			y: -5.5d
+			title: "Desafio: O Armeiro Supremo"
+			x: -8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§c§lDesafio II: O Arquimago Completo"
+				"§7Duas escolas de magia, ambas no topo."
 				""
-				"§7Dominar um sistema de magia é difícil."
-				"§7Dominar §ldois §r§7ao ponto de combiná-los"
-				"§7é outra categoria de desafio."
-				""
-				"§7Existem duas escolas de magia com progressões"
-				"§7completamente independentes. Para este desafio,"
-				"§7você precisa ter chegado ao topo dos dois."
-				""
-				"§eConsiga simultaneamente:"
-				"§e- Archmage Spell Book"
-				"§e- Netherite Spell Book"
-				"§e- Dragonskin §7— drop raro do Ender Dragon"
-				"§e- Netherite Mage Chestplate"
+				"§eTenha o Netherite Spell Book (Iron's Spells), a Netherite Mage Chestplate e o Dragonskin (Ender Dragon)."
 			]
 			hide_until_deps_complete: true
-			icon: "ars_nouveau:archmage_spell_book"
+			icon: "irons_spellbooks:netherite_spell_book"
 			id: "4C930C37813660A7"
 			rewards: [
 				{
-					id: "473E0D2D0CEA06C7"
+					count: 2
+					id: "69FE71E6666C4613"
 					item: "irons_spellbooks:legendary_ink"
 					type: "item"
 				}
 				{
-					count: 5
-					id: "3CDE356BBEAA8D73"
-					item: "irons_spellbooks:scroll"
+					count: 4
+					id: "07316421A475BC14"
+					item: "irons_spellbooks:epic_ink"
 					type: "item"
 				}
 				{
-					id: "3CCE0B8122600438"
+					id: "2C0836E62C9C9E51"
 					item: "ars_nouveau:spell_prism"
 					type: "item"
 				}
 				{
-					count: 32
-					id: "748D5BE27D86C8A2"
-					item: "ars_nouveau:sourcestone"
-					type: "item"
-				}
-				{
-					count: 50
-					id: "4E2796ED8A0E6E9D"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "4CE766523DC3EDC8"
+					id: "333FD7CF8B6CF373"
 					type: "xp"
 					xp: 18000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					id: "0175BC9FBD809552"
-					item: "ars_nouveau:archmage_spell_book"
-					type: "item"
-				}
-				{
-					id: "00494B951881DFAC"
+					id: "4C5BEF3345F33C78"
 					item: "irons_spellbooks:netherite_spell_book"
 					type: "item"
 				}
 				{
-					id: "10019BF30BEAD4FC"
-					item: "irons_spellbooks:dragonskin"
-					type: "item"
-				}
-				{
-					id: "17EA113D5E1E1EB4"
+					id: "1AFF13596A9BA315"
 					item: {
 						Count: 1
 						id: "irons_spellbooks:netherite_mage_chestplate"
@@ -261,113 +208,83 @@
 					}
 					type: "item"
 				}
+				{
+					id: "3E52EFC0D745D1C9"
+					item: "irons_spellbooks:dragonskin"
+					type: "item"
+				}
 			]
-			title: "§dO Arquimago Completo"
-			x: 2.0d
-			y: -5.5d
+			title: "Desafio: O Arquimago Completo"
+			x: -4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§c§lDesafio IV: O Engenheiro de Ferro"
+				"§7Automação pesada exige recursos raros."
 				""
-				"§7A automação máxima da engenharia mecânica exige recursos"
-				"§7raros. A Steam Engine em escala industrial consome enormes"
-				"§7quantidades de cobre e latão processado."
-				""
-				"§eConsiga simultaneamente:"
-				"§e- 512 Brass Ingots"
-				"§e- 3 Steam Engines construídas e ativas"
-				"§e- 1 Netherite Backtank"
-				"§e- 1 Hyper Experience Bottle"
-				""
-				"§6Dica: §7Netherite Backtank guarda ar comprimido para"
-				"§7respirar no Nether e no End sem poções!"
+				"§eTenha 3 Steam Engines, 1 Netherite Backtank e 1 Hyper Experience Bottle."
 			]
 			hide_until_deps_complete: true
 			icon: "create:netherite_backtank"
 			id: "72B166828B115448"
 			rewards: [
 				{
-					count: 8
-					id: "57627DBAC7BB18DF"
+					id: "3F591D72804A7D6E"
 					item: "create:shadow_steel"
 					type: "item"
 				}
 				{
-					id: "350D63CBD0E29106"
-					item: "create:linked_controller"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "05BFAF5112886333"
+					id: "4AE4E8F160C0A6E4"
 					item: "create:refined_radiance"
 					type: "item"
 				}
 				{
-					count: 50
-					id: "5C7DD8658465A675"
-					item: "minecraft:experience_bottle"
+					id: "62B37FA565595165"
+					item: "create:linked_controller"
 					type: "item"
 				}
 				{
-					id: "25D49F845AAD5F5D"
+					id: "4EEA61A9F5F02C8D"
 					type: "xp"
 					xp: 15000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					count: 512L
-					id: "0CC8B753BA931F4E"
-					item: "create:brass_ingot"
-					type: "item"
-				}
-				{
 					count: 3L
-					id: "19AC569D4C513548"
+					id: "13948B0E911829D9"
 					item: "create:steam_engine"
 					type: "item"
 				}
 				{
-					id: "422488282DEA6601"
+					id: "02F555DB6546D24C"
 					item: "create:netherite_backtank"
 					type: "item"
 				}
 				{
-					id: "7CFD3A162F778A5C"
-					item: "create_enchantment_industry:hyper_experience_bottle"
+					count: 16L
+					id: "345098F14984D621"
+					item: "create:precision_mechanism"
 					type: "item"
 				}
 			]
-			title: "§6O Engenheiro de Ferro"
-			x: -4.0d
-			y: -2.0d
+			title: "Desafio: O Engenheiro de Ferro"
+			x: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§c§lDesafio V: Conquistador dos Céus"
+				"§7O Aether guarda seus melhores itens nas alturas."
 				""
-				"§7O paraíso celestial guarda os itens mais poderosos das alturas."
-				"§7Chegar ao topo exige enfrentar suas três"
-				"§7dungeons e a Valkyrie Queen — a governante do céu."
-				""
-				"§eConsiga simultaneamente:"
-				"§e- 1 Valkyrie Lance (drop da Valkyrie Queen)"
-				"§e- Armadura completa de §eGravitite §7(4 peças)"
-				"§e- 1 Phoenix Bow (drop da dungeon dourada)"
-				"§e- 32 Zanite Gemstones"
-				""
-				"§6Dica: §7Gravitite levita quando exposto à luz do sol —"
-				"§7minere-o à noite ou com Silk Touch!"
+				"§eTenha a Valkyrie Lance, o set Gravitite completo e o Phoenix Bow."
 			]
 			hide_until_deps_complete: true
 			icon: {
 				Count: 1
-				id: "aether:gravitite_chestplate"
+				id: "aether:valkyrie_lance"
 				tag: {
 					Damage: 0
 				}
@@ -375,12 +292,12 @@
 			id: "05DE9367682739A8"
 			rewards: [
 				{
-					id: "07D0377FC8B04EA3"
+					id: "297400043B0F10A8"
 					item: "aether:valkyrie_cape"
 					type: "item"
 				}
 				{
-					id: "3F683AD95A01C83B"
+					id: "7C785F26D12EB680"
 					item: {
 						Count: 1
 						id: "aether:zanite_pendant"
@@ -391,32 +308,21 @@
 					type: "item"
 				}
 				{
-					id: "4141CA3363CA76D3"
-					item: {
-						Count: 1
-						id: "aether:phoenix_bow"
-						tag: {
-							Damage: 0
-						}
-					}
+					count: 8
+					id: "43F0A2EF8A809ACB"
+					item: "aether_redux:aurum"
 					type: "item"
 				}
 				{
-					count: 50
-					id: "69092DFFF189858E"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "4F8C950559E4D20F"
+					id: "5F8DA3CE31C571B8"
 					type: "xp"
 					xp: 20000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					id: "598512B999286D26"
+					id: "5C6A5B8E1199EDAC"
 					item: {
 						Count: 1
 						id: "aether:valkyrie_lance"
@@ -427,18 +333,7 @@
 					type: "item"
 				}
 				{
-					id: "63993CA218A23F36"
-					item: {
-						Count: 1
-						id: "aether:gravitite_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "1AF4F6063A865698"
+					id: "274D8905962497A0"
 					item: {
 						Count: 1
 						id: "aether:gravitite_helmet"
@@ -449,7 +344,18 @@
 					type: "item"
 				}
 				{
-					id: "324DB7EF99A61C44"
+					id: "70ECC3E6CB0E932E"
+					item: {
+						Count: 1
+						id: "aether:gravitite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "12030EECE0BF19E6"
 					item: {
 						Count: 1
 						id: "aether:gravitite_leggings"
@@ -460,7 +366,7 @@
 					type: "item"
 				}
 				{
-					id: "7266F06DA69E4B84"
+					id: "41D2C8E92B8306A4"
 					item: {
 						Count: 1
 						id: "aether:gravitite_boots"
@@ -471,7 +377,7 @@
 					type: "item"
 				}
 				{
-					id: "28BF9E3676BE0EFB"
+					id: "506AF14B61486090"
 					item: {
 						Count: 1
 						id: "aether:phoenix_bow"
@@ -481,215 +387,124 @@
 					}
 					type: "item"
 				}
-				{
-					count: 32L
-					id: "4B5F316B2ABEF368"
-					item: "aether:zanite_gemstone"
-					type: "item"
-				}
 			]
-			title: "§eConquistador dos Céus"
+			title: "Desafio: Conquistador dos Céus"
 			x: 4.0d
-			y: -2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§c§lDesafio VII: Caçador de Chefes"
-				"§7Os guardiões lendários espalhados pelo mundo são os inimigos"
-				"§7mais poderosos do modpack. Provar que você os dominou exige"
-				"§7derrotar cada um e ainda trazer os drops mais raros dos"
-				"§7que soltam item."
+				"§7Derrote os guardiões lendários de três mods diferentes."
 				""
-				"§eDerrote: Umvuthi e Frostmaw, o Chaos Knight."
-				"§eConsiga também: The Bossdexium, Malkuth Trophy, Ice Gauntlet."
-				""
-				"§6Dica: §7Itens de boss têm baixíssima chance de drop."
-				"§7Prepare-se para múltiplas tentativas."
+				"§eDerrote o Obliterator, o Annihilation Pursuer e o Fractured Apostle (Legendary Monsters), além de Umvuthi e Frostmaw (Mowzie's Mobs)."
 			]
 			hide_until_deps_complete: true
-			icon: "mowziesmobs:sol_visage"
+			icon: {
+				Count: 1
+				id: "legendary_monsters:soul_great_sword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "57FB4D6C1F18453E"
 			rewards: [
 				{
-					id: "393F63B691D96183"
-					item: {
-						Count: 1
-						id: "mowziesmobs:earthrend_gauntlet"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "60020ADF100E0CCE"
+					item: "legendary_monsters:annihilation_lantern"
 					type: "item"
 				}
 				{
-					id: "7E07AD8F796D265B"
-					item: {
-						Count: 1
-						id: "legendary_monsters:soul_great_sword"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					count: 5
-					id: "6CD80B47B8C600EE"
+					id: "43621065BBE95010"
 					item: "minecraft:nether_star"
 					type: "item"
 				}
 				{
-					count: 64
-					id: "11D2EEEB9518119A"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "59BE8B7C1591E558"
+					id: "3589CA0D57145800"
 					type: "xp"
 					xp: 25000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					advancement: "mowziesmobs:kill_umvuthi"
-					criterion: "barako"
-					id: "483D6249EEDBE29C"
+					advancement: "legendary_monsters:defeat_the_obliterator"
+					criterion: ""
+					id: "350A7D5732FBA438"
 					type: "advancement"
 				}
 				{
-					advancement: "mowziesmobs:kill_frostmaw"
-					criterion: "frostmaw"
-					id: "20951A03320869DA"
+					advancement: "legendary_monsters:defeat_annihilation_pursuer"
+					criterion: ""
+					id: "441374BDA23B9398"
 					type: "advancement"
 				}
 				{
-					advancement: "born_in_chaos_v1:chaos_knight"
-					criterion: "chaos_knight_0"
-					id: "66D3682164E92B44"
+					advancement: "legendary_monsters:defeat_fractured_apostle"
+					criterion: ""
+					id: "4DA2943C36D38761"
 					type: "advancement"
-				}
-				{
-					id: "6C494FE538BCBB9F"
-					item: "bossominium:the_bossdexium"
-					type: "item"
-				}
-				{
-					id: "488109BD4D6067DB"
-					item: "fdbosses:malkuth_trophy"
-					type: "item"
-				}
-				{
-					id: "7734AEED73A36709"
-					item: {
-						Count: 1
-						id: "block_factorys_bosses:ice_gauntlet"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
 				}
 			]
-			title: "§cCaçador de Chefes"
-			x: -6.0d
-			y: 2.0d
+			title: "Desafio: Caçador de Chefes"
+			x: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§c§lDesafio VIII: Mochileiro do Infinito"
+				"§7A mochila definitiva do Sophisticated Backpacks."
 				""
-				"§7A mochila de Netherite do §eSophisticated Backpacks"
-				"§7com Infinity Upgrade, Everlasting e Omega Stack."
-				"§7Porque aparentemente carregar 2304 itens não era suficiente"
-				"§7e você precisava de §lmais§r§7."
-				""
-				"§eConsiga:"
-				"§e- 1 Netherite Backpack"
-				"§e- 1 Infinity Upgrade instalado"
-				"§e- 1 Everlasting Upgrade instalado"
-				"§e- 1 Stack Upgrade Omega Tier instalado"
-				""
-				"§6Dica: §7O Infinity Upgrade é caro e difícil."
-				"§7Mas você chegou ao capítulo 10, então provavelmente"
-				"§7já não mede esforço em termos de horas gastas."
-				""
-				"§8§o(É tudo sobre inventário. Sempre foi.)"
+				"§eTenha uma Netherite Backpack, um Infinity Upgrade e um Everlasting Upgrade (na mochila ou fora)."
 			]
 			hide_until_deps_complete: true
 			icon: "sophisticatedbackpacks:netherite_backpack"
 			id: "06C9265A4A347B71"
 			rewards: [
 				{
-					id: "0D98F46D3B061688"
+					id: "1E88A5ABEDBF2A7A"
 					item: "sophisticatedbackpacks:inception_upgrade"
 					type: "item"
 				}
 				{
-					id: "0CC768FFA130EB6A"
-					item: "sophisticatedbackpacks:survival_infinity_upgrade"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "04D0161AEC99DD97"
+					id: "256AA54149C107DB"
 					item: "sophisticatedbackpacks:stack_upgrade_tier_4"
 					type: "item"
 				}
 				{
-					count: 50
-					id: "21F8F4F887A8167E"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "3DBE298D438A32BA"
+					id: "0BDE466FCC87DC22"
 					type: "xp"
 					xp: 18000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					id: "0F502992A28EEB57"
+					id: "697D8A04078043D4"
 					item: "sophisticatedbackpacks:netherite_backpack"
 					type: "item"
 				}
 				{
-					id: "3ACBE0BBC1E80A6C"
-					item: "sophisticatedbackpacks:infinity_upgrade"
+					id: "25E1DCBB45E8C85B"
+					item: "sophisticatedbackpacks:survival_infinity_upgrade"
 					type: "item"
 				}
 				{
-					id: "32E5C6B156FA6B89"
+					id: "669AE0685320A4C1"
 					item: "sophisticatedbackpacks:everlasting_upgrade"
 					type: "item"
 				}
-				{
-					id: "46BCC3E5E7B2E90F"
-					item: "sophisticatedbackpacks:stack_upgrade_omega_tier"
-					type: "item"
-				}
 			]
-			title: "§bMochileiro do Infinito"
-			x: 12.75d
-			y: 12.0d
+			title: "Desafio: Mochileiro do Infinito"
+			x: -8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§c§lDesafio IX: Arsenal da Ordem"
-				"§7Knight Quest tem dezenas de armaduras temáticas."
-				"§7As mais raras exigem essências raras de crafting."
+				"§7Knight Quest tem armaduras raras que exigem essências raras."
 				""
-				"§eConsiga a Warlord Chestplate e as 3 essências raras:"
-				"§eChaotic, Great e Radiant Essence."
-				""
-				"§6Dica: §7Cada essência tem sua própria cadeia de crafting —"
-				"§7confira o JEI/EMI pra montar a rota mais eficiente."
+				"§eTenha o set Warlord completo (4 peças)."
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -702,7 +517,7 @@
 			id: "1314677B1371FE42"
 			rewards: [
 				{
-					id: "1100C4D2A109EE62"
+					id: "7329707A74B53F51"
 					item: {
 						Count: 1
 						id: "knightquest:uchigatana_katana"
@@ -713,27 +528,31 @@
 					type: "item"
 				}
 				{
-					id: "64934C3CA1A1244F"
+					id: "6733865725A53BF3"
 					item: "knightquest:radiant_essence"
 					type: "item"
 				}
 				{
-					count: 50
-					id: "224B4C5457D32550"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "573627B1F0E2DDC6"
+					id: "04AAA7DD02DD7FEA"
 					type: "xp"
 					xp: 20000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					count: 20L
-					id: "08EBA92FF890F7FA"
+					id: "1C0EA069CC3E0183"
+					item: {
+						Count: 1
+						id: "knightquest:warlord_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7EEDF19C4C81BB60"
 					item: {
 						Count: 1
 						id: "knightquest:warlord_chestplate"
@@ -744,146 +563,49 @@
 					type: "item"
 				}
 				{
-					id: "1FB34DC1D1250923"
-					item: "knightquest:chaotic_essence"
+					id: "15BEBFA5918AB18F"
+					item: {
+						Count: 1
+						id: "knightquest:warlord_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "1D6751953836309F"
-					item: "knightquest:radiant_essence"
-					type: "item"
-				}
-				{
-					id: "585A52EB75606925"
-					item: "knightquest:radiant_essence"
+					id: "5DA67EF1F81FEE0F"
+					item: {
+						Count: 1
+						id: "knightquest:warlord_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
-			title: "§7Arsenal da Ordem"
-			x: 6.0d
+			title: "Desafio: Arsenal da Ordem"
+			x: 8.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["459BE27BE8C6B6F9"]
+			dependencies: [
+				"5010FC4E5854B6EF"
+				"05DE9367682739A8"
+				"1314677B1371FE42"
+			]
 			description: [
-				"§c§l✦ DESAFIO FINAL I: A Grande Fábrica Arcana ✦"
+				"§7Equipamento de topo de todos os lados."
 				""
-				"§7A combinação entre §eCreate §7e §eArs Nouveau§7:"
-				"§7uma fábrica que automatiza Mana §epor meio da indústria§7."
-				""
-				"§eConsiga simultâneos:"
-				"§e- 100 Source Jars do Ars Nouveau ativos"
-				"§e- 1000 Brass Ingots produzidos automaticamente"
-				"§e- 64 Awakened Supremium Essence"
-				"§e- 5 Hyper Experience Bottles"
-				"§e- 1 Linked Controller do Create"
-				""
-				"§7Provar esse domínio requer um §lmundo inteiro§r§7 funcionando."
-				"§6Recompensa §7proporcional ao esforço."
+				"§eTenha ao mesmo tempo as peças de peito de Awakened Supremium, Gravitite e Warlord."
 			]
 			hide_until_deps_complete: true
-			icon: "create:linked_controller"
-			id: "69A1B87011C5899B"
-			rewards: [
-				{
-					id: "052F483B2656AAF2"
-					item: "mysticalagriculture:awakened_supremium_axe"
-					type: "item"
-				}
-				{
-					id: "478BBE012BF3FF84"
-					item: "ars_nouveau:spell_prism"
-					type: "item"
-				}
-				{
-					count: 10
-					id: "4519D627ECC31762"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-				{
-					count: 100
-					id: "538C4EAE681AB596"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "13244D9298749114"
-					type: "xp"
-					xp: 40000
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					count: 100L
-					id: "06E88894B12AA8C5"
-					item: "ars_nouveau:source_jar"
-					type: "item"
-				}
-				{
-					count: 1000L
-					id: "327D05E747F509E9"
-					item: "create:brass_ingot"
-					type: "item"
-				}
-				{
-					count: 64L
-					id: "248B125580195200"
-					item: "mysticalagriculture:awakened_supremium_essence"
-					type: "item"
-				}
-				{
-					count: 5L
-					id: "70BF4E9C1BF091A1"
-					item: "create_enchantment_industry:hyper_experience_bottle"
-					type: "item"
-				}
-				{
-					id: "519D9172180D1C6A"
-					item: "create:linked_controller"
-					type: "item"
-				}
-			]
-			title: "§6§lA Grande Fábrica Arcana"
-			x: -8.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["459BE27BE8C6B6F9"]
-			description: [
-				"§c§l✦ DESAFIO FINAL III: O Guerreiro Absoluto ✦"
-				""
-				"§7O pico do equipamento de combate deste modpack:"
-				"§7materiais de mods combinados com os melhores recursos"
-				"§7de todas as dimensões exploradas."
-				""
-				"§eConsiga simultaneamente:"
-				"§e- Set completo Awakened Supremium (4 peças)"
-				"§e- Set completo Gravitite do Aether (4 peças)"
-				"§e- Netherite Backpack com Infinity + Everlasting upgrades"
-				"§e- Radiant Essence e Chaotic Essence (Knight Quest)"
-				"§e- Valkyrie Cape (Aether)"
-				""
-				"§7O guerreiro que possui isso sobrevive a qualquer coisa."
-			]
-			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "mysticalagriculture:awakened_supremium_chestplate"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "mysticalagriculture:awakened_supremium_sword"
 			id: "0EE3CF886DD39C10"
 			rewards: [
 				{
-					id: "2D52F717C8D0240D"
-					item: "mysticalagriculture:awakened_supremium_scythe"
-					type: "item"
-				}
-				{
-					id: "2ED639563D345C11"
+					id: "712F13214F0DA062"
 					item: {
 						Count: 1
 						id: "aether:valkyrie_axe"
@@ -894,55 +616,21 @@
 					type: "item"
 				}
 				{
-					id: "46DF8784957BCF8A"
-					item: {
-						Count: 1
-						id: "knightquest:uchigatana_katana"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					count: 32
-					id: "4A728F87BE8531F9"
+					count: 4
+					id: "0373867473E3B24F"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					count: 20
-					id: "55979CCF940F6E45"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-				{
-					count: 128
-					id: "18C3E1C1981B10EB"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "472985F41020B25C"
+					id: "2153E0875F1B6891"
 					type: "xp"
-					xp: 50000
+					xp: 30000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					id: "6662CEAA245C6716"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "3D5882F61C2F9F8A"
+					id: "32A6B9D5F29122DD"
 					item: {
 						Count: 1
 						id: "mysticalagriculture:awakened_supremium_chestplate"
@@ -953,29 +641,7 @@
 					type: "item"
 				}
 				{
-					id: "1EA58E5EFAB6605C"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "5AABBDECAB575866"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_boots"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "074CC784D62C7464"
+					id: "40AC86C6A2735332"
 					item: {
 						Count: 1
 						id: "aether:gravitite_chestplate"
@@ -986,557 +652,102 @@
 					type: "item"
 				}
 				{
-					id: "38003ACDB3BDF7F1"
+					id: "095B88D0858A59A4"
 					item: {
 						Count: 1
-						id: "aether:gravitite_helmet"
+						id: "knightquest:warlord_chestplate"
 						tag: {
 							Damage: 0
 						}
 					}
 					type: "item"
 				}
-				{
-					id: "46C1C275DB45B5A0"
-					item: {
-						Count: 1
-						id: "aether:gravitite_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "54BCB7BDC09642CD"
-					item: {
-						Count: 1
-						id: "aether:gravitite_boots"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "471B0A146595EF36"
-					item: "sophisticatedbackpacks:netherite_backpack"
-					type: "item"
-				}
-				{
-					id: "6A6FD1789F324963"
-					item: "knightquest:radiant_essence"
-					type: "item"
-				}
-				{
-					id: "013A002CE7DC9156"
-					item: "knightquest:chaotic_essence"
-					type: "item"
-				}
-				{
-					id: "1C79C91877365494"
-					item: "aether:valkyrie_cape"
-					type: "item"
-				}
 			]
-			title: "§6§lO Guerreiro Absoluto"
-			x: -2.5d
-			y: 5.5d
-		}
-		{
-			dependencies: [
-				"2B00000000000060"
-				"4A43C5C16149EEE8"
-				"0E0976C3E5AC564D"
-				"459BE27BE8C6B6F9"
-			]
-			description: [
-				"§7Você foi ao Nether e sobreviveu."
-				"§7Você venceu o Dragão no End."
-				"§7Cruzou a Twilight Forest e derrotou o Ur-Ghast."
-				"§7Escalou o Aether e tomou a lança da Valkyrie Queen."
-				"§7Explorou os dois céus do Blue Skies."
-				""
-				"§7Nenhuma porta fechada resistiu a você."
-				"§7Nenhuma dimensão te expulsou permanentemente."
-				""
-				"§5§lVocê conquistou todos os mundos."
-			]
-			hide_until_deps_complete: true
-			icon: "minecraft:ender_eye"
-			id: "728DA301E0D54BC8"
-			rewards: [
-				{
-					count: 8
-					id: "7F53CD5038702892"
-					item: "aether:ambrosium_shard"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "161CC24F9E0B1F7F"
-					item: "blue_skies:horizonite_ingot"
-					type: "item"
-				}
-				{
-					id: "2DB0C83A95B30156"
-					item: {
-						Count: 1
-						id: "fc:master_sword"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "736D430F9A5BCF3F"
-					type: "xp"
-					xp: 22000
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "45A9DEEF2FF547FB"
-				item: "minecraft:dragon_egg"
-				type: "item"
-			}]
-			title: "§5§lConquistador de Dimensões"
-			x: 2.5d
-			y: 5.5d
+			title: "Desafio: O Guerreiro Absoluto"
+			x: -8.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§7Com os recursos de todas as dimensões em mãos,"
-				"§7você pode provar domínio sobre cada uma delas."
+				"§7Create e Ars Nouveau trabalhando juntos."
 				""
-				"§eTenha em mãos, ao mesmo tempo: Netherite Ingot (Nether),"
-				"§eZanite Gemstone (Aether) e End Crystal (End)."
-				""
-				"§6Cada dimensão contribui com algo único."
-				"§7A verdadeira combinação fica a seu critério — essa é só a prova."
+				"§eTenha 64 Awakened Supremium Essence, 5 Hyper Experience Bottles e 1 Linked Controller."
 			]
 			hide_until_deps_complete: true
-			icon: "minecraft:netherite_ingot"
-			id: "20D4D55C4FE40BCE"
+			icon: "ars_nouveau:source_gem_block"
+			id: "69A1B87011C5899B"
 			rewards: [
 				{
-					count: 5
-					id: "55490419440EAE4C"
-					item: "minecraft:netherite_ingot"
+					id: "77488E9D4D5A1C71"
+					item: "mysticalagriculture:awakened_supremium_axe"
 					type: "item"
 				}
 				{
-					id: "7927356E7DE2DC66"
-					item: {
-						Count: 1
-						id: "twilightforest:fiery_sword"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "4B669CBFD35BAB19"
+					item: "ars_nouveau:spell_prism"
 					type: "item"
 				}
 				{
-					count: 8
-					id: "5BB2FDE175536AC0"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "599446B5C3AF99F5"
+					id: "13782BD9A46F9480"
 					type: "xp"
-					xp: 18000
+					xp: 30000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					id: "72C6E1EB2A0FB062"
-					item: "minecraft:netherite_ingot"
-					type: "item"
-				}
-				{
-					id: "2F106D9BD641E043"
-					item: "aether:zanite_gemstone"
-					type: "item"
-				}
-				{
-					id: "2BE20DCA8E08E736"
-					item: "minecraft:end_crystal"
-					type: "item"
-				}
-			]
-			title: "Poder das Dimensões"
-			x: 8.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["459BE27BE8C6B6F9"]
-			description: [
-				"§7Você já matou deuses e desmontou dimensões. Agora prove que"
-				"§7também sabe cuidar de bichinho — o desafio final da paciência."
-				""
-				"§eTenha ao menos: um Alfalfa Bale (SWEM), um Moa incubado (Aether)"
-				"§ee um Horse Breeding Token (SWEM)."
-			]
-			hide_until_deps_complete: true
-			icon: "minecraft:nether_star"
-			id: "4928328A642FB290"
-			rewards: [
-				{
-					count: 8
-					id: "3F8B6289D8EFA789"
-					item: "minecraft:golden_apple"
-					type: "item"
-				}
-				{
-					count: 16
-					id: "01F55475FA1541AC"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "1E2E5554723469E9"
-					type: "xp"
-					xp: 12000
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "4D45D2F5E0153BF5"
-					item: "swem:alfalfa_bale"
-					type: "item"
-				}
-				{
-					advancement: "aether:incubate_moa"
-					criterion: "incubate_moa"
-					id: "6FFFA1168B9EAEF0"
-					type: "advancement"
-				}
-				{
-					id: "461DBFA057144633"
-					item: "swem:token_breeding_horse"
-					type: "item"
-				}
-			]
-			title: "§eO Domador Definitivo"
-			x: -10.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["459BE27BE8C6B6F9"]
-			description: [
-				"§7Não basta jogar o modpack — é preciso ter posse física de"
-				"§7pelo menos um item lendário de cada grande sistema."
-				""
-				"§eTenha em mãos, ao mesmo tempo: Awakened Supremium Essence,"
-				"§eum Relic equipado, e um Artifact equipado."
-			]
-			hide_until_deps_complete: true
-			icon: "minecraft:nether_star"
-			id: "17BEA3FEC4515CF3"
-			rewards: [
-				{
-					count: 8
-					id: "31E0C0F062CC45B7"
-					item: "minecraft:netherite_ingot"
-					type: "item"
-				}
-				{
-					count: 64
-					id: "62BB10FA8D50A34D"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "016927F37BD7F94B"
-					type: "xp"
-					xp: 14000
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					count: 4L
-					id: "667D794858D0D74E"
+					count: 64L
+					id: "5A324DD9051994AE"
 					item: "mysticalagriculture:awakened_supremium_essence"
 					type: "item"
 				}
 				{
-					id: "719D6BA6009188E0"
-					item: "relics:bastion_ring"
+					id: "0D32E3760DB3D8CD"
+					item: "create:linked_controller"
 					type: "item"
 				}
 				{
-					id: "6A8304186AADE932"
-					item: "artifacts:crystal_heart"
+					count: 64L
+					id: "2EC3E229C7FB6163"
+					item: "ars_nouveau:source_gem_block"
 					type: "item"
 				}
 			]
-			title: "§bO Colecionador Absoluto"
-			x: -3.5d
-			y: 9.0d
+			title: "Desafio: A Grande Fábrica Arcana"
+			x: 8.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
 			description: [
-				"§c§lDesafio Extra: O Caçador Completo"
-				"§7Twilight Forest tem mais de 50 criaturas diferentes."
-				"§7Esse advancement pede pra você matar TODAS elas pelo"
-				"§7menos uma vez — de esquilos a Naga, de pardais a Ur-Ghast."
+				"§7Prova de cada grande dimensão."
 				""
-				"§eDerrote pelo menos uma vez cada criatura do Twilight Forest"
-				"§e(o advancement twilight_hunter rastreia isso pra você)."
-				""
-				"§6Dica: §7Alguns são pacíficos (esquilo, cervo, coelho-anão) —"
-				"§7não esqueça deles só porque não atacam primeiro!"
+				"§eTenha um item marcante de cada: Aether (Valkyrie Lance), Twilight (Ur-Ghast trophy), Nether (Netherite Ingot), End (Elytra)."
 			]
 			hide_until_deps_complete: true
-			icon: "twilightforest:raven_feather"
-			id: "7612818452F0B3C7"
-			rewards: [
-				{
-					id: "171D2202445C8CEF"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "3FBC2793F82CF118"
-					item: "minecraft:enchanted_golden_apple"
-					type: "item"
-				}
-				{
-					id: "75724EF0C06D3928"
-					item: {
-						Count: 1
-						id: "fc:reiner_greatsword"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "5F374D1CAD5977F8"
-					type: "xp"
-					xp: 14000
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				advancement: "twilightforest:twilight_hunter"
-				criterion: ""
-				id: "4049A800EB3941E3"
-				type: "advancement"
-			}]
-			title: "O Caçador Completo"
-			x: 3.5d
-			y: 9.0d
-		}
-		{
-			dependencies: ["459BE27BE8C6B6F9"]
-			description: [
-				"§7Ars Nouveau e Iron's Spellbooks são 2 escolas de magia"
-				"§7completamente diferentes — cada uma com seu próprio jeito"
-				"§7de pensar sobre feitiço. Dominar as 2 ao mesmo tempo é outro"
-				"§7nível de compromisso."
-				""
-				"§ePossua ao mesmo tempo: um Archmage"
-				"§eSpell Book (Ars Nouveau) e Legendary Ink (Iron's Spellbooks)."
-			]
-			hide_until_deps_complete: true
-			icon: "ars_nouveau:archmage_spell_book"
-			id: "3C8475F78CF1B0B5"
-			rewards: [
-				{
-					count: 8
-					id: "10AF111D57075C0C"
-					item: "ars_nouveau:source_gem"
-					type: "item"
-				}
-				{
-					id: "171A6D027B217E6D"
-					item: "irons_spellbooks:legendary_ink"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "0A8B0E50F20D3C31"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-				{
-					id: "73543A7436807983"
-					type: "xp"
-					xp: 5000
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "086464975942F70F"
-					item: "ars_nouveau:archmage_spell_book"
-					type: "item"
-				}
-				{
-					id: "00D4BD4B0A2F6574"
-					item: "irons_spellbooks:legendary_ink"
-					type: "item"
-				}
-			]
-			title: "O Arquimago das Duas Escolas"
-			x: 10.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["459BE27BE8C6B6F9"]
-			description: [
-				"§7Uma colônia de verdade não é só um punhado de casas —"
-				"§7é logística. Suprimentos vindo de navio, colonos"
-				"§7treinados, e um punhado de pergaminhos que só quem"
-				"§7já geriu uma cidade inteira sabe usar direito."
-				""
-				"§eEntregue: um kit de suprimentos completo e um pergaminho"
-				"§ede buff — prova de que sua colônia rodou de verdade."
-			]
-			hide_until_deps_complete: true
-			icon: "minecolonies:supplychestdeployer"
-			id: "0FCC4405DF25D2F0"
-			rewards: [
-				{
-					count: 8
-					id: "5761A222171BB166"
-					item: "minecraft:netherite_ingot"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "7ADE5A38D5D2D4B7"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "5CD85091579EBEEB"
-					type: "xp"
-					xp: 14000
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "39DC923B5408D38F"
-					item: "minecolonies:supplychestdeployer"
-					type: "item"
-				}
-				{
-					id: "54A6013DB7DA51DA"
-					item: "minecolonies:scroll_buff"
-					type: "item"
-				}
-			]
-			title: "§6§lO Colono Supremo"
-			x: -12.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["459BE27BE8C6B6F9"]
-			description: [
-				"§7Um Minerador Digital sozinho já é automação séria."
-				"§7Ter um rodando de forma estável, minerando sem parar,"
-				"§7é a prova de que sua base de energia aguenta o tranco."
-				""
-				"§eEntregue um Minerador Digital funcional."
-			]
-			hide_until_deps_complete: true
-			icon: "mekanism:digital_miner"
-			id: "34AE09A400DA222C"
-			rewards: [
-				{
-					count: 8
-					id: "47575904F461BCFD"
-					item: "minecraft:netherite_ingot"
-					type: "item"
-				}
-				{
-					count: 32
-					id: "093D13C058330592"
-					item: "minecraft:experience_bottle"
-					type: "item"
-				}
-				{
-					id: "3FCD423E51D5A124"
-					type: "xp"
-					xp: 14000
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "1CFEEC520D109647"
-				item: "mekanism:digital_miner"
-				type: "item"
-			}]
-			title: "§7§lExtração Sem Limites"
-			x: -6.0d
-			y: 12.5d
-		}
-		{
-			dependencies: ["459BE27BE8C6B6F9"]
-			description: [
-				"§7Você não só visitou cada canto desse modpack — trouxe"
-				"§7prova de cada um. Uma chave do Reino Dread, uma medalha"
-				"§7do Aether, um troféu da Twilight Forest, uma lança do"
-				"§7Além das Nuvens, e um lingote refinado no espaço."
-				""
-				"§eEntregue um item marcante de cada grande dimensão/sistema"
-				"§eexplorado no modpack."
-			]
-			hide_until_deps_complete: true
-			icon: "iceandfire:dread_key"
+			icon: "twilightforest:ur_ghast_trophy"
 			id: "4492816632AF40BC"
 			rewards: [
 				{
-					id: "6EB6F2235598E822"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "3DFB9574BFBEEDC5"
+					count: 2
+					id: "46DAC4F724C8635C"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "50BED98F9EF76CBA"
+					id: "4D3CD549A46CE01C"
 					type: "xp"
 					xp: 16000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					id: "66F037DCA874A65C"
-					item: "iceandfire:dread_key"
-					type: "item"
-				}
-				{
-					id: "3D7C66CAA6C92AB7"
-					item: "aether:victory_medal"
-					type: "item"
-				}
-				{
-					id: "298CA096020CCC0A"
-					item: "twilightforest:trophy_pedestal"
-					type: "item"
-				}
-				{
-					id: "7A4B51D6B00F8A90"
+					id: "3464CD275FFE1BE1"
 					item: {
 						Count: 1
-						id: "blue_skies:dusk_spear"
+						id: "aether:valkyrie_lance"
 						tag: {
 							Damage: 0
 						}
@@ -1544,67 +755,298 @@
 					type: "item"
 				}
 				{
-					id: "1462CE3709B1E1F7"
-					item: "ad_astra:desh_ingot"
+					id: "239C9706AF6D8096"
+					item: "twilightforest:ur_ghast_trophy"
 					type: "item"
 				}
-			]
-			title: "§d§lA Coleção de Troféus"
-			x: 0.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["459BE27BE8C6B6F9"]
-			description: [
-				"§7Roda de Trituração e Engrenagem Sequenciada — as duas"
-				"§7peças que separam uma fábrica de Create decorativa de"
-				"§7uma fábrica de Create que produz de verdade."
-				""
-				"§eEntregue uma Roda de Trituração e uma Engrenagem"
-				"§eSequenciada."
-			]
-			hide_until_deps_complete: true
-			icon: "create:sequenced_gearshift"
-			id: "26C9A3153D6CBF41"
-			rewards: [
 				{
-					count: 8
-					id: "0F4E2042368B76F5"
+					id: "6076C1E40F1234CF"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					count: 32
-					id: "298052C1E1A38A02"
-					item: "minecraft:experience_bottle"
+					id: "27022EC2D0786806"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Desafio: Coleção de Troféus"
+			x: -8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["459BE27BE8C6B6F9"]
+			description: [
+				"§7Ice and Fire: dragão, hidra e serpente do mar."
+				""
+				"§eMate um dragão, uma Hidra e uma Sea Serpent."
+			]
+			hide_until_deps_complete: true
+			icon: "iceandfire:dragonsteel_ice_ingot"
+			id: "75E068CC6616D328"
+			rewards: [
+				{
+					count: 4
+					id: "487889063326D051"
+					item: "iceandfire:dragonsteel_ice_ingot"
 					type: "item"
 				}
 				{
-					id: "4E654679947219CF"
+					id: "4A689CDA53D385C7"
+					item: {
+						Count: 1
+						id: "iceandfire:dragonbone_sword_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C0E4AE346789356"
 					type: "xp"
-					xp: 14000
+					xp: 22000
 				}
 			]
-			size: 1.5d
+			size: 2.0d
 			tasks: [
 				{
-					id: "42A0593E716072C5"
-					item: "create:crushing_wheel"
+					advancement: "iceandfire:iceandfire/kill_if_dragon"
+					criterion: ""
+					id: "1C0479A704D01851"
+					type: "advancement"
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_hydra"
+					criterion: ""
+					id: "2D6A48E3313C3C0F"
+					type: "advancement"
+				}
+				{
+					advancement: "iceandfire:iceandfire/kill_sea_serpent"
+					criterion: ""
+					id: "5F15D90784B923C0"
+					type: "advancement"
+				}
+			]
+			title: "Desafio: Senhor dos Dragões"
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["459BE27BE8C6B6F9"]
+			description: [
+				"§7A Twilight Forest completa."
+				""
+				"§eConclua a progressão da Twilight até o fim."
+			]
+			hide_until_deps_complete: true
+			icon: "twilightforest:ur_ghast_trophy"
+			id: "3932066F2D4A9106"
+			rewards: [
+				{
+					count: 4
+					id: "199B42880E611399"
+					item: "twilightforest:fiery_ingot"
 					type: "item"
 				}
 				{
-					id: "4145E84FB7B82BF0"
-					item: "create:sequenced_gearshift"
+					count: 4
+					id: "5407561AB17C4CFE"
+					item: "twilightforest:knightmetal_ingot"
 					type: "item"
 				}
+				{
+					id: "73ADEF745AAA694E"
+					type: "xp"
+					xp: 18000
+				}
 			]
-			title: "§e§lEngenharia Sem Limites"
-			x: 5.25d
-			y: 12.75d
+			size: 2.0d
+			tasks: [{
+				advancement: "twilightforest:progression_end"
+				criterion: ""
+				id: "78D95B271EDD7B19"
+				type: "advancement"
+			}]
+			title: "Desafio: Além da Floresta"
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["459BE27BE8C6B6F9"]
+			description: [
+				"§7Mekanism no limite: plutônio, polônio e nucleossíntese."
+				""
+				"§eConclua os avanços de Plutônio, Polônio e Nucleosynthesizer."
+			]
+			hide_until_deps_complete: true
+			icon: "mekanism:ingot_osmium"
+			id: "1251403D9A0E6F60"
+			rewards: [
+				{
+					count: 16
+					id: "3B656B3B6D534C76"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "21FD5BCE8DA3758C"
+					item: "mekanism:ingot_refined_obsidian"
+					type: "item"
+				}
+				{
+					id: "3DDC8B94B5A43C26"
+					type: "xp"
+					xp: 20000
+				}
+			]
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "mekanism:plutonium"
+					criterion: ""
+					id: "59F5D1F928608EA2"
+					type: "advancement"
+				}
+				{
+					advancement: "mekanism:polonium"
+					criterion: ""
+					id: "6B8A10A051D82792"
+					type: "advancement"
+				}
+				{
+					advancement: "mekanism:nucleosynthesizer"
+					criterion: ""
+					id: "12E01B8BECB57B5A"
+					type: "advancement"
+				}
+			]
+			title: "Desafio: Era Atômica"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["459BE27BE8C6B6F9"]
+			description: [
+				"§7Ad Astra: até o último planeta."
+				""
+				"§eConclua o avanço Interstellar."
+			]
+			hide_until_deps_complete: true
+			icon: "ad_astra:tier_1_rocket"
+			id: "4E1845DA23122B8E"
+			rewards: [
+				{
+					count: 8
+					id: "384F13F6373EA62F"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "09F49C6C6C0C6AD0"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+				{
+					id: "42D456162C2CB660"
+					type: "xp"
+					xp: 20000
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				advancement: "ad_astra:interstellar"
+				criterion: ""
+				id: "1FB8CF8B673EAAF8"
+				type: "advancement"
+			}]
+			title: "Desafio: Fronteira Final"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["459BE27BE8C6B6F9"]
+			description: [
+				"§7Uma colônia de verdade, grande e funcionando."
+				""
+				"§eChegue a 75 habitantes na colônia."
+			]
+			hide_until_deps_complete: true
+			icon: "minecolonies:blockhuttownhall"
+			id: "27E659694D4437E8"
+			rewards: [
+				{
+					count: 8
+					id: "5A0078479485B747"
+					item: "minecraft:emerald_block"
+					type: "item"
+				}
+				{
+					id: "7691C45B49D0A834"
+					type: "xp"
+					xp: 18000
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_75"
+				criterion: ""
+				id: "0E68B3931885E117"
+				type: "advancement"
+			}]
+			title: "Desafio: Metrópole"
+			x: -6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["459BE27BE8C6B6F9"]
+			description: [
+				"§7Todos os monstros do mundo base."
+				""
+				"§eConclua o avanço Monsters Hunted."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:skeleton_skull"
+			id: "6D578ABCB84BA2EC"
+			rewards: [
+				{
+					id: "71A471FB06CAE9BF"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					id: "1E3AD7F0C2A66EF3"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "47E169831957E2FA"
+					type: "xp"
+					xp: 15000
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				advancement: "minecraft:adventure/kill_all_mobs"
+				criterion: ""
+				id: "342875BAE3B9F185"
+				type: "advancement"
+			}]
+			title: "Desafio: Predador Supremo"
+			x: 6.0d
+			y: -3.5d
 		}
 		{
 			dependencies: [
-				"459BE27BE8C6B6F9"
 				"5010FC4E5854B6EF"
 				"4C930C37813660A7"
 				"72B166828B115448"
@@ -1612,39 +1054,26 @@
 				"57FB4D6C1F18453E"
 				"06C9265A4A347B71"
 				"1314677B1371FE42"
-				"69A1B87011C5899B"
 				"0EE3CF886DD39C10"
-				"728DA301E0D54BC8"
-				"20D4D55C4FE40BCE"
-				"4928328A642FB290"
-				"17BEA3FEC4515CF3"
-				"7612818452F0B3C7"
-				"3C8475F78CF1B0B5"
-				"0FCC4405DF25D2F0"
-				"26C9A3153D6CBF41"
+				"69A1B87011C5899B"
+				"4492816632AF40BC"
+				"75E068CC6616D328"
+				"3932066F2D4A9106"
+				"1251403D9A0E6F60"
+				"4E1845DA23122B8E"
+				"27E659694D4437E8"
 			]
 			description: [
-				"§4§lVocê fez tudo."
+				"§7Você fez tudo. Só falta o selo final."
 				""
-				"§7Cada capítulo, cada boss, cada sistema, cada dimensão."
-				"§7Não existe mais nada esperando por você nesse modpack —"
-				"§7só a certeza de que você o dominou por completo."
-				""
-				"§7Esse baú final não tem material de crafting. É só troféu:"
-				"§7uma peça de armadura Valquíria genuína, a espada Awakened"
-				"§7Supremium completa, o Livro Netherite dos magos, e um"
-				"§7pingente de Dragonsteel — um pedaço de cada sistema que"
-				"§7você dominou até o fim."
-				""
-				"§eEntregue uma Estrela do Nether como selo final —"
-				"§eo símbolo de que nada mais ficou pra trás."
+				"§eEntregue 4 Estrelas do Nether, 1 Beacon e 2 Blocos de Netherite (nada é consumido)."
 			]
 			hide_until_deps_complete: true
-			icon: "minecraft:nether_star"
+			icon: "minecraft:beacon"
 			id: "5E5079937F0799D4"
 			rewards: [
 				{
-					id: "4350C42DE23326FE"
+					id: "7CA47766C9278445"
 					item: {
 						Count: 1
 						id: "aether:valkyrie_chestplate"
@@ -1655,55 +1084,52 @@
 					type: "item"
 				}
 				{
-					id: "188B7DABB5B18454"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_sword"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "700601316689DDD1"
+					item: "iceandfire:dragonarmor_dragonsteel_fire_body"
 					type: "item"
 				}
 				{
-					id: "1CE3DDF95ABCBA10"
+					id: "228A6C85437E0949"
 					item: "irons_spellbooks:netherite_spell_book"
 					type: "item"
 				}
 				{
-					id: "3A5F918C0D274B6E"
-					item: {
-						Count: 1
-						id: "iceandfire:dragonarmor_dragonsteel_fire_body"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					count: 8
-					id: "6C1A0F5E93D82471"
+					count: 2
+					id: "6452025F729777E6"
 					item: "minecraft:totem_of_undying"
 					type: "item"
 				}
 				{
-					id: "18A10A0F0258A9FB"
+					id: "01FC50E5D72FEB3C"
 					type: "xp"
 					xp: 80000
 				}
 			]
-			shape: "gear"
-			size: 2.5d
-			tasks: [{
-				id: "5873384C1C021866"
-				item: "minecraft:nether_star"
-				type: "item"
-			}]
-			title: "§4§l§oO Fim de Tudo"
+			shape: "diamond"
+			size: 3.0d
+			tasks: [
+				{
+					count: 4L
+					id: "276854D5C9E8BA38"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "372598077A3FA67E"
+					item: "minecraft:beacon"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4AD81795C36282DF"
+					item: "minecraft:netherite_block"
+					type: "item"
+				}
+			]
+			title: "O Fim de Tudo"
 			x: 0.0d
-			y: 16.0d
+			y: -13.5d
 		}
 	]
-	title: "§c§lDesafios Finais"
+	title: "§c§lO Caminho do Lendário"
 }

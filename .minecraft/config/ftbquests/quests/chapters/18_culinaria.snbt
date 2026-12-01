@@ -1061,17 +1061,23 @@
 				"§7fava que ninguém espera até provar."
 			]
 			hide_until_deps_complete: true
-			icon: "create_confectionery:full_ruby_chocolate_bar"
-			id: "8EA868FF47AE0220"
+			icon: {
+				Count: 1
+				id: "create_confectionery:full_ruby_chocolate_bar"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "70A8AB2E71D1CAA7"
 			rewards: [
 				{
 					count: 4
-					id: "AF3A015DB96B2D73"
+					id: "1177D45C63E4F3D7"
 					item: "create_confectionery:cocoa_butter"
 					type: "item"
 				}
 				{
-					id: "DB95BCAFF3ACED3D"
+					id: "065905E87A00DDD7"
 					type: "xp"
 					xp: 250
 				}
@@ -1079,18 +1085,36 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "933EC00B0576C77B"
-					item: "create_confectionery:full_black_chocolate_bar"
+					id: "15C2CCFEEEEDF4C0"
+					item: {
+						Count: 1
+						id: "create_confectionery:full_black_chocolate_bar"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "433F9A119F3D6304"
-					item: "create_confectionery:full_white_chocolate_bar"
+					item: {
+						Count: 1
+						id: "create_confectionery:full_white_chocolate_bar"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "E91B2F64B0AD2BF6"
-					item: "create_confectionery:full_ruby_chocolate_bar"
+					id: "7C4313C54F26245B"
+					item: {
+						Count: 1
+						id: "create_confectionery:full_ruby_chocolate_bar"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
@@ -1114,16 +1138,16 @@
 					Damage: 0
 				}
 			}
-			id: "A8D9CF15684DFE30"
+			id: "4B312A1F9B1FBF98"
 			rewards: [
 				{
 					count: 4
-					id: "BE9E62166AACA824"
+					id: "5E2E6C9179CA1204"
 					item: "create_confectionery:candy_cane"
 					type: "item"
 				}
 				{
-					id: "AD8D19AE6F9BA75C"
+					id: "1F55FC5747D39B9A"
 					type: "xp"
 					xp: 250
 				}
@@ -1131,12 +1155,12 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "E1D3480E6E6CD5D8"
+					id: "4CD92125FEB1F4FB"
 					item: "create_confectionery:gingerbread_man"
 					type: "item"
 				}
 				{
-					id: "EB1ADF1F5E78A7CB"
+					id: "3A8E265274380A34"
 					item: {
 						Count: 1
 						id: "create_confectionery:candy_cane_sword"
@@ -1160,16 +1184,16 @@
 			]
 			hide_until_deps_complete: true
 			icon: "create_confectionery:chocolate_glazed_marshmallow"
-			id: "DC149DDBEB945EA2"
+			id: "3FBE9CC4C01BA614"
 			rewards: [
 				{
 					count: 6
-					id: "CB7A1EDD20BB16A9"
+					id: "2FFBD6A174C695D3"
 					item: "create_confectionery:marshmallow"
 					type: "item"
 				}
 				{
-					id: "E6582951B55DD412"
+					id: "351A12EDAB9AC728"
 					type: "xp"
 					xp: 200
 				}
@@ -1177,7 +1201,7 @@
 			size: 1.5d
 			tasks: [{
 				count: 4L
-				id: "D8FE208884813DD1"
+				id: "02FB8DAF270D2D18"
 				item: "create_confectionery:chocolate_glazed_marshmallow"
 				type: "item"
 			}]
@@ -1197,7 +1221,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "buzzier_bees:bee_bottle"
-			id: "BA77CAB2014F6104"
+			id: "224B2234FB6552A9"
 			rewards: [
 				{
 					count: 4
@@ -1206,7 +1230,7 @@
 					type: "item"
 				}
 				{
-					id: "B1BD3DA02A9A7077"
+					id: "4BDB1DE0CAC96F3B"
 					type: "xp"
 					xp: 250
 				}
@@ -1251,7 +1275,7 @@
 					type: "item"
 				}
 				{
-					id: "A81DEFFAA831859A"
+					id: "344EBAC96C969111"
 					type: "xp"
 					xp: 200
 				}
@@ -1264,7 +1288,7 @@
 					type: "item"
 				}
 				{
-					id: "FB6B765E2B650898"
+					id: "13751C2E9137A7B0"
 					item: "buzzier_bees:honey_apple"
 					type: "item"
 				}
@@ -1287,23 +1311,23 @@
 			]
 			hide_until_deps_complete: true
 			icon: "buzzier_bees:crystallized_honey_block"
-			id: "DF0F648FE7B0D5F4"
+			id: "603E157912D0953A"
 			rewards: [
 				{
 					count: 6
-					id: "C0180DC453A8DE60"
+					id: "348C2E0FF06C0329"
 					item: "minecraft:honeycomb"
 					type: "item"
 				}
 				{
-					id: "D8351EBBDF62F24B"
+					id: "0797CBEA2477DCF7"
 					type: "xp"
 					xp: 200
 				}
 			]
 			size: 1.5d
 			tasks: [{
-				id: "E73B7D7654F5FA2F"
+				id: "5295CC4C647F64EA"
 				item: "buzzier_bees:crystallized_honey_block"
 				type: "item"
 			}]

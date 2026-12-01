@@ -553,12 +553,12 @@
 			rewards: [
 				{
 					count: 8
-					id: "E413782483CA8C71"
+					id: "776ADE90A240F0B7"
 					item: "mysticalagriculture:inferium_seeds"
 					type: "item"
 				}
 				{
-					id: "93211D94DE2B5430"
+					id: "6C67B3BD4ADD999B"
 					type: "xp"
 					xp: 150
 				}
@@ -566,7 +566,7 @@
 			size: 1.5d
 			tasks: [{
 				count: 16L
-				id: "D90881DEDDC513E6"
+				id: "2E28BDB185F7C909"
 				item: "mysticalagriculture:inferium_essence"
 				type: "item"
 			}]
@@ -599,7 +599,7 @@
 			]
 			size: 1.5d
 			tasks: [{
-				id: "FD2F77743ECC05EF"
+				id: "49441F23F37882CF"
 				item: "mysticalagriculture:seed_reprocessor"
 				type: "item"
 			}]
@@ -619,16 +619,16 @@
 			]
 			hide_until_deps_complete: true
 			icon: "mysticalagriculture:prudentium_growth_accelerator"
-			id: "D9391E9882DEC995"
+			id: "2AE5D84DAD8BA4C9"
 			rewards: [
 				{
 					count: 4
-					id: "C96702789BB00AE6"
+					id: "629FD4945979898D"
 					item: "mysticalagriculture:prudentium_essence"
 					type: "item"
 				}
 				{
-					id: "A04BC271F7E3624A"
+					id: "7EF7197D08C38EBA"
 					type: "xp"
 					xp: 250
 				}
@@ -636,7 +636,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "C38EFBF605011760"
+					id: "3E33214BBD139661"
 					item: "mysticalagriculture:prudentium_growth_accelerator"
 					type: "item"
 				}
@@ -665,16 +665,16 @@
 					Damage: 0
 				}
 			}
-			id: "C8DBBAE93C693AA8"
+			id: "462C6BB28D44DB1D"
 			rewards: [
 				{
 					count: 4
-					id: "FD8CFFD1B943AD33"
+					id: "2B8DDF0A96A2FC51"
 					item: "mysticalagriculture:prudentium_ingot"
 					type: "item"
 				}
 				{
-					id: "99797F06A9FBEDC7"
+					id: "2805EFBD66AC3796"
 					type: "xp"
 					xp: 300
 				}
@@ -732,7 +732,7 @@
 					type: "item"
 				}
 				{
-					id: "8FA63752CDBB8221"
+					id: "492CE99FEF5AB9E6"
 					type: "xp"
 					xp: 400
 				}
@@ -740,7 +740,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "AB586A91EFD56944"
+					id: "42BCDE45C065CA66"
 					item: {
 						Count: 1
 						id: "mysticalagriculture:tertium_chestplate"
@@ -751,7 +751,7 @@
 					type: "item"
 				}
 				{
-					id: "DF3B3CDA2CE5F882"
+					id: "03F20E7C2C33EB43"
 					item: {
 						Count: 1
 						id: "mysticalagriculture:tertium_helmet"
@@ -784,7 +784,7 @@
 					type: "item"
 				}
 				{
-					id: "AFDAA6EE85448E66"
+					id: "1E734CFE458E7F82"
 					type: "xp"
 					xp: 300
 				}
@@ -793,13 +793,13 @@
 			tasks: [
 				{
 					count: 2L
-					id: "D34839B8CFECA5CB"
+					id: "379BF7E9047DB4CE"
 					item: "mysticalagriculture:emerald_seeds"
 					type: "item"
 				}
 				{
 					count: 2L
-					id: "A8CAC80D5B5B6ED5"
+					id: "512851A8A1FC24F3"
 					item: "mysticalagriculture:lapis_lazuli_seeds"
 					type: "item"
 				}
@@ -811,7 +811,7 @@
 				}
 				{
 					count: 2L
-					id: "B01D8E07B1147968"
+					id: "7E630C8D35A2A0E4"
 					item: "mysticalagriculture:coal_seeds"
 					type: "item"
 				}
@@ -832,7 +832,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "mysticalagriculture:steeleaf_seeds"
-			id: "8A26FE4B4A2360C4"
+			id: "41B03200423AF939"
 			rewards: [
 				{
 					count: 6
@@ -850,13 +850,13 @@
 			tasks: [
 				{
 					count: 2L
-					id: "A7A9F5A83BB0A6F0"
+					id: "07A45D45E4F664E3"
 					item: "mysticalagriculture:steeleaf_seeds"
 					type: "item"
 				}
 				{
 					count: 2L
-					id: "D38103F8B9D316AD"
+					id: "777081DC62CD7DC4"
 					item: "mysticalagriculture:slimesteel_seeds"
 					type: "item"
 				}
@@ -880,11 +880,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "mysticalagriculture:infusion_altar"
-			id: "DEAB985595668B88"
+			id: "02C0A5A6DE9D784A"
 			rewards: [
 				{
 					count: 4
-					id: "D48CD011E634FEF2"
+					id: "23F4745962D8D6F1"
 					item: "mysticalagriculture:imperium_essence"
 					type: "item"
 				}
@@ -917,19 +917,19 @@
 			rewards: [
 				{
 					count: 4
-					id: "97319746BC7DAFCB"
+					id: "7087BD451638C302"
 					item: "mysticalagriculture:awakened_supremium_essence"
 					type: "item"
 				}
 				{
-					id: "E25E92C1BAC4CCD1"
+					id: "0F103A64DDDCC210"
 					type: "xp"
 					xp: 700
 				}
 			]
 			size: 1.5d
 			tasks: [{
-				id: "F3CD2BD92571251D"
+				id: "7D7DBE866FAD2DC2"
 				item: "mysticalagriculture:awakening_altar"
 				type: "item"
 			}]
@@ -952,11 +952,11 @@
 					Damage: 0
 				}
 			}
-			id: "916B631B2B47F175"
+			id: "5AE6FD0667DCE4FE"
 			rewards: [
 				{
 					count: 16
-					id: "A0A536B5E71B10ED"
+					id: "658365DEB52DDC35"
 					item: "minecraft:cod"
 					type: "item"
 				}
@@ -968,7 +968,7 @@
 			]
 			size: 1.5d
 			tasks: [{
-				id: "8BF1877215D56B8E"
+				id: "76D4A0BB10B81F9C"
 				item: {
 					Count: 1
 					id: "mysticalagriculture:tertium_fishing_rod"

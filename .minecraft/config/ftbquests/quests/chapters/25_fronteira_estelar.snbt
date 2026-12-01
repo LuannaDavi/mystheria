@@ -42,8 +42,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 20.0d
-			y: 12.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -78,8 +78,8 @@
 				type: "item"
 			}]
 			title: "Aço para as Estrelas"
-			x: 18.0d
-			y: 9.5d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -110,8 +110,8 @@
 				type: "item"
 			}]
 			title: "Fornalha Etriônica"
-			x: 20.0d
-			y: -6.5d
+			x: -3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -142,8 +142,8 @@
 				type: "item"
 			}]
 			title: "Compressor de Chapas"
-			x: 2.5d
-			y: 6.5d
+			x: 3.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -170,8 +170,8 @@
 				type: "item"
 			}]
 			title: "Bancada de Engenharia Orbital"
-			x: 16.0d
-			y: 6.5d
+			x: -3.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -250,8 +250,8 @@
 				}
 			]
 			title: "Traje Selado"
-			x: 17.0d
-			y: 13.0d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -289,8 +289,8 @@
 				}
 			]
 			title: "Bolha de Ar Artificial"
-			x: 9.0d
-			y: 27.0d
+			x: -3.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -313,8 +313,8 @@
 				type: "item"
 			}]
 			title: "Plataforma de Lançamento"
-			x: 20.0d
-			y: 3.0d
+			x: 0.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -345,8 +345,8 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 1"
-			x: 20.0d
-			y: -4.0d
+			x: -0.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -382,8 +382,8 @@
 				type: "item"
 			}]
 			title: "Poeira Cinzenta"
-			x: 14.0d
-			y: 14.0d
+			x: -3.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -415,8 +415,8 @@
 				type: "item"
 			}]
 			title: "Minério de Desh"
-			x: 20.0d
-			y: 15.0d
+			x: 3.0d
+			y: -6.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -441,8 +441,8 @@
 				type: "item"
 			}]
 			title: "Rover Lunar"
-			x: 31.0d
-			y: 27.0d
+			x: -6.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -473,15 +473,15 @@
 				type: "item"
 			}]
 			title: "Refinaria de Combustível"
-			x: 11.5d
-			y: 9.5d
+			x: 6.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
 			description: [
 				"§7Motores maiores, tanques maiores, medo proporcionalmente maior."
-				"§7Marte e Vênus estão ao alcance agora — visite os dois, em"
-				"§7qualquer ordem, ou só o que mais te interessar."
+				""
+				"§eConstrua um Foguete Tier 2. Marte e Vênus passam a ficar ao alcance."
 			]
 			hide_until_deps_complete: true
 			icon: "ad_astra:tier_2_rocket"
@@ -506,8 +506,8 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 2"
-			x: 5.0d
-			y: 7.0d
+			x: -9.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -547,8 +547,8 @@
 				}
 			]
 			title: "Areias Vermelhas de Marte"
-			x: 25.0d
-			y: 19.0d
+			x: 9.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -594,8 +594,8 @@
 				}
 			]
 			title: "Nuvens Ácidas de Vênus"
-			x: 23.0d
-			y: 13.0d
+			x: -9.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -626,8 +626,8 @@
 				type: "item"
 			}]
 			title: "Congelador Criogênico"
-			x: 20.0d
-			y: 18.5d
+			x: 9.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -658,8 +658,8 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 3"
-			x: 10.5d
-			y: 25.0d
+			x: -7.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -691,8 +691,8 @@
 				type: "item"
 			}]
 			title: "O Planeta de Ferro"
-			x: 15.0d
-			y: 19.0d
+			x: 7.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -748,8 +748,8 @@
 				}
 			]
 			title: "Ferramentas de Calorite"
-			x: 22.0d
-			y: 9.5d
+			x: -2.5d
+			y: -12.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -786,8 +786,8 @@
 				type: "item"
 			}]
 			title: "Liga Deshtrum"
-			x: 37.5d
-			y: 6.5d
+			x: 2.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -822,8 +822,8 @@
 				type: "item"
 			}]
 			title: "A Lâmina Fundida"
-			x: 28.5d
-			y: 9.5d
+			x: 4.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -854,8 +854,8 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 4"
-			x: 29.5d
-			y: 25.0d
+			x: -4.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -887,8 +887,8 @@
 				type: "item"
 			}]
 			title: "O Único Céu Respirável"
-			x: 26.0d
-			y: 14.0d
+			x: 10.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -932,8 +932,8 @@
 				type: "item"
 			}]
 			title: "Traje de Netherite Espacial"
-			x: 24.0d
-			y: 6.5d
+			x: -10.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -968,8 +968,8 @@
 				type: "item"
 			}]
 			title: "Rumo às Estrelas Desconhecidas"
-			x: 35.0d
-			y: 7.0d
+			x: 15.0d
+			y: -4.5d
 		}
 	]
 	title: "§9§lFronteira Estelar"

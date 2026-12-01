@@ -170,7 +170,7 @@
 	#
 	#Should Recruits instead of Iron Golems spawn in Villages
 	#	(takes effect after restart)
-	#	default: true
+	#	default: false
 	OverrideIronGolemSpawn = false
 	#
 	#Max Recruits in a Village Chunk to Spawn

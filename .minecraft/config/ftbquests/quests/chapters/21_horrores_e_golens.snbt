@@ -31,7 +31,7 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 11.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -83,8 +83,8 @@
 				}
 			]
 			title: "Bem-vindo ao Caos"
-			x: 10.5d
-			y: -2.5d
+			x: 3.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -134,8 +134,8 @@
 				}
 			]
 			title: "Ferraria das Trevas"
-			x: 9.5d
-			y: -5.0d
+			x: 1.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -192,8 +192,8 @@
 				}
 			]
 			title: "Arsenal e Armadura Completos"
-			x: 7.0d
-			y: -7.0d
+			x: -3.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -250,8 +250,8 @@
 				}
 			]
 			title: "Alquimia Sombria"
-			x: 4.5d
-			y: -8.5d
+			x: -3.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -302,8 +302,8 @@
 				}
 			]
 			title: "Bombas e Explosivos"
-			x: 1.5d
-			y: -9.5d
+			x: 1.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -363,8 +363,8 @@
 				}
 			]
 			title: "Doces Amaldiçoados"
-			x: -1.5d
-			y: -9.5d
+			x: 6.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -421,8 +421,8 @@
 				}
 			]
 			title: "Caçador de Ossos"
-			x: -4.5d
-			y: -8.5d
+			x: 3.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -473,8 +473,8 @@
 				}
 			]
 			title: "Aranhas e Armadilhas"
-			x: -7.0d
-			y: -7.0d
+			x: -1.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -535,8 +535,8 @@
 				}
 			]
 			title: "Zumbis Peculiares"
-			x: -9.5d
-			y: -5.0d
+			x: -5.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -588,8 +588,8 @@
 				}
 			]
 			title: "Caçado pela Escuridão"
-			x: -10.5d
-			y: -2.5d
+			x: -7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -658,8 +658,8 @@
 				}
 			]
 			title: "A Passagem dos Mortos"
-			x: -11.0d
-			y: 0.0d
+			x: -5.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -716,8 +716,8 @@
 				}
 			]
 			title: "Abóboras Malignas"
-			x: -7.0d
-			y: 1.5d
+			x: -1.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -794,8 +794,8 @@
 				}
 			]
 			title: "Chapéus e Curiosidades"
-			x: -6.0d
-			y: 3.5d
+			x: 3.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -841,8 +841,8 @@
 				}
 			]
 			title: "Krampus e o Natal Errado"
-			x: -4.5d
-			y: 4.5d
+			x: 6.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -909,8 +909,8 @@
 				}
 			]
 			title: "§c§lHorrores do Caos"
-			x: -3.0d
-			y: 5.5d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -976,8 +976,8 @@
 				}
 			]
 			title: "Desperte os Golens Adormecidos"
-			x: -1.0d
-			y: 6.0d
+			x: 9.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1034,8 +1034,8 @@
 				}
 			]
 			title: "Golens Especiais e o Gigante"
-			x: 1.0d
-			y: 6.0d
+			x: 6.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1087,8 +1087,8 @@
 				}
 			]
 			title: "Guardiões Perigosos"
-			x: 3.0d
-			y: 5.5d
+			x: 1.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1138,8 +1138,8 @@
 				}
 			]
 			title: "Golem Empilhado"
-			x: 4.5d
-			y: 4.5d
+			x: -3.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1182,8 +1182,8 @@
 				}
 			]
 			title: "Arsenal do Dispenser"
-			x: 6.0d
-			y: 3.5d
+			x: -8.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1249,8 +1249,8 @@
 				}
 			]
 			title: "Golens Utilitários"
-			x: 7.0d
-			y: 1.5d
+			x: -10.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1264,11 +1264,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:basalt"
-			id: "F31C3DBCFD3A291D"
+			id: "4CC1B8EA176E9F3A"
 			rewards: [
 				{
 					count: 4
-					id: "EC26A2184E210291"
+					id: "4DAC2CDEFB03C75A"
 					item: "minecraft:emerald"
 					type: "item"
 				}
@@ -1307,8 +1307,8 @@
 				}
 			]
 			title: "Os Primeiros"
-			x: 15.0d
-			y: -2.0d
+			x: -10.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1327,7 +1327,7 @@
 					type: "item"
 				}
 				{
-					id: "C29CF9B3A3796F4D"
+					id: "71B4CA36F8C85828"
 					type: "xp"
 					xp: 350
 				}
@@ -1354,14 +1354,14 @@
 				}
 				{
 					entity: "plenty_of_golems:andesite_golemin"
-					id: "901D08941A1D5A8A"
+					id: "3AA70DF793B6CF49"
 					type: "kill"
 					value: 1L
 				}
 			]
 			title: "Golens de Concreto e Andesito"
-			x: 17.0d
-			y: -2.0d
+			x: -8.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1372,16 +1372,16 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:obsidian"
-			id: "E5503DA89309459D"
+			id: "12AEFF0A02D532DF"
 			rewards: [
 				{
 					count: 4
-					id: "BFE76B152A0AF3BD"
+					id: "73072790341A183F"
 					item: "minecraft:obsidian"
 					type: "item"
 				}
 				{
-					id: "FAA3F0824F9FCF7D"
+					id: "5AFA6C5DA6A1B44D"
 					type: "xp"
 					xp: 400
 				}
@@ -1390,7 +1390,7 @@
 			tasks: [
 				{
 					entity: "plenty_of_golems:obsidian_golem"
-					id: "BDC0FE0E62127D33"
+					id: "172D414C6B97276D"
 					type: "kill"
 					value: 1L
 				}
@@ -1402,14 +1402,14 @@
 				}
 				{
 					entity: "plenty_of_golems:endstone_golem"
-					id: "E83E507C26906833"
+					id: "31AB893E5B6B2757"
 					type: "kill"
 					value: 1L
 				}
 			]
 			title: "Golens de Material Nobre"
-			x: 15.0d
-			y: 2.0d
+			x: -3.5d
+			y: -10.0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1450,14 +1450,14 @@
 				}
 				{
 					entity: "plenty_of_golems:necromins"
-					id: "81390EE184506FE3"
+					id: "3173196369602936"
 					type: "kill"
 					value: 1L
 				}
 			]
 			title: "Pequeno Exército de Ossos"
-			x: 17.0d
-			y: 2.0d
+			x: 1.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1471,7 +1471,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:composter"
-			id: "D49B18549BF946CF"
+			id: "39A08BE200601254"
 			rewards: [
 				{
 					count: 8
@@ -1488,12 +1488,12 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "B61AF4A219031B35"
+					id: "70D9B20BD9D3BA4F"
 					item: "plenty_of_golems:composter_golem_spawn_egg"
 					type: "item"
 				}
 				{
-					id: "B6DF43ABA02E8E31"
+					id: "4C1FA16EBCAA4BF6"
 					item: "plenty_of_golems:candle_golem_spawn_egg"
 					type: "item"
 				}
@@ -1503,19 +1503,19 @@
 					type: "item"
 				}
 				{
-					id: "B6D434302E3E7BAF"
+					id: "3299EDCACB858C29"
 					item: "plenty_of_golems:honey_golem_spawn_egg"
 					type: "item"
 				}
 				{
-					id: "C8B869711B23782B"
+					id: "21A52238D3321A36"
 					item: "plenty_of_golems:melon_golem_spawn_egg"
 					type: "item"
 				}
 			]
 			title: "Golens da Casa"
-			x: 19.0d
-			y: 0.0d
+			x: 6.0d
+			y: -8.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1535,7 +1535,7 @@
 					type: "item"
 				}
 				{
-					id: "BB63BB847643C375"
+					id: "6D982D1C4CC4793B"
 					type: "xp"
 					xp: 300
 				}
@@ -1543,7 +1543,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "B5DF5152C7062328"
+					id: "062F086A6A1DC8F1"
 					item: "plenty_of_golems:dark_oak_golem_spawn_egg"
 					type: "item"
 				}
@@ -1553,14 +1553,14 @@
 					type: "item"
 				}
 				{
-					id: "9C10836ABA88D9E4"
+					id: "21B4D95733A0910D"
 					item: "plenty_of_golems:mud_brick_golem_spawn_egg"
 					type: "item"
 				}
 			]
 			title: "Golens de Madeira e Barro"
-			x: 13.0d
-			y: 2.0d
+			x: 9.5d
+			y: -5.0d
 		}
 	]
 	title: "§4§lHorrores e Golens"

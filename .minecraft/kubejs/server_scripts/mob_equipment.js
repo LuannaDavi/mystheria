@@ -75,7 +75,8 @@ EntityEvents.spawned(event => {
   }
 
   // === BORN IN CHAOS ===
-  if (type.startsWith('born_in_chaos_v1:')) {
+  // ignora projeteis (ex.: born_in_chaos_v1:pumpkin_staff_projectile), que nao tem mainHandItem
+  if (type.startsWith('born_in_chaos_v1:') && !type.includes('projectile')) {
     if (random < 0.12) {
       entity.mainHandItem = Item.of('knightquest:bone_sword');
     } else if (random < 0.20) {

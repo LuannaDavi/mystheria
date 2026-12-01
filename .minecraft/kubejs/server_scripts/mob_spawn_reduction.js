@@ -9,7 +9,7 @@
 
 // Chance de CANCELAR o spawn (0.0 = nunca cancela, 1.0 = cancela sempre)
 // 0.5 = corta a populacao de mobs hostis pela metade, aproximadamente
-const HOSTILE_SPAWN_CANCEL_CHANCE = 0.55
+const HOSTILE_SPAWN_CANCEL_CHANCE = 0.45
 
 // Mobs que NUNCA devem ser bloqueados, mesmo sendo "monster"
 // (chefes, mobs de quest, mercadores, etc - adicione IDs conforme necessario)

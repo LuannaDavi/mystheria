@@ -524,16 +524,13 @@
 		{
 			dependencies: ["06E050829D76E12B"]
 			description: [
-				"§7§lO Arquimago Supremo §r§7usa magia para tudo:"
-				"§7combate, exploração, automação e defesa."
+				"§7O Arquimago Supremo usa magia pra tudo: combate, exploração,"
+				"§7automação e defesa."
 				""
-				"§eTenha equipado simultaneamente:"
-				"§e- Archmage Spell Book"
-				"§e- Pelo menos 2 Artifacts do mod Artifacts"
-				"§e- Armadura mágica completa do Ars Nouveau"
-				"§e- Pelo menos 1 Relic do mod Relics"
+				"§eTenha: Archmage Spell Book e o conjunto completo Battlemage"
+				"§e(capuz, gambeson, calças e botas)."
 				""
-				"§6O verdadeiro Arquimago não precisa de nada mais!"
+				"§7O verdadeiro Arquimago não precisa de mais nada."
 			]
 			hide_until_deps_complete: true
 			icon: "ars_nouveau:archmage_spell_book"
@@ -541,18 +538,18 @@
 			rewards: [
 				{
 					count: 16
-					id: "4D0000000000005C"
+					id: "11D14EEA4707C6FB"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
 					count: 5
-					id: "4D0000000000005D"
+					id: "68CAF8198CCD4D43"
 					item: "ars_nouveau:sourcestone"
 					type: "item"
 				}
 				{
-					id: "4D0000000000005E"
+					id: "63AA1CD591FE5BE9"
 					type: "xp"
 					xp: 2000
 				}
@@ -560,12 +557,23 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "4D0000000000005F"
+					id: "16BD8A8EF37AD4EC"
 					item: "ars_nouveau:archmage_spell_book"
 					type: "item"
 				}
 				{
-					id: "4D00000000000060"
+					id: "3E7F88535566747C"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_hood"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2459CFED2C021073"
 					item: {
 						Count: 1
 						id: "ars_nouveau:battlemage_robes"
@@ -576,13 +584,25 @@
 					type: "item"
 				}
 				{
-					id: "60F2D57564C2BCF0"
-					item: "artifacts:golden_hook"
+					id: "65947AFDEDFC4807"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "040DCBD0F7C03151"
-					item: "artifacts:crystal_heart"
+					id: "0DE5C205942BB3DA"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]

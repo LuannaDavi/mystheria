@@ -82,8 +82,8 @@
 				type: "advancement"
 			}]
 			title: "Paraíso Celestial"
-			x: 0d
-			y: -7d
+			x: 0.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -139,8 +139,8 @@
 				type: "advancement"
 			}]
 			title: "O Espírito do Sol"
-			x: 6d
-			y: 3d
+			x: 6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -199,8 +199,8 @@
 				type: "advancement"
 			}]
 			title: "A Rainha das Valquírias"
-			x: -2d
-			y: -4d
+			x: -2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -248,8 +248,8 @@
 				type: "advancement"
 			}]
 			title: "A Masmorra de Bronze"
-			x: -4d
-			y: 9d
+			x: -4.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -296,8 +296,8 @@
 				type: "advancement"
 			}]
 			title: "O Minério que Voa"
-			x: 0d
-			y: 9d
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -350,8 +350,8 @@
 				}
 			]
 			title: "Recursos do Aether"
-			x: -12d
-			y: 9d
+			x: -12.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -388,8 +388,8 @@
 				type: "advancement"
 			}]
 			title: "Criaturas do Paraíso"
-			x: -8d
-			y: 9d
+			x: -8.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -473,8 +473,8 @@
 				}
 			]
 			title: "Armadura de Zanite"
-			x: 4d
-			y: 9d
+			x: 4.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -512,8 +512,8 @@
 				type: "item"
 			}]
 			title: "O Encantador do Aether"
-			x: -6d
-			y: 6d
+			x: -6.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -578,8 +578,8 @@
 				}
 			]
 			title: "Ferramentas e Armas Únicas"
-			x: -10d
-			y: 6d
+			x: -10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -619,8 +619,8 @@
 				value: 1L
 			}]
 			title: "Cuidado com o Olhar"
-			x: -2d
-			y: 6d
+			x: -2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -676,8 +676,8 @@
 				type: "item"
 			}]
 			title: "A Lança da Valquíria"
-			x: 4d
-			y: -1d
+			x: 4.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -711,8 +711,8 @@
 				type: "advancement"
 			}]
 			title: "A Masmorra de Bronze: Slider"
-			x: 8d
-			y: 9d
+			x: 8.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -805,8 +805,8 @@
 				}
 			]
 			title: "Armadura Fênix"
-			x: 2d
-			y: 3d
+			x: 2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["35740D78B0D23F9A"]
@@ -863,8 +863,8 @@
 				}
 			]
 			title: "Ferramentas Fênix"
-			x: 1d
-			y: 1d
+			x: 1.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["35740D78B0D23F9A"]
@@ -910,8 +910,8 @@
 				type: "item"
 			}]
 			title: "Capa da Fênix"
-			x: 3d
-			y: 1d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -958,8 +958,8 @@
 				value: 1L
 			}]
 			title: "O Rei das Baleias-Aéreas"
-			x: 2d
-			y: -4d
+			x: 2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1003,8 +1003,8 @@
 				type: "item"
 			}]
 			title: "Luvas de Força"
-			x: 2d
-			y: 6d
+			x: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1047,8 +1047,8 @@
 				type: "item"
 			}]
 			title: "Escudo Sentinela"
-			x: 6d
-			y: 6d
+			x: 6.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1079,8 +1079,8 @@
 				type: "item"
 			}]
 			title: "Chave de Platina"
-			x: 12d
-			y: 9d
+			x: 12.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1122,8 +1122,8 @@
 				}
 			]
 			title: "Reforja de Netuno"
-			x: -2d
-			y: 3d
+			x: -2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1162,8 +1162,8 @@
 				}
 			]
 			title: "Reforja Fênix"
-			x: -4d
-			y: -1d
+			x: -4.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1202,8 +1202,8 @@
 				}
 			]
 			title: "Reforja da Valquíria"
-			x: 0d
-			y: -1d
+			x: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1233,8 +1233,8 @@
 				type: "item"
 			}]
 			title: "Armadura do Moa"
-			x: -6d
-			y: 3d
+			x: -6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1272,8 +1272,326 @@
 				type: "item"
 			}]
 			title: "A Máscara Suada"
-			x: 10d
-			y: 6d
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["527E5085D4D9ED18"]
+			description: [
+				"§7O Redux reformulou as masmorras do Aether, e a de Bronze agora"
+				"§7esconde uma capa que ensina o jogador a ignorar a gravidade."
+				""
+				"§ePegue a Airbound Cape na Masmorra de Bronze e dê um pulo duplo."
+			]
+			hide_until_deps_complete: true
+			icon: "aether_redux:airbound_cape"
+			id: "0FC005E3BCA2B77D"
+			rewards: [
+				{
+					count: 2
+					id: "5335BEEADDC8A19F"
+					item: {
+						Count: 1
+						id: "aether:golden_parachute"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "47CA28716969273D"
+					type: "xp"
+					xp: 450
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "aether_redux:double_jump"
+				criterion: ""
+				id: "2188A39BCE50E8F4"
+				type: "advancement"
+			}]
+			title: "Física? Nunca Ouvi Falar"
+			x: -9.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["785C682DBA102E7F"]
+			description: [
+				"§7A Masmorra de Ouro tem o Solar Emblem, que lança bolas de fogo."
+				"§7Ovelha de nuvem não pediu isso, mas aqui estamos."
+				""
+				"§ePegue o Solar Emblem na Masmorra de Ouro e mate um Sheepuff com uma bola de fogo."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:fire_charge"
+			id: "121C92CD3373FB4A"
+			rewards: [
+				{
+					id: "522D6BAD56590F07"
+					item: {
+						Count: 1
+						id: "aether:ice_ring"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "74F596D4BAE7A128"
+					type: "xp"
+					xp: 450
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "aether_redux:kill_sheepuff_with_fireball"
+				criterion: ""
+				id: "31CD20BC2967071D"
+				type: "advancement"
+			}]
+			title: "Piromaníaco"
+			x: -3.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["09C6F96B9AAC8117"]
+			description: [
+				"§7A Grand Victory Medal é um símbolo de honra valquíria: quanto"
+				"§7menos vida você tem, mais ela te regenera."
+				""
+				"§ePegue a Grand Victory Medal na Masmorra de Prata."
+			]
+			hide_until_deps_complete: true
+			icon: "aether_redux:grand_victory_medal"
+			id: "46F64FDB42B14A03"
+			rewards: [
+				{
+					id: "565503B4E43F9DEC"
+					item: "aether:golden_ring"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5615BC3E177EC87F"
+					item: "aether:enchanted_berry"
+					type: "item"
+				}
+				{
+					id: "0DC75C6938CDAF45"
+					type: "xp"
+					xp: 900
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "aether_redux:obtain_grand_medal"
+				criterion: ""
+				id: "4C167E4447D1468F"
+				type: "advancement"
+			}]
+			title: "Campeã das Valquírias"
+			x: 3.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000AE0000000004"]
+			description: [
+				"§7Veridium é o metal novo do Aether Redux. O básico serve, mas"
+				"§7uma ferramenta infundida com Ambrosium Shard vira outra coisa."
+				""
+				"§eInfunda uma arma ou ferramenta de Veridium clicando nela com um Ambrosium Shard."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "aether_redux:infused_veridium_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "456320AABABCFAD2"
+			rewards: [
+				{
+					count: 8
+					id: "3E71836E69D40960"
+					item: "aether:ambrosium_shard"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "58D0BA92A808B46E"
+					item: "aether_redux:aurum"
+					type: "item"
+				}
+				{
+					id: "513141449DAAE7D0"
+					type: "xp"
+					xp: 600
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "aether_redux:infuse_veridium"
+				criterion: ""
+				id: "50C0FE479FA77539"
+				type: "advancement"
+			}]
+			title: "Veridium, Nível Seguinte"
+			x: 9.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["456320AABABCFAD2"]
+			description: [
+				"§7O Blight é a parte feia do Aether Redux. A Feather of Warding"
+				"§7protege quem a usa contra boa parte dos perigos dele."
+				""
+				"§eConsiga a Feather of Warding."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "aether_redux:infused_veridium_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "758C60E9A34B8F98"
+			rewards: [
+				{
+					count: 8
+					id: "0010D800C9093FA0"
+					item: "aether:golden_amber"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C6DA147ABDCA67A"
+					item: "aetherdelight:bowl_of_enchanted_berries"
+					type: "item"
+				}
+				{
+					id: "3F6E62A04A8C5F2D"
+					type: "xp"
+					xp: 800
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "aether_redux:obtain_feather_of_warding"
+				criterion: ""
+				id: "38C5B64F6EB879C4"
+				type: "advancement"
+			}]
+			title: "Terror do Blight"
+			x: 9.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["0F937D7B23367E19"]
+			description: [
+				"§7Todo mundo conhece essa história. Quase todo mundo acaba mal."
+				""
+				"§eJogue um Golden Ring na lava do Nether."
+				""
+				"§6Dica: §7aqui o anel é de verdade, e a lava também."
+			]
+			hide_until_deps_complete: true
+			icon: "aether:golden_ring"
+			id: "40A545B967A27333"
+			rewards: [
+				{
+					id: "42D6C77C8E3A88A8"
+					item: {
+						Count: 1
+						id: "aether:ice_pendant"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "116DF13E15AC4426"
+					type: "xp"
+					xp: 600
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "aether_redux:throw_ring_in_lava"
+				criterion: ""
+				id: "2737EF52948A9632"
+				type: "advancement"
+			}]
+			title: "Jogue no Fogo!"
+			x: -6.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["0F937D7B23367E19"]
+			description: [
+				"§7O Aether Delight transforma bagas, aerfilé e swet em comida de verdade."
+				""
+				"§eFabrique: Cooked Aerfillet, Quail Stew, Sweet and Sour Soup e Swet Pudding."
+			]
+			hide_until_deps_complete: true
+			icon: "aetherdelight:quail_stew"
+			id: "72DD48605BE7CAA6"
+			rewards: [
+				{
+					count: 2
+					id: "1362B8D86B994949"
+					item: "aetherdelight:aetherflower_tea"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "51181EFABAABA7A9"
+					item: "aetherdelight:goldenleaf_salad"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "768FADD1B4C460EB"
+					item: "aetherdelight:ambrosia_glazed_apple"
+					type: "item"
+				}
+				{
+					id: "1F2B84FAEABD558C"
+					type: "xp"
+					xp: 350
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "064B26C55E9DDC81"
+					item: "aetherdelight:cooked_aerfillet"
+					type: "item"
+				}
+				{
+					id: "64BA43A177597EAE"
+					item: "aetherdelight:quail_stew"
+					type: "item"
+				}
+				{
+					id: "0AA529EBD6115724"
+					item: "aetherdelight:sweet_and_sour_soup"
+					type: "item"
+				}
+				{
+					id: "4E8B40EC22EBCEBC"
+					item: "aetherdelight:swet_pudding"
+					type: "item"
+				}
+			]
+			title: "Cozinha das Nuvens"
+			x: 0.0d
+			y: 17.0d
 		}
 	]
 	title: "§fO Paraíso Celestial"

@@ -597,16 +597,13 @@
 		{
 			dependencies: ["6D8D23FCEACD9E34"]
 			description: [
-				"§7Com §eElytra §7e a dimensão do End completamente explorada,"
-				"§7você domina o espaço entre mundos."
-				"§7§eEnd Gateways §7teleportam para ilhas externas mais distantes."
-				"§7As ilhas mais remotas têm biomas únicos do §eOuter End§7."
+				"§7Com §eElytra §7e a dimensão do End explorada, você domina o espaço entre mundos."
+				"§7§eEnd Gateways §7teleportam para ilhas externas mais distantes,"
+				"§7com biomas únicos do §eOuter End§7."
 				""
-				"§eUse um §eEnd Gateway §7para explorar as ilhas mais distantes."
-				"§eSobreviva por §e30 minutos §7no End externo sem voltar."
+				"§eEntre em um End Gateway (o portal que aparece após derrotar o Dragão)."
 				""
-				"§6Dica: §7End Gateways aparecem a cada morte do Dragão."
-				"§7Carregue Chorus Fruit como segurança em caso de queda."
+				"§6Dica: §7leve Chorus Fruit e blocos pra voltar caso caia na ilha errada."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:chorus_flower"
@@ -632,8 +629,8 @@
 			]
 			size: 1.5d
 			tasks: [{
-				advancement: "minecraft:end/explore_end_island"
-				criterion: "explored_end_island"
+				advancement: "minecraft:end/enter_end_gateway"
+				criterion: ""
 				id: "5D751E4639264AF3"
 				type: "advancement"
 			}]
@@ -754,11 +751,11 @@
 					Damage: 0
 				}
 			}
-			id: "8B216776C71BC334"
+			id: "2C7B2A0544CB9645"
 			rewards: [
 				{
 					count: 4
-					id: "FD58C130E43C8FE1"
+					id: "69CEADD05A131F75"
 					item: "outer_end:mint_crystal_shard"
 					type: "item"
 				}
@@ -782,7 +779,7 @@
 					type: "item"
 				}
 				{
-					id: "D2FB0246734E8523"
+					id: "6DC252AEFE433424"
 					item: {
 						Count: 1
 						id: "outer_end:mint_crystal_boots"
@@ -812,7 +809,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "outer_end:mint_crystal_arrow"
-			id: "C1681A78F57F53C9"
+			id: "25D2A51CAC927851"
 			rewards: [
 				{
 					count: 3
@@ -836,7 +833,7 @@
 				}
 				{
 					entity: "outer_end:himmelite"
-					id: "AA6D0CBA878E764D"
+					id: "7CF90869D718047A"
 					type: "kill"
 					value: 1L
 				}
@@ -865,7 +862,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:purpur_block"
-			id: "DB575EF01BD9DB9D"
+			id: "2CF27071E40CE885"
 			rewards: [
 				{
 					count: 8
@@ -882,7 +879,7 @@
 			size: 1.5d
 			tasks: [{
 				entity: "outer_end:purpur_golem"
-				id: "875CF0B3072E7961"
+				id: "375CF4737AFC5E31"
 				type: "kill"
 				value: 1L
 			}]
@@ -899,11 +896,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "outer_end:mint_crystal_lamp"
-			id: "A7EE1A368D78602F"
+			id: "55FEE6A7AB6003C3"
 			rewards: [
 				{
 					count: 8
-					id: "E7036730BCD5F694"
+					id: "270C226477991EDF"
 					item: "minecraft:glowstone"
 					type: "item"
 				}
@@ -916,7 +913,7 @@
 			size: 1.5d
 			tasks: [{
 				count: 4L
-				id: "CC4B95005AC85B19"
+				id: "5D5CECDAA746761A"
 				item: "outer_end:mint_crystal_lamp"
 				type: "item"
 			}]
@@ -933,7 +930,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "outer_end:mint_crystalline_berries"
-			id: "FF55DB8180CF996A"
+			id: "51BA47FB361AD997"
 			rewards: [
 				{
 					count: 8
@@ -950,7 +947,7 @@
 			size: 1.5d
 			tasks: [{
 				count: 8L
-				id: "F6F82C946786291C"
+				id: "2EF525B30733AD39"
 				item: "outer_end:mint_crystalline_berries"
 				type: "item"
 			}]
@@ -991,6 +988,237 @@
 			title: "Vidro do Fim"
 			x: -2.22d
 			y: -6.11d
+		}
+		{
+			dependencies: ["6D8D23FCEACD9E34"]
+			description: [
+				"§7Uma Cidade Antiga não deveria existir no vazio entre as"
+				"§7ilhas do Fim — e mesmo assim ela está aqui, tão silenciosa"
+				"§7quanto a original, só que cercada por nada além de estrelas."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:sculk_catalyst"
+			id: "386BA7B889D9A40D"
+			rewards: [
+				{
+					count: 3
+					id: "1FF1C21E03CBB71F"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "55B19A9FC3EE7B53"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1362BE79F361BA67"
+				structure: "repurposed_structures:ancient_city_end"
+				type: "structure"
+			}]
+			title: "Cidade Antiga Entre as Estrelas"
+			x: -8.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["6D8D23FCEACD9E34"]
+			description: [
+				"§7Um naufrágio inteiro flutuando no vazio, sem nenhum mar"
+				"§7por perto — como se o barco tivesse sido arrancado do"
+				"§7oceano e jogado ali sem aviso nenhum."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:chest"
+			id: "3A2ABAC556FE8A71"
+			rewards: [
+				{
+					count: 8
+					id: "3725656C6A57E8EE"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+				{
+					id: "025DAD6DB69B9A7F"
+					type: "xp"
+					xp: 350
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "7BF41EA1019D2772"
+				structure: "repurposed_structures:shipwreck_end"
+				type: "structure"
+			}]
+			title: "Naufrágio Flutuante no Vazio"
+			x: -5.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["6D8D23FCEACD9E34"]
+			description: [
+				"§7O mesmo posto avançado de illager, agora construído com"
+				"§7pedra roxa e sob um céu que não tem nem sol nem lua."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:purpur_pillar"
+			id: "037C73BC6ABFC7C7"
+			rewards: [
+				{
+					count: 3
+					id: "4CEF166FCF4E1390"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "5D3B344A80220C41"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "3C96A5F42C17529C"
+				structure: "repurposed_structures:outpost_end"
+				type: "structure"
+			}]
+			title: "Posto Avançado das Estrelas"
+			x: -2.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["6D8D23FCEACD9E34"]
+			description: [
+				"§7Uma pirâmide de deserto inteira, com todas as armadilhas"
+				"§7de TNT originais, suspensa entre ilhas flutuantes onde"
+				"§7não deveria existir areia nenhuma."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:chiseled_sandstone"
+			id: "79B6E7D82D4ED1DE"
+			rewards: [
+				{
+					count: 4
+					id: "4BBB643C2936FC3E"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "7B3FDC4E95507852"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "7E61CB3F5D8478D1"
+				structure: "repurposed_structures:pyramid_end"
+				type: "structure"
+			}]
+			title: "Pirâmide Suspensa"
+			x: 1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["6D8D23FCEACD9E34"]
+			description: [
+				"§7Um portal do Nether quebrado, mas aqui, no Fim — como se"
+				"§7alguém tivesse tentado abrir caminho entre as duas"
+				"§7dimensões erradas ao mesmo tempo e desistido no meio."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:crying_obsidian"
+			id: "6EF4399F1B00771D"
+			rewards: [
+				{
+					count: 8
+					id: "2987CC45C01011A8"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "5A60B5B4B9244748"
+					type: "xp"
+					xp: 350
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "479200D2C0C55657"
+				structure: "repurposed_structures:ruined_portal_end"
+				type: "structure"
+			}]
+			title: "Portal Quebrado do Fim"
+			x: 4.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["6D8D23FCEACD9E34"]
+			description: [
+				"§7Biblioteca, masmorra e corredores de fortaleza — só que"
+				"§7feitos de purpur e end stone, flutuando sem nenhuma"
+				"§7pedra normal por perto pra explicar como isso é possível."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:end_stone_bricks"
+			id: "3F08AFD2DAED4E50"
+			rewards: [
+				{
+					count: 4
+					id: "0C72E4BD730A82C9"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "76A747D7973B7FCF"
+					type: "xp"
+					xp: 450
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "3F496106962E34D9"
+				structure: "repurposed_structures:stronghold_end"
+				type: "structure"
+			}]
+			title: "Fortaleza Cristalina"
+			x: 7.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["6D8D23FCEACD9E34"]
+			description: [
+				"§7Trilhos, carrinhos de minério e teia de aranha — só que"
+				"§7cavados em end stone, sem nenhuma pedra comum ou minério"
+				"§7de verdade pra justificar a escavação."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:end_stone"
+			id: "4C1E2FA0FE2EFF8F"
+			rewards: [
+				{
+					count: 12
+					id: "031D654A69A661BF"
+					item: "minecraft:rail"
+					type: "item"
+				}
+				{
+					id: "69573A0914944593"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "1BA0831E0095625D"
+				structure: "repurposed_structures:mineshaft_end"
+				type: "structure"
+			}]
+			title: "Minas do Fim"
+			x: -3.5d
+			y: -15.0d
 		}
 	]
 	title: "§8§lO Fim e Além"

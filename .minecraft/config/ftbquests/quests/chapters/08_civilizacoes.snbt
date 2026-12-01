@@ -524,7 +524,7 @@
 				{
 					count: 3
 					id: "7B00000000000033"
-					item: "minecraft:potion"
+					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
@@ -2197,7 +2197,13 @@
 				"§6Dica: §7equipe seus guardas com armadura de placas pra"
 				"§7colônias que enfrentam ataques frequentes de bárbaros."
 			]
-			icon: "minecolonies:chiefsword"
+			icon: {
+				Count: 1
+				id: "minecolonies:chiefsword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "435860E18C91530A"
 			rewards: [
 				{
@@ -2253,7 +2259,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "waystones:blackstone_waystone"
-			id: "A15CF6B75E6C41FB"
+			id: "37231F0634C38A58"
 			rewards: [
 				{
 					count: 2
@@ -2280,7 +2286,7 @@
 					type: "item"
 				}
 				{
-					id: "8A4F2332186EC417"
+					id: "18879572163A7970"
 					item: "waystones:end_stone_waystone"
 					type: "item"
 				}
@@ -2301,7 +2307,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "waystones:sharestone"
-			id: "9EA186773C398545"
+			id: "33894055DC598AD4"
 			rewards: [
 				{
 					count: 3
@@ -2310,14 +2316,14 @@
 					type: "item"
 				}
 				{
-					id: "AB78A314D566D84D"
+					id: "3ED3877A25EF0F7F"
 					type: "xp"
 					xp: 300
 				}
 			]
 			size: 1.5d
 			tasks: [{
-				id: "A306531C3A35FAB4"
+				id: "1E9202854066936A"
 				item: "waystones:sharestone"
 				type: "item"
 			}]
@@ -2333,8 +2339,14 @@
 				"§7demais num único dia — surpreendentemente útil em receita."
 			]
 			hide_until_deps_complete: true
-			icon: "waystones:warp_stone"
-			id: "B9EED0A8402BAA23"
+			icon: {
+				Count: 1
+				id: "waystones:warp_stone"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "55820307E4CE2E7F"
 			rewards: [
 				{
 					count: 4
@@ -2343,7 +2355,7 @@
 					type: "item"
 				}
 				{
-					id: "FD8BDA31375D39B8"
+					id: "7D25A7F45A868BE3"
 					type: "xp"
 					xp: 250
 				}
@@ -2351,12 +2363,18 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "AA8738E785C22BAD"
-					item: "waystones:warp_stone"
+					id: "0BD261452DA07044"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "99E5F0BB17D4A768"
+					id: "19FF51A9C079145D"
 					item: "waystones:warp_plate"
 					type: "item"
 				}
@@ -2378,7 +2396,7 @@
 			rewards: [
 				{
 					count: 3
-					id: "C64EB21E0AA9F1B0"
+					id: "1F3F1FBB6114F295"
 					item: "waystones:return_scroll"
 					type: "item"
 				}
@@ -2414,7 +2432,7 @@
 			rewards: [
 				{
 					count: 8
-					id: "C229D72FEB7B1629"
+					id: "73F7DD35DF07CB53"
 					item: "toms_storage:ts.inventory_cable"
 					type: "item"
 				}
@@ -2427,7 +2445,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "A007224902F1D642"
+					id: "5776B665E49C1CE9"
 					item: "toms_storage:ts.inventory_connector"
 					type: "item"
 				}
@@ -2454,7 +2472,7 @@
 			rewards: [
 				{
 					count: 4
-					id: "F0FDAAAA284A8FB7"
+					id: "52B0E6F490491490"
 					item: "toms_storage:ts.item_filter"
 					type: "item"
 				}
@@ -2487,7 +2505,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "AA3F5F544FF51E7F"
+					id: "74CDBD4303099F4D"
 					item: "toms_storage:ts.level_emitter"
 					type: "item"
 				}
@@ -2499,7 +2517,7 @@
 			]
 			size: 1.5d
 			tasks: [{
-				id: "BA0D8EF13CF961C5"
+				id: "6DA69980F0F92530"
 				item: "toms_storage:ts.adv_wireless_terminal"
 				type: "item"
 			}]
