@@ -1,4 +1,4 @@
-# 🐉 Projeto Mine-2 - "sem nome definido"
+# 🐉 Mythéria
 
 Um modpack de Minecraft focado em **fantasia, aventura e tecnologia**, com cerca de 300 mods de conteúdo (351 arquivos, contando as bibliotecas) que cobrem civilização, magia, exploração, combate, culinária e construção, tudo amarrado por uma progressão própria de missões.
 
