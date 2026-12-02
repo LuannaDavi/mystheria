@@ -8,33 +8,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"27D6869413D8EC41"
-				"0A88116A5831A8C4"
-				"3C920300B6A9D28B"
-				"2E21F047DE9F3D6C"
-				"205C4837B58D3D64"
-				"13D9802DC15EAA76"
-				"23D93D55895F8A87"
-				"0313EFE76C02B451"
-				"22E867D162C7F5E3"
-				"4FEDC1805FD7A4EC"
-				"4D318280A5B02A56"
-				"11CCA5F5CCD41117"
-				"38705423082D2A12"
-				"62510A2B1B14CD1C"
-				"2F6EBF249ABC6480"
-				"20ED11B102105931"
-				"286CF65093240206"
-				"017D17526152D145"
-				"6A908B823E6BC4ED"
-				"0D7F11468539B38A"
-				"3F00000000000023"
-				"39DF9D5A74251DAA"
-				"3F00000000000025"
-				"3E044BD1CD24C664"
-				"3F00000000000027"
-			]
+			dependencies: ["27D6869413D8EC41" "0A88116A5831A8C4" "3C920300B6A9D28B" "2E21F047DE9F3D6C" "205C4837B58D3D64" "13D9802DC15EAA76" "23D93D55895F8A87" "0313EFE76C02B451" "22E867D162C7F5E3" "4FEDC1805FD7A4EC" "4D318280A5B02A56" "11CCA5F5CCD41117" "38705423082D2A12" "62510A2B1B14CD1C" "2F6EBF249ABC6480" "20ED11B102105931" "286CF65093240206" "017D17526152D145" "6A908B823E6BC4ED" "0D7F11468539B38A" "9F08617DB2FF6B91" "3F00000000000023" "39DF9D5A74251DAA" "3F00000000000025" "3E044BD1CD24C664" "3F00000000000027" "E1CE0B136FEEFC20"]
 			description: [
 				"§7Você concluiu todos os outros capítulos."
 				"§7Aqui ficam os desafios mais difíceis do modpack: horas de preparo,"
@@ -61,15 +35,18 @@
 			]
 			shape: "diamond"
 			size: 2.5d
-			tasks: [{
-				consume_items: true
-				id: "54194BC1D414EEEC"
-				item: "minecraft:nether_star"
-				type: "item"
-			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 1L
+					id: "54194BC1D414EEEC"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
 			title: "O Caminho do Lendário"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -79,82 +56,59 @@
 				"§eTenha o set completo Awakened Supremium (4 peças)."
 			]
 			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "mysticalagriculture:awakened_supremium_chestplate"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "mysticalagriculture:awakened_supremium_chestplate"
 			id: "5010FC4E5854B6EF"
 			rewards: [
 				{
-					id: "394C899199929AC9"
-					item: "mysticalagriculture:awakened_supremium_sword"
-					type: "item"
-				}
-				{
 					count: 16
-					id: "6C2ADDA07EE6C10A"
+					id: "D4BC6E11AB354C35"
 					item: "mysticalagriculture:supremium_essence"
 					type: "item"
 				}
 				{
-					id: "779642E357F9B0D0"
+					count: 4
+					id: "E1BB14A1DEAD377B"
+					item: "tconstruct:queens_slime_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "FAD0463AD73B101D"
+					item: "mekanism:alloy_atomic"
+					type: "item"
+				}
+				{
+					id: "9C4C701A451CF2E2"
 					type: "xp"
 					xp: 15000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
-					id: "31026B0441BD5D9E"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "8CC40BED5F90A37D"
+					item: "mysticalagriculture:awakened_supremium_helmet"
 					type: "item"
 				}
 				{
-					id: "4DE314B10774AF5E"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "F4BB535421F77C7E"
+					item: "mysticalagriculture:awakened_supremium_chestplate"
 					type: "item"
 				}
 				{
-					id: "2515EB6E2A234559"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "C3F5D7A019EA5B47"
+					item: "mysticalagriculture:awakened_supremium_leggings"
 					type: "item"
 				}
 				{
 					id: "07F4E36E6AAA8195"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "mysticalagriculture:awakened_supremium_boots"
 					type: "item"
 				}
 			]
 			title: "Desafio: O Armeiro Supremo"
-			x: -8.0d
-			y: 6.0d
+			x: -8d
+			y: 6d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -169,19 +123,18 @@
 			rewards: [
 				{
 					count: 2
-					id: "69FE71E6666C4613"
+					id: "A907696271766ED5"
 					item: "irons_spellbooks:legendary_ink"
 					type: "item"
 				}
 				{
-					count: 4
 					id: "07316421A475BC14"
-					item: "irons_spellbooks:epic_ink"
+					item: "ars_nouveau:archmage_spell_book"
 					type: "item"
 				}
 				{
-					id: "2C0836E62C9C9E51"
-					item: "ars_nouveau:spell_prism"
+					id: "8BE0D67F220ECDB3"
+					item: "irons_spellbooks:upgrade_orb"
 					type: "item"
 				}
 				{
@@ -190,22 +143,16 @@
 					xp: 18000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
-					id: "4C5BEF3345F33C78"
+					id: "834282CC0FF5FDCE"
 					item: "irons_spellbooks:netherite_spell_book"
 					type: "item"
 				}
 				{
-					id: "1AFF13596A9BA315"
-					item: {
-						Count: 1
-						id: "irons_spellbooks:netherite_mage_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "AB3BB659F15DE6DA"
+					item: "irons_spellbooks:netherite_mage_chestplate"
 					type: "item"
 				}
 				{
@@ -215,8 +162,8 @@
 				}
 			]
 			title: "Desafio: O Arquimago Completo"
-			x: -4.0d
-			y: 6.0d
+			x: -4d
+			y: 6d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -240,21 +187,21 @@
 					type: "item"
 				}
 				{
-					id: "62B37FA565595165"
+					id: "97FF2E29D72F6FE7"
 					item: "create:linked_controller"
 					type: "item"
 				}
 				{
-					id: "4EEA61A9F5F02C8D"
+					id: "C73F96FDA98A21A0"
 					type: "xp"
 					xp: 15000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
 					count: 3L
-					id: "13948B0E911829D9"
+					id: "D766515F937EEF30"
 					item: "create:steam_engine"
 					type: "item"
 				}
@@ -265,14 +212,14 @@
 				}
 				{
 					count: 16L
-					id: "345098F14984D621"
+					id: "9F3E3F6D1F41678D"
 					item: "create:precision_mechanism"
 					type: "item"
 				}
 			]
 			title: "Desafio: O Engenheiro de Ferro"
-			x: 0.0d
-			y: 6.0d
+			x: 0d
+			y: 6d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -282,13 +229,7 @@
 				"§eTenha a Valkyrie Lance, o set Gravitite completo e o Phoenix Bow."
 			]
 			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "aether:valkyrie_lance"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "aether:valkyrie_lance"
 			id: "05DE9367682739A8"
 			rewards: [
 				{
@@ -298,99 +239,56 @@
 				}
 				{
 					id: "7C785F26D12EB680"
-					item: {
-						Count: 1
-						id: "aether:zanite_pendant"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "relics:elytra_booster"
 					type: "item"
 				}
 				{
-					count: 8
 					id: "43F0A2EF8A809ACB"
-					item: "aether_redux:aurum"
+					item: "mekanism:jetpack"
 					type: "item"
 				}
 				{
-					id: "5F8DA3CE31C571B8"
+					id: "E579579171D14A22"
 					type: "xp"
 					xp: 20000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
-					id: "5C6A5B8E1199EDAC"
-					item: {
-						Count: 1
-						id: "aether:valkyrie_lance"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "ED265967CF7F8B7A"
+					item: "aether:valkyrie_lance"
 					type: "item"
 				}
 				{
-					id: "274D8905962497A0"
-					item: {
-						Count: 1
-						id: "aether:gravitite_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "A699F476C27090A4"
+					item: "aether:gravitite_helmet"
 					type: "item"
 				}
 				{
 					id: "70ECC3E6CB0E932E"
-					item: {
-						Count: 1
-						id: "aether:gravitite_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "aether:gravitite_chestplate"
 					type: "item"
 				}
 				{
-					id: "12030EECE0BF19E6"
-					item: {
-						Count: 1
-						id: "aether:gravitite_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "F6771442ED45608D"
+					item: "aether:gravitite_leggings"
 					type: "item"
 				}
 				{
 					id: "41D2C8E92B8306A4"
-					item: {
-						Count: 1
-						id: "aether:gravitite_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "aether:gravitite_boots"
 					type: "item"
 				}
 				{
-					id: "506AF14B61486090"
-					item: {
-						Count: 1
-						id: "aether:phoenix_bow"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "84B0BEB5BA90FE92"
+					item: "aether:phoenix_bow"
 					type: "item"
 				}
 			]
 			title: "Desafio: Conquistador dos Céus"
-			x: 4.0d
-			y: 6.0d
+			x: 4d
+			y: 6d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -400,23 +298,17 @@
 				"§eDerrote o Obliterator, o Annihilation Pursuer e o Fractured Apostle (Legendary Monsters), além de Umvuthi e Frostmaw (Mowzie's Mobs)."
 			]
 			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "legendary_monsters:soul_great_sword"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "legendary_monsters:soul_great_sword"
 			id: "57FB4D6C1F18453E"
 			rewards: [
 				{
 					id: "60020ADF100E0CCE"
-					item: "legendary_monsters:annihilation_lantern"
+					item: "minecraft:nether_star"
 					type: "item"
 				}
 				{
-					id: "43621065BBE95010"
-					item: "minecraft:nether_star"
+					id: "A48DA9D00A76B9F6"
+					item: "relics:rage_glove"
 					type: "item"
 				}
 				{
@@ -425,12 +317,12 @@
 					xp: 25000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
 					advancement: "legendary_monsters:defeat_the_obliterator"
 					criterion: ""
-					id: "350A7D5732FBA438"
+					id: "FD21028C5161B769"
 					type: "advancement"
 				}
 				{
@@ -442,13 +334,13 @@
 				{
 					advancement: "legendary_monsters:defeat_fractured_apostle"
 					criterion: ""
-					id: "4DA2943C36D38761"
+					id: "85BACA872E7CF9CF"
 					type: "advancement"
 				}
 			]
 			title: "Desafio: Caçador de Chefes"
-			x: 8.0d
-			y: 6.0d
+			x: 8d
+			y: 6d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -467,20 +359,20 @@
 					type: "item"
 				}
 				{
-					id: "256AA54149C107DB"
+					id: "F8FE2AA547E95CDB"
 					item: "sophisticatedbackpacks:stack_upgrade_tier_4"
 					type: "item"
 				}
 				{
-					id: "0BDE466FCC87DC22"
+					id: "AB11949A708820C1"
 					type: "xp"
 					xp: 18000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
-					id: "697D8A04078043D4"
+					id: "DD30912C0EB8F368"
 					item: "sophisticatedbackpacks:netherite_backpack"
 					type: "item"
 				}
@@ -496,8 +388,8 @@
 				}
 			]
 			title: "Desafio: Mochileiro do Infinito"
-			x: -8.0d
-			y: 2.0d
+			x: -8d
+			y: 2d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -507,24 +399,12 @@
 				"§eTenha o set Warlord completo (4 peças)."
 			]
 			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "knightquest:warlord_chestplate"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "knightquest:warlord_chestplate"
 			id: "1314677B1371FE42"
 			rewards: [
 				{
 					id: "7329707A74B53F51"
-					item: {
-						Count: 1
-						id: "knightquest:uchigatana_katana"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "knightquest:uchigatana_katana"
 					type: "item"
 				}
 				{
@@ -533,68 +413,40 @@
 					type: "item"
 				}
 				{
-					id: "04AAA7DD02DD7FEA"
+					id: "86CEBAEC0777DAD8"
 					type: "xp"
 					xp: 20000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
-					id: "1C0EA069CC3E0183"
-					item: {
-						Count: 1
-						id: "knightquest:warlord_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "A92C058C912AB429"
+					item: "knightquest:warlord_helmet"
 					type: "item"
 				}
 				{
-					id: "7EEDF19C4C81BB60"
-					item: {
-						Count: 1
-						id: "knightquest:warlord_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "B32B29F37E900A10"
+					item: "knightquest:warlord_chestplate"
 					type: "item"
 				}
 				{
-					id: "15BEBFA5918AB18F"
-					item: {
-						Count: 1
-						id: "knightquest:warlord_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "DD4F3C5AA1282AFD"
+					item: "knightquest:warlord_leggings"
 					type: "item"
 				}
 				{
-					id: "5DA67EF1F81FEE0F"
-					item: {
-						Count: 1
-						id: "knightquest:warlord_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "DBDC6B7C2188C8AE"
+					item: "knightquest:warlord_boots"
 					type: "item"
 				}
 			]
 			title: "Desafio: Arsenal da Ordem"
-			x: 8.0d
-			y: 2.0d
+			x: 8d
+			y: 2d
 		}
 		{
-			dependencies: [
-				"5010FC4E5854B6EF"
-				"05DE9367682739A8"
-				"1314677B1371FE42"
-			]
+			dependencies: ["5010FC4E5854B6EF" "05DE9367682739A8" "1314677B1371FE42"]
 			description: [
 				"§7Equipamento de topo de todos os lados."
 				""
@@ -606,66 +458,42 @@
 			rewards: [
 				{
 					id: "712F13214F0DA062"
-					item: {
-						Count: 1
-						id: "aether:valkyrie_axe"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "aether:valkyrie_axe"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "0373867473E3B24F"
+					id: "D58C7077F204E960"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "2153E0875F1B6891"
+					id: "F0C643750980851A"
 					type: "xp"
 					xp: 30000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
-					id: "32A6B9D5F29122DD"
-					item: {
-						Count: 1
-						id: "mysticalagriculture:awakened_supremium_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "996D547D52D605B6"
+					item: "mysticalagriculture:awakened_supremium_chestplate"
 					type: "item"
 				}
 				{
 					id: "40AC86C6A2735332"
-					item: {
-						Count: 1
-						id: "aether:gravitite_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "aether:gravitite_chestplate"
 					type: "item"
 				}
 				{
 					id: "095B88D0858A59A4"
-					item: {
-						Count: 1
-						id: "knightquest:warlord_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "knightquest:warlord_chestplate"
 					type: "item"
 				}
 			]
 			title: "Desafio: O Guerreiro Absoluto"
-			x: -8.0d
-			y: -2.0d
+			x: -8d
+			y: -2d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -679,7 +507,7 @@
 			id: "69A1B87011C5899B"
 			rewards: [
 				{
-					id: "77488E9D4D5A1C71"
+					id: "975D621F507851D8"
 					item: "mysticalagriculture:awakened_supremium_axe"
 					type: "item"
 				}
@@ -694,7 +522,7 @@
 					xp: 30000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
 					count: 64L
@@ -703,20 +531,20 @@
 					type: "item"
 				}
 				{
-					id: "0D32E3760DB3D8CD"
+					id: "FDEAB44CB04664EC"
 					item: "create:linked_controller"
 					type: "item"
 				}
 				{
 					count: 64L
-					id: "2EC3E229C7FB6163"
+					id: "8BA9B20056184856"
 					item: "ars_nouveau:source_gem_block"
 					type: "item"
 				}
 			]
 			title: "Desafio: A Grande Fábrica Arcana"
-			x: 8.0d
-			y: -2.0d
+			x: 8d
+			y: -2d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -731,27 +559,21 @@
 			rewards: [
 				{
 					count: 2
-					id: "46DAC4F724C8635C"
+					id: "D99FF401645D3942"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "4D3CD549A46CE01C"
+					id: "86AE4EA7419E727C"
 					type: "xp"
 					xp: 16000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
-					id: "3464CD275FFE1BE1"
-					item: {
-						Count: 1
-						id: "aether:valkyrie_lance"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "8523E38284985BD2"
+					item: "aether:valkyrie_lance"
 					type: "item"
 				}
 				{
@@ -766,19 +588,13 @@
 				}
 				{
 					id: "27022EC2D0786806"
-					item: {
-						Count: 1
-						id: "minecraft:elytra"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "minecraft:elytra"
 					type: "item"
 				}
 			]
 			title: "Desafio: Coleção de Troféus"
-			x: -8.0d
-			y: -6.0d
+			x: -8d
+			y: -6d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -793,33 +609,32 @@
 			rewards: [
 				{
 					count: 4
-					id: "487889063326D051"
+					id: "DBADD9069FC99068"
 					item: "iceandfire:dragonsteel_ice_ingot"
 					type: "item"
 				}
 				{
-					id: "4A689CDA53D385C7"
-					item: {
-						Count: 1
-						id: "iceandfire:dragonbone_sword_fire"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "C2E25B4FC9AAAD36"
+					item: "draggletailutils:dragon_heart"
 					type: "item"
 				}
 				{
-					id: "1C0E4AE346789356"
+					id: "C20953076C4BA4E8"
+					item: "irons_spellbooks:fire_upgrade_orb"
+					type: "item"
+				}
+				{
+					id: "B3C37E6122FD27D5"
 					type: "xp"
 					xp: 22000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
 					advancement: "iceandfire:iceandfire/kill_if_dragon"
 					criterion: ""
-					id: "1C0479A704D01851"
+					id: "D83C0B3CB4883680"
 					type: "advancement"
 				}
 				{
@@ -831,13 +646,13 @@
 				{
 					advancement: "iceandfire:iceandfire/kill_sea_serpent"
 					criterion: ""
-					id: "5F15D90784B923C0"
+					id: "AC62FC99ED6B3494"
 					type: "advancement"
 				}
 			]
 			title: "Desafio: Senhor dos Dragões"
-			x: 0.0d
-			y: -9.0d
+			x: 0d
+			y: -9d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -858,8 +673,14 @@
 				}
 				{
 					count: 4
-					id: "5407561AB17C4CFE"
+					id: "A6E836E9886B437D"
 					item: "twilightforest:knightmetal_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "86943A8572DFBE38"
+					item: "create:precision_mechanism"
 					type: "item"
 				}
 				{
@@ -868,16 +689,18 @@
 					xp: 18000
 				}
 			]
-			size: 2.0d
-			tasks: [{
-				advancement: "twilightforest:progression_end"
-				criterion: ""
-				id: "78D95B271EDD7B19"
-				type: "advancement"
-			}]
+			size: 2d
+			tasks: [
+				{
+					advancement: "twilightforest:progression_end"
+					criterion: ""
+					id: "78D95B271EDD7B19"
+					type: "advancement"
+				}
+			]
 			title: "Desafio: Além da Floresta"
-			x: 8.0d
-			y: -6.0d
+			x: 8d
+			y: -6d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -891,29 +714,35 @@
 			id: "1251403D9A0E6F60"
 			rewards: [
 				{
-					count: 16
+					count: 4
 					id: "3B656B3B6D534C76"
-					item: "mekanism:ingot_osmium"
+					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
 					count: 8
 					id: "21FD5BCE8DA3758C"
-					item: "mekanism:ingot_refined_obsidian"
+					item: "tconstruct:cobalt_ingot"
 					type: "item"
 				}
 				{
-					id: "3DDC8B94B5A43C26"
+					count: 4
+					id: "67D71D87B149BC87"
+					item: "ad_astra:ostrum_ingot"
+					type: "item"
+				}
+				{
+					id: "94A7C1C1AA74D4E8"
 					type: "xp"
 					xp: 20000
 				}
 			]
-			size: 2.0d
+			size: 2d
 			tasks: [
 				{
 					advancement: "mekanism:plutonium"
 					criterion: ""
-					id: "59F5D1F928608EA2"
+					id: "ACFE5672BDB31B99"
 					type: "advancement"
 				}
 				{
@@ -925,13 +754,13 @@
 				{
 					advancement: "mekanism:nucleosynthesizer"
 					criterion: ""
-					id: "12E01B8BECB57B5A"
+					id: "ECFC15DFC6466F63"
 					type: "advancement"
 				}
 			]
 			title: "Desafio: Era Atômica"
-			x: -4.0d
-			y: -1.0d
+			x: -4d
+			y: -1d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -945,15 +774,20 @@
 			id: "4E1845DA23122B8E"
 			rewards: [
 				{
-					count: 8
-					id: "384F13F6373EA62F"
+					count: 4
+					id: "9D27ED9B981C503B"
 					item: "ad_astra:calorite_ingot"
 					type: "item"
 				}
 				{
-					count: 16
-					id: "09F49C6C6C0C6AD0"
-					item: "ad_astra:desh_ingot"
+					id: "9B966D4C293CD902"
+					item: "create:netherite_diving_helmet"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "22901C81C9470E98"
+					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
@@ -962,16 +796,18 @@
 					xp: 20000
 				}
 			]
-			size: 2.0d
-			tasks: [{
-				advancement: "ad_astra:interstellar"
-				criterion: ""
-				id: "1FB8CF8B673EAAF8"
-				type: "advancement"
-			}]
+			size: 2d
+			tasks: [
+				{
+					advancement: "ad_astra:interstellar"
+					criterion: ""
+					id: "9BBD7889F547F6C3"
+					type: "advancement"
+				}
+			]
 			title: "Desafio: Fronteira Final"
-			x: 4.0d
-			y: -1.0d
+			x: 4d
+			y: -1d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -986,7 +822,7 @@
 			rewards: [
 				{
 					count: 8
-					id: "5A0078479485B747"
+					id: "C803B32C6ADE9BC5"
 					item: "minecraft:emerald_block"
 					type: "item"
 				}
@@ -996,15 +832,17 @@
 					xp: 18000
 				}
 			]
-			size: 2.0d
-			tasks: [{
-				advancement: "minecolonies:minecolonies/colony_population_75"
-				criterion: ""
-				id: "0E68B3931885E117"
-				type: "advancement"
-			}]
+			size: 2d
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_75"
+					criterion: ""
+					id: "0E68B3931885E117"
+					type: "advancement"
+				}
+			]
 			title: "Desafio: Metrópole"
-			x: -6.0d
+			x: -6d
 			y: -3.5d
 		}
 		{
@@ -1016,53 +854,44 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:skeleton_skull"
-			id: "6D578ABCB84BA2EC"
+			id: "A311C18B7494AFE2"
 			rewards: [
 				{
 					id: "71A471FB06CAE9BF"
-					item: "irons_spellbooks:legendary_ink"
-					type: "item"
-				}
-				{
-					id: "1E3AD7F0C2A66EF3"
 					item: "minecraft:totem_of_undying"
 					type: "item"
 				}
 				{
-					id: "47E169831957E2FA"
+					id: "1E3AD7F0C2A66EF3"
+					item: "artifacts:vampiric_glove"
+					type: "item"
+				}
+				{
+					id: "ACBE71DAFFA0B36B"
+					item: "alexsmobs:soul_heart"
+					type: "item"
+				}
+				{
+					id: "B4F357FF26368AF4"
 					type: "xp"
 					xp: 15000
 				}
 			]
-			size: 2.0d
-			tasks: [{
-				advancement: "minecraft:adventure/kill_all_mobs"
-				criterion: ""
-				id: "342875BAE3B9F185"
-				type: "advancement"
-			}]
+			size: 2d
+			tasks: [
+				{
+					advancement: "minecraft:adventure/kill_all_mobs"
+					criterion: ""
+					id: "342875BAE3B9F185"
+					type: "advancement"
+				}
+			]
 			title: "Desafio: Predador Supremo"
-			x: 6.0d
+			x: 6d
 			y: -3.5d
 		}
 		{
-			dependencies: [
-				"5010FC4E5854B6EF"
-				"4C930C37813660A7"
-				"72B166828B115448"
-				"05DE9367682739A8"
-				"57FB4D6C1F18453E"
-				"06C9265A4A347B71"
-				"1314677B1371FE42"
-				"0EE3CF886DD39C10"
-				"69A1B87011C5899B"
-				"4492816632AF40BC"
-				"75E068CC6616D328"
-				"3932066F2D4A9106"
-				"1251403D9A0E6F60"
-				"4E1845DA23122B8E"
-				"27E659694D4437E8"
-			]
+			dependencies: ["5010FC4E5854B6EF" "4C930C37813660A7" "72B166828B115448" "05DE9367682739A8" "57FB4D6C1F18453E" "06C9265A4A347B71" "1314677B1371FE42" "0EE3CF886DD39C10" "69A1B87011C5899B" "4492816632AF40BC" "75E068CC6616D328" "3932066F2D4A9106" "1251403D9A0E6F60" "4E1845DA23122B8E" "27E659694D4437E8" "A311C18B7494AFE2"]
 			description: [
 				"§7Você fez tudo. Só falta o selo final."
 				""
@@ -1073,18 +902,12 @@
 			id: "5E5079937F0799D4"
 			rewards: [
 				{
-					id: "7CA47766C9278445"
-					item: {
-						Count: 1
-						id: "aether:valkyrie_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "82AD2E3A36FB0D38"
+					item: "aether:valkyrie_chestplate"
 					type: "item"
 				}
 				{
-					id: "700601316689DDD1"
+					id: "93A6316995A607C1"
 					item: "iceandfire:dragonarmor_dragonsteel_fire_body"
 					type: "item"
 				}
@@ -1100,17 +923,17 @@
 					type: "item"
 				}
 				{
-					id: "01FC50E5D72FEB3C"
+					id: "ADB7411A36A7022F"
 					type: "xp"
 					xp: 80000
 				}
 			]
 			shape: "diamond"
-			size: 3.0d
+			size: 3d
 			tasks: [
 				{
 					count: 4L
-					id: "276854D5C9E8BA38"
+					id: "F40368BDC2F9D42B"
 					item: "minecraft:nether_star"
 					type: "item"
 				}
@@ -1121,13 +944,13 @@
 				}
 				{
 					count: 2L
-					id: "4AD81795C36282DF"
+					id: "8A16560E767F83BC"
 					item: "minecraft:netherite_block"
 					type: "item"
 				}
 			]
 			title: "O Fim de Tudo"
-			x: 0.0d
+			x: 0d
 			y: -13.5d
 		}
 	]

@@ -3,7 +3,7 @@
 	default_quest_shape: "circle"
 	filename: "28_dragoes_de_berk"
 	group: "69F31F625754AE1E"
-	id: "348561FD85B0D5F8"
+	id: "E1CE0B136FEEFC20"
 	order_index: 7
 	quest_links: [ ]
 	quests: [
@@ -19,23 +19,27 @@
 			]
 			icon: "bookofdragons:book_of_dragons"
 			id: "1BD773E0385B0D2A"
-			rewards: [{
-				id: "662295C8223BB9A0"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "662295C8223BB9A0"
+					type: "xp"
+					xp: 50
+				}
+			]
 			shape: "diamond"
-			size: 2.0d
-			tasks: [{
-				consume_items: true
-				count: 4L
-				id: "47BF6143B292AC0E"
-				item: "minecraft:cod"
-				type: "item"
-			}]
+			size: 2d
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "8D35F8A4768631C8"
+					item: "minecraft:cod"
+					type: "item"
+				}
+			]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -49,7 +53,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:book_of_dragons"
-			id: "0E8B999A2F191CC4"
+			id: "C7F71B99F59D5B0C"
 			rewards: [
 				{
 					count: 2
@@ -58,18 +62,12 @@
 					type: "item"
 				}
 				{
-					count: 4
-					id: "1994B9AE39B2A5F6"
-					item: "draggletailutils:cloth"
+					id: "9948BB93554E931E"
+					item: "sophisticatedbackpacks:pickup_upgrade"
 					type: "item"
 				}
 				{
-					id: "5072245B421FE9A9"
-					item: "bookofdragons:fish_plush"
-					type: "item"
-				}
-				{
-					id: "7B61ADBB82EB543D"
+					id: "CB6C8F05BCAA3449"
 					type: "xp"
 					xp: 150
 				}
@@ -90,10 +88,11 @@
 				}
 			]
 			title: "Um Viking com Livros"
-			x: 0.0d
+			x: 0d
 			y: -3.5d
 		}
 		{
+			dependencies: ["C7F71B99F59D5B0C"]
 			description: [
 				"§7O livro só enche com o que você aprende na prática."
 				""
@@ -110,9 +109,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "3A9024AE7F1AC17E"
-					item: "draggletailutils:sagefruit"
+					item: "ars_nouveau:novice_spell_book"
 					type: "item"
 				}
 				{
@@ -122,14 +120,16 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "bookofdragons:everything_we_know"
-				criterion: ""
-				id: "1384E091648414CD"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "bookofdragons:everything_we_know"
+					criterion: ""
+					id: "E9E2E6F586630877"
+					type: "advancement"
+				}
+			]
 			title: "Tudo Que Sabemos Está Errado"
-			x: 2.0d
+			x: 2d
 			y: -5.5d
 		}
 		{
@@ -142,7 +142,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:cliff_roost_map"
-			id: "2D57C79B6DEAFB43"
+			id: "F125745EF8A9AA9B"
 			rewards: [
 				{
 					count: 2
@@ -151,8 +151,8 @@
 					type: "item"
 				}
 				{
-					id: "466E54274882CDED"
-					item: "draggletailutils:chisel"
+					id: "CA9B5D9EC9C04975"
+					item: "create:goggles"
 					type: "item"
 				}
 				{
@@ -162,7 +162,7 @@
 					type: "item"
 				}
 				{
-					id: "0099609CD70E7DB3"
+					id: "A37BD63F350E215D"
 					type: "xp"
 					xp: 200
 				}
@@ -172,21 +172,22 @@
 				{
 					advancement: "bookofdragons:we_have_dragons"
 					criterion: ""
-					id: "1645B5B8D00B50B5"
+					id: "B2136B75EFBD10E8"
 					type: "advancement"
 				}
 				{
 					advancement: "bookofdragons:trail_tracker"
 					criterion: ""
-					id: "19CAB8005CCEBA8E"
+					id: "E4FFCAA12D8AD172"
 					type: "advancement"
 				}
 			]
 			title: "Rastro de Escamas"
 			x: 4.5d
-			y: -7.0d
+			y: -7d
 		}
 		{
+			dependencies: ["F125745EF8A9AA9B"]
 			description: [
 				"§7Existem cinco tipos de ninho: Cliff, Cave, Glade, Wetland e Barrens."
 				"§7Os Hooligans vendem mapas que apontam pra cada um."
@@ -198,7 +199,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:wetland_roost_map"
-			id: "513ED1D2EEBAC240"
+			id: "B750656C3A047416"
 			rewards: [
 				{
 					id: "459510093AFB5FF1"
@@ -206,13 +207,19 @@
 					type: "item"
 				}
 				{
+					count: 2
+					id: "9052E731B4C4608B"
+					item: "waystones:warp_stone"
+					type: "item"
+				}
+				{
 					count: 4
-					id: "38EFF6A682B33E20"
+					id: "EFC476F715D705C0"
 					item: "draggletailutils:dragon_sandwich"
 					type: "item"
 				}
 				{
-					id: "1E06CB9663EC6AFA"
+					id: "C84FA574DBBB218E"
 					type: "xp"
 					xp: 700
 				}
@@ -220,7 +227,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "7724B9A6EC067E78"
+					id: "FECB693451260D2D"
 					structure: "bookofdragons:roost_cliff"
 					type: "structure"
 				}
@@ -235,12 +242,12 @@
 					type: "structure"
 				}
 				{
-					id: "38F43AD9CB1CEC7F"
+					id: "B286D389BD60EB06"
 					structure: "bookofdragons:roost_wetland"
 					type: "structure"
 				}
 				{
-					id: "3CBCB2E1C8B8F88E"
+					id: "9E2C60E766B9B8DC"
 					structure: "bookofdragons:roost_barrens"
 					type: "structure"
 				}
@@ -250,6 +257,7 @@
 			y: -7.5d
 		}
 		{
+			dependencies: ["F125745EF8A9AA9B"]
 			description: [
 				"§7Todo dragão pertence a uma de seis classes: Strike, Tracker, Boulder,"
 				"§7Stoker, Mystery e Sharp."
@@ -268,14 +276,13 @@
 				}
 				{
 					count: 2
-					id: "2A9BE7AEE65B9903"
+					id: "A39B110572519D6C"
 					item: "draggletailutils:cooked_stoker"
 					type: "item"
 				}
 				{
-					count: 2
 					id: "502A66A0419B5938"
-					item: "draggletailutils:cooked_mystery"
+					item: "artifacts:eternal_steak"
 					type: "item"
 				}
 				{
@@ -285,17 +292,20 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "bookofdragons:class_collector"
-				criterion: ""
-				id: "3DED4DE327A53A2A"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "bookofdragons:class_collector"
+					criterion: ""
+					id: "FD7711496D8DEF65"
+					type: "advancement"
+				}
+			]
 			title: "Strike, Stoker, Mystery..."
-			x: 10.0d
-			y: -7.0d
+			x: 10d
+			y: -7d
 		}
 		{
+			dependencies: ["F125745EF8A9AA9B"]
 			description: [
 				"§7Alguns dragões fogem do padrão. Um deles baba fogo e come até"
 				"§7comida estragada."
@@ -304,18 +314,17 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:hobgobbler_scales"
-			id: "51D5839D5CC969F5"
+			id: "D7DAF5972E9F7421"
 			rewards: [
 				{
 					count: 4
-					id: "010DE95C7255B3A7"
+					id: "96CE7EF2271E5DA4"
 					item: "bookofdragons:glow_paintball"
 					type: "item"
 				}
 				{
-					count: 8
-					id: "6C2A2032F645B88B"
-					item: "bookofdragons:paintball"
+					id: "FB3B0C9A5229F645"
+					item: "artifacts:night_vision_goggles"
 					type: "item"
 				}
 				{
@@ -335,15 +344,16 @@
 				{
 					advancement: "bookofdragons:hide_and_pray"
 					criterion: ""
-					id: "4028F33F685E344F"
+					id: "DB48C1F632F099C0"
 					type: "advancement"
 				}
 			]
 			title: "Fauna Estranha"
 			x: 12.5d
-			y: -5.0d
+			y: -5d
 		}
 		{
+			dependencies: ["F125745EF8A9AA9B"]
 			description: [
 				"§7Dragão selvagem sempre pede algo. Se você entregar o que ele quer,"
 				"§7ele descobre que você tem menos gosto de refeição do que parecia."
@@ -354,17 +364,17 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:salmon"
-			id: "00EE9509F8ECE4F4"
+			id: "AA24CEECB817619C"
 			rewards: [
 				{
 					count: 4
-					id: "71BC04C71BD35744"
+					id: "D8DBAA3D2DEE5C25"
 					item: "draggletailutils:dragon_tooth"
 					type: "item"
 				}
 				{
-					id: "748BDFF735F3A605"
-					item: "bookofdragons:terror_plush"
+					id: "95AD47818BD4BDAA"
+					item: "relics:hunter_belt"
 					type: "item"
 				}
 				{
@@ -374,17 +384,20 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "bookofdragons:sworn_you_had_teeth"
-				criterion: ""
-				id: "15D8AD1A4EBC559A"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "bookofdragons:sworn_you_had_teeth"
+					criterion: ""
+					id: "BC5BAB50E90D1A31"
+					type: "advancement"
+				}
+			]
 			title: "Dentes à Mostra"
-			x: 13.0d
-			y: -3.0d
+			x: 13d
+			y: -3d
 		}
 		{
+			dependencies: ["AA24CEECB817619C"]
 			description: [
 				"§7Amigos novos precisam de confiança. E de uma viagem arrancando"
 				"§7os cabelos."
@@ -394,11 +407,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:terror_plush"
-			id: "0B20315021851FDD"
+			id: "E70680BB86EA98D1"
 			rewards: [
 				{
 					count: 4
-					id: "07B1CDB3829116DE"
+					id: "D1E79E1053B97145"
 					item: "draggletailutils:sagefruit"
 					type: "item"
 				}
@@ -409,13 +422,12 @@
 					type: "item"
 				}
 				{
-					count: 4
-					id: "1F5E5D24F1F0B98D"
-					item: "draggletailutils:dragon_sandwich"
+					id: "A6565AAB4081DCA2"
+					item: "relics:horse_flute"
 					type: "item"
 				}
 				{
-					id: "042670A04618ED1F"
+					id: "C8F809DFB6B60A67"
 					type: "xp"
 					xp: 500
 				}
@@ -425,21 +437,22 @@
 				{
 					advancement: "bookofdragons:dragon_tamer"
 					criterion: ""
-					id: "460A88A5532431FC"
+					id: "86713491337C3E8B"
 					type: "advancement"
 				}
 				{
 					advancement: "bookofdragons:dragon_rider"
 					criterion: ""
-					id: "1A39BB881AED4362"
+					id: "E826E886454DBC38"
 					type: "advancement"
 				}
 			]
 			title: "Domador de Primeira Viagem"
-			x: 10.0d
+			x: 10d
 			y: -3.5d
 		}
 		{
+			dependencies: ["E70680BB86EA98D1"]
 			description: [
 				"§7Duas formas de mandar em dragão: o Apito chama o seu dragão"
 				"§7de longe (só funciona na superfície do Overworld) e o Cajado"
@@ -449,16 +462,21 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:dragon_whistle"
-			id: "01686565EAB124F7"
+			id: "899ACB2FD8DC0F3A"
 			rewards: [
 				{
-					id: "5603A9B58E593A95"
+					id: "C14FEA46C819AB48"
 					item: "draggletailutils:roaring_horn"
 					type: "item"
 				}
 				{
 					id: "2ED1ADAB1E4291C3"
 					item: "draggletailutils:dragon_feeder"
+					type: "item"
+				}
+				{
+					id: "163ABDBED7DED6AF"
+					item: "sophisticatedbackpacks:feeding_upgrade"
 					type: "item"
 				}
 				{
@@ -470,7 +488,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "49F5BB22C542071D"
+					id: "B18562BA9322CBE8"
 					item: "bookofdragons:dragon_whistle"
 					type: "item"
 				}
@@ -485,6 +503,7 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["899ACB2FD8DC0F3A"]
 			description: [
 				"§7Dragão que confia em você aguenta mais, voa mais longe e atende"
 				"§7de mais longe também."
@@ -493,17 +512,17 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:rattlestaff"
-			id: "4836A97CEBF18F46"
+			id: "B01BCEB67C5FEFB4"
 			rewards: [
 				{
 					count: 8
-					id: "1DAE7BCFAE72E714"
+					id: "ABCE0F5018213721"
 					item: "draggletailutils:dragon_sandwich"
 					type: "item"
 				}
 				{
-					id: "38414A8D1A39698C"
-					item: "bookofdragons:ball_plush"
+					id: "809BC074F6780331"
+					item: "relics:elytra_booster"
 					type: "item"
 				}
 				{
@@ -523,15 +542,16 @@
 				{
 					advancement: "bookofdragons:i_alone_control"
 					criterion: ""
-					id: "0459C0F18BD109F3"
+					id: "80F307C99552DE03"
 					type: "advancement"
 				}
 			]
 			title: "Mais que Montaria"
 			x: 6.5d
-			y: -1.0d
+			y: -1d
 		}
 		{
+			dependencies: ["E70680BB86EA98D1"]
 			description: [
 				"§7Voar é a parte fácil. Fazer manobra com um dragão debaixo de você"
 				"§7é a que custa o almoço."
@@ -550,8 +570,13 @@
 				}
 				{
 					count: 4
-					id: "4BE8454905BF6DD0"
+					id: "F04ACB974613F189"
 					item: "bookofdragons:nightfury_scales"
+					type: "item"
+				}
+				{
+					id: "3BE664231E608771"
+					item: "irons_spellbooks:fireward_ring"
 					type: "item"
 				}
 				{
@@ -571,21 +596,22 @@
 				{
 					advancement: "bookofdragons:not_so_fireproof"
 					criterion: ""
-					id: "2FC0CE00E23FA212"
+					id: "EF26E14C008F0601"
 					type: "advancement"
 				}
 				{
 					advancement: "bookofdragons:position_four"
 					criterion: ""
-					id: "62775D703379F3BF"
+					id: "D565D9E1ABFC3F4A"
 					type: "advancement"
 				}
 			]
 			title: "Treino de Cavaleiro"
-			x: 5.0d
+			x: 5d
 			y: -0.5d
 		}
 		{
+			dependencies: ["E70680BB86EA98D1"]
 			description: [
 				"§7O livro diz: nunca enfrente. A única chance é se esconder e rezar."
 				"§7Você vai fazer o contrário."
@@ -594,11 +620,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:nightfury_scales"
-			id: "2B56FC549601812F"
+			id: "97D3DE438456C3B0"
 			rewards: [
 				{
 					count: 8
-					id: "268B301F96EA88BB"
+					id: "8EAAF5B74B135E17"
 					item: "bookofdragons:nightfury_scales"
 					type: "item"
 				}
@@ -608,24 +634,32 @@
 					type: "item"
 				}
 				{
-					id: "3EA4DCE59EED2CFB"
+					id: "2778A0F2ADE9DF94"
+					item: "irons_spellbooks:lightning_upgrade_orb"
+					type: "item"
+				}
+				{
+					id: "DDB21B3329D13652"
 					type: "xp"
 					xp: 1500
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
-			tasks: [{
-				advancement: "bookofdragons:lightning_and_death"
-				criterion: ""
-				id: "738E988E0D05C775"
-				type: "advancement"
-			}]
+			size: 2d
+			tasks: [
+				{
+					advancement: "bookofdragons:lightning_and_death"
+					criterion: ""
+					id: "F6872CF9C9D38B80"
+					type: "advancement"
+				}
+			]
 			title: "Filho do Raio e da Morte"
-			x: 4.0d
+			x: 4d
 			y: 2.5d
 		}
 		{
+			dependencies: ["97D3DE438456C3B0"]
 			description: [
 				"§7São dez espécies, cada uma com seus truques, mau humor e dieta."
 				""
@@ -633,7 +667,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:speed_stinger_egg"
-			id: "4C70E9DEC8440955"
+			id: "9DD94ED614AE0626"
 			rewards: [
 				{
 					id: "382D76C9CAE888D5"
@@ -641,33 +675,34 @@
 					type: "item"
 				}
 				{
-					id: "228220D464A71DBF"
+					id: "91F7EB9B7AC59C4E"
 					item: "draggletailutils:dragon_eye_lens"
 					type: "item"
 				}
 				{
-					count: 2
-					id: "50A6BAA9F31650A2"
-					item: "draggletailutils:dragon_blood"
+					id: "EBBE8B8F72822C88"
+					item: "ars_nouveau:amulet_of_mana_boost"
 					type: "item"
 				}
 				{
-					id: "5496FF41EE9017C8"
+					id: "EF9082C0208D9298"
 					type: "xp"
 					xp: 3000
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
-			tasks: [{
-				advancement: "bookofdragons:soul_of_a_dragon"
-				criterion: ""
-				id: "76E3E716D22AD834"
-				type: "advancement"
-			}]
+			size: 2d
+			tasks: [
+				{
+					advancement: "bookofdragons:soul_of_a_dragon"
+					criterion: ""
+					id: "76E3E716D22AD834"
+					type: "advancement"
+				}
+			]
 			title: "A Alma de um Dragão"
-			x: 2.0d
-			y: 5.0d
+			x: 2d
+			y: 5d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -683,19 +718,19 @@
 			rewards: [
 				{
 					count: 8
-					id: "1CCA19C191AD6229"
+					id: "A466E5FD3C983EF4"
 					item: "bookofdragons:gronckle_iron"
 					type: "item"
 				}
 				{
 					id: "76F53DB9488B2C48"
-					item: {
-						Count: 1
-						id: "draggletailutils:gronckle_iron_mace"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "draggletailutils:gronckle_iron_mace"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4EFAF8CDB9E194A1"
+					item: "tconstruct:cobalt_ingot"
 					type: "item"
 				}
 				{
@@ -712,14 +747,14 @@
 					type: "item"
 				}
 				{
-					id: "5EA82FAE7D361CFE"
+					id: "E6849E0C93479351"
 					item: "bookofdragons:fireproof_scalemail"
 					type: "item"
 				}
 			]
 			title: "Ferraria de Berk"
-			x: 0.0d
-			y: 7.0d
+			x: 0d
+			y: 7d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -745,7 +780,13 @@
 					type: "item"
 				}
 				{
-					id: "5A3711D7E7C68B7D"
+					count: 8
+					id: "11755056E70C6550"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					id: "BED99A220C72ED94"
 					type: "xp"
 					xp: 200
 				}
@@ -753,21 +794,22 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "3C09A82F3BC193E6"
+					id: "F53BD1A9ADA0FA65"
 					item: "bookofdragons:paintball"
 					type: "item"
 				}
 				{
-					id: "396F8D73B0891232"
+					id: "9143A9BB6B1C7F2E"
 					item: "bookofdragons:glow_paintball"
 					type: "item"
 				}
 			]
 			title: "Pintura de Guerra"
-			x: -2.0d
-			y: 5.0d
+			x: -2d
+			y: 5d
 		}
 		{
+			dependencies: ["F125745EF8A9AA9B"]
 			description: [
 				"§7Cada espécie deixa uma escama diferente. Pegar todas sem virar"
 				"§7petisco exige estratégia (ou muita cara de pau)."
@@ -776,7 +818,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:gronckle_scales"
-			id: "4E012790D0410DD0"
+			id: "D626392674FB25CE"
 			rewards: [
 				{
 					count: 8
@@ -791,26 +833,28 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "739091220A79C0D8"
-					item: "bookofdragons:placeable_skrill_scales"
+					item: "iceandfire:dragonscales_blue"
 					type: "item"
 				}
 				{
-					id: "1C00C2F68FBB4635"
+					id: "E9D4B8F46BB8B5D3"
 					type: "xp"
 					xp: 1200
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "bookofdragons:scale_collector"
-				criterion: ""
-				id: "12FB4D19D5EF227A"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "bookofdragons:scale_collector"
+					criterion: ""
+					id: "12FB4D19D5EF227A"
+					type: "advancement"
+				}
+			]
 			title: "Colecionador de Escamas"
-			x: -4.0d
+			x: -4d
 			y: 2.5d
 		}
 		{
@@ -825,21 +869,21 @@
 			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:fury_plush"
-			id: "57C8DF70E351417B"
+			id: "D0030B6DBD78380B"
 			rewards: [
 				{
-					id: "4B7FF06AAC450A0E"
+					id: "B95FABF2EC13C300"
 					item: "bookofdragons:nightmare_plush_gold"
 					type: "item"
 				}
 				{
 					id: "328BBCABE70DA4BC"
-					item: "bookofdragons:terror_plush_blue"
+					item: "bookofdragons:skrill_plush"
 					type: "item"
 				}
 				{
 					id: "1429F0876A4261CA"
-					item: "bookofdragons:skrill_plush"
+					item: "sleep_tight:night_bag"
 					type: "item"
 				}
 				{
@@ -853,18 +897,18 @@
 				{
 					advancement: "bookofdragons:first_plush"
 					criterion: ""
-					id: "12D9C8DD44F62BB1"
+					id: "9A5E29F9838C8095"
 					type: "advancement"
 				}
 				{
 					advancement: "bookofdragons:plush_collector"
 					criterion: ""
-					id: "1F645D35DB5D63B5"
+					id: "897F500F02D5762E"
 					type: "advancement"
 				}
 			]
 			title: "Um Amigo pra Abraçar"
-			x: -5.0d
+			x: -5d
 			y: -0.5d
 		}
 		{
@@ -881,7 +925,7 @@
 			rewards: [
 				{
 					count: 8
-					id: "130972DE444D852C"
+					id: "9AD6835CA33797D2"
 					item: "draggletailutils:dragon_stone_deco_1"
 					type: "item"
 				}
@@ -891,25 +935,34 @@
 					type: "item"
 				}
 				{
+					id: "5BB5E502B1AF2395"
+					item: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+					type: "item"
+				}
+				{
 					id: "6F1D1E259434909A"
 					type: "xp"
 					xp: 400
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "bookofdragons:kill_on_sight"
-				criterion: ""
-				id: "377A493273645E8D"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "bookofdragons:kill_on_sight"
+					criterion: ""
+					id: "377A493273645E8D"
+					type: "advancement"
+				}
+			]
 			title: "Tudo que Sabemos"
 			x: -6.5d
-			y: -1.0d
+			y: -1d
 		}
 		{
 			dependencies: ["765EE15C16C33C55"]
-			description: ["§eAprenda quase tudo sobre todas as espécies de dragão."]
+			description: [
+				"§eAprenda quase tudo sobre todas as espécies de dragão."
+			]
 			hide_until_deps_complete: true
 			icon: "bookofdragons:book_of_dragons"
 			id: "3FBB7017F983E1B1"
@@ -921,12 +974,12 @@
 				}
 				{
 					id: "0A3113BC25CFADE1"
-					item: "bookofdragons:nightmare_plush_orange"
+					item: "bookofdragons:terror_plush_red"
 					type: "item"
 				}
 				{
 					id: "08C5ECD68E7E93FF"
-					item: "bookofdragons:terror_plush_red"
+					item: "artifacts:crystal_heart"
 					type: "item"
 				}
 				{
@@ -936,12 +989,14 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "bookofdragons:every_dragon_we_know_of"
-				criterion: ""
-				id: "6474DC32A90F8AEF"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "bookofdragons:every_dragon_we_know_of"
+					criterion: ""
+					id: "F55E5611F9165923"
+					type: "advancement"
+				}
+			]
 			title: "Todos os Dragões que Conhecemos"
 			x: -8.5d
 			y: -1.5d
@@ -969,7 +1024,7 @@
 				}
 				{
 					id: "06914BE2F6A0DE73"
-					item: "draggletailutils:dragon_heart"
+					item: "irons_spellbooks:legendary_ink"
 					type: "item"
 				}
 				{
@@ -979,15 +1034,17 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
-			tasks: [{
-				advancement: "bookofdragons:dragon_master"
-				criterion: ""
-				id: "5531E7EA6DFB4A32"
-				type: "advancement"
-			}]
+			size: 2d
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_master"
+					criterion: ""
+					id: "C49F9B6679D9EC69"
+					type: "advancement"
+				}
+			]
 			title: "Mestre dos Dragões"
-			x: -10.0d
+			x: -10d
 			y: -3.5d
 		}
 		{
@@ -999,30 +1056,24 @@
 				"§eDerrote 6 Dragon Hunters e 1 Dragon Hunter Brute."
 			]
 			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "draggletailutils:dragon_hunter_bow"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "4C6DEF3B3B25B046"
+			icon: "draggletailutils:dragon_hunter_bow"
+			id: "B9E22E444774B12F"
 			rewards: [
 				{
-					id: "2597A0546BB19AAE"
-					item: {
-						Count: 1
-						id: "draggletailutils:dragon_proof_axe"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "E125BB01655CAA69"
+					item: "draggletailutils:dragon_proof_axe"
 					type: "item"
 				}
 				{
 					count: 16
-					id: "0A676D2913DA5BFC"
+					id: "A8F2494840C2A54A"
 					item: "draggletailutils:dragon_hunter_arrow"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "C690FE915C834D83"
+					item: "create:brass_ingot"
 					type: "item"
 				}
 				{
@@ -1035,7 +1086,7 @@
 			tasks: [
 				{
 					entity: "draggletailutils:dragon_hunter"
-					id: "3963A947CA68717E"
+					id: "F7207A28ACB45846"
 					type: "kill"
 					value: 6L
 				}
@@ -1047,10 +1098,11 @@
 				}
 			]
 			title: "Os Caçadores Chegaram"
-			x: -13.0d
-			y: -3.0d
+			x: -13d
+			y: -3d
 		}
 		{
+			dependencies: ["E70680BB86EA98D1"]
 			description: [
 				"§7Quando conversa não resolve, tem rede. O Draggletail Utils traz"
 				"§7a rede e dois lançadores."
@@ -1059,7 +1111,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "draggletailutils:net_item"
-			id: "2041CF45A7C1591B"
+			id: "8E83533D1E189653"
 			rewards: [
 				{
 					count: 16
@@ -1073,7 +1125,12 @@
 					type: "item"
 				}
 				{
-					id: "39CD135707D287BC"
+					id: "3E386678BBCF6C71"
+					item: "create:potato_cannon"
+					type: "item"
+				}
+				{
+					id: "E2FF45BB360C9797"
 					type: "xp"
 					xp: 350
 				}
@@ -1098,9 +1155,10 @@
 			]
 			title: "Redes e Lançadores"
 			x: -12.5d
-			y: -5.0d
+			y: -5d
 		}
 		{
+			dependencies: ["E70680BB86EA98D1"]
 			description: [
 				"§7Viking e dragão comem bem. Pelo menos quando tem sanduíche,"
 				"§7torta e enguia defumada."
@@ -1113,24 +1171,23 @@
 			rewards: [
 				{
 					count: 8
-					id: "01DAC9E4ACD366B2"
+					id: "D908B907298C8DCC"
 					item: "draggletailutils:boulder_meatballs"
 					type: "item"
 				}
 				{
 					count: 8
-					id: "7D0EB84507963F35"
+					id: "C67B6A828A9EC8CE"
 					item: "draggletailutils:gel_roasted_mutton"
 					type: "item"
 				}
 				{
-					count: 8
 					id: "342DF8B16B6650C2"
-					item: "draggletailutils:dragon_sandwich"
+					item: "farmersdelight:cooking_pot"
 					type: "item"
 				}
 				{
-					id: "0D0CBF037DE6C8FB"
+					id: "DFCA7ED16338937A"
 					type: "xp"
 					xp: 350
 				}
@@ -1148,7 +1205,7 @@
 					type: "item"
 				}
 				{
-					id: "3CE34A0D37F012D2"
+					id: "BED1A4295A671E8B"
 					item: "draggletailutils:smoked_eel"
 					type: "item"
 				}
@@ -1159,10 +1216,11 @@
 				}
 			]
 			title: "Cozinha de Berk"
-			x: -10.0d
-			y: -7.0d
+			x: -10d
+			y: -7d
 		}
 		{
+			dependencies: ["E70680BB86EA98D1"]
 			description: [
 				"§7No MineColonies, o Dragon Roost é o centro da defesa aérea da"
 				"§7colônia: Beastmasters cuidam dos dragões e Dragon Riders patrulham."
@@ -1174,13 +1232,18 @@
 			id: "0DA499715ECAEBE5"
 			rewards: [
 				{
-					id: "5FAD6FED964CE92A"
+					id: "88604B7CC7765073"
 					item: "dragoncolonies:roost_pointer"
 					type: "item"
 				}
 				{
-					id: "563B864FC3256E59"
+					id: "8F21A3AE80118E00"
 					item: "bookofdragons:dragon_whistle"
+					type: "item"
+				}
+				{
+					id: "6AF98654645AFF21"
+					item: "waystones:waystone"
 					type: "item"
 				}
 				{
@@ -1192,7 +1255,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "2275A3225E6A60E8"
+					id: "88F53487C7448E2F"
 					item: "minecolonies:blockhuttownhall"
 					type: "item"
 				}
@@ -1207,6 +1270,7 @@
 			y: -7.5d
 		}
 		{
+			dependencies: ["B01BCEB67C5FEFB4"]
 			description: [
 				"§7O Dragon Bond tem um menu próprio (tecla \"Open Bond Menu\"): ali você vê"
 				"§7o nível de vínculo, chama, renomeia e libera a reprodução de cada dragão."
@@ -1222,17 +1286,17 @@
 			]
 			hide_until_deps_complete: true
 			icon: "dragonbond:dragon_egg"
-			id: "066EFF398C184685"
+			id: "E6D5BFCF66F0BB43"
 			rewards: [
 				{
 					count: 4
-					id: "6E960D9A23234BD0"
+					id: "98BBCFE82E5C54EB"
 					item: "draggletailutils:dragon_root_remedy"
 					type: "item"
 				}
 				{
 					count: 8
-					id: "78A43763A4C66D69"
+					id: "9737360B9DBAA589"
 					item: "draggletailutils:sagefruit"
 					type: "item"
 				}
@@ -1242,20 +1306,27 @@
 					type: "item"
 				}
 				{
+					id: "033BA64E62589F83"
+					item: "ars_nouveau:bookwyrm_charm"
+					type: "item"
+				}
+				{
 					id: "4CCE66413D2B8BEC"
 					type: "xp"
 					xp: 900
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				id: "03F76DE80A2CF059"
-				item: "dragonbond:dragon_egg"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "E896DE04A929B4BF"
+					item: "dragonbond:dragon_egg"
+					type: "item"
+				}
+			]
 			title: "Ovo de Família"
 			x: -4.5d
-			y: -7.0d
+			y: -7d
 		}
 		{
 			dependencies: ["765EE15C16C33C55"]
@@ -1273,8 +1344,8 @@
 			optional: true
 			rewards: [
 				{
-					count: 16
-					id: "6543A988B7788C15"
+					count: 8
+					id: "9286CAE89B3A9507"
 					item: "bookofdragons:placeable_nightfury_scales"
 					type: "item"
 				}
@@ -1285,25 +1356,27 @@
 					type: "item"
 				}
 				{
-					id: "40EB31AEA872E50B"
-					item: "bookofdragons:nightmare_plush_cyan"
+					id: "A6D1BE5F7E21C125"
+					item: "irons_spellbooks:ender_upgrade_orb"
 					type: "item"
 				}
 				{
-					id: "42158E046CDBA87D"
+					id: "E72577936D6A8315"
 					type: "xp"
 					xp: 1000
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "morealbinos:discover/night_fury"
-				criterion: ""
-				id: "4F7D98EC8FA633E5"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "morealbinos:discover/night_fury"
+					criterion: ""
+					id: "4F7D98EC8FA633E5"
+					type: "advancement"
+				}
+			]
 			title: "Luz da Lua Cheia"
-			x: -2.0d
+			x: -2d
 			y: -5.5d
 		}
 	]

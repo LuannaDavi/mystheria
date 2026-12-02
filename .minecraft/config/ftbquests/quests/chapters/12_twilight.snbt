@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -79,7 +79,7 @@
 				type: "advancement"
 			}]
 			title: "A Floresta Encantada"
-			x: 0.0d
+			x: 0d
 			y: 3.5d
 		}
 		{
@@ -129,7 +129,7 @@
 				type: "advancement"
 			}]
 			title: "A Serpente da Floresta"
-			x: 0.0d
+			x: 0d
 			y: 6.5d
 		}
 		{
@@ -178,7 +178,7 @@
 				type: "advancement"
 			}]
 			title: "O Lich Eterno"
-			x: 0.0d
+			x: 0d
 			y: 9.5d
 		}
 		{
@@ -222,7 +222,7 @@
 				type: "advancement"
 			}]
 			title: "A Rainha do Gelo"
-			x: 0.0d
+			x: 0d
 			y: 12.5d
 		}
 		{
@@ -271,8 +271,8 @@
 				type: "advancement"
 			}]
 			title: "O Urghast das Sombras"
-			x: 2.0d
-			y: -7.0d
+			x: 2d
+			y: -7d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -370,8 +370,8 @@
 				type: "advancement"
 			}]
 			title: "Cavaleiros Fantasmas"
-			x: -2.0d
-			y: -11.0d
+			x: -2d
+			y: -11d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -965,7 +965,7 @@
 				}
 			]
 			title: "Armadura Fiery"
-			x: -8.0d
+			x: -8d
 			y: -5.5d
 		}
 		{
@@ -1036,7 +1036,7 @@
 			]
 			title: "Armas da Floresta"
 			x: -8.5d
-			y: -11.0d
+			y: -11d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -1080,7 +1080,7 @@
 				type: "advancement"
 			}]
 			title: "A Progressão da Floresta"
-			x: -5.0d
+			x: -5d
 			y: -15.5d
 		}
 		{
@@ -1117,7 +1117,7 @@
 			}]
 			title: "Pé de Feijão Gigante"
 			x: 0.5d
-			y: -17.0d
+			y: -17d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -1158,7 +1158,7 @@
 			}]
 			title: "Terra dos Gigantes"
 			x: 6.5d
-			y: -15.0d
+			y: -15d
 		}
 		{
 			dependencies: ["48BF449A5DA017A7"]
@@ -1192,7 +1192,7 @@
 				type: "item"
 			}]
 			title: "Vilas do Crepúsculo"
-			x: 9.0d
+			x: 9d
 			y: -9.5d
 		}
 		{
@@ -1275,7 +1275,7 @@
 			}]
 			title: "Picareta de Musgo"
 			x: 2.5d
-			y: -1.0d
+			y: -1d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1307,7 +1307,7 @@
 				type: "item"
 			}]
 			title: "Guarda-chuva Fungoide"
-			x: -4.0d
+			x: -4d
 			y: -1.5d
 		}
 	]

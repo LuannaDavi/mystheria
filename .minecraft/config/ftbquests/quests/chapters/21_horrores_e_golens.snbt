@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -84,7 +84,7 @@
 			]
 			title: "Bem-vindo ao Caos"
 			x: 3.5d
-			y: 0.0d
+			y: 0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -134,7 +134,7 @@
 				}
 			]
 			title: "Ferraria das Trevas"
-			x: 1.0d
+			x: 1d
 			y: 3.5d
 		}
 		{
@@ -192,8 +192,8 @@
 				}
 			]
 			title: "Arsenal e Armadura Completos"
-			x: -3.0d
-			y: 2.0d
+			x: -3d
+			y: 2d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -250,8 +250,8 @@
 				}
 			]
 			title: "Alquimia Sombria"
-			x: -3.0d
-			y: -2.0d
+			x: -3d
+			y: -2d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -302,7 +302,7 @@
 				}
 			]
 			title: "Bombas e Explosivos"
-			x: 1.0d
+			x: 1d
 			y: -3.5d
 		}
 		{
@@ -422,7 +422,7 @@
 			]
 			title: "Caçador de Ossos"
 			x: 3.5d
-			y: 6.0d
+			y: 6d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -473,8 +473,8 @@
 				}
 			]
 			title: "Aranhas e Armadilhas"
-			x: -1.0d
-			y: 7.0d
+			x: -1d
+			y: 7d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -588,8 +588,8 @@
 				}
 			]
 			title: "Caçado pela Escuridão"
-			x: -7.0d
-			y: 0.0d
+			x: -7d
+			y: 0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -716,8 +716,8 @@
 				}
 			]
 			title: "Abóboras Malignas"
-			x: -1.0d
-			y: -7.0d
+			x: -1d
+			y: -7d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -795,7 +795,7 @@
 			]
 			title: "Chapéus e Curiosidades"
 			x: 3.5d
-			y: -6.0d
+			y: -6d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -910,7 +910,7 @@
 			]
 			title: "§c§lHorrores do Caos"
 			x: 10.5d
-			y: 0.0d
+			y: 0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -977,7 +977,7 @@
 			]
 			title: "Desperte os Golens Adormecidos"
 			x: 9.5d
-			y: 5.0d
+			y: 5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1034,7 +1034,7 @@
 				}
 			]
 			title: "Golens Especiais e o Gigante"
-			x: 6.0d
+			x: 6d
 			y: 8.5d
 		}
 		{
@@ -1139,7 +1139,7 @@
 			]
 			title: "Golem Empilhado"
 			x: -3.5d
-			y: 10.0d
+			y: 10d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1182,8 +1182,8 @@
 				}
 			]
 			title: "Arsenal do Dispenser"
-			x: -8.0d
-			y: 7.0d
+			x: -8d
+			y: 7d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1249,7 +1249,7 @@
 				}
 			]
 			title: "Golens Utilitários"
-			x: -10.0d
+			x: -10d
 			y: 2.5d
 		}
 		{
@@ -1307,7 +1307,7 @@
 				}
 			]
 			title: "Os Primeiros"
-			x: -10.0d
+			x: -10d
 			y: -2.5d
 		}
 		{
@@ -1360,8 +1360,8 @@
 				}
 			]
 			title: "Golens de Concreto e Andesito"
-			x: -8.0d
-			y: -7.0d
+			x: -8d
+			y: -7d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1409,7 +1409,7 @@
 			]
 			title: "Golens de Material Nobre"
 			x: -3.5d
-			y: -10.0d
+			y: -10d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1514,7 +1514,7 @@
 				}
 			]
 			title: "Golens da Casa"
-			x: 6.0d
+			x: 6d
 			y: -8.5d
 		}
 		{
@@ -1560,7 +1560,7 @@
 			]
 			title: "Golens de Madeira e Barro"
 			x: 9.5d
-			y: -5.0d
+			y: -5d
 		}
 	]
 	title: "§4§lHorrores e Golens"

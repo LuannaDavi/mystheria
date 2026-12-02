@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -642,7 +642,7 @@
 			]
 			title: "Zumbis Elementais"
 			x: -6.5d
-			y: -3.0d
+			y: -3d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -705,7 +705,7 @@
 			]
 			title: "Fauna Infectada"
 			x: -8.5d
-			y: -1.0d
+			y: -1d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -760,7 +760,7 @@
 				}
 			]
 			title: "Antiguidade Amaldiçoada"
-			x: -11.0d
+			x: -11d
 			y: -1.5d
 		}
 		{
@@ -816,7 +816,7 @@
 				}
 			]
 			title: "§c§lQuarentena Completa"
-			x: -11.0d
+			x: -11d
 			y: -4.5d
 		}
 		{
@@ -863,7 +863,7 @@
 			]
 			title: "Fauna Perigosa"
 			x: -8.5d
-			y: -5.0d
+			y: -5d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -910,7 +910,7 @@
 				}
 			]
 			title: "Gigantes da Savana"
-			x: -1.0d
+			x: -1d
 			y: -9.5d
 		}
 		{
@@ -960,7 +960,7 @@
 				}
 			]
 			title: "Ursos e Grandes Felinos"
-			x: -3.0d
+			x: -3d
 			y: -7.5d
 		}
 		{
@@ -1011,7 +1011,7 @@
 			]
 			title: "A Arte da Falcoaria"
 			x: -5.5d
-			y: -8.0d
+			y: -8d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -1063,7 +1063,7 @@
 			]
 			title: "Vida Marinha Amigável"
 			x: -5.5d
-			y: -11.0d
+			y: -11d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -1113,7 +1113,7 @@
 				}
 			]
 			title: "Predadores das Profundezas"
-			x: -3.0d
+			x: -3d
 			y: -11.5d
 		}
 		{
@@ -1163,7 +1163,7 @@
 				}
 			]
 			title: "Criação Exótica"
-			x: 6.0d
+			x: 6d
 			y: -9.5d
 		}
 		{
@@ -1215,7 +1215,7 @@
 				}
 			]
 			title: "Companheiros Peculiares"
-			x: 4.0d
+			x: 4d
 			y: -7.5d
 		}
 		{
@@ -1278,7 +1278,7 @@
 			]
 			title: "Pragas e Estripulias"
 			x: 1.5d
-			y: -8.0d
+			y: -8d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -1329,7 +1329,7 @@
 			]
 			title: "Selva Perigosa"
 			x: 1.5d
-			y: -11.0d
+			y: -11d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -1385,7 +1385,7 @@
 				}
 			]
 			title: "Fauna do Nether"
-			x: 4.0d
+			x: 4d
 			y: -11.5d
 		}
 		{
@@ -1441,7 +1441,7 @@
 			]
 			title: "Ameaças do Fim"
 			x: 11.5d
-			y: -3.0d
+			y: -3d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -1493,7 +1493,7 @@
 			]
 			title: "O Chamado da Caverna"
 			x: 9.5d
-			y: -1.0d
+			y: -1d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -1556,7 +1556,7 @@
 				}
 			]
 			title: "Montaria Exótica"
-			x: 7.0d
+			x: 7d
 			y: -1.5d
 		}
 		{
@@ -1605,7 +1605,7 @@
 				}
 			]
 			title: "§6§lBênçãos Selvagens"
-			x: 7.0d
+			x: 7d
 			y: -4.5d
 		}
 		{
@@ -1652,7 +1652,7 @@
 			]
 			title: "§c§lLendas Selvagens"
 			x: 9.5d
-			y: -5.0d
+			y: -5d
 		}
 	]
 	title: "§2Bestiário Selvagem"

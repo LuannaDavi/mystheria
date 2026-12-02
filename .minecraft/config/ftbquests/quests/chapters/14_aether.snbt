@@ -1289,14 +1289,8 @@
 			rewards: [
 				{
 					count: 2
-					id: "5335BEEADDC8A19F"
-					item: {
-						Count: 1
-						id: "aether:golden_parachute"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "EAF21B4736F9E05F"
+					item: "aether:golden_parachute"
 					type: "item"
 				}
 				{
@@ -1306,15 +1300,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "aether_redux:double_jump"
-				criterion: ""
-				id: "2188A39BCE50E8F4"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "aether_redux:double_jump"
+					criterion: ""
+					id: "9AC21DADFE249306"
+					type: "advancement"
+				}
+			]
 			title: "Física? Nunca Ouvi Falar"
-			x: -9.0d
-			y: 14.0d
+			x: -9d
+			y: 14d
 		}
 		{
 			dependencies: ["785C682DBA102E7F"]
@@ -1326,17 +1322,16 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:fire_charge"
-			id: "121C92CD3373FB4A"
+			id: "87CD1F2A78B3FFD5"
 			rewards: [
 				{
-					id: "522D6BAD56590F07"
-					item: {
-						Count: 1
-						id: "aether:ice_ring"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "F948233D85E54971"
+					item: "aether:ice_ring"
+					type: "item"
+				}
+				{
+					id: "69D7AD79657F57DC"
+					item: "irons_spellbooks:fireward_ring"
 					type: "item"
 				}
 				{
@@ -1346,15 +1341,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "aether_redux:kill_sheepuff_with_fireball"
-				criterion: ""
-				id: "31CD20BC2967071D"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "aether_redux:kill_sheepuff_with_fireball"
+					criterion: ""
+					id: "31CD20BC2967071D"
+					type: "advancement"
+				}
+			]
 			title: "Piromaníaco"
-			x: -3.0d
-			y: 14.0d
+			x: -3d
+			y: 14d
 		}
 		{
 			dependencies: ["09C6F96B9AAC8117"]
@@ -1366,17 +1363,16 @@
 			]
 			hide_until_deps_complete: true
 			icon: "aether_redux:grand_victory_medal"
-			id: "46F64FDB42B14A03"
+			id: "9C5161B4F7736A68"
 			rewards: [
 				{
-					id: "565503B4E43F9DEC"
+					id: "A7A30E69A7567EF6"
 					item: "aether:golden_ring"
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5615BC3E177EC87F"
-					item: "aether:enchanted_berry"
+					item: "artifacts:cloud_in_a_bottle"
 					type: "item"
 				}
 				{
@@ -1386,15 +1382,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "aether_redux:obtain_grand_medal"
-				criterion: ""
-				id: "4C167E4447D1468F"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "aether_redux:obtain_grand_medal"
+					criterion: ""
+					id: "EA198FDBFE70501B"
+					type: "advancement"
+				}
+			]
 			title: "Campeã das Valquírias"
-			x: 3.0d
-			y: 14.0d
+			x: 3d
+			y: 14d
 		}
 		{
 			dependencies: ["0000AE0000000004"]
@@ -1405,18 +1403,12 @@
 				"§eInfunda uma arma ou ferramenta de Veridium clicando nela com um Ambrosium Shard."
 			]
 			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "aether_redux:infused_veridium_sword"
-				tag: {
-					Damage: 0
-				}
-			}
+			icon: "aether_redux:infused_veridium_sword"
 			id: "456320AABABCFAD2"
 			rewards: [
 				{
 					count: 8
-					id: "3E71836E69D40960"
+					id: "843F454BBAA1CAC8"
 					item: "aether:ambrosium_shard"
 					type: "item"
 				}
@@ -1427,21 +1419,29 @@
 					type: "item"
 				}
 				{
+					count: 2
+					id: "755E4FCB24D131A2"
+					item: "tconstruct:rose_gold_ingot"
+					type: "item"
+				}
+				{
 					id: "513141449DAAE7D0"
 					type: "xp"
 					xp: 600
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "aether_redux:infuse_veridium"
-				criterion: ""
-				id: "50C0FE479FA77539"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "aether_redux:infuse_veridium"
+					criterion: ""
+					id: "50C0FE479FA77539"
+					type: "advancement"
+				}
+			]
 			title: "Veridium, Nível Seguinte"
-			x: 9.0d
-			y: 14.0d
+			x: 9d
+			y: 14d
 		}
 		{
 			dependencies: ["456320AABABCFAD2"]
@@ -1452,18 +1452,12 @@
 				"§eConsiga a Feather of Warding."
 			]
 			hide_until_deps_complete: true
-			icon: {
-				Count: 1
-				id: "aether_redux:infused_veridium_sword"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "758C60E9A34B8F98"
+			icon: "aether_redux:infused_veridium_sword"
+			id: "9FAC8634942E1B9D"
 			rewards: [
 				{
 					count: 8
-					id: "0010D800C9093FA0"
+					id: "829B592B5918F80B"
 					item: "aether:golden_amber"
 					type: "item"
 				}
@@ -1474,21 +1468,28 @@
 					type: "item"
 				}
 				{
+					id: "DB254EC5C446C5BF"
+					item: "sophisticatedbackpacks:magnet_upgrade"
+					type: "item"
+				}
+				{
 					id: "3F6E62A04A8C5F2D"
 					type: "xp"
 					xp: 800
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "aether_redux:obtain_feather_of_warding"
-				criterion: ""
-				id: "38C5B64F6EB879C4"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "aether_redux:obtain_feather_of_warding"
+					criterion: ""
+					id: "B02F64AE2CE2AC4C"
+					type: "advancement"
+				}
+			]
 			title: "Terror do Blight"
-			x: 9.0d
-			y: 17.0d
+			x: 9d
+			y: 17d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1501,17 +1502,16 @@
 			]
 			hide_until_deps_complete: true
 			icon: "aether:golden_ring"
-			id: "40A545B967A27333"
+			id: "9BFE6EF522E81698"
 			rewards: [
 				{
-					id: "42D6C77C8E3A88A8"
-					item: {
-						Count: 1
-						id: "aether:ice_pendant"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "A8761F3407869120"
+					item: "aether:ice_pendant"
+					type: "item"
+				}
+				{
+					id: "6D8FF962D43EE5E8"
+					item: "irons_spellbooks:frostward_ring"
 					type: "item"
 				}
 				{
@@ -1521,15 +1521,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "aether_redux:throw_ring_in_lava"
-				criterion: ""
-				id: "2737EF52948A9632"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "aether_redux:throw_ring_in_lava"
+					criterion: ""
+					id: "F9B47CC7266F96FC"
+					type: "advancement"
+				}
+			]
 			title: "Jogue no Fogo!"
-			x: -6.0d
-			y: 17.0d
+			x: -6d
+			y: 17d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -1555,13 +1557,13 @@
 					type: "item"
 				}
 				{
-					count: 2
-					id: "768FADD1B4C460EB"
-					item: "aetherdelight:ambrosia_glazed_apple"
+					count: 4
+					id: "A5AF0E15321013C1"
+					item: "create:honeyed_apple"
 					type: "item"
 				}
 				{
-					id: "1F2B84FAEABD558C"
+					id: "C81DD9C109F9E6FD"
 					type: "xp"
 					xp: 350
 				}
@@ -1579,7 +1581,7 @@
 					type: "item"
 				}
 				{
-					id: "0AA529EBD6115724"
+					id: "9B51F62035B7F4AE"
 					item: "aetherdelight:sweet_and_sour_soup"
 					type: "item"
 				}
@@ -1590,8 +1592,8 @@
 				}
 			]
 			title: "Cozinha das Nuvens"
-			x: 0.0d
-			y: 17.0d
+			x: 0d
+			y: 17d
 		}
 	]
 	title: "§fO Paraíso Celestial"

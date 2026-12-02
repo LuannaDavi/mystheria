@@ -332,18 +332,18 @@
 			rewards: [
 				{
 					count: 8
-					id: "02A1406685CC8B1E"
+					id: "DEF87B257CAEEF89"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "401981C023EDB180"
+					id: "F77F235A66082B2B"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "5DCCDB27F550C4E6"
+					id: "D683623AEE68D67E"
 					type: "xp"
 					xp: 500
 				}
@@ -353,19 +353,19 @@
 				{
 					advancement: "artifacts:amateur_archaeologist"
 					criterion: ""
-					id: "4CBE54BBD9E215A5"
+					id: "D8A77F005D2DA270"
 					type: "advancement"
 				}
 				{
 					advancement: "artifacts:chest_slayer"
 					criterion: ""
-					id: "0E1D060BC0AEF762"
+					id: "B787CF76B217894E"
 					type: "advancement"
 				}
 			]
 			title: "Arqueólogo Amador"
-			x: -2.0d
-			y: 0.0d
+			x: -2d
+			y: 0d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]

@@ -538,13 +538,13 @@
 			rewards: [
 				{
 					count: 16
-					id: "11D14EEA4707C6FB"
+					id: "E8FFB6A8E03DDC89"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
 					count: 5
-					id: "68CAF8198CCD4D43"
+					id: "F0E82A17623BC797"
 					item: "ars_nouveau:sourcestone"
 					type: "item"
 				}
@@ -562,52 +562,28 @@
 					type: "item"
 				}
 				{
-					id: "3E7F88535566747C"
-					item: {
-						Count: 1
-						id: "ars_nouveau:battlemage_hood"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "8BC6EA39B7430CFC"
+					item: "ars_nouveau:battlemage_hood"
 					type: "item"
 				}
 				{
 					id: "2459CFED2C021073"
-					item: {
-						Count: 1
-						id: "ars_nouveau:battlemage_robes"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:battlemage_robes"
 					type: "item"
 				}
 				{
 					id: "65947AFDEDFC4807"
-					item: {
-						Count: 1
-						id: "ars_nouveau:battlemage_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:battlemage_leggings"
 					type: "item"
 				}
 				{
 					id: "0DE5C205942BB3DA"
-					item: {
-						Count: 1
-						id: "ars_nouveau:battlemage_boots"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "ars_nouveau:battlemage_boots"
 					type: "item"
 				}
 			]
 			title: "§dO Arquimago Supremo"
-			x: 0.0d
+			x: 0d
 			y: -5.5d
 		}
 		{
