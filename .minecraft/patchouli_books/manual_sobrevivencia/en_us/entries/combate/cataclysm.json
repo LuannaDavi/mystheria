@@ -1,0 +1,88 @@
+{
+  "name": "L_Ender's Cataclysm",
+  "category": "patchouli:combate",
+  "icon": "cataclysm:monstrous_eye",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)L_Ender's Cataclysm$()$(br)Chefes difíceis com mecânicas próprias, estruturas e equipamento forte. Fontes: textos do jar (conquistas e descrições de itens) e um guia da comunidade (craftdownunder.co) para a ordem sugerida. Confirme tudo no jogo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Estruturas para achar$()$(br)Ruined Citadel, Soul Forge (\"Where the Monstrous be Forged\"), Burning Arena, Ancient Factory, Sunken City, Cursed Pyramid, Frosted Prison e Acropolis. O mod tem uma conquista por estrutura."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ordem sugerida (guia da comunidade)$()$(br)1. Minichefes das masmorras e Harbinger, com equipamento de diamante avançado. 2. Netherite Monstrosity (Netherite). 3. Ignis (Netherite; solta materiais de Ignitium). 4. Ender Guardian e Ancient Remnant ficam para depois. O guia não coloca Leviathan nem Maledictus nessa ordem. Scylla (a Imperatriz da Tempestade) também aparece."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Como chamar cada chefe$()$(br)As conquistas dizem: Ignis \"Summon\" (invocar), Harbinger \"Wake\" (acordar), Leviathan e Maledictus \"Summon\", Scylla \"Defeat\", Ancient Remnant: escavar a areia suspeita dentro da pirâmide amaldiçoada. Os itens de invocação são os $(bold)olhos$() (eyes); as receitas estão nas páginas seguintes. O nome de cada olho sugere o chefe (mecânico = Harbinger, chama = Ignis, abismo = Leviathan, desértico = Ancient Remnant, amaldiçoado = Maledictus, tempestade = Scylla, vazio = End). Essa relação é inferência pelo nome."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:mech_eye"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:flame_eye"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:monstrous_eye"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:abyss_eye"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:desert_eye"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:cursed_eye"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:storm_eye"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:void_eye"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Materiais$()$(br)Cinzas Ardentes: 4 Dying Ember em 2x2. Lingotes de Cursium, Ignitium e Witherite saem do bloco correspondente (receita sem forma). Ignitium e Witherite são tratados como superiores à netherite, segundo o guia da comunidade."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "cataclysm:burning_ashes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Efeitos de armadura$()$(br)Ignitium: tecla dá Blazing Brand; a couraça pode ser combinada com elytra. Cursium: capacete mostra mobs através de paredes; couraça revive com 5 de vida e 5 s de invulnerabilidade, mas aplica debuff de 6 minutos que impede nova revivência; calças têm chance de ignorar ataque (maior contra projétil); botas reduzem queda e dão passo para trás."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armas: o que cada uma faz$()$(br)Final Fractal: 3% da vida máxima do alvo como dano extra. Zweiender: 200% de dano se atacar por trás. Infernal Forge: clique num bloco para dano em área. Void Forge: runas do vazio em leque. Gauntlet of Guard: puxa entidades. Gauntlet of Bulwark: segurar 1 s empurra e aplica Blazing Brand; soltar investe. Gauntlet of Maelstrom: vórtice do vazio."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armas: distância e especiais$()$(br)Incinerator: segurar 3 s; solta uma onda de fogo (aviso: itens podem ser perdidos na explosão). Cursed Bow: 3 flechas fantasma. Annihilator / Immolator: com duas mãos, 2 s de carga dá dano em área ou onda de fogo. Immolator: crítico em alvos com Blazing Brand. Soul Render: agachado, invoca alabardas fantasmas. Ceraunus: agachado, cria ondas em leque. Astrape: lança de raio. Laser Gatling: recarrega com redstone do inventário. Meat Shredder: dano que ignora i-frames."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armas: pirâmide e abismo$()$(br)Wrath of the Desert: três tempestades de areia amaldiçoadas. Ancient Spear: clique esquerdo lança uma Sandstorm. Sandstorm in a Bottle: 2 tempestades orbitando. Tidal Claws: direito = gancho, esquerdo = tentáculo. Bulwark of the Flame: soltar agachado para investir; bater numa parede dá dano extra e atordoa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Domesticar$()$(br)Remnant Skull invoca um Modern Remnant, que pode ser domado com Sniffer Egg. Netherite Effigy invoca um Netherite Ministrosity, domado com Lava Power Cell. Sticky Gloves bloqueiam o roubo dos Koboletons."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Efeitos perigosos$()$(br)Abyssal Burn, Abyssal Fear e Abyssal Curse vêm do Leviathan. Blessed Amethyst Crab Meat dá Blessing: imunidade a escuridão, medo e queimadura abissal. Discos de música: Ender Guardian, Harbinger, Leviathan e Cataclysmfarer."
+    }
+  ]
+}

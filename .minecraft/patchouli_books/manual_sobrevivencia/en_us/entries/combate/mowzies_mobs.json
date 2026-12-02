@@ -1,0 +1,48 @@
+{
+  "name": "Mowzie's Mobs",
+  "category": "patchouli:combate",
+  "icon": "mowziesmobs:wrought_axe",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mowzie's Mobs$()$(br)Chefes e criaturas com mecânicas próprias. Texto das descrições do jar; locais exatos de estruturas não estão no jar, então só indico onde o guia da comunidade (craftdownunder.co) diz."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ferrous Wroughtnaut$()$(br)Ele guarda câmaras subterrâneas. Segundo o guia da comunidade, só leva dano pelas costas e enquanto se recupera dos ataques: provoque os golpes, contorne e ataque. Solta o Machado e o Capacete Wrought, que nunca quebram. Machado: clique direito para golpe em arco; agachado + clique, onda de choque no chão."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Frostmaw$()$(br)Yeti que protege um Ice Crystal. Roubar o cristal vale conquista. O Ice Crystal: segure o botão direito para canalizar um redemoinho de gelo; recarrega no inventário."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Umvuthi e as máscaras$()$(br)Umvuthi, o Sunbird (Sol Chief nos guias), lidera os Umvuthana. Dá para entrar no bosque disfarçado (\"Sneak into an Umvuthana grove in disguise\"). Máscaras: Fear dá Speed; Rage dá Haste; Misery dá Resistência; Bliss dá Jump Boost; Fury dá Força; Faith dá Health Boost. Sol Visage: com outra máscara na mão, direito invoca minions; direito em um minion o devolve à máscara."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sun's Blessing$()$(br)Item que concede a Bênção do Sol por alguns minutos (a contagem só começa quando usa uma habilidade). Mão vazia: direito no chão = Sunstrike (raio do céu); agachado + esquerdo = Solar Flare (afasta inimigos); agachado + direito = Solar Beam (gasta minutos); Supernova."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Naga e Foliaath$()$(br)Naga Fang: faz Potion of Poison Resistance, Naga Fang Dagger (veneno, dobra o dano por trás) ou dardos. Foliaath Seed: plante na grama; a cada meio dia o bebê fica com fome (jogue qualquer carne); depois de 2 dias está adulto. Blowgun: dispara só dardos, curto alcance, carrega rápido; dardos envenenam."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Grottol, Bluff e Sculptor$()$(br)Grottol: matar com picareta de Fortune ou de Silk Touch tem conquistas. Bluff Rod: repara itens de Geomancia, ou entregue ao Sculptor para começar o desafio. Quem cair no desafio morre. Staff do Sculptor: cria três pedras que disparam após um atraso, na direção em que você olha."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Geomancia$()$(br)Earthrend Gauntlet: Direito na terra levanta um boulder; soco o dispara; carregar levanta maiores. Direito no ar cava um túnel (segure e olhe na direção); solte para emergir. Segurar Sneak + Jump faz subir sobre um pilar de terra. Geomancer Beads: +3 de ataque ao socar. Robe: chance de gerar boulder ao dar ou levar dano. Belt: +4 de armadura e +1 de resistência a knockback sob Lentidão. Sandals: velocidade por 3 s após cair mais de 4 blocos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Elokosa$()$(br)Patas conforme a fase da lua: cheia = Weakness, gibosa = Slowness, meia = Mining Fatigue, crescente = Fragility (aumenta o dano recebido), nova = Eclipse (limpa e impede todos os efeitos; voltam quando acaba). Todas afetam mobs próximos ao usar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Lança e extras$()$(br)Spear: +1,5 de alcance; 1/3 de chance de matar na hora animais com menos de 30 de vida. Glowing Jelly: visão noturna rápida. Sand Rake: faz padrões na areia, repara com tábuas. Mob Remover: clique esquerdo remove um mob do mod."
+    }
+  ]
+}

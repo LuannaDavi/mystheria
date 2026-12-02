@@ -1,0 +1,104 @@
+{
+  "name": "Mekanism",
+  "category": "patchouli:tecnologia",
+  "icon": "mekanism:metallurgic_infuser",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mekanism$()$(br)Mod de máquinas e energia. Este resumo vem das descrições do próprio mod e das receitas do jar; nada aqui foi testado em jogo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Minério e Osmium$()$(br)O Osmium é um mineral resistente encontrado em quase qualquer altura do mundo, base para a construção de máquinas. A Compressora de Ósmio (Osmium Compressor) comprime ósmio em pós para criar os lingotes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Estrutura-base$()$(br)Quase toda máquina parte do Steel Casing, feito com lingote de aço, vidro de sílica e lingote de ósmio. É o chassi das máquinas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:steel_casing"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Triturador (Crusher)$()$(br)Tritura lingotes em pó e faz várias outras operações. A receita leva circuitos básicos, pó de redstone, baldes de lava e o Steel Casing."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:crusher"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Câmara de Enriquecimento$()$(br)Enriquece minérios em dois pós e faz outras operações. Leva Steel Casing, circuitos básicos, ligas básicas e ferro."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:enrichment_chamber"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Câmara de Purificação$()$(br)Processa minérios em três aglomerados (clumps); é a etapa inicial do processamento de 300% do minério. A receita usa uma Câmara de Enriquecimento, ósmio, circuito avançado e liga de infusão."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Infusor Metalúrgico$()$(br)Infunde materiais (em geral metais) para criar ligas e outros compostos. A receita pede fornalhas, ferro, pó de redstone e ósmio."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:metallurgic_infuser"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:osmium_compressor"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Energia$()$(br)O Cubo de Energia (Energy Cube) armazena e distribui energia. O Energy Tablet (ouro, redstone e ligas de infusão) é ingrediente de outros itens, como o Configurador."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:energy_tablet"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fábricas$()$(br)A Fábrica (Factory) é uma melhoria de uma máquina comum que permite várias operações ao mesmo tempo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Estruturas de vários blocos$()$(br)Alguns aparelhos são multibloco: a Matriz de Indução (Energized Induction Matrix) guarda muita energia com Células e Provedores; o Tanque Dinâmico guarda grandes quantidades de fluidos e químicos; a Planta de Evaporação Térmica tem um único bloco Controlador."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ferramenta de configuração$()$(br)O Configurador (Configurator) é feito com lápis-lazúli, ligas de infusão, um Energy Tablet e um graveto."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:configurator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Logística$()$(br)O Logistical Sorter é uma máquina de filtros que ejeta itens automaticamente de e para inventários adjacentes e Transportadores Logísticos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:logistical_sorter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Digital Miner$()$(br)Minerador automático baseado em filtros: minera o bloco que você indicar num raio de até 32 blocos. A receita pede um Robit, dois Logistical Sorters, dois Núcleos de Teletransporte, ligas atômicas, circuitos básicos e Steel Casing."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Teleporte e QIO$()$(br)O Teleporter leva jogadores a locais definidos por outro teletransportador. O sistema QIO (Quantum Item Orchestration) é um armazenamento em rede: a Matriz de Drives é a base, o Dashboard acessa o conteúdo e há Importador e Exportador para ligar a blocos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mekanism:teleporter"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)MekaSuit$()$(br)Armadura avançada com módulos instaláveis (jetpack, visão, magnetismo, etc.). A receita do capacete usa um capacete de Netherite, folhas de HDPE, pelotas de polônio, circuito supremo e uma célula de indução básica."
+    }
+  ]
+}

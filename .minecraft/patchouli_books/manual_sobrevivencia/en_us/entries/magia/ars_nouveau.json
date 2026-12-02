@@ -1,0 +1,129 @@
+{
+  "name": "Ars Nouveau",
+  "category": "patchouli:magia",
+  "icon": "ars_nouveau:novice_spell_book",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ars Nouveau$()$(br)Magia feita por você: o feitiço é montado peça por peça (glifos), gastando mana. O próprio mod traz um guia, o Caderno Gasto (Worn Notebook); este texto é um resumo dele."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:worn_notebook",
+      "text": "Caderno Gasto, o guia do mod: livro + lápis-lazúli."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Primeiro livro$()$(br)Seu livro de feitiços inicial é feito com um livro e uma ferramenta de ferro (pá, picareta, machado ou espada). Livros de tier mais alto dão mais espaços para glifos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:novice_spell_book"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Montando um feitiço$()$(br)Todo feitiço começa com uma $(bold)Forma$(), seguida dos $(bold)Efeitos$(). Os $(bold)Aumentos$() (augments) se aplicam ao glifo que está à esquerda deles.$(br2)Você já começa com Projétil, Toque e Si Mesmo (formas) e com efeitos como Ferir (Harm), Quebrar (Break) e Incendiar (Ignite)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Glifos básicos$()$(br)$(bold)Touch$(): aplica no bloco ou criatura mirada.$(br)$(bold)Projectile$(): lança um projétil que aplica ao acertar.$(br)$(bold)Self$(): aplica em quem lançou.$(br)$(bold)Amplify$(): aumenta o poder da maioria dos efeitos, inclusive o dano e o nível de coleta do Break.$(br)$(bold)Delay$(): atrasa os efeitos à direita dele por instantes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Atenção$()$(br)Vários Harm seguidos sem Delay não funcionam bem: a criatura fica invulnerável por um instante depois de levar dano. Break quebra blocos de dureza média; com Amplify ele sobe o nível de coleta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mana$()$(br)Sua mana cresce com armadura, encantamentos e com os glifos que você aprendeu. Poções de Regeneração de Mana pedem Frutas de Fonte (Source Berries), achadas no Taiga."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fonte (Source)$()$(br)Fonte é a energia dos dispositivos e rituais. Ela é coletada por Sourcelinks e guardada em Jarros de Fonte. Para usar, basta deixar o jarro perto do aparelho; a Fonte também pode ser levada por Relés."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:source_jar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sourcelinks$()$(br)Há vários tipos, cada um colhendo Fonte de uma maneira: Agronômico, Vitálico, Vulcânico e Alquímico estão entre eles. Veja o Caderno Gasto para saber o que cada um consome."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:agronomic_sourcelink"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:vitalic_sourcelink"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:volcanic_sourcelink"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:alchemical_sourcelink"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Câmara de Imbuição$()$(br)Principal fonte de Gemas de Fonte: coloque Ametista ou Lápis-lazúli nela. Acumula Fonte sozinha ou puxa de Jarros a até 2 blocos. Algumas receitas pedem itens extras em pedestais a 1 bloco; esses itens não são gastos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:imbuement_chamber"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Achando ametista$()$(br)A Varinha de Radiestesia (Dowsing Rod) ajuda a encontrar Ametista Brotante (Budding Amethyst)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:dowsing_rod"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mesa do Escriba$()$(br)É onde você cria glifos, gastando XP e itens. Glifos de tier 2 e 3 pedem os livros Aprendiz e Arquimago."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:scribes_table"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Aparato de Encantamento$()$(br)Usa até 8 Pedestais Arcanos ao redor de um Núcleo Arcano. Serve para itens como a Varinha, a Torreta de Feitiço e o Charme de Starbuncle,."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:enchanting_apparatus"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:arcane_core"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:arcane_pedestal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Vestes$()$(br)As Vestes de Noviço precisam de uma Semente de Magebloom. A armadura conta para sua mana máxima."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:magebloom_crop"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:arcanist_robes"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_nouveau:battlemage_robes"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Automação e ajudantes$()$(br)Torretas de Feitiço lançam feitiços sozinhas. Charmes invocam criaturas ajudantes. Árvores Archwood dão Varinhas de conjuração. O Caderno Gasto tem capítulos de rituais, familiares, máquinas e fios de armadura."
+    }
+  ]
+}

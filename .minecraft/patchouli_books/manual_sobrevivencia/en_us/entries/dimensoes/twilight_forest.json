@@ -1,0 +1,72 @@
+{
+  "name": "Twilight Forest",
+  "category": "patchouli:dimensoes",
+  "icon": "twilightforest:magic_map",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Twilight Forest$()$(br)Uma floresta mágica e misteriosa. O mod não traz livro-guia próprio; este resumo usa as descrições das conquistas (advancements) dele, que formam a ordem de progressão. Nomes de chefes e itens aparecem como lacunas nessas conquistas, então não os nomeio aqui."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Dicas de caça$()$(br)\"The Silence of the Forest\" pede que você cace a fauna local. Colinas Ocas (Hollow Hills) pequenas, médias e grandes têm cada uma um inimigo para derrotar. Em Labirintos de Sebes (Hedge Maze) há aranhas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mapas$()$(br)Mapa Mágico: mostra a região (conquista \"I Can See Forever\"). Mapa de Minérios: outro mapa craftável. Mapa do Labirinto: feito depois de obter o foco no labirinto. O foco do Mapa Mágico é criado com três ingredientes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "twilightforest:magic_map"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "twilightforest:magic_map_focus"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "twilightforest:ore_map"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "twilightforest:maze_map"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Naga$()$(br)\"Time To Even The Scales\": derrote o Naga no pátio da floresta e pegue o item que quebra a magia de barreira da torre do Lich. Também dá para craftar peitoral e calças de Naga (conquista \"Naga Armorer\")."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Lich$()$(br)\"Bring Out Your Dead\": mate o Lich no topo da torre e pegue um cetro. Cetros limpam os mosquitos venenosos do Pântano, enxergam na escuridão da Floresta Escura e resistem ao frio da Floresta Nevada. \"Acquire all four scepters of power\" pede os quatro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Labirinto$()$(br)\"Breaking the Maze\": ache a picareta no cofre secreto do labirinto. \"Mighty Stroganoff\": comer Meef Stroganoff aclimata ao calor do Pântano de Fogo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cavernas dos Trolls$()$(br)\"I Wish For More Burning\": achar o item certo nas cavernas dos trolls permite queimar as barreiras de espinhos. \"Jack and the Beanstalk\": use algo obtido nas cavernas no solo brilhante abaixo das nuvens. \"I'm on Cloud Nine\": mate um gigante nas nuvens, pegue o item e volte às cavernas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Torre de Carminita$()$(br)\"Carminite Acclimation\": acalme os fantasmas na tumba dos cavaleiros e os dispositivos da torre de carminita obedecem você. \"Something Strange in Towerwood\": mate os Ghasts ao redor de uma Armadilha de Ghast e ative para arrancar o Ur-Ghast do céu. \"Tears of Fire\": toque nas lágrimas dele."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Geleira$()$(br)\"Alpha Fur\": forre suas roupas com o pelo macio do Alpha Yeti para suportar o frio da Geleira. \"Clear Skies\": derrote o chefe no topo do Palácio da Aurora."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Hydra e Highlands$()$(br)\"Hydra Slayer\": derrote a poderosa Hydra e se fortaleça. \"Ultimate Showdown\": mate três chefes para limpar a chuva ácida e se preparar para as Highlands. A conquista final avisa que o que vem depois nas Highlands está em desenvolvimento."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Outros$()$(br)\"Trophied Champion\": coloque um troféu no pedestal das ruínas da Floresta Escura. \"Consummate Baaahs\": dê ao carneiro o que lhe falta. Existe uma conquista só para criar (e desfazer) um Uncrafting Table."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "twilightforest:uncrafting_table"
+    }
+  ]
+}

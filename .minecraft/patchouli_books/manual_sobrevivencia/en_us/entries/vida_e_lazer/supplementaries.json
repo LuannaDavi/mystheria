@@ -1,0 +1,120 @@
+{
+  "name": "Supplementaries",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "supplementaries:rope",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Supplementaries$()$(br)Muitos blocos e itens utilitários e decorativos. O jar quase não traz texto, então esta entrada usa as receitas e um guia da comunidade (craftdownunder.co), que cobre só parte dos itens. Cada recurso pode ser desligado na config: se algo não existe no jogo, confira a config."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Corda e Polia$()$(br)A corda pendura, serve para escalar e, com o Pulley Block, vira elevador ou poço (a polia move plataformas)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:rope"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:pulley"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Jarra e gaiola$()$(br)A Jarra guarda fluidos e comidas e pode capturar pequenos animais (vagalumes, abelhas) para exibição. A Gaiola segura pequenos mobs para exibição."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:jar"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:cage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Torneira, estilingue, mola$()$(br)Faucet: despeja fluidos e itens de tanques e jarras. Slingshot: lança blocos para colocação à distância. Spring Launcher: lança entidades."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:faucet"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:slingshot"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:spring_launcher"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Outros blocos úteis$()$(br)Bellows aceleram fornalhas e fogo. Turn Table gira blocos e mobs. Item Shelf e Pedestal exibem itens. Sign Post aponta direções (braços editáveis). Globe mostra o mapa do mundo do seu seed. Bandeiras servem para decoração. Presentes (Present e Trapped Present) para presentear em servidores."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:bellows"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:turn_table"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:item_shelf"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:pedestal"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:sign_post_oak"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:present"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cofres e segurança$()$(br)Sack (saco) e Safe (cofre) guardam itens; Key e Lock Block trancam; Gold Door abre com chave. O guia da comunidade não cobre o uso deles."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:sack"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:safe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:key"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:lock_block"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Canhão e bomba$()$(br)Cannon, Cannonball e Bomb existem no mod (receitas abaixo), mas não encontrei nenhum texto confirmando o funcionamento."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:cannon"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "supplementaries:bomb"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Efeito Overencumbered$()$(br)Impede sprint; níveis maiores reduzem altura de pulo e velocidade de caminhada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Amendments$()$(br)A partir da 2.8.0, parte dos Tweaks foi movida para o mod Amendments; sem ele, o jogo avisa na primeira vez, mas os dois são independentes."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": "Aether",
+  "category": "patchouli:dimensoes",
+  "icon": "aether:ambrosium_shard",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Aether$()$(br)Ilhas flutuantes, um paraíso logo acima das nuvens. O mod tem um Livro de Lore próprio.$(br2)Fonte: guia da comunidade (minecraft-guides.com); confira no jogo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:book_of_lore",
+      "text": "Livro de Lore: um livro mais um destes: pó de glowstone, sílex ou fragmento de Ambrosium."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Portal$()$(br)Construa no Overworld uma moldura de blocos de Glowstone de 4 de largura por 5 de altura, com vão de 2x3 no meio. Despeje um balde de água no vão. Há um portal do lado de lá para voltar. Cair pela base do Aether leva ao céu alto do Overworld, não ao vazio: leve um balde de água ou paraquedas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Progressão das ferramentas$()$(br)1. Skyroot: ferramentas dobram os drops de blocos naturais (não com Silk Touch).$(br)2. Holystone: precisa da picareta de Holystone para o Minério de Zanite; pode soltar Fragmentos de Ambrosium.$(br)3. Zanite: fica mais rápida conforme desgasta.$(br)4. Gravitite: picareta de Zanite no minério, depois encante no Altar; botão direito num bloco o faz flutuar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:skyroot_pickaxe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:holystone_pickaxe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:zanite_pickaxe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Luz$()$(br)Tochas normais, lanternas e fogo não funcionam. Use a Tocha de Ambrosium: um fragmento de Ambrosium sobre um graveto de Skyroot."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:ambrosium_torch"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Máquinas$()$(br)Altar: 8 Holystone em volta de uma Gema de Zanite; usa Fragmentos de Ambrosium para encantar e reparar.$(br)Freezer: congela itens e faz Aercloud azul, gelo e obsidiana.$(br)Incubadora: 8 Holystone em volta de uma Tocha de Ambrosium; choca ovos de Moa."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:altar"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:freezer"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:incubator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Moas$()$(br)Moas selvagens não podem ser montadas. Choque um ovo na Incubadora, alimente o filhote 3 vezes com Pétalas de Aechor e então coloque a sela. Pulos no ar: Azul 3, Branca 4, Preta 8 (a mais rara)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:aether_saddle"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Paraquedas$()$(br)Paraquedas Frio: 4 Aercloud Frios, uso único. Paraquedas Dourado: feito de Aercloud Dourado no Altar, reutilizável 20 vezes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:cold_parachute"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:golden_parachute"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Masmorras e chefes$()$(br)Bronze: Slider (400 HP) só leva dano de picareta, lute de dentro da sala; baú com Neptune Helmet e outro item.$(br)Prata: Valkyrie Queen (500 HP), junte 10 Victory Medals antes; não luta em Pacífico.$(br)Ouro: Sun Spirit (500 HP), ataques normais não ferem: devolva o Ice Crystal para congelá-lo, e cada congelamento gera um Fire Minion."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Perigos e dicas$()$(br)Mímicos (baús dentro das masmorras, 40 HP) mordem. As bolas de neve dos Zephyrs derrubam você das ilhas; Sentry Boots dão imunidade. Leve sempre paraquedas ou balde de água, pois quedas causam a maioria das mortes. Repare equipamento de Zanite só quando quase quebrando, pois é mais forte desgastado. Limpe a masmorra de Bronze cedo e monte a Incubadora cedo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Acessórios$()$(br)Anel de Zanite: 4 Gemas de Zanite em círculo. Pingente de Zanite: barbante e gema. Pedra de Regeneração: cura devagar (Masmorra de Prata). Iron Bubble: mantém o ar debaixo d'água (Masmorra de Ouro)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:zanite_ring"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "aether:zanite_pendant"
+    }
+  ]
+}

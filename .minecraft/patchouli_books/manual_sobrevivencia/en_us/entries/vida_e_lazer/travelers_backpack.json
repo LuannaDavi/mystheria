@@ -1,0 +1,89 @@
+{
+  "name": "Traveler's Backpack",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "travelersbackpack:standard",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Traveler's Backpack$()$(br)Mochila com tanques de fluido, ferramentas, saco de dormir e habilidades por tipo. Texto das descrições e conquistas do jar. Aqui no pack ela fica na tecla B; a Sophisticated Backpacks fica em ç (outra mochila, com função diferente)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Primeiros passos$()$(br)A receita básica precisa de um saco de dormir (craft um primeiro), e opcionalmente tanques (aplicam o upgrade de Fluid Tanks na hora). Equipar: no slot de costas (se existir mod que o adicione) ou clicando em Equip na tela da mochila. Para desequipar use o botão ao lado do texto \"Inventory\". O jar diz que um dos itens do mod só pode ser obtido comprando de um Aldeão Bibliotecário."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:standard"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:standard_no_tanks",
+      "text": "Sem tanques: receita mais simples."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tiers$()$(br)Melhore combinando no Smithing Table: Leather + Tier Upgrade + mochila do tier anterior (Iron sobre Leather, Gold sobre Iron, Diamond sobre Gold, Netherite sobre Diamond)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:iron_tier_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:gold_tier_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:diamond_tier_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:netherite_tier_upgrade"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Upgrades de função$()$(br)Coloque o upgrade no slot do lado direito da mochila. Pickup: pega itens do chão direto para a mochila. Refill: reabastece itens escolhidos no seu inventário. Void: lixeira manual e filtros que descartam itens ao entrar (por Pickup ou funil). O Blank Upgrade (Shift + clique numa mochila posta) reseta ela para o nível couro: itens e upgrades caem em volta."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:pickup_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:refill_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:void_upgrade"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ferramentas e fluidos$()$(br)Ponha ferramentas nos slots de ferramenta e segure Z (padrão) para trocar com a da mão principal. A Hose usa os tanques: segure Z com a hose na mão para trocar modos e tanque. Poções lingering ou splash nos tanques podem ser jogadas no mundo pela hose."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:hose"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Saco de dormir$()$(br)Use pelo botão na tela da mochila equipada (os 3 pontinhos se você não vê o botão). Para trocar, com a mochila posta e Shift + direito com outro saco, ou para anexar. Dá para pintar o saco e a mochila com corantes; limpe a tinta com a mochila na mão no caldeirão de água."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "travelersbackpack:backpack_dye"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Habilidades dos tipos (tipo de bloco/equipada)$()$(br)Lapis: 15% de chance de dobrar XP recebido. Redstone: sinal forte. Bookshelf: como estante para o encantamento. Sponge: absorve água e guarda nos tanques (precisa de tanque vazio). Cake: alimenta e dá Regeneração por 10 s. Cactus: enche tanques com água na chuva. Hay: 40% de chance de multiplicar colheita e 15% de comida da grama."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Habilidades de combate e sobrevivência$()$(br)Creeper: se você ia morrer, explode, dá Absorção, Regeneração e proteção ao fogo (recarga de alguns minutos). Blaze: sem dano de queda nem bolas de fogo pequenas. Wither: imune a Wither e dá Wither II por 3 s ao golpear. Bee: ataque envenena por 4 s. Chicken: põe ovos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Organização$()$(br)Modo selecionar permite escolher slots que não são afetados pela ordenação, e reservar slots para um item específico (botão esquerdo seleciona, direito desmarca). O ícone da mochila pode ser escondido com /tb_client hide e voltar com /tb_client show. Aviso: a mochila de Camping usa uma tecla que pode conflitar; se mudou o layout, a do Camping foi para o Shift direito."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Tide",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "tide:fishing_journal",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tide$()$(br)Pesca de verdade: varas, linhas, anzóis, iscas, um diário de pesca e peixes ligados a bioma, clima e horário. Texto das descrições do jar e das receitas; não há guia escrito. As regras de qual peixe sai de qual anzol não estão no jar, então confirme no jogo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Diário de pesca$()$(br)O Fishing Journal registra cada peixe que você pega; completar o diário é uma conquista. Cada peixe tem descrição com dicas de habitat. Ele também mostra clima e horário (opção de AM/PM, Fahrenheit e data real na config do cliente)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:fishing_journal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Equipamento básico$()$(br)Anzol (Fishing Hook): duas pepitas de ferro com cobblestone no meio. Bait: tag de plantas de isca + carne podre + sementes + bone meal, sem forma. Lucky Bait: 8 iscas em volta de uma pata de coelho. Magnetic Bait: iscas com lapis, prismarine, redstone e pepitas de ferro."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:fishing_hook"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:bait"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:lucky_bait"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:magnetic_bait"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Anzóis para ambientes$()$(br)Fiery Hook (vara de blaze + ferro), Lavaproof Hook (ouro + obsidiana), Permafrost Hook (gelo azul + ferro), Twilight Hook (relógio + ferro), Void Hook (crying obsidian + dragon breath). Os nomes sugerem para que ambiente servem (lava, gelo, vazio...); a descrição de peixes como Ash Perch (lagos de lava) e Snatcher Squid (vazio) confirma que existem peixes nesses ambientes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:fiery_hook"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:lavaproof_hook"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:permafrost_hook"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:twilight_hook"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:void_hook"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Linhas e vara$()$(br)Linhas de cobre, ferro, ouro e diamante e a Stone Fishing Rod estão nas receitas do mod. Linhas melhores devem ser mais fortes; a regra exata não consta no jar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:stone_fishing_rod"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:iron_line"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:diamond_line"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Peixes: onde procurar (pelas descrições)$()$(br)Lagos de lava: Ash Perch, Ember Koi, Magma Mackerel, Warped Guppy, Inferno Guppy, Volcano Tuna. Vazio: Voidseeker, Snatcher Squid, Red 40. End: Ender Glider, Endergazer, Enderfin, Chorus Cod. Subterrâneo: Coelacanth, Cave Eel, Cave Crawler, Dripstone Darter, Iron Tetra, Crystal Shrimp. Rios e lagos: Brook Trout, Rainbow Trout, Largemouth Bass, Pike, Sturgeon, Carp."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Peixes raros e curiosos$()$(br)Midas Fish (transforma em ouro), Uranias Pisces (sorte para quem pega), Neptune Koi (protege contra maus espíritos), Magic Carp (potencial imenso), Dragon Fish (ovo de dragão submerso por anos), Witherfin (infecção mortal), Judgment Fish, Flopper. Peixes bons: Blazing Swordfish pode ser usado como arma."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Caixa de madeira$()$(br)Wooden Crate guarda itens da pesca. Ajustes: o minigame de pesca tem mensagens de pontuação (\"Perfect Catch!\"), e há opções para a posição das informações na tela."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:wooden_crate"
+    }
+  ]
+}

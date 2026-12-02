@@ -1,0 +1,76 @@
+{
+  "name": "Ice and Fire",
+  "category": "patchouli:combate",
+  "icon": "iceandfire:dragonscales_red",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ice and Fire$()$(br)Dragões e criaturas míticas. Este resumo usa as descrições de conquistas e itens do próprio mod; nada foi testado em jogo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Bestiário$()$(br)Com 3 manuscritos achados em masmorras você cria um Bestiário. Depois, o Púlpito do Bestiário (Bestiary Lectern) serve para aprender mais sobre o mundo do mod. O livro tem capítulos sobre dragões de fogo, gelo e raio, ovos, materiais, alquimia de sangue, hipogrifos, górgonas, ciclopes, sereias, trolls, mirmex, hidras e mais."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "iceandfire:bestiary"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "iceandfire:lectern"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ovos de dragão$()$(br)Coloque o ovo em chama aberta se for de dragão de fogo, debaixo d'água se for de gelo, ou na chuva se for de raio, e espere bastante. O dragão se vincula ao jogador mais próximo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Crescer e criar$()$(br)Refeição de Dragão (Dragon Meal) faz filhotes crescerem mais rápido. A Refeição Doente (Sickly Dragon Meal) trava o crescimento. Para cruzar um macho e uma fêmea use o ensopado do elemento (Fire Stew, Frost Stew ou Lightning Stew); a fêmea faz um ninho com um ovo depois."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "iceandfire:dragon_meal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Controle do dragão$()$(br)O Cajado de Comando (Dragon Command Staff) controla seus dragões. A Flauta de Dragão para um dragão que saiu correndo. O Chifre de Dragão guarda dragões. Ao interagir com um dragão, mensagens avisam se ele está Seguindo, Esperando, Vagando ou Dormindo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "iceandfire:dragon_stick"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "iceandfire:dragon_flute"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "iceandfire:dragon_horn"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cristal de Invocação$()$(br)Clique com o botão direito num dragão para vinculá-lo; usado depois, ele teletransporta o dragão vinculado até você."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sangue e osso de dragão$()$(br)O sangue de dragão sai ao interagir com um cadáver segurando um frasco vazio. Dragonsteel é feito com sangue de dragão e ferro. Há ferramentas de osso de dragão, e as lendárias armas de fogo, gelo e raio. A Forja de Dragão tem tijolos e núcleo próprios."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armaduras$()$(br)As Escamas de Dragão dão mais proteção contra o sopro de dragão. O Dragonsteel também tem armadura para dragões (cabeça, pescoço, corpo e cauda)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Criaturas amigáveis$()$(br)Hipogrifo: soltar patas de coelho perto dele o doma.$(br)Pixie: soltar bolo perto dela faz amizade; um frasco prende uma pixie para coletar pó.$(br)Hipocampo: alimente-o com alga.$(br)Anfítero: derrube-o a tiros e monte nele.$(br)Cocatriz: doma-se a partir do ovo ou encarando-a repetidamente."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Perigos$()$(br)Sereias: resista ao canto e mate-a.$(br)Górgona: a cabeça dela vira pedra quem olha para ela.$(br)Verme da Morte (Death Worm): gosta de comer TNT.$(br)Também existem Ciclopes, Pássaros Estinfálicos, Trolls, Mirmex, Serpentes do Mar, Hidras e Fantasmas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armas de criaturas$()$(br)Varinha de Pixie: dispara carga que causa 5 de dano e levita o alvo, gasta Pó de Pixie. Flauta de Sereia: alvos se apaixonam por 10 segundos e não atacam. Luva do Verme da Morte: puxa o alvo. Olho de Ciclope: enfraquece hostis próximos quando segurado. Tridente da Maré: atravessa vários inimigos."
+    }
+  ]
+}

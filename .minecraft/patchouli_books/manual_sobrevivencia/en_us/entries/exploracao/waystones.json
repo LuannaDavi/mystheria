@@ -1,0 +1,66 @@
+{
+  "name": "Waystones: viagem rápida",
+  "category": "patchouli:exploracao",
+  "icon": "waystones:waystone",
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Waystones$()$(br2)Teletransporte entre pontos que você já $(bold)ativou$(). Encontre ou construa uma waystone, clique nela para ativar e ela passa a aparecer na lista de destinos de todas as outras que você ativou. Cada jogador tem a sua própria lista."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Onde achar$()$(br2)O mod gera waystones soltas pelo mundo e também dentro de vilas (a vila pode ficar sem, a menos que a opção de forçar esteja ligada). Waystones geradas podem ser $(bold)inquebráveis$() se essa opção estiver ligada. Quem coloca uma waystone é o dono: só ele pode renomear (padrão)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:warp_stone",
+      "text": "A $(bold)Warp Stone$() é a base de tudo: ametista, pérola do fim e esmeralda. Ela vira a waystone e também é usada na mão: segure o botão direito para carregar o teleporte (há um tempo de carga configurável e recarga entre usos)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:waystone",
+      "text": "A $(bold)Waystone$() usa Warp Stone e obsidiana. Existem também as variantes mossy, sandy, blackstone, deepslate e end stone, só com material diferente."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Custo$()$(br2)Teleportar custa $(bold)níveis de XP$() proporcionais à distância (configuração 'blocos por nível') e há custo fixo para trocar de dimensão. Também há $(bold)tempo de recarga$() e um tempo de carga ao usar pedra ou pergaminho (segurar o botão direito). Quanto custa e se mudar de dimensão é permitido depende da config do pack."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Pergaminhos$()$(br2)Pergaminhos são consumíveis e carregam segurando o botão direito. O $(bold)Bound Scroll$() precisa ser $(bold)ligado a uma waystone$() (o chat avisa 'Scroll bound') e depois leva até ela; sem ligar, ele avisa que não está preso a nenhuma. Warp Scroll e Return Scroll têm receita própria, mas o efeito exato deles eu não consegui confirmar nos arquivos do mod: teste e me conte para eu corrigir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:return_scroll"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:bound_scroll"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:warp_scroll"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sharestone$()$(br2)Pedras que teleportam apenas entre pedras da $(bold)mesma cor$() (a sem cor liga com as sem cor). Para pintar use corante com uma sharestone; osso em pó limpa a cor. Boas para uma rede privada entre a base e uma expedição."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:sharestone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Portstone e Warp Plate$()$(br2)Da $(bold)Portstone$() você pode partir, mas $(bold)não pode ser destino$() (aviso do próprio mod). A $(bold)Warp Plate$() liga duas placas: você fica em cima por um tempo e vai até a outra. A ligação usa um $(bold)Attuned Shard$() colocado na placa; um shard 'crumbling' é consumido no próximo teleporte, e um shard que perdeu a sintonia avisa isso."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:warp_plate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:portstone"
+    }
+  ]
+}

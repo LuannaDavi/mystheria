@@ -1,0 +1,129 @@
+{
+  "name": "Iron's Spellbooks",
+  "category": "patchouli:magia",
+  "icon": "irons_spellbooks:arcane_essence",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Iron's Spellbooks$()$(br)Magia com grimórios, pergaminhos e escolas de magia. O mod traz um guia próprio (Iron's Spellbooks Guide); este texto o resume e junta as receitas do jar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:patchouli_book",
+      "text": "Guia do Iron's Spellbooks: livro + Essência Arcana."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Começo: explorar$()$(br)A progressão inicial é explorar e saquear. O mundo tem estruturas mágicas, e cada uma é lar de um mago poderoso que não vai te receber bem. Os pergaminhos serão seu primeiro contato com a magia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Pergaminhos$()$(br)Cada pergaminho guarda um feitiço com nível, como um livro encantado. Dá para consumi-lo para lançar o feitiço (ignorando mana e recarga), mas o melhor é inscrevê-lo num grimório. Podem ser achados em baús, soltos por mobs ou criados."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mesa de Inscrição$()$(br)Para usar um grimório, você precisa inscrever feitiços nele na Mesa de Inscrição (Inscription Table), usando pergaminhos. Tirar o pergaminho do livro desfaz a inscrição."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:inscription_table"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Grimórios básicos$()$(br)Vários podem ser feitos com materiais comuns e arcanos. Cada tier a mais aumenta os espaços do livro e costuma dar bônus extras."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:copper_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:iron_spell_book"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armadura inicial$()$(br)Essência Arcana combinada com armadura de couro faz a armadura de Mago Errante (Wandering Magician), uma fonte inicial de mana máxima extra."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:wandering_magician_helmet"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Meio do jogo: nether$()$(br)Com recursos do Nether, você libera a Forja de Pergaminhos (Scroll Forge): ela faz pergaminhos com tinta, papel e um foco. A tinta define a raridade (e o nível) e o foco define a escola do feitiço."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:scroll_forge"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tintas$()$(br)A tinta comum cria os feitiços de nível mais baixo; se o nível mínimo do feitiço é maior que comum, ela não serve. O mesmo vale para as outras tintas. As raras costumam vir de baús mágicos ou de mobs lançadores; as mais raras criam os feitiços mais fortes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Grimórios de tier maior$()$(br)Ouro, Diamante e Netherite são feitos com materiais mais avançados (hogskin, essência arcana, tecido mágico). O grimório de Netherite usa o Livro Arruinado, que vem das Cidades Antigas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:gold_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:diamond_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:netherite_spell_book"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tecido mágico$()$(br)A armadura mais forte vem do tecido mágico (arcane cloth), feito com essência arcana e lã. Para muita essência, a saída é saquear estruturas mágicas. Runestones achadas nessas estruturas servem para armaduras ainda mais fortes; magos de classe sempre largam a runa da sua escola."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:magic_cloth"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fim de jogo$()$(br)Chega-se a ele com Netherite e muitos recursos básicos, e é movido pela Bigorna Arcana (Arcane Anvil): a estação mais poderosa, que sobe o nível de pergaminhos, melhora armaduras e grimórios e imbui armas com feitiços."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:arcane_anvil"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Melhorias$()$(br)Upgrades são a forma final de progressão. Por padrão, qualquer armadura e grimório pode ser melhorado. As orbes de atributo são feitas a partir de uma orbe base e 8 runas do atributo desejado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mithril e Cinder$()$(br)Mithril é um minério raro do Overworld, abaixo de y = -38 e sem exposição ao ar; exige picareta de Netherite. A Cinder Essence cai dos Cavaleiros Antigos, despertados ao quebrar pilhas de armadura no Nether."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Grimórios únicos$()$(br)São drops raros de certos mobs, vêm com feitiços já inscritos que não podem ser removidos nem editados, mas podem ser melhorados com a Bigorna Arcana e um pergaminho de nível maior do mesmo feitiço. O Grimório de Evocação cai de Evocadores ou Arquievocadores."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cauldron$()$(br)O Caldeirão do Alquimista recicla pergaminhos em outros mais úteis."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:alchemist_cauldron"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Escolas de magia$()$(br)Cada escola tem um foco usado como ingrediente:$(br)Fogo: Vara de Blaze (dano e dano contínuo).$(br)Gelo: Ossos Congelados (dano e controle).$(br)Raio: Garrafa de Raio (dano concentrado).$(br)Sagrado: Pérola Divina (apoio e cura).$(br)Ender: Pérola do Ender (arcano, utilidade, mobilidade)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mais escolas$()$(br)Sangue: Frasco de Sangue (maldade, dano que fortalece o lançador).$(br)Evocação: Esmeralda (truques e conjuração, a mais ampla).$(br)Natureza: Batata Venenosa (debuffs e dano final).$(br)Eldritch: esquecida; você não a lança de início. Manuscritos antigos podem ser reconstituídos com um Echo Shard e consumidos para aprender um feitiço."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Implementos de conjuração$()$(br)São itens que você usa (botão direito) para lançar o feitiço ativo, e costumam dar bônus passivos. Um simples graveto já basta para começar."
+    }
+  ]
+}

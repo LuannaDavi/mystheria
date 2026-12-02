@@ -1,0 +1,188 @@
+{
+  "name": "Butchery",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "butchery:iron_cleaver",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Butchery$()$(br)Abate de animais de verdade: carcaças, sangue, couro curtido e carne processada. Aqui as páginas respondem às dúvidas na ordem em que elas aparecem. Texto baseado no Guia do Açougueiro do próprio mod."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Por onde começar$()$(br)Para abater você precisa de: um $(bold)Cleaver$() (cutelo), um $(bold)Hook$() (gancho) e um $(bold)Blood Grate$() (grade de sangue) embaixo dele. O Skinning Knife (faca de esfolar) tira o couro. Mesa de açougueiro é opcional."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)1. Pegar a carcaça$()$(br)Mate o bicho com o cutelo e a carcaça cai: é só pegar. Se quiser, a configuração do mod pode permitir qualquer arma ou ferramenta. Carregar carcaça no inventário dá Lentidão (pode ser desligado na config)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:hookrecipe",
+      "text": "O gancho."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bonecleaverrecipe",
+      "text": "Cutelo de osso. Há também de ferro, ouro, diamante e Netherite."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cutelos e materiais$()$(br)Há 5 materiais: osso, ferro, ouro, diamante e Netherite. Todos fazem o mesmo, exceto o de Netherite, o único que consegue obter e abater carcaças de chefes. O mesmo vale para a faca de esfolar e para serra e martelo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)2. Pendurar e sangrar$()$(br)Clique com a carcaça no Hook. Ganchos podem ficar nas laterais ou embaixo de blocos, e em correntes horizontais. Depois clique com o cutelo na carcaça pendurada: começa a pingar sangue. Coloque a Blood Grate $(bold)diretamente embaixo$() ou vai sujar o chão. Em poucos segundos a carcaça vira a versão drenada (algumas ficam mais claras)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bloodgraterecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sangue$()$(br)Quem vai ter muito sangue é você. Tire da grade com balde ou garrafa. O sangue engarrafado entra no Meat Grinder para fazer linguiça de sangue. A grade pode suportar sangue de outros mods: faça o Butchers Papers e clique na grade com ele para alternar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:butcherspapersrecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)3. Abater$()$(br)Com a carcaça drenada você pode abater no próprio gancho ou quebrar e pôr na mesa (a mesa não é obrigatória). Clique de novo com o cutelo. A maioria precisa de um segundo instrumento: a faca de esfolar, que tira a pele. A carcaça precisa estar totalmente drenada para esfolar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:oakbutcherstablerecipe",
+      "text": "Mesa de açougueiro de madeira (existem várias madeiras)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:metalbutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Esponja e pano$()$(br)A Esponja limpa a mesa suja de sangue, limpa o sangue do chão (se sangrar sem grade) e umedece as peles antes de salgar. O Pano (rag) é a opção barata, com muito menos durabilidade. Para umedecer, clique numa fonte de água ou num caldeirão cheio."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:spongerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:ragrecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)4. Couro: o que fazer com a pele$()$(br)Esfole a carcaça drenada: sai a pele. Ponha a pele na Skin Rack (clique com ela na mão). Umedeça com esponja, pano ou garrafa de água. Depois clique na pele molhada com sal. Espere curar e vira couro."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:skinrackrecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sal$()$(br)Essencial para o couro. O jeito mais fácil é a Bacia (Basin): encha com água e, ao longo de meio dia do jogo, a água evapora e deixa sal, que sai com clique direito ou funil. A bacia $(bold)precisa de sol direto$(): não funciona à noite nem na chuva. Também há sal em discos submarinos (como argila) e formações de sal em oceanos. Sal de outros mods com a tag forge:salt ou c:salt também serve."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:basinrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:saltblockrecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Carne$()$(br)O Meat Grinder faz carne moída (boi ou ovelha), linguiças (precisam do acessório de encher, tripas e, para linguiça de sangue, sangue) e transforma carcaças e cabeças sobrando em carne picada. Se você não quer a carne do Butchery, coloque-a numa bancada para virar a carne comum, ou use a tábua de corte do Farmer's Delight."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:meatgrinderrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:beefconversion"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mobs duros$()$(br)Serra (hacksaw) é para mobs que o cutelo não corta, como Iron Golems. Martelo é para cascos e carapaças: quebra a casca de tartarugas e shulkers (clique direito). Serra e martelo também têm 5 materiais."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bonehacksawrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bonehammerrecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Chefes$()$(br)Chefes são grandes demais para pegar: ao dar o golpe final com o cutelo, a carcaça cai no chão (a do Elder Guardian flutua). Você precisa de cutelo e faca de $(bold)Netherite$(). Depois é só abater no lugar."
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:netheritecleaverrecipe",
+      "text": "Cutelo de Netherite (ferraria)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Dragão do End$()$(br)Rende Escamas e Ossos de Dragão. Ossos precisam ser afiados no cortador de pedra. Escama + Netherite no crafting dá o Lingote de Escama. A armadura é feita melhorando armadura de Netherite na ferraria com o Dragon Smithing Template e lingotes de escama. Pode exigir vários dragões para o conjunto completo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:dragonsmithingtemplaterecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:dragonscaleingotrecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:dragonhelmetrecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Recursos úteis$()$(br)Gordura animal: velas e combustível fraco em fornalhas. Almofariz (Pestle & Mortar): triturar hoofs dá slimeballs, osso da sorte vira bonemeal e os ossos do mod viram seus respectivos pós (próxima página)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:pestle_and_mortar_recipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ossos especiais (almofariz)$()$(br)Ossos de Stray: pó que transforma fonte de água em gelo. Ossos de Sculk (Warden): pó que converte grama em sculk. Ossos de Wither: pó que transforma rosas em Wither Roses (por chance)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Poções e extras$()$(br)Asas de morcego e de abelha + poção Estranha: Queda Lenta. Bolsa de veneno (abelhas) ou espinho de baiacu: poção de veneno (a bolsa dá Veneno II). Estômago de mel + garrafa: garrafa de mel. Espinhos de Elder Guardian: armadilha de espinhos. Olho de Elder Guardian: item vestível que dá visão noturna debaixo d'água."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bottledhoneyrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:spiketraprecipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Osso da sorte (wishbone)$()$(br)Vem de galinha drenada (clique com a mão vazia); é por chance e pode vir quebrado (vira bonemeal no moedor). Com 3 osso da sorte e 1 Nether Star no suporte de poções você faz um mágico: quebrar causa eventos aleatórios, bons ou ruins."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Enxofre$()$(br)Enxofre cru + garrafas de água no suporte de poções dão ácido sulfúrico, que derrete a matéria orgânica de uma carcaça e deixa só o esqueleto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fantasias e armaduras$()$(br)Vindicator, Pillager, Evoker e Witch dão roupas só cosméticas. Elas podem ser recicladas juntando-as a um cutelo ou faca de esfolar numa bancada. A de Pillager tem efeito especial: Pillagers não atacam você (mas Vindicators e Evokers atacam). Casco de tartaruga: armadura feita de fragmentos de carapaça."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Jarra$()$(br)Pote para exibir órgãos: clique com o órgão na mão (consome); para ter o órgão de volta, quebre o jarro."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:jarrecipe"
+    }
+  ]
+}

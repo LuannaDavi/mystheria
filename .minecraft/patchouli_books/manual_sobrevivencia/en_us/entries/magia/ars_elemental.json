@@ -1,0 +1,92 @@
+{
+  "name": "Ars Elemental",
+  "category": "patchouli:magia",
+  "icon": "ars_elemental:fire_focus",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ars Elemental$()$(br)Expansão do Ars Nouveau com escolas elementais (Fogo, Água, Terra, Ar) e Necromancia. Texto baseado nas páginas que o próprio mod adiciona ao Caderno Gasto. Quase tudo daqui é feito no $(bold)Aparato de Encantamento$() do Ars Nouveau, por isso não há páginas de receita."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Como pensar: Foco, Bangle ou Armadura?$()$(br)$(bold)Foco$(): amplifica e barateia os glifos da escola; a versão menor enfraquece as outras escolas; a versão maior dá bônus extras e novas mecânicas. $(bold)Bangle$(): aumenta o dano dos feitiços da escola e dá um efeito passivo. $(bold)Armadura$(): amplifica, barateia e reduz dano da escola; com o conjunto completo vira mana. Esses três se somam."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fogo$()$(br)Foco: com o foco maior, ganha Spell Damage II enquanto você está em chamas ou na lava. Ignite causa Magic Burn (o Flare passa a ferir e se espalhar mesmo em mobs resistentes a fogo, mas o alvo fica vulnerável de novo depois de curado); Summon Steed vira um Strider montável; Ignite + Evaporate derrete gelo. Bangle: acende inimigos, mais velocidade em biomas quentes. Armadura: reduz lava, sopro de dragão e magma; completo, apaga o fogo na hora."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Água$()$(br)Foco maior: Mana Regen I molhado, ou Regen II + Dolphin Grace ao nadar. Freeze adiciona segundos de congelamento; depois de Conjure Water, a água vira gelo. Summon Steed vira golfinho montável (saia da água em pulos para ganhar velocidade). Bangle: congela a cada golpe e dá velocidade na água e na chuva. Armadura: reduz afogamento, gelo e raio; completo, enche o ar quando você vai se afogar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Terra$()$(br)Foco maior: Mana Regen I abaixo de Y 0. Poison Spores e Grow causam dano a mortos-vivos, com chance de gerar spore blossom; Gravity com Sensitive cria um campo que puxa entidades, resistência a knockback e +1,5 de cura. Bangle: snare nos inimigos, imunidade a cacto e arbustos. Armadura: reduz fome, arbustos, cacto, esmagamento; completa, dá comida nas profundezas quando você ia passar fome."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ar$()$(br)Foco maior: Mana Regen I acima de Y 200 ou sob Shocked. Launch vira Levitate com Extend Time; Cut pode dropar cabeça ou crânio. Bangle: velocidade e knockback. Armadura: reduz queda, bater em parede voando e raio; completa, converte o dano em mana e a queda não machuca mais."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Necromancia$()$(br)O Foco de Necromancia vem do Foco de Invocação corrompido com energia maligna. Glifos Anima ganham dois Extend Time grátis, Heal ganha dois Amplify e Charm afeta mais mortos-vivos. Summon Steed vira um cavalo esqueleto que anda e respira debaixo d'água. Lobos, mortos-vivos e Vexes invocados ressuscitam uma vez se morrerem com o foco, lançam Homing quando você lança e curam você ao matar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Bolsas$()$(br)Spellcaster Bag guarda qualquer ferramenta de conjuração e as armaduras, flechas e escudo mágicos do mod. Trinkets Pouch guarda curios, frascos de poção, charms e itens pequenos. As duas abrem com tecla enquanto estão na hotbar ou no slot de curio."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_elemental:caster_bag"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ars_elemental:curio_bag"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Chifre do Encantador$()$(br)Lança feitiços em você e nas entidades próximas; segurar aumenta o alcance e, carregado, dá Spell Damage. Precisa ter inscrito um feitiço (na Mesa do Escriba) que não tenha outra forma de lançar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ajustes automáticos$()$(br)Com Ars Elemental instalado: o Escudo do Encantador pode ativar reativos ao bloquear; relâmpagos invocados não destroem itens; Crush processa itens se aumentado com Sensitive; Cold Snap dá mais dano a mobs congelando; Ignite derrete blocos de gelo em água."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Glifos novos: filtros$()$(br)Aerial, Aquatic, Fireproof, Insect, Undead e Summon (e as versões Not) fazem o feitiço só resolver (ou não resolver) conforme o tipo da criatura mirada. Úteis para feitiços de área que não devem atingir aliados invocados ou animais."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Glifos novos: dano e controle$()$(br)Spark: dano estático e Shocked, mais dano em molhados. Discharge: explode quem está com Static Charge ou Shocked e atinge inimigos em volta. Envenom: veneno que vira veneno mais letal; amplifica Poison Spores. Poison Spores: só fere quem já está envenenado ou com fome. Phantom Grasp: cura mortos-vivos e causa dano mágico e exaustão em vivos. Watery Grave: afogamento. Spike: espinho de dripstone."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Glifos novos: projéteis$()$(br)Arc Projectile: sofre gravidade; cada Pierce faz ele quicar 1 vez. Homing Projectile: persegue a entidade mais próxima (players só com Sensitive). Propagate Arc / Homing: o resto do feitiço vira um projétil de arco ou teleguiado a partir de onde caiu. Mana Bubble: escudo que gasta mana, protege de debuffs e de fogo mágico."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Glifos novos: Charm, Life Link, Terreno$()$(br)Charm: domina um inimigo temporariamente, doma um mob domável ou faz um animal se apaixonar; cada Amplify e dano causado aumenta a chance, e mobs fortes resistem mais. Life Link: o dano que você leva é dividido com o alvo e a cura do alvo é dividida com você; Cut desfaz. Conjure Terrain: coloca terra; Amplify muda para cobblestone ou deepslate; com Smelt vira pedra; com Crush vira areia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Automação e máquinas$()$(br)Torres infundidas com foco ganham os combos da escola e gastam 65% menos mana se o feitiço tem glifo da mesma escola. O Prisma Avançado mira num bloco específico (use a Dominion Wand) e aceita lentes: Arc, Homing, Rainbow, Aceleração, Desaceleração. O Spell Mirror reflete projéteis em ângulo espelhado. Urna das Águas Eternas converte Source em água e enche caldeirões ligados a ela."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Elevadores de corrente$()$(br)Slipstream (ar): levita entidades próximas; agachar dá Slow Fall e desce. Bubble Current (água): flutua como coluna de bolhas. Magmatic Current (lava): flutua em lava e dá Fire Resistance curta. Consomem Source."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Familiares e charms$()$(br)Flarecannon (charm): sentinela que dispara projéteis teleguiados e patrulha uma área definida com a Dominion Wand; reativa com pólvora de blaze ou magma cream. Familiar Flarecannon: +2 de dano de Fogo, -20% de custo de projétil. Siren Charm: sirene que vira santuário que gera loot de pesca (mais animais e plantas aquáticas por perto = mais itens e tesouro). Familiar Siren: +2 de dano de Água e Dolphin Grace II na água."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Encantamentos$()$(br)Protection of the 4 Elements: protege o grimório de qualquer dano (talvez não do vazio). Spell Reflection: só no Enchanter's Shield, 25% por nível de refletir projéteis de feitiço ao bloquear. Soulbound: o item não é perdido ao morrer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Rituais$()$(br)Attraction: ímã de entidades num raio de 8. Detection: monstros num raio de 128 brilham por 10 minutos. Repulsion: repele mobs num raio de 15 (com osso, só mortos-vivos); nenhum funciona em jogadores e chefes. Fast Squirrels: dá velocidade aos Starbuncles num raio de 15 (30 com bloco de ouro). Zapping: raios em quem entra na área 11x7x11 (jogadores com Air Essence)."
+    }
+  ]
+}
