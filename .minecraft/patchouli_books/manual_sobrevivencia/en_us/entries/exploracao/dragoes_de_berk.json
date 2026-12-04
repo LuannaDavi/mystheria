@@ -1,0 +1,42 @@
+{
+  "name": "Dragões de Berk: encontrar e domar",
+  "category": "patchouli:exploracao",
+  "icon": "bookofdragons:rattlestaff",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Dragões de Berk$()$(br2)Dois mods trabalham juntos: o $(bold)Book of Dragons$() cuida dos dragões selvagens, do Manual e da doma; o $(bold)Beyond the Bond$() cuida do que vem depois, a convivência (personalidade, gostos, treino e elixires). O primeiro passo é conseguir o $(bold)Dragon Manual$() com um $(bold)Hooligan$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)As espécies$()$(br2)Deadly Nadder, Gronckle, Hideous Zippleback, Monstrous Nightmare, Night Fury, Skrill, Speed Stinger, Terrible Terror, Whispering Death e o Hobgobbler.$(br2)Selvagens são $(bold)extremamente perigosos$(). O Night Fury é descrito como 'nunca o enfrente': a chance é se esconder. O Speed Stinger caça em bando à noite e a picada paralisa. Terrors andam em bandos. Algumas espécies só aparecem em dificuldade maior ou depois dos primeiros dias do mundo, e o Manual diz isso."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)O Manual$()$(br2)O Manual de Dragões é um diário que se preenche sozinho: cada fato que você descobre (dieta, habitat, temperamento, o que gosta) vira uma entrada. Entradas incompletas dizem 'há mais a aprender'. Tem também a lista de dragões que você já domou, com opção de $(bold)renomear$() (só dragão que esteja no mundo), $(bold)dar$() a outro jogador e $(bold)soltar$() (a sela e os pacotes caem)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Como domar$()$(br2)Não se doma batendo nem só dando comida: o dragão $(bold)pede coisas$(). Olhe para ele para ler o que ele quer.$(br)- 'Estenda a mão': fique parado com a mão estendida.$(br)- Chegar devagar, ficar parado ou dar mais espaço.$(br)- Trazer um presente ou uma refeição, caminhar com ele, caçar junto, brincar, descansar ao lado, montar quando ele virar as costas.$(br)Se ele estiver 'cauteloso demais', afaste-se. O Manual também mostra barras de $(bold)medo$() e $(bold)raiva$() contra a confiança."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Dragão ferido$()$(br2)Com a opção de incapacitação ligada (padrão do mod), um dragão domado com pouca vida $(bold)cai e se recupera$() em alguns dias, em vez de morrer; enquanto cura, fica com atributos reduzidos. Se for desligada, ele morre. Uma nadadeira de cauda ferida impede o voo até se recuperar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Voo e controle$()$(br2)Para pousar, voe baixo sobre chão aberto. Há tecla de $(bold)agarrar$() (segure para alcançar, aperte de novo para largar). O cavaleiro pode disparar o sopro do dragão da sela. Habilidades novas liberam com o $(bold)nível de vínculo$() (por exemplo, mirar travando num alvo no vínculo 6).$(br2)A opção do mod 'dragões quebram blocos / incendeiam' sobrepõe a de cada ataque."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bookofdragons:rattlestaff",
+      "text": "O $(bold)Rattlestaff$() dá ordens a um dragão domado e interrompe brigas entre dois deles; o dragão obedece ao cajado mesmo irritado."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bookofdragons:dragon_whistle",
+      "text": "O $(bold)Dragon Whistle$() é a outra forma de vincular um dragão (o desafio do mod fala em vincular a um Rattlestaff ou a um apito)."
+    }
+  ]
+}

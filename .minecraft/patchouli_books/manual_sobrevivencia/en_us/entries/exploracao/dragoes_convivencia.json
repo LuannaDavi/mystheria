@@ -1,0 +1,46 @@
+{
+  "name": "Dragões: vínculo, treino e raízes",
+  "category": "patchouli:exploracao",
+  "icon": "beyondthebond:gilded_dragon_root",
+  "sortnum": 41,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Convivência$()$(br2)Cada dragão tem uma $(bold)personalidade$() (tímido, brincalhão, curioso, preguiçoso, teimoso, protetor, leal, caçador e dezenas de outras) e uma lista oculta de $(bold)gostos$(): comida, presentes, brinquedos, atividades, clima, temperatura, bioma, hora do dia, altitude e jeito de descansar. Você descobre por tentativa: ele reage no chat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gosta, tolera, odeia$()$(br2)Presente ou comida que ele ama: 'tenho toda a atenção dele', e ele passa a obedecer melhor. O que ele detesta ele 'tenta se acostumar' e, com o tempo, pode ficar neutro ('já se acostumou'). Um dragão exigente ('picky') só melhora o vínculo com seus petiscos favoritos. Volte ao Manual: só aparecem os gostos já descobertos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Brincar$()$(br2)Ele convida para jogos: $(bold)pega-pega$(), $(bold)buscar$() (jogue um item), brincar com uma $(bold)pelúcia$() e $(bold)duelo amistoso$() (desvie e toque nele cinco vezes com a mão vazia). Se ele recusar, está sem vontade. Acrobacias no ar também agradam."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Treinar obediência$()$(br2)Use o $(bold)Rattlestaff$() sem agachar; só o dragão em treino recebe as ordens. Três lições: $(bold)seguir$() (olhe para o céu vazio e toque no cajado), $(bold)mover$() (aponte para o chão livre e toque) e $(bold)ficar$() (olhe para o céu, segure um instante, solte e espere 3 segundos). O dragão deve estar perto, acordado e seguro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Treinar atributos$()$(br2)Os atributos treinados (limite A) não alteram a genética:$(br)- CON: andar em terra com o dragão (montado ou seguindo).$(br)- ATH: se mover rápido em terra, ar ou água.$(br)- AGI: curvas controladas em movimento.$(br)- PRW: ataques corpo a corpo montado, em área segura.$(br)- POT: usar sopro ou projétil montado.$(br)- VIG: gastar stamina e descansar antes de exaurir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beyondthebond:gilded_dragon_root",
+      "text": "A $(bold)Raiz Dourada$() (raiz de personalidade, ouro e diamante) alivia para sempre um gosto que o dragão detesta."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beyondthebond:netherine_dragon_root",
+      "text": "A $(bold)Raiz de Netherita$() (Raiz Dourada, diamante e lingote de netherita) fortalece um gosto neutro ou que ele já aprecia. Em ambas, dê duplo clique na preferência no menu para aplicar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Raízes e elixires$()$(br2)As $(bold)raízes de personalidade$() trocam a personalidade do dragão (só em dragão seu, acordado e parado). Os elixires duram $(bold)6 minutos$(): o $(bold)Bloodbrew$() sobe um atributo aleatório a S e reduz outro a D; o $(bold)Fatebrew$() deixa você escolher os dois; a $(bold)Essência do Alfa$() leva todos a S (as escamas podem mudar de forma permanente)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cores e realeza$()$(br2)A $(bold)Essência Albina$() muda para sempre as cores do dragão e a $(bold)Melanística$() deixa-as pretas com detalhes escuros; e há receitas de $(bold)Raiz Albina$() (escamas albinas de Night Fury com Raiz de Netherita) e $(bold)Raiz Melanística$() (rosas do Wither com Raiz de Netherita). A $(bold)Essência do Rei dos Dragões$() desperta a autoridade de um rei, que chama outros dragões ao seu lado e aceita vínculo sob seu comando."
+    }
+  ]
+}
