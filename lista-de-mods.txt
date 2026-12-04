@@ -341,7 +341,6 @@ watut-forge-1.20.1-1.2.3.jar
 waystones-forge-1.20.1-14.1.20.jar
 WeaponsOfMiracles-2.0.164-mc1.20.1-forge.jar
 wind_spellbooks-1.20.1-1.0.3.jar
-workers-1.20.1-2.0.3.jar
 workers-1.20.1-2.1.0.jar
 wo_traveloptics-1.3.1-forge-1.20.1.jar
 yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar
