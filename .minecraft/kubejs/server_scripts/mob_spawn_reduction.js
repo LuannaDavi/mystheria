@@ -1,53 +1,42 @@
-// kubejs/server_scripts/mob_spawn_reduction.js
-// Reduz a frequência de spawns naturais de mobs agressivos (categoria "monster")
-// Funciona para mobs vanilla e modded, pois a maioria registra na categoria monster.
-// Nao afeta spawn por spawner, comando, spawn egg ou reproducao.
+// kubejs/server_scripts/mob_spawn_reduction.js  (v2 - corrigido)
+// Reduz spawns NATURAIS de mobs hostis. Usa EntityEvents.checkSpawn, que só dispara
+// quando o jogo está decidindo um spawn (natural, spawner...), e NÃO quando um mob
+// é carregado do disco, invocado em altar, chefe, ovo de spawn ou comando.
+// (A versão anterior usava EntityEvents.spawned, que roda a cada entidade carregada
+//  e apagava mobs/chefes sem nenhuma checagem de motivo de spawn.)
 
-// ============================================================
-// CONFIGURACAO
-// ============================================================
-
-// Chance de CANCELAR o spawn (0.0 = nunca cancela, 1.0 = cancela sempre)
-// 0.5 = corta a populacao de mobs hostis pela metade, aproximadamente
 const HOSTILE_SPAWN_CANCEL_CHANCE = 0.45
-
-// Mobs que NUNCA devem ser bloqueados, mesmo sendo "monster"
-// (chefes, mobs de quest, mercadores, etc - adicione IDs conforme necessario)
+const REDUCED_SPAWN_TYPES = ['NATURAL']           // tipos de spawn afetados
 const SPAWN_WHITELIST = [
-    'minecraft:wither',
-    'minecraft:ender_dragon',
-    'goblintraders:goblin_trader',
-    'goblintraders:goblin',
-    'goblintraders:trader',
+  'minecraft:wither', 'minecraft:ender_dragon',
+  'goblintraders:goblin_trader', 'goblintraders:goblin', 'goblintraders:trader'
 ]
 
-// ============================================================
-// LOGICA
-// ============================================================
+function mysEntityId(e) {
+  let t = String(e.type)
+  if (t.startsWith('entity.')) {                  // descriptionId -> id
+    let p = t.substring(7), i = p.indexOf('.')
+    return p.substring(0, i) + ':' + p.substring(i + 1)
+  }
+  return t
+}
+function mysCategory(e) {
+  try { return String(e.getType().getCategory()).toLowerCase() } catch (x) {}
+  try { return String(e.type.category).toLowerCase() } catch (x) {}
+  return ''
+}
 
-EntityEvents.spawned(event => {
-    const entity = event.entity
-    const id = entity.type.toString()
-
-    // Nunca bloqueia mobs da whitelist
-    if (SPAWN_WHITELIST.includes(id)) return
-
-    // So atua em spawns naturais (nao afeta spawner, /summon, ovos de spawn, etc)
-    // Se a propriedade nao existir nessa versao, o check e ignorado (undefined !== string)
-    if (event.spawnReason && event.spawnReason !== 'natural') return
-
-    // Verifica categoria do mob - "monster" cobre a grande maioria dos hostis,
-    // vanilla e modded (zumbis, esqueletos, mobs de Alex's Mobs, Mowzie's, etc)
-    let category = ''
-    try {
-        category = entity.category ? entity.category.toString().toLowerCase() : ''
-    } catch (e) {
-        category = ''
-    }
-
-    if (!category.includes('monster')) return
-
-    if (Math.random() < HOSTILE_SPAWN_CANCEL_CHANCE) {
-        event.cancel()
-    }
+let mysCatWarned = false
+EntityEvents.checkSpawn(event => {
+  if (!REDUCED_SPAWN_TYPES.includes(String(event.type).toUpperCase())) return
+  const id = mysEntityId(event.entity)
+  if (SPAWN_WHITELIST.includes(id)) return
+  if (id.startsWith('lycanitesmobs:')) return    // tratado em lycanites_spawn_control.js
+  const cat = mysCategory(event.entity)
+  if (cat === '') {
+    if (!mysCatWarned) { mysCatWarned = true; console.warn('[Mysthéria] mob_spawn_reduction: não consegui ler a categoria do mob; nada será cancelado.') }
+    return
+  }
+  if (!cat.includes('monster')) return
+  if (Math.random() < HOSTILE_SPAWN_CANCEL_CHANCE) event.cancel()
 })
