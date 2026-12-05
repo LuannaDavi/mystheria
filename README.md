@@ -44,7 +44,7 @@ Um modpack de Minecraft focado em **fantasia, aventura e tecnologia**, com cerca
 3. Clone o repositório. O Git LFS baixa os jars de verdade durante o clone (~1,9 GB, pode demorar):
 
    ```bash
-   git clone https://github.com/LuannaDavi/Projeto-Mine-2.git
+   git clone https://github.com/LuannaDavi/mystheria.git
    ```
 
 4. **Conferência:** abra `.minecraft/mods` e olhe o tamanho dos arquivos. Os jars de verdade têm vários MB (o `L_Enders_Cataclysm-3.16.jar`, por exemplo, tem uns 128 MB). Se algum tiver ~130 bytes, é um ponteiro: entre na pasta do repositório e rode `git lfs pull`.
