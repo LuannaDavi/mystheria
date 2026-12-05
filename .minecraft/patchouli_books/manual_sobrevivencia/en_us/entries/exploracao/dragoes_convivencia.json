@@ -1,12 +1,16 @@
 {
-  "name": "Dragões: vínculo, treino e raízes",
+  "name": "Dragões: Convivência",
   "category": "patchouli:exploracao",
   "icon": "beyondthebond:gilded_dragon_root",
   "sortnum": 41,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Convivência$()$(br2)Cada dragão tem uma $(bold)personalidade$() (tímido, brincalhão, curioso, preguiçoso, teimoso, protetor, leal, caçador e dezenas de outras) e uma lista oculta de $(bold)gostos$(): comida, presentes, brinquedos, atividades, clima, temperatura, bioma, hora do dia, altitude e jeito de descansar. Você descobre por tentativa: ele reage no chat."
+      "text": "$(bold)Convivência$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada dragão tem uma $(bold)personalidade$() (tímido, brincalhão, curioso, preguiçoso, teimoso, protetor, leal, caçador e dezenas de outras) e uma lista oculta de $(bold)gostos$(): comida, presentes, brinquedos, atividades, clima, temperatura, bioma, hora do dia, altitude e jeito de descansar. Você descobre por tentativa: ele reage no chat."
     },
     {
       "type": "patchouli:text",
@@ -30,9 +34,12 @@
       "text": "A $(bold)Raiz Dourada$() (raiz de personalidade, ouro e diamante) alivia para sempre um gosto que o dragão detesta."
     },
     {
-      "type": "patchouli:crafting",
-      "recipe": "beyondthebond:netherine_dragon_root",
+      "type": "patchouli:text",
       "text": "A $(bold)Raiz de Netherita$() (Raiz Dourada, diamante e lingote de netherita) fortalece um gosto neutro ou que ele já aprecia. Em ambas, dê duplo clique na preferência no menu para aplicar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "beyondthebond:netherine_dragon_root"
     },
     {
       "type": "patchouli:text",

@@ -1,5 +1,5 @@
 {
-  "name": "Epic Fight: combate e habilidades",
+  "name": "Epic Fight",
   "category": "patchouli:combate",
   "icon": "epicfight:skillbook",
   "sortnum": 9,
@@ -10,7 +10,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Modo Batalha e Modo Mineração$()$(br2)Existe a tecla $(bold)Toggle Battle/Mining Mode$() (no layout de teclas que montei, é a P). No modo de batalha, itens de combate atacam com as animações do mod. No de mineração, o mod deixa você quebrar blocos normalmente.$(br2)Em 'Item Preferences' você escolhe quais itens contam como combate ou mineração. A opção 'Adaptive' decide pelo item na mão e pelo que a mira está apontando."
+      "text": "$(bold)Modo Batalha e Modo Mineração$()$(br2)Existe a tecla $(bold)Toggle Battle/Mining Mode$() (no layout de teclas que montei, é a P). No modo de batalha, itens de combate atacam com as animações do mod. No de mineração, o mod deixa você quebrar blocos normalmente."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Em 'Item Preferences' você escolhe quais itens contam como combate ou mineração. A opção 'Adaptive' decide pelo item na mão e pelo que a mira está apontando."
     },
     {
       "type": "patchouli:text",
@@ -26,7 +30,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Habilidade inata$()$(br2)Cada tipo de arma tem uma $(bold)habilidade inata$(), ativada pela tecla 'Weapon Innate Skill'. Abra o inventário e use a tecla 'Show Weapon Innate Skill Tooltip' para ler o que a sua arma faz. Exemplos: Dancing Edge (3 golpes), Steel Whirlwind (corte que pode ser carregado), The Guillotine (executa alvos com pouca vida), Heartpiercer (3 estocadas com lança), Sweeping Edge (corte em área), Liechtenauer (postura defensiva por alguns segundos), Blade Rush (3 acúmulos de Instabilidade executam o alvo), Tsunami e Everlasting Allegiance (tridente)."
+      "text": "$(bold)Habilidade inata$()$(br2)Cada tipo de arma tem uma $(bold)habilidade inata$(), ativada pela tecla 'Weapon Innate Skill'.  Abra o inventário e use a tecla 'Show Weapon Innate Skill Tooltip' para ler o que a sua arma faz."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Exemplos: Dancing Edge (3 golpes), Steel Whirlwind (corte que pode ser carregado), The Guillotine (executa alvos com pouca vida), Heartpiercer (3 estocadas com lança), Sweeping Edge (corte em área), Liechtenauer (postura defensiva por alguns segundos), Blade Rush (3 acúmulos de Instabilidade executam o alvo), Tsunami e Everlasting Allegiance (tridente)."
     },
     {
       "type": "patchouli:text",
@@ -34,11 +42,19 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Habilidades passivas úteis$()$(br2)$(bold)Berserker$(): mais dano e velocidade de ataque conforme falta vida.$(br)$(bold)Swordmaster$(): mais velocidade de ataque.$(br)$(bold)Stamina Pillager$(): recupera parte da stamina ao matar.$(br)$(bold)Adrenaline Fiend$(): stamina volta a regenerar logo ao matar.$(br)$(bold)Adaptive Skin$(): resistência crescente ao tipo de dano que você acabou de levar.$(br)$(bold)Forbidden Strength$(): gasta vida quando falta stamina.$(br)$(bold)Endurance$(): resistência a atordoamento ao ser atingido durante o preparo de um ataque."
+      "text": "$(bold)Habilidades passivas úteis$()$(br2)$(bold)Berserker$(): mais dano e velocidade de ataque conforme falta vida.$(br)$(bold)Swordmaster$(): mais velocidade de ataque.$(br)$(bold)Stamina Pillager$(): recupera parte da stamina ao matar.$(br)$(bold)Adrenaline Fiend$(): stamina volta a regenerar logo ao matar.$(br)$(bold)Adaptive Skin$(): resistência crescente ao tipo de dano que você acabou de levar.$(br)$(bold)Forbidden Strength$(): gasta vida quando falta stamina."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Mira e câmera$()$(br2)Há $(bold)lock-on$() (fixar o alvo) com teclas para trocar de alvo à esquerda, à direita ou livremente, e alcance configurável. Nas configurações você ajusta barra de vida dos inimigos, indicador de alvo, guias de mineração e a troca automática de câmera ao mudar de modo.$(br2)A configuração tem uma opção para desativar ações do Minecraft quando a tecla conflita com a do mod (nenhuma, interação, uso de item, ou ambas)."
+      "text": "$(bold)Endurance$(): resistência a atordoamento ao ser atingido durante o preparo de um ataque."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mira e câmera$()$(br2)Há $(bold)lock-on$() (fixar o alvo) com teclas para trocar de alvo à esquerda, à direita ou livremente, e alcance configurável. Nas configurações você ajusta barra de vida dos inimigos, indicador de alvo, guias de mineração e a troca automática de câmera ao mudar de modo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A configuração tem uma opção para desativar ações do Minecraft quando a tecla conflita com a do mod (nenhuma, interação, uso de item, ou ambas)."
     }
   ]
 }

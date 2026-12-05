@@ -1,5 +1,5 @@
 {
-  "name": "Dragões de Berk: encontrar e domar",
+  "name": "Dragões de Berk",
   "category": "patchouli:exploracao",
   "icon": "bookofdragons:rattlestaff",
   "sortnum": 40,
@@ -10,7 +10,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)As espécies$()$(br2)Deadly Nadder, Gronckle, Hideous Zippleback, Monstrous Nightmare, Night Fury, Skrill, Speed Stinger, Terrible Terror, Whispering Death e o Hobgobbler.$(br2)Selvagens são $(bold)extremamente perigosos$(). O Night Fury é descrito como 'nunca o enfrente': a chance é se esconder. O Speed Stinger caça em bando à noite e a picada paralisa. Terrors andam em bandos. Algumas espécies só aparecem em dificuldade maior ou depois dos primeiros dias do mundo, e o Manual diz isso."
+      "text": "$(bold)As espécies$()$(br2)Deadly Nadder, Gronckle, Hideous Zippleback, Monstrous Nightmare, Night Fury, Skrill, Speed Stinger, Terrible Terror, Whispering Death e o Hobgobbler."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Selvagens são $(bold)extremamente perigosos$(). O Night Fury é descrito como 'nunca o enfrente': a chance é se esconder. O Speed Stinger caça em bando à noite e a picada paralisa. Terrors andam em bandos. Algumas espécies só aparecem em dificuldade maior ou depois dos primeiros dias do mundo, e o Manual diz isso."
     },
     {
       "type": "patchouli:text",
@@ -18,7 +22,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Como domar$()$(br2)Não se doma batendo nem só dando comida: o dragão $(bold)pede coisas$(). Olhe para ele para ler o que ele quer.$(br)- 'Estenda a mão': fique parado com a mão estendida.$(br)- Chegar devagar, ficar parado ou dar mais espaço.$(br)- Trazer um presente ou uma refeição, caminhar com ele, caçar junto, brincar, descansar ao lado, montar quando ele virar as costas.$(br)Se ele estiver 'cauteloso demais', afaste-se. O Manual também mostra barras de $(bold)medo$() e $(bold)raiva$() contra a confiança."
+      "text": "$(bold)Como domar$()$(br2)Não se doma batendo nem só dando comida: o dragão $(bold)pede coisas$(). Olhe para ele para ler o que ele quer.$(br)- 'Estenda a mão': fique parado com a mão estendida.$(br)- Chegar devagar, ficar parado ou dar mais espaço.$(br)- Trazer um presente ou uma refeição, caminhar com ele, caçar junto, brincar, descansar ao lado, montar quando ele virar as costas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se ele estiver 'cauteloso demais', afaste-se. O Manual também mostra barras de $(bold)medo$() e $(bold)raiva$() contra a confiança."
     },
     {
       "type": "patchouli:text",

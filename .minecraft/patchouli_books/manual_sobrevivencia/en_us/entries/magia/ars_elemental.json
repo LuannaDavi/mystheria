@@ -14,7 +14,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Fogo$()$(br)Foco: com o foco maior, ganha Spell Damage II enquanto você está em chamas ou na lava. Ignite causa Magic Burn (o Flare passa a ferir e se espalhar mesmo em mobs resistentes a fogo, mas o alvo fica vulnerável de novo depois de curado); Summon Steed vira um Strider montável; Ignite + Evaporate derrete gelo. Bangle: acende inimigos, mais velocidade em biomas quentes. Armadura: reduz lava, sopro de dragão e magma; completo, apaga o fogo na hora."
+      "text": "$(bold)Fogo$()$(br)Foco: com o foco maior, ganha Spell Damage II enquanto você está em chamas ou na lava.  Ignite causa Magic Burn (o Flare passa a ferir e se espalhar mesmo em mobs resistentes a fogo, mas o alvo fica vulnerável de novo depois de curado);  Summon Steed vira um Strider montável; Ignite + Evaporate derrete gelo.  Bangle: acende inimigos, mais velocidade em biomas quentes. Armadura: reduz lava, sopro de dragão e magma;"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "completo, apaga o fogo na hora."
     },
     {
       "type": "patchouli:text",

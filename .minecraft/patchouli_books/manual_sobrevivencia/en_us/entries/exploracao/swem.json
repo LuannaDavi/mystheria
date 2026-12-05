@@ -1,12 +1,16 @@
 {
-  "name": "SWEM: cavalos e equitação",
+  "name": "SWEM: Cavalos",
   "category": "patchouli:exploracao",
   "icon": "swem:whistle",
   "sortnum": 24,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)SWEM: cavalos$()$(br2)Este mod troca os cavalos comuns por cavalos com $(bold)marcha$(), $(bold)afinidade$(), fome, sede e equipamento próprio. Um cavalo comum vira cavalo SWEM com a $(bold)Poção de Cantazarita$(): clique com o botão direito num cavalo (ou numa $(bold)Pet Rock$()) segurando a poção. A poção $(bold)não tem receita$(): ela aparece em baús, como o do porão da cabana abandonada ('lonely cottage')."
+      "text": "$(bold)SWEM: cavalos$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Este mod troca os cavalos comuns por cavalos com $(bold)marcha$(), $(bold)afinidade$(), fome, sede e equipamento próprio. Um cavalo comum vira cavalo SWEM com a $(bold)Poção de Cantazarita$(): clique com o botão direito num cavalo (ou numa $(bold)Pet Rock$()) segurando a poção. A poção $(bold)não tem receita$(): ela aparece em baús, como o do porão da cabana abandonada ('lonely cottage')."
     },
     {
       "type": "patchouli:text",
@@ -38,6 +42,16 @@
       "type": "patchouli:crafting",
       "recipe": "swem:horse_whistle",
       "text": "Apito: pérola do fim, fragmento de ametista brilhante, osso e um Star Worm."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "swem:brush",
+      "text": "Escova: tábua de madeira e alga seca."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "swem:slow_feeder_brown",
+      "text": "Comedouro lento (qualquer cor): gravetos, alga seca e corante."
     },
     {
       "type": "patchouli:text",

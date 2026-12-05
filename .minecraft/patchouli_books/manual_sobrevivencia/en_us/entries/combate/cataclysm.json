@@ -18,7 +18,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Como chamar cada chefe$()$(br)As conquistas dizem: Ignis \"Summon\" (invocar), Harbinger \"Wake\" (acordar), Leviathan e Maledictus \"Summon\", Scylla \"Defeat\", Ancient Remnant: escavar a areia suspeita dentro da pirâmide amaldiçoada. Os itens de invocação são os $(bold)olhos$() (eyes); as receitas estão nas páginas seguintes. O nome de cada olho sugere o chefe (mecânico = Harbinger, chama = Ignis, abismo = Leviathan, desértico = Ancient Remnant, amaldiçoado = Maledictus, tempestade = Scylla, vazio = End). Essa relação é inferência pelo nome."
+      "text": "$(bold)Como chamar cada chefe$()$(br)As conquistas dizem: Ignis \"Summon\" (invocar), Harbinger \"Wake\" (acordar), Leviathan e Maledictus \"Summon\", Scylla \"Defeat\", Ancient Remnant: escavar a areia suspeita dentro da pirâmide amaldiçoada.  Os itens de invocação são os $(bold)olhos$() (eyes); as receitas estão nas páginas seguintes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "O nome de cada olho sugere o chefe (mecânico = Harbinger, chama = Ignis, abismo = Leviathan, desértico = Ancient Remnant, amaldiçoado = Maledictus, tempestade = Scylla, vazio = End).  Essa relação é inferência pelo nome."
     },
     {
       "type": "patchouli:crafting",
@@ -70,7 +74,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Armas: distância e especiais$()$(br)Incinerator: segurar 3 s; solta uma onda de fogo (aviso: itens podem ser perdidos na explosão). Cursed Bow: 3 flechas fantasma. Annihilator / Immolator: com duas mãos, 2 s de carga dá dano em área ou onda de fogo. Immolator: crítico em alvos com Blazing Brand. Soul Render: agachado, invoca alabardas fantasmas. Ceraunus: agachado, cria ondas em leque. Astrape: lança de raio. Laser Gatling: recarrega com redstone do inventário. Meat Shredder: dano que ignora i-frames."
+      "text": "$(bold)Armas: distância e especiais$()$(br)Incinerator: segurar 3 s; solta uma onda de fogo (aviso: itens podem ser perdidos na explosão).  Cursed Bow: 3 flechas fantasma. Annihilator / Immolator: com duas mãos, 2 s de carga dá dano em área ou onda de fogo.  Immolator: crítico em alvos com Blazing Brand. Soul Render: agachado, invoca alabardas fantasmas.  Ceraunus: agachado, cria ondas em leque. Astrape: lança de raio."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Laser Gatling: recarrega com redstone do inventário. Meat Shredder: dano que ignora i-frames."
     },
     {
       "type": "patchouli:text",

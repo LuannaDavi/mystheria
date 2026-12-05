@@ -1,5 +1,5 @@
 {
-  "name": "Bússolas de busca: estruturas e biomas",
+  "name": "Bússolas de Busca",
   "category": "patchouli:exploracao",
   "icon": "explorerscompass:explorerscompass",
   "sortnum": 32,
@@ -24,7 +24,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Raio, amostras e teleporte$()$(br2)A busca depende de $(bold)raio$() e $(bold)amostras$() mostrados na tela; 'Not Found' costuma significar que não há nada dentro do raio, então ande e tente de novo. Os valores padrão dependem da config do pack.$(br2)Há botão de $(bold)Teleport$() na tela; em survival ele pode estar bloqueado conforme a configuração (não testei).$(br2)Se a bússola quebrar, combine-a com uma bússola comum para reparar."
+      "text": "$(bold)Raio, amostras e teleporte$()$(br2)A busca depende de $(bold)raio$() e $(bold)amostras$() mostrados na tela; 'Not Found' costuma significar que não há nada dentro do raio, então ande e tente de novo. Os valores padrão dependem da config do pack.$(br2)Há botão de $(bold)Teleport$() na tela; em survival ele pode estar bloqueado conforme a configuração (não testei)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se a bússola quebrar, combine-a com uma bússola comum para reparar."
     }
   ]
 }

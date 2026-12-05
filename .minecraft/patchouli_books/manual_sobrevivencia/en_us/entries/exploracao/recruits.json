@@ -1,5 +1,5 @@
 {
-  "name": "Recruits: soldados e facções",
+  "name": "Recruits",
   "category": "patchouli:exploracao",
   "icon": "minecraft:iron_sword",
   "sortnum": 31,
@@ -34,7 +34,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Facções e território$()$(br2)Telas de $(bold)Facção$() e de $(bold)Mapa de Claims$() permitem criar uma facção (precisa de nome e de um estandarte que não seja em branco) e reivindicar chunks. Claims só existem no $(bold)Overworld$(), precisam encostar no seu território e podem exigir itens de pagamento. Dentro de terra alheia você não pode colocar nem quebrar blocos se o dono bloqueou.$(br2)Não use comandos de team do vanilla: o mod avisa que isso o quebra."
+      "text": "$(bold)Facções e território$()$(br2)Telas de $(bold)Facção$() e de $(bold)Mapa de Claims$() permitem criar uma facção (precisa de nome e de um estandarte que não seja em branco) e reivindicar chunks. Claims só existem no $(bold)Overworld$(), precisam encostar no seu território e podem exigir itens de pagamento. Dentro de terra alheia você não pode colocar nem quebrar blocos se o dono bloqueou."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Não use comandos de team do vanilla: o mod avisa que isso o quebra."
     },
     {
       "type": "patchouli:text",

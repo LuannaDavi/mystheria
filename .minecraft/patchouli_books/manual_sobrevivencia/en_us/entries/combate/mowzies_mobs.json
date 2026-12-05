@@ -34,7 +34,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Geomancia$()$(br)Earthrend Gauntlet: Direito na terra levanta um boulder; soco o dispara; carregar levanta maiores. Direito no ar cava um túnel (segure e olhe na direção); solte para emergir. Segurar Sneak + Jump faz subir sobre um pilar de terra. Geomancer Beads: +3 de ataque ao socar. Robe: chance de gerar boulder ao dar ou levar dano. Belt: +4 de armadura e +1 de resistência a knockback sob Lentidão. Sandals: velocidade por 3 s após cair mais de 4 blocos."
+      "text": "$(bold)Geomancia$()$(br)Earthrend Gauntlet: Direito na terra levanta um boulder; soco o dispara;  carregar levanta maiores. Direito no ar cava um túnel (segure e olhe na direção);  solte para emergir. Segurar Sneak + Jump faz subir sobre um pilar de terra.  Geomancer Beads: +3 de ataque ao socar. Robe: chance de gerar boulder ao dar ou levar dano.  Belt: +4 de armadura e +1 de resistência a knockback sob Lentidão."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sandals: velocidade por 3 s após cair mais de 4 blocos."
     },
     {
       "type": "patchouli:text",

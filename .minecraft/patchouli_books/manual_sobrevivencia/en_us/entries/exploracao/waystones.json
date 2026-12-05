@@ -1,5 +1,5 @@
 {
-  "name": "Waystones: viagem rápida",
+  "name": "Waystones",
   "category": "patchouli:exploracao",
   "icon": "waystones:waystone",
   "sortnum": 30,
@@ -13,9 +13,12 @@
       "text": "$(bold)Onde achar$()$(br2)O mod gera waystones soltas pelo mundo e também dentro de vilas (a vila pode ficar sem, a menos que a opção de forçar esteja ligada). Waystones geradas podem ser $(bold)inquebráveis$() se essa opção estiver ligada. Quem coloca uma waystone é o dono: só ele pode renomear (padrão)."
     },
     {
-      "type": "patchouli:crafting",
-      "recipe": "waystones:warp_stone",
+      "type": "patchouli:text",
       "text": "A $(bold)Warp Stone$() é a base de tudo: ametista, pérola do fim e esmeralda. Ela vira a waystone e também é usada na mão: segure o botão direito para carregar o teleporte (há um tempo de carga configurável e recarga entre usos)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "waystones:warp_stone"
     },
     {
       "type": "patchouli:crafting",
