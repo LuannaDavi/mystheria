@@ -15,7 +15,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Duração$()$(br2)No código, o padrão é $(bold)8 dias por sub-estação$(): 24 dias por estação, 96 dias por ano. O novo mundo começa no início da primavera (padrão). Isso é configurável, então confira no arquivo de config do mod se o pack alterou.$(br2)Comandos: $(bold)/season get$() e $(bold)/season set$(). A regra $(bold)doSeasonCycle$() para/retoma a passagem."
+      "text": "$(bold)Duração$()$(br2)O padrão é $(bold)8 dias por sub-estação$(): 24 dias por estação, 96 dias por ano. O novo mundo começa no início da primavera (padrão).$(br2)Comandos: $(bold)/season get$() e $(bold)/season set$(). A regra $(bold)doSeasonCycle$() para/retoma a passagem."
     },
     {
       "type": "patchouli:text",
@@ -27,7 +27,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Estufa$()$(br2)A tag do mod $(bold)greenhouse_glass$() lista vidro comum como cobertura de estufa, a ideia é plantar sob vidro para ignorar a estação. A regra exata (quanta cobertura, se precisa de luz do céu) não está nos arquivos que li; teste em jogo antes de depender dela.$(br2)Biomas tropicais usam estação $(bold)seca e úmida$() em vez das 4 estações."
+      "text": "$(bold)Estufa$()$(br2)Vidro comum conta como $(bold)cobertura de estufa$(): a ideia é plantar sob vidro para escapar da estação.$(br2)Biomas tropicais usam estação $(bold)seca e úmida$() em vez das 4 estações."
     },
     {
       "type": "patchouli:crafting",

@@ -19,7 +19,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Fragmentos e páginas de função$()$(br2)O fragmento tem outro uso: ele pode ser $(bold)desfeito em 7 papéis$() na bancada. As páginas de função são feitas jogando o fragmento junto com os ingredientes (receita 'Drop together'); todas pedem uma $(bold)pérola do fim$(): Anvil leva ainda bigorna e esmeralda, Crafter leva mesa de trabalho e ferro. Os demais ingredientes estão no EMI/JEI, procurando por 'Parchment Fragment'."
+      "text": "$(bold)Fragmentos e páginas de função$()$(br2)O fragmento tem outro uso: ele pode ser $(bold)desfeito em 7 papéis$() na bancada. As páginas de função são feitas jogando o fragmento junto com os ingredientes; todas pedem uma $(bold)pérola do fim$(): Anvil leva ainda bigorna e esmeralda, Crafter leva mesa de trabalho e ferro. Veja os demais ingredientes no JEI, procurando por 'Parchment Fragment'."
     },
     {
       "type": "patchouli:text",
@@ -43,7 +43,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Funções (abilities)$()$(br2)Páginas especiais liberam $(bold)Enchantment$(), $(bold)Crafter$(), $(bold)Blacksmith$() (pelos nomes: criação, bigorna e encantamento acessíveis pelo livro; confirme em jogo), $(bold)Magnetism$() (atrai itens), $(bold)Auto XP Bank$() e $(bold)Cowboy$()."
+      "text": "$(bold)Funções (abilities)$()$(br2)Páginas especiais liberam $(bold)Enchantment$(), $(bold)Crafter$(), $(bold)Blacksmith$(), $(bold)Magnetism$() (atrai itens), $(bold)Auto XP Bank$() e $(bold)Cowboy$()."
     },
     {
       "type": "patchouli:text",

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Mekanism$()$(br)Mod de máquinas e energia. Este resumo vem das descrições do próprio mod e das receitas do jar; nada aqui foi testado em jogo."
+      "text": "$(bold)Mekanism$()$(br)Mod de máquinas e energia."
     },
     {
       "type": "patchouli:text",

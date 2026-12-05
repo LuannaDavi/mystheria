@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Supplementaries$()$(br)Muitos blocos e itens utilitários e decorativos. O jar quase não traz texto, então esta entrada usa as receitas e um guia da comunidade (craftdownunder.co), que cobre só parte dos itens. Cada recurso pode ser desligado na config: se algo não existe no jogo, confira a config."
+      "text": "$(bold)Supplementaries$()$(br)Muitos blocos e itens utilitários e decorativos."
     },
     {
       "type": "patchouli:text",
@@ -78,7 +78,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Cofres e segurança$()$(br)Sack (saco) e Safe (cofre) guardam itens; Key e Lock Block trancam; Gold Door abre com chave. O guia da comunidade não cobre o uso deles."
+      "text": "$(bold)Cofres e segurança$()$(br)Sack (saco) e Safe (cofre) guardam itens; Key e Lock Block trancam; Gold Door abre com chave."
     },
     {
       "type": "patchouli:crafting",
@@ -98,7 +98,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Canhão e bomba$()$(br)Cannon, Cannonball e Bomb existem no mod (receitas abaixo), mas não encontrei nenhum texto confirmando o funcionamento."
+      "text": "$(bold)Canhão e bomba$()$(br)Receitas do Cannon, da Cannonball e da Bomb:"
     },
     {
       "type": "patchouli:crafting",

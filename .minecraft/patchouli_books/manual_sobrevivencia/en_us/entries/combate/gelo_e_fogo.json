@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Ice and Fire$()$(br)Dragões e criaturas míticas. Este resumo usa as descrições de conquistas e itens do próprio mod; nada foi testado em jogo."
+      "text": "$(bold)Ice and Fire$()$(br)Dragões e criaturas míticas."
     },
     {
       "type": "patchouli:text",
@@ -23,6 +23,27 @@
     {
       "type": "patchouli:text",
       "text": "$(bold)Ovos de dragão$()$(br)Coloque o ovo em chama aberta se for de dragão de fogo, debaixo d'água se for de gelo, ou na chuva se for de raio, e espere bastante. O dragão se vincula ao jogador mais próximo."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:fire_dragon",
+      "name": "Dragão de Fogo",
+      "scale": 0.2,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:ice_dragon",
+      "name": "Dragão de Gelo",
+      "scale": 0.2,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:lightning_dragon",
+      "name": "Dragão de Raio",
+      "scale": 0.2,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",
@@ -65,8 +86,43 @@
       "text": "$(bold)Criaturas amigáveis$()$(br)Hipogrifo: soltar patas de coelho perto dele o doma.$(br)Pixie: soltar bolo perto dela faz amizade; um frasco prende uma pixie para coletar pó.$(br)Hipocampo: alimente-o com alga.$(br)Anfítero: derrube-o a tiros e monte nele.$(br)Cocatriz: doma-se a partir do ovo ou encarando-a repetidamente."
     },
     {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:hippogryph",
+      "name": "Hipogrifo",
+      "scale": 0.7,
+      "offset": 0.0
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Perigos$()$(br)Sereias: resista ao canto e mate-a.$(br)Górgona: a cabeça dela vira pedra quem olha para ela.$(br)Verme da Morte (Death Worm): gosta de comer TNT.$(br)Também existem Ciclopes, Pássaros Estinfálicos, Trolls, Mirmex, Serpentes do Mar, Hidras e Fantasmas."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:siren",
+      "name": "Sereia",
+      "scale": 0.8,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:gorgon",
+      "name": "Górgona",
+      "scale": 0.8,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:cockatrice",
+      "name": "Cocatriz",
+      "scale": 0.8,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "iceandfire:hydra",
+      "name": "Hidra",
+      "scale": 0.35,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",

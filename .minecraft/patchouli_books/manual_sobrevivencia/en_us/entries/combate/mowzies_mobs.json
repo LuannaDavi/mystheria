@@ -6,19 +6,40 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Mowzie's Mobs$()$(br)Chefes e criaturas com mecânicas próprias. Texto das descrições do jar; locais exatos de estruturas não estão no jar, então só indico onde o guia da comunidade (craftdownunder.co) diz."
+      "text": "$(bold)Mowzie's Mobs$()$(br)Chefes e criaturas com mecânicas próprias."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Ferrous Wroughtnaut$()$(br)Ele guarda câmaras subterrâneas. Segundo o guia da comunidade, só leva dano pelas costas e enquanto se recupera dos ataques: provoque os golpes, contorne e ataque. Solta o Machado e o Capacete Wrought, que nunca quebram. Machado: clique direito para golpe em arco; agachado + clique, onda de choque no chão."
+      "text": "$(bold)Ferrous Wroughtnaut$()$(br)Ele guarda câmaras subterrâneas. Só leva dano pelas costas e enquanto se recupera dos ataques: provoque os golpes, contorne e ataque. Solta o Machado e o Capacete Wrought, que nunca quebram. Machado: clique direito para golpe em arco; agachado + clique, onda de choque no chão."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:ferrous_wroughtnaut",
+      "name": "Ferrous Wroughtnaut",
+      "scale": 0.6,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",
       "text": "$(bold)Frostmaw$()$(br)Yeti que protege um Ice Crystal. Roubar o cristal vale conquista. O Ice Crystal: segure o botão direito para canalizar um redemoinho de gelo; recarrega no inventário."
     },
     {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:frostmaw",
+      "name": "Frostmaw",
+      "scale": 0.7,
+      "offset": 0.0
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Umvuthi e as máscaras$()$(br)Umvuthi, o Sunbird (Sol Chief nos guias), lidera os Umvuthana. Dá para entrar no bosque disfarçado (\"Sneak into an Umvuthana grove in disguise\"). Máscaras: Fear dá Speed; Rage dá Haste; Misery dá Resistência; Bliss dá Jump Boost; Fury dá Força; Faith dá Health Boost. Sol Visage: com outra máscara na mão, direito invoca minions; direito em um minion o devolve à máscara."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:umvuthi",
+      "name": "Umvuthi, o Sunbird",
+      "scale": 0.7,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",
@@ -29,8 +50,36 @@
       "text": "$(bold)Naga e Foliaath$()$(br)Naga Fang: faz Potion of Poison Resistance, Naga Fang Dagger (veneno, dobra o dano por trás) ou dardos. Foliaath Seed: plante na grama; a cada meio dia o bebê fica com fome (jogue qualquer carne); depois de 2 dias está adulto. Blowgun: dispara só dardos, curto alcance, carrega rápido; dardos envenenam."
     },
     {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:naga",
+      "name": "Naga",
+      "scale": 0.4,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:foliaath",
+      "name": "Foliaath",
+      "scale": 0.8,
+      "offset": 0.0
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Grottol, Bluff e Sculptor$()$(br)Grottol: matar com picareta de Fortune ou de Silk Touch tem conquistas. Bluff Rod: repara itens de Geomancia, ou entregue ao Sculptor para começar o desafio. Quem cair no desafio morre. Staff do Sculptor: cria três pedras que disparam após um atraso, na direção em que você olha."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:grottol",
+      "name": "Grottol",
+      "scale": 1.0,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "mowziesmobs:sculptor",
+      "name": "Tongbi, o Sculptor",
+      "scale": 0.6,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",

@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Tempo para ser salvo$()$(br2)O código do mod traz o padrão de $(bold)2400 ticks$() (cerca de 2 minutos) até a morte definitiva. Uma barra mostra 'segundos restantes para ser resgatado'. O contador não corre com você offline, por padrão."
+      "text": "$(bold)Tempo para ser salvo$()$(br2)Por padrão você tem $(bold)2400 ticks$() (cerca de 2 minutos) até a morte definitiva. Uma barra mostra 'segundos restantes para ser resgatado'. O contador não corre com você offline, por padrão."
     },
     {
       "type": "patchouli:text",

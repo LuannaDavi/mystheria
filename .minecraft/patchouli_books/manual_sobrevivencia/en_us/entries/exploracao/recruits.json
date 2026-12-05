@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Recruits$()$(br2)Mod de exército: você contrata soldados, dá ordens, organiza em grupos e pode até fundar uma facção que reivindica terra. Esta entrada cobre o que os arquivos do mod descrevem; custos e limites de contratação dependem da configuração do servidor/mundo."
+      "text": "$(bold)Recruits$()$(br2)Mod de exército: você contrata soldados, dá ordens, organiza em grupos e pode até fundar uma facção que reivindica terra."
     },
     {
       "type": "patchouli:text",
@@ -39,10 +39,6 @@
     {
       "type": "patchouli:text",
       "text": "Não use comandos de team do vanilla: o mod avisa que isso o quebra."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(bold)Golens de ferro$()$(br2)O Recruits pode substituir os golens de ferro naturais das vilas por soldados (opção $(bold)OverrideIronGolemSpawn$() do arquivo de config do servidor, no mundo). Se as vilas ficaram sem golens, a opção desligada traz os golens de volta."
     }
   ]
 }

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Relics$()$(br)Acessórios (curios) com habilidades que evoluem. Não há receitas: as relíquias vêm de loot (o mod usa um modificador de loot global; os locais exatos não consegui confirmar). Texto das descrições do próprio mod."
+      "text": "$(bold)Relics$()$(br)Acessórios (curios) com habilidades que evoluem. Não há receitas: as relíquias vêm de loot."
     },
     {
       "type": "patchouli:text",

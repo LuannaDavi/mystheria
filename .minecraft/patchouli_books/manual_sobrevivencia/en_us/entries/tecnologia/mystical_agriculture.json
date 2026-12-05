@@ -60,7 +60,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Como se faz uma semente$()$(br)Receita do altar (confirmada nos arquivos do mod): a semente do cultivo vai no altar; nos 8 pedestais vão 4 materiais e 4 essências do cultivo, alternados.$(br2)A semente base vem de 4 Prosperity Shards em volta de 1 semente de trigo (Prosperity Seed Base). O mod tem 135 receitas de semente, e algumas só existem se o material do cultivo existir no pack."
+      "text": "$(bold)Como se faz uma semente$()$(br)Receita do altar: a semente do cultivo vai no altar; nos 8 pedestais vão 4 materiais e 4 essências do cultivo, alternados.$(br2)A semente base vem de 4 Prosperity Shards em volta de 1 semente de trigo (Prosperity Seed Base). O mod tem 135 receitas de semente."
     },
     {
       "type": "patchouli:crafting",

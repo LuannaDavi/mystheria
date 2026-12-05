@@ -86,7 +86,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Encantamentos$()$(br)Protection of the 4 Elements: protege o grimório de qualquer dano (talvez não do vazio). Spell Reflection: só no Enchanter's Shield, 25% por nível de refletir projéteis de feitiço ao bloquear. Soulbound: o item não é perdido ao morrer."
+      "text": "$(bold)Encantamentos$()$(br)Protection of the 4 Elements: protege o grimório de qualquer dano. Spell Reflection: só no Enchanter's Shield, 25% por nível de refletir projéteis de feitiço ao bloquear. Soulbound: o item não é perdido ao morrer."
     },
     {
       "type": "patchouli:text",

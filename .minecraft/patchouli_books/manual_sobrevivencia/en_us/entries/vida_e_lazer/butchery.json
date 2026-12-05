@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)1. Pegar a carcaça$()$(br)Mate o bicho com o cutelo e a carcaça cai: é só pegar. Se quiser, a configuração do mod pode permitir qualquer arma ou ferramenta. Carregar carcaça no inventário dá Lentidão (pode ser desligado na config)."
+      "text": "$(bold)1. Pegar a carcaça$()$(br)Mate o bicho com o cutelo e a carcaça cai: é só pegar. Carregar carcaça no inventário dá Lentidão."
     },
     {
       "type": "patchouli:crafting",

@@ -30,7 +30,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Habilidade inata$()$(br2)Cada tipo de arma tem uma $(bold)habilidade inata$(), ativada pela tecla 'Weapon Innate Skill'.  Abra o inventário e use a tecla 'Show Weapon Innate Skill Tooltip' para ler o que a sua arma faz."
+      "text": "$(bold)Habilidade inata$()$(br2)Cada tipo de arma tem uma $(bold)habilidade inata$(), ativada pela tecla 'Weapon Innate Skill'.Abra o inventário e use a tecla 'Show Weapon Innate Skill Tooltip' para ler o que a sua arma faz."
     },
     {
       "type": "patchouli:text",
@@ -51,10 +51,6 @@
     {
       "type": "patchouli:text",
       "text": "$(bold)Mira e câmera$()$(br2)Há $(bold)lock-on$() (fixar o alvo) com teclas para trocar de alvo à esquerda, à direita ou livremente, e alcance configurável. Nas configurações você ajusta barra de vida dos inimigos, indicador de alvo, guias de mineração e a troca automática de câmera ao mudar de modo."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "A configuração tem uma opção para desativar ações do Minecraft quando a tecla conflita com a do mod (nenhuma, interação, uso de item, ou ambas)."
     }
   ]
 }

@@ -64,7 +64,7 @@ ServerEvents.tick(event => {
                 e.player.give(Item.of('bookofdragons:book_of_dragons'))
                 e.player.server.overworld().getPersistentData().putBoolean(chave(e.player), true)
                 e.player.tell(Text.gold('Seu inventário foi limpo dos itens de tutorial padrão dos mods.'))
-                e.player.tell(Text.gold('Você recebeu o Manual de Sobrevivência do modpack!'))
+                e.player.tell(Text.gold('Você recebeu o Manual de Mysthéria!'))
                 e.player.tell(Text.gold('Você também recebeu o Book of Dragons (Manual de Dragões).'))
                 console.info('[clear_starter] FIM: livro entregue a ' + e.nome)
                 ESTADO.fila.splice(i, 1)

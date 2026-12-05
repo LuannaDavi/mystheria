@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Celestisynth$()$(br)Armas lendárias com habilidades. Texto das descrições do jar; a progressão de materiais (o bloco Starlit Factory) vem das receitas."
+      "text": "$(bold)Celestisynth$()$(br)Armas lendárias com habilidades. A progressão de materiais passa pelo bloco Starlit Factory."
     },
     {
       "type": "patchouli:text",

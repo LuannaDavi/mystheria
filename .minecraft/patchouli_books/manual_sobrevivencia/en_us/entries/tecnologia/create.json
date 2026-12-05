@@ -142,7 +142,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Descobrir mais$()$(br)Este mod tem muito mais (trens, pacotes e logística, líquidos e muito mais). Consulte o Ponder do bloco que você quiser e as quests do pack."
+      "text": "$(bold)Descobrir mais$()$(br)Este mod tem muito mais (trens, pacotes e logística, líquidos e muito mais). Consulte o Ponder do bloco que você quiser."
     }
   ]
 }

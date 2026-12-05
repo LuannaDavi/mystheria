@@ -37,12 +37,33 @@
       "text": "$(bold)Naga$()$(br)\"Time To Even The Scales\": derrote o Naga no pátio da floresta e pegue o item que quebra a magia de barreira da torre do Lich. Também dá para craftar peitoral e calças de Naga (conquista \"Naga Armorer\")."
     },
     {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:naga",
+      "name": "Naga",
+      "scale": 0.35,
+      "offset": 0.0
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Lich$()$(br)\"Bring Out Your Dead\": mate o Lich no topo da torre e pegue um cetro. Cetros limpam os mosquitos venenosos do Pântano, enxergam na escuridão da Floresta Escura e resistem ao frio da Floresta Nevada. \"Acquire all four scepters of power\" pede os quatro."
     },
     {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:lich",
+      "name": "Lich",
+      "scale": 0.8,
+      "offset": 0.0
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Labirinto$()$(br)\"Breaking the Maze\": ache a picareta no cofre secreto do labirinto. \"Mighty Stroganoff\": comer Meef Stroganoff aclimata ao calor do Pântano de Fogo."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:minoshroom",
+      "name": "Minoshroom",
+      "scale": 0.7,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",
@@ -57,8 +78,22 @@
       "text": "$(bold)Geleira$()$(br)\"Alpha Fur\": forre suas roupas com o pelo macio do Alpha Yeti para suportar o frio da Geleira. \"Clear Skies\": derrote o chefe no topo do Palácio da Aurora."
     },
     {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:alpha_yeti",
+      "name": "Alpha Yeti",
+      "scale": 0.7,
+      "offset": 0.0
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Hydra e Highlands$()$(br)\"Hydra Slayer\": derrote a poderosa Hydra e se fortaleça. \"Ultimate Showdown\": mate três chefes para limpar a chuva ácida e se preparar para as Highlands. A conquista final avisa que o que vem depois nas Highlands está em desenvolvimento."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "twilightforest:hydra",
+      "name": "Hydra",
+      "scale": 0.2,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",

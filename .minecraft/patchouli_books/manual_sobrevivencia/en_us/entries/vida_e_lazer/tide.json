@@ -6,11 +6,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Tide$()$(br)Pesca de verdade: varas, linhas, anzóis, iscas, um diário de pesca e peixes ligados a bioma, clima e horário. Texto das descrições do jar e das receitas; não há guia escrito. As regras de qual peixe sai de qual anzol não estão no jar, então confirme no jogo."
+      "text": "$(bold)Tide$()$(br)Pesca de verdade: varas, linhas, anzóis, iscas, um diário de pesca e peixes ligados a bioma, clima e horário."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Diário de pesca$()$(br)O Fishing Journal registra cada peixe que você pega; completar o diário é uma conquista. Cada peixe tem descrição com dicas de habitat. Ele também mostra clima e horário (opção de AM/PM, Fahrenheit e data real na config do cliente)."
+      "text": "$(bold)Diário de pesca$()$(br)O Fishing Journal registra cada peixe que você pega; completar o diário é uma conquista. Cada peixe tem descrição com dicas de habitat. Ele também mostra clima e horário."
     },
     {
       "type": "patchouli:crafting",
@@ -38,7 +38,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Anzóis para ambientes$()$(br)Fiery Hook (vara de blaze + ferro), Lavaproof Hook (ouro + obsidiana), Permafrost Hook (gelo azul + ferro), Twilight Hook (relógio + ferro), Void Hook (crying obsidian + dragon breath). Os nomes sugerem para que ambiente servem (lava, gelo, vazio...); a descrição de peixes como Ash Perch (lagos de lava) e Snatcher Squid (vazio) confirma que existem peixes nesses ambientes."
+      "text": "$(bold)Anzóis para ambientes$()$(br)Fiery Hook (vara de blaze + ferro), Lavaproof Hook (ouro + obsidiana), Permafrost Hook (gelo azul + ferro), Twilight Hook (relógio + ferro), Void Hook (crying obsidian + dragon breath). Há peixes específicos desses ambientes, como o Ash Perch (lagos de lava) e o Snatcher Squid (vazio)."
     },
     {
       "type": "patchouli:crafting",
@@ -62,7 +62,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Linhas e vara$()$(br)Linhas de cobre, ferro, ouro e diamante e a Stone Fishing Rod estão nas receitas do mod. Linhas melhores devem ser mais fortes; a regra exata não consta no jar."
+      "text": "$(bold)Linhas e vara$()$(br)Linhas de cobre, ferro, ouro e diamante e a Stone Fishing Rod têm receita própria."
     },
     {
       "type": "patchouli:crafting",

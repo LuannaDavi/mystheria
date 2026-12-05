@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Blue Skies$()$(br)Duas dimensões no céu: Everbright e Everdawn.$(br2)Fonte: guia da comunidade (minecraft-guides.com); confira no jogo."
+      "text": "$(bold)Blue Skies$()$(br)Duas dimensões no céu: Everbright e Everdawn."
     },
     {
       "type": "patchouli:text",
@@ -44,6 +44,34 @@
     {
       "type": "patchouli:text",
       "text": "$(bold)Ordem dos chefes$()$(br)Everbright: Summoner (350 HP, invoca lacaios), depois Starlit Crusher (500 HP, 10 de armadura, sem knockback). Everdawn: Alchemist (500 HP, ataca à distância), depois Arachnarch (500 HP, 6 de armadura, veneno)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "blue_skies:summoner",
+      "name": "Summoner",
+      "scale": 0.8,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "blue_skies:starlit_crusher",
+      "name": "Starlit Crusher",
+      "scale": 0.5,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "blue_skies:alchemist",
+      "name": "Alchemist",
+      "scale": 0.8,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "blue_skies:arachnarch",
+      "name": "Arachnarch",
+      "scale": 0.4,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",

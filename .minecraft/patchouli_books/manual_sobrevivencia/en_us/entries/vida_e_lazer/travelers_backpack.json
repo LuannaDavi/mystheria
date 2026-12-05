@@ -6,11 +6,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Traveler's Backpack$()$(br)Mochila com tanques de fluido, ferramentas, saco de dormir e habilidades por tipo. Texto das descrições e conquistas do jar. Aqui no pack ela fica na tecla B; a Sophisticated Backpacks fica em ç (outra mochila, com função diferente)."
+      "text": "$(bold)Traveler's Backpack$()$(br)Mochila com tanques de fluido, ferramentas, saco de dormir e habilidades por tipo. Aqui no pack ela fica na tecla B; a Sophisticated Backpacks fica em ç (outra mochila, com função diferente)."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Primeiros passos$()$(br)A receita básica precisa de um saco de dormir (craft um primeiro), e opcionalmente tanques (aplicam o upgrade de Fluid Tanks na hora). Equipar: no slot de costas (se existir mod que o adicione) ou clicando em Equip na tela da mochila. Para desequipar use o botão ao lado do texto \"Inventory\". O jar diz que um dos itens do mod só pode ser obtido comprando de um Aldeão Bibliotecário."
+      "text": "$(bold)Primeiros passos$()$(br)A receita básica precisa de um saco de dormir (craft um primeiro), e opcionalmente tanques (aplicam o upgrade de Fluid Tanks na hora). Equipar: no slot de costas (se existir mod que o adicione) ou clicando em Equip na tela da mochila. Para desequipar use o botão ao lado do texto \"Inventory\". Um dos itens do mod só pode ser obtido comprando de um Aldeão Bibliotecário."
     },
     {
       "type": "patchouli:crafting",

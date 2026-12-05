@@ -55,7 +55,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Star Worm$()$(br2)O $(bold)Star Worm$() é feito com 4 blocos do 'cobble de Star Worm' em quadrado (veja o EMI para a lista) e é ingrediente de apito, caixas de arreios e botas brilhantes. Misturado com pilão vira $(bold)Goop$(), usada em tintas e em guia (Lead)."
+      "text": "$(bold)Star Worm$()$(br2)O $(bold)Star Worm$() é feito com 4 blocos do 'cobble de Star Worm' em quadrado e é ingrediente de apito, caixas de arreios e botas brilhantes. Misturado com pilão vira $(bold)Goop$(), usada em tintas e em guia (Lead)."
     },
     {
       "type": "patchouli:crafting",

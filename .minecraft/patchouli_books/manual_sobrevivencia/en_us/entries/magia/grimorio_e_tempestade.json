@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Iron's Spellbooks$()$(br)Magia com grimórios, pergaminhos e escolas de magia. O mod traz um guia próprio (Iron's Spellbooks Guide); este texto o resume e junta as receitas do jar."
+      "text": "$(bold)Iron's Spellbooks$()$(br)Magia com grimórios, pergaminhos e escolas de magia. O mod traz um guia próprio (Iron's Spellbooks Guide)."
     },
     {
       "type": "patchouli:crafting",

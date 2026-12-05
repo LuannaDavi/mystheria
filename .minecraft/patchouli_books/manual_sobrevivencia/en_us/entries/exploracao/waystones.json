@@ -14,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "A $(bold)Warp Stone$() é a base de tudo: ametista, pérola do fim e esmeralda. Ela vira a waystone e também é usada na mão: segure o botão direito para carregar o teleporte (há um tempo de carga configurável e recarga entre usos)."
+      "text": "A $(bold)Warp Stone$() é a base de tudo: ametista, pérola do fim e esmeralda. Ela vira a waystone e também é usada na mão: segure o botão direito para carregar o teleporte (há um tempo de carga e recarga entre usos)."
     },
     {
       "type": "patchouli:crafting",
@@ -27,11 +27,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Custo$()$(br2)Teleportar custa $(bold)níveis de XP$() proporcionais à distância (configuração 'blocos por nível') e há custo fixo para trocar de dimensão. Também há $(bold)tempo de recarga$() e um tempo de carga ao usar pedra ou pergaminho (segurar o botão direito). Quanto custa e se mudar de dimensão é permitido depende da config do pack."
+      "text": "$(bold)Custo$()$(br2)Teleportar custa $(bold)níveis de XP$() proporcionais à distância e há custo fixo para trocar de dimensão. Também há $(bold)tempo de recarga$() e um tempo de carga ao usar pedra ou pergaminho (segurar o botão direito)."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Pergaminhos$()$(br2)Pergaminhos são consumíveis e carregam segurando o botão direito. O $(bold)Bound Scroll$() precisa ser $(bold)ligado a uma waystone$() (o chat avisa 'Scroll bound') e depois leva até ela; sem ligar, ele avisa que não está preso a nenhuma. Warp Scroll e Return Scroll têm receita própria, mas o efeito exato deles eu não consegui confirmar nos arquivos do mod: teste e me conte para eu corrigir."
+      "text": "$(bold)Pergaminhos$()$(br2)Pergaminhos são consumíveis e carregam segurando o botão direito. O $(bold)Bound Scroll$() precisa ser $(bold)ligado a uma waystone$() (o chat avisa 'Scroll bound') e depois leva até ela; sem ligar, ele avisa que não está preso a nenhuma. Warp Scroll e Return Scroll têm receita própria (veja abaixo)."
     },
     {
       "type": "patchouli:crafting",

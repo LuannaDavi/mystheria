@@ -27,7 +27,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Trim e cabos$()$(br2)Para conectar baús com espaço entre eles, use $(bold)Trims$() (o mod pode ser configurado para só aceitar trims como ligação). Para distâncias maiores use o $(bold)Inventory Cable$() e o $(bold)Inventory Cable Connector$() (que 'liga' um inventário ao cabo). Ainda precisa existir um Inventory Connector na rede. Evite fazer laços de cabo: o mod avisa 'Loop detected'."
+      "text": "$(bold)Trim e cabos$()$(br2)Para conectar baús com espaço entre eles, use $(bold)Trims$(). Para distâncias maiores use o $(bold)Inventory Cable$() e o $(bold)Inventory Cable Connector$() (que 'liga' um inventário ao cabo). Ainda precisa existir um Inventory Connector na rede. Evite fazer laços de cabo: o mod avisa 'Loop detected'."
     },
     {
       "type": "patchouli:crafting",
@@ -47,7 +47,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Terminal sem fio$()$(br2)O $(bold)Wireless Terminal$() abre um terminal já instalado dentro de um alcance em blocos. O $(bold)Advanced Wireless Terminal$() (lingote de netherite sobre o sem fio, na mesa de ferraria) alcança mais longe, e com $(bold)beacon$() de nível suficiente funciona de qualquer lugar da dimensão (ou entre dimensões). O nível exigido está nas configurações do mod. O chunk do terminal precisa estar carregado."
+      "text": "$(bold)Terminal sem fio$()$(br2)O $(bold)Wireless Terminal$() abre um terminal já instalado dentro de um alcance em blocos. O $(bold)Advanced Wireless Terminal$() (lingote de netherite sobre o sem fio, na mesa de ferraria) alcança mais longe, e com $(bold)beacon$() de nível suficiente funciona de qualquer lugar da dimensão (ou entre dimensões). O chunk do terminal precisa estar carregado."
     },
     {
       "type": "patchouli:crafting",

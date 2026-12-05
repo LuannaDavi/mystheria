@@ -22,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Dicas$()$(br2)- Ao abrir o corpo há botões para $(bold)transferir os itens$() para o seu inventário e para ver os $(bold)itens adicionais$().$(br)- A mensagem no chat com 'Teleport to death location' é um atalho clicável; se não funcionar, provavelmente exige permissão de operador (não testei).$(br)- Em dimensões perigosas (Nether, End), vá com equipamento reserva para recuperar o corpo."
+      "text": "$(bold)Dicas$()$(br2)- Ao abrir o corpo há botões para $(bold)transferir os itens$() para o seu inventário e para ver os $(bold)itens adicionais$().$(br)- A mensagem no chat com 'Teleport to death location' é um atalho clicável.$(br)- Em dimensões perigosas (Nether, End), vá com equipamento reserva para recuperar o corpo."
     }
   ]
 }

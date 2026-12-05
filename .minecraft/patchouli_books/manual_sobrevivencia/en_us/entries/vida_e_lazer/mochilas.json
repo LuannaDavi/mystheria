@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Os seis tamanhos$()$(br)Couro: 27 espaços, 1 vaga de upgrade. Cobre: 45/1. Ferro: 54/2. Ouro: 81/3. Diamante: 108/5. Netherite: 120/7.$(br2)São os valores padrão do mod; o pack não alterou nada nessa configuração."
+      "text": "$(bold)Os seis tamanhos$()$(br)Couro: 27 espaços, 1 vaga de upgrade. Cobre: 45/1. Ferro: 54/2. Ouro: 81/3. Diamante: 108/5. Netherite: 120/7."
     },
     {
       "type": "patchouli:crafting",

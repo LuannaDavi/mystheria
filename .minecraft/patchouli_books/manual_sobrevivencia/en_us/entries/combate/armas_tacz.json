@@ -46,15 +46,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Controles$()$(br2)O mod tem suas próprias teclas: $(bold)Atirar, Mirar, Recarregar, Inspecionar, Trocar modo de tiro, Customizar (acessórios), Interagir com a arma, Zoom, Golpe corpo a corpo e Rastejar$(). Mirar e rastejar podem ser configurados para 'segurar' ou 'alternar'. Também há recarga automática quando a arma esvazia."
+      "text": "$(bold)Controles$()$(br2)O mod tem suas próprias teclas: $(bold)Atirar, Mirar, Recarregar, Inspecionar, Trocar modo de tiro, Customizar (acessórios), Interagir com a arma, Zoom, Golpe corpo a corpo e Rastejar$(). Mirar e rastejar podem ser 'segurar' ou 'alternar'. Também há recarga automática quando a arma esvazia."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Acessórios$()$(br2)Passe o mouse sobre uma arma: o tooltip diz qual tecla abre os acessórios. Cada acessório informa o que muda (por exemplo, velocidade ao mirar e ao recarregar) e, com Shift, quais armas aceitam. Munições especiais (FMJ, HE, HP, Slug) são acessórios fabricados na mesa; ao remover um, precisa haver espaço livre no inventário."
+      "text": "$(bold)Acessórios$()$(br2)Passe o mouse sobre uma arma: a descrição diz qual tecla abre os acessórios. Cada acessório informa o que muda (por exemplo, velocidade ao mirar e ao recarregar) e, com Shift, quais armas aceitam. Munições especiais (FMJ, HE, HP, Slug) são acessórios fabricados na mesa; ao remover um, precisa haver espaço livre no inventário."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Alvos e testes$()$(br2)O $(bold)Carrinho com Alvo$() mostra dano e distância de cada acerto, útil para comparar armas (existe também o Alvo Humanoide para treino). Munição explosiva (como a de 40 mm) pode $(bold)quebrar blocos$() e $(bold)incendiar$() conforme a configuração do servidor, e o som dos tiros tem alcance configurável em blocos.$(br2)Comandos: $(bold)/tacz reload$() recarrega os pacotes de armas."
+      "text": "$(bold)Alvos e testes$()$(br2)O $(bold)Carrinho com Alvo$() mostra dano e distância de cada acerto, útil para comparar armas (existe também o Alvo Humanoide para treino). Munição explosiva (como a de 40 mm) pode $(bold)quebrar blocos$() e $(bold)incendiar$()."
     }
   ]
 }

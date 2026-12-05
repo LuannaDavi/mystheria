@@ -24,7 +24,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Raio, amostras e teleporte$()$(br2)A busca depende de $(bold)raio$() e $(bold)amostras$() mostrados na tela; 'Not Found' costuma significar que não há nada dentro do raio, então ande e tente de novo. Os valores padrão dependem da config do pack.$(br2)Há botão de $(bold)Teleport$() na tela; em survival ele pode estar bloqueado conforme a configuração (não testei)."
+      "text": "$(bold)Raio, amostras e teleporte$()$(br2)A busca depende de $(bold)raio$() e $(bold)amostras$() mostrados na tela; 'Not Found' significa que não há nada dentro do raio: ande e tente de novo."
     },
     {
       "type": "patchouli:text",

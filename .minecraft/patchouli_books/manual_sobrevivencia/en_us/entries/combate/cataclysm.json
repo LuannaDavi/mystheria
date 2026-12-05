@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)L_Ender's Cataclysm$()$(br)Chefes difíceis com mecânicas próprias, estruturas e equipamento forte. Fontes: textos do jar (conquistas e descrições de itens) e um guia da comunidade (craftdownunder.co) para a ordem sugerida. Confirme tudo no jogo."
+      "text": "$(bold)L_Ender's Cataclysm$()$(br)Chefes difíceis com mecânicas próprias, estruturas e equipamento forte."
     },
     {
       "type": "patchouli:text",
@@ -14,7 +14,63 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Ordem sugerida (guia da comunidade)$()$(br)1. Minichefes das masmorras e Harbinger, com equipamento de diamante avançado. 2. Netherite Monstrosity (Netherite). 3. Ignis (Netherite; solta materiais de Ignitium). 4. Ender Guardian e Ancient Remnant ficam para depois. O guia não coloca Leviathan nem Maledictus nessa ordem. Scylla (a Imperatriz da Tempestade) também aparece."
+      "text": "$(bold)Ordem sugerida$()$(br)1. Minichefes das masmorras e Harbinger, com equipamento de diamante avançado. 2. Netherite Monstrosity (Netherite). 3. Ignis (Netherite; solta materiais de Ignitium). 4. Ender Guardian e Ancient Remnant ficam para depois."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:ignis",
+      "name": "Ignis",
+      "scale": 0.5,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:netherite_monstrosity",
+      "name": "Netherite Monstrosity",
+      "scale": 0.45,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:the_harbinger",
+      "name": "The Harbinger",
+      "scale": 0.5,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:ender_guardian",
+      "name": "Ender Guardian",
+      "scale": 0.5,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:ancient_remnant",
+      "name": "Ancient Remnant",
+      "scale": 0.4,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:the_leviathan",
+      "name": "The Leviathan",
+      "scale": 0.2,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:scylla",
+      "name": "Scylla",
+      "scale": 0.45,
+      "offset": 0.0
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "cataclysm:maledictus",
+      "name": "Maledictus",
+      "scale": 0.6,
+      "offset": 0.0
     },
     {
       "type": "patchouli:text",
@@ -58,7 +114,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Materiais$()$(br)Cinzas Ardentes: 4 Dying Ember em 2x2. Lingotes de Cursium, Ignitium e Witherite saem do bloco correspondente (receita sem forma). Ignitium e Witherite são tratados como superiores à netherite, segundo o guia da comunidade."
+      "text": "$(bold)Materiais$()$(br)Cinzas Ardentes: 4 Dying Ember em 2x2. Lingotes de Cursium, Ignitium e Witherite saem do bloco correspondente (receita sem forma). Ignitium e Witherite são tratados como superiores à netherite."
     },
     {
       "type": "patchouli:crafting",
