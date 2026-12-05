@@ -1,6 +1,6 @@
 # 🐉 Mysthéria
 
-Um modpack de Minecraft focado em **fantasia, aventura e tecnologia**, com cerca de 300 mods de conteúdo (351 arquivos, contando as bibliotecas) que cobrem civilização, magia, exploração, combate, culinária e construção, tudo amarrado por uma progressão própria de missões.
+Um modpack de Minecraft focado em **fantasia, aventura e tecnologia**, com cerca de 300 mods de conteúdo (mais de 350 arquivos, contando as bibliotecas) que cobrem civilização, magia, exploração, combate, culinária e construção, tudo amarrado por uma progressão própria de missões.
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A?style=flat-square)
 ![Forge](https://img.shields.io/badge/Forge-47.4.20-3C5A99?style=flat-square)
@@ -9,7 +9,7 @@ Um modpack de Minecraft focado em **fantasia, aventura e tecnologia**, com cerca
 ## 📑 Índice
 
 1. [Requisitos](#-requisitos)
-2. [Instalação](#-instalação)
+2. [Instalação (comece pelo Git LFS)](#-instalação)
 3. [Estrutura do repositório](#-estrutura-do-repositório)
 4. [Dicas úteis](#-dicas-úteis)
 5. [Problemas conhecidos](#-problemas-conhecidos)
@@ -25,29 +25,74 @@ Um modpack de Minecraft focado em **fantasia, aventura e tecnologia**, com cerca
 |---|---|
 | **Versão do Minecraft** | 1.20.1 |
 | **Forge** | 47.4.20 |
-| **Java** | 21 ou superior |
+| **Java** | 21 ou superior (o Minecraft 1.20.1 roda em 17, mas pelo menos um mod do pack, o Spawn Animations, foi compilado para Java 21) |
+| **Git + Git LFS** | Obrigatório para baixar os mods (veja o passo 1 da instalação) |
 | **RAM recomendada** | 8-10 GB alocados no mínimo (pack pesado, com muitos mods de worldgen e efeitos visuais) |
 | **Espaço em disco** | ~5 GB (mods + resourcepacks + saves) |
+| **Download** | ~1,9 GB só de mods, baixados pelo Git LFS |
 
 ---
 
 ## 🚀 Instalação
 
-1. Coloque todos os jars de `.minecraft/mods` na pasta `mods` do seu jogo e abra o jogo **uma vez**. É esperado que dê erro: isso serve para o jogo criar as pastas de datapacks e configurações.
-2. Feche o jogo e copie as pastas `data` e `server_scripts` de `.minecraft/kubejs` para a pasta do KubeJS dentro da sua `.minecraft`.
-3. Copie as configurações básicas da pasta `.minecraft/configureddefaults`.
-4. (Recomendado) Ajuste a memória do launcher com os argumentos de `config_launcher.txt`, escolhendo a versão certa para os GB de RAM do seu PC.
+> ⚠️ **Passo principal: os `.jar` deste repositório são arquivos do Git LFS.** Se você baixar o repositório do jeito comum (botão *Download ZIP*, ou `git clone` sem o Git LFS instalado), cada `.jar` vem como um **ponteiro de texto de ~130 bytes** e não como o mod de verdade. O jogo não abre, ou acusa "mod inválido". Faça o passo 1 antes de qualquer outra coisa.
 
-> 🛠️ O repositório espelha a estrutura de uma pasta `.minecraft`, então cada caminho citado acima existe aqui com o mesmo nome.
+### 1. Baixar o pack com Git LFS (obrigatório)
 
-### ✅ Missões do FTB Quests não carregam?
+1. Instale o **Git**: [git-scm.com](https://git-scm.com). No Windows o instalador já inclui o **Git LFS**. No Linux/Mac instale também o `git-lfs` (por exemplo `sudo apt install git-lfs` ou `brew install git-lfs`).
+2. Abra um terminal e rode, **uma vez só**, `git lfs install`.
+3. Clone o repositório. O Git LFS baixa os jars de verdade durante o clone (~1,9 GB, pode demorar):
 
-As missões já estão em `.minecraft/config/ftbquests/quests/`. Se elas não aparecerem no jogo, faça este passo extra:
+   ```bash
+   git clone https://github.com/LuannaDavi/Projeto-Mine-2.git
+   ```
 
-1. Abra o jogo, crie um mundo, abra o menu do FTB Quests e ative o **modo de edição**.
-2. Crie uma missão qualquer (não precisa fazer sentido), só para a pasta de quests ser gerada.
-3. **Saia do modo de edição** em seguida, para não estragar a experiência de jogo.
-4. Copie os arquivos de `.minecraft/config/ftbquests/quests/` para a pasta do FTB Quests dentro de `config`, garantindo que os capítulos fiquem na subpasta `chapters`.
+4. **Conferência:** abra `.minecraft/mods` e olhe o tamanho dos arquivos. Os jars de verdade têm vários MB (o `L_Enders_Cataclysm-3.16.jar`, por exemplo, tem uns 128 MB). Se algum tiver ~130 bytes, é um ponteiro: entre na pasta do repositório e rode `git lfs pull`.
+
+> 📌 O botão *Download ZIP* do GitHub não serve: por padrão ele só leva os ponteiros, não os jars (a menos que o dono do repositório ligue a opção *Include Git LFS objects in archives*).
+>
+> 📌 **Se o download dos jars falhar:** o GitHub limita a banda do Git LFS (10 GiB por mês na conta gratuita), e esse limite é do repositório, somado entre todo mundo que baixa. Como o pack tem ~1,9 GB, ele estoura com poucos downloads completos. Quando estoura, o LFS fica desligado até o mês seguinte e os jars continuam como ponteiros. Se acontecer, tente de novo depois ou avise quem mantém o pack.
+>
+> 📌 Já clonou sem o LFS? Instale o Git LFS, rode `git lfs install` e depois `git lfs pull` dentro da pasta do repositório. Não precisa clonar de novo.
+
+### 2. Instalar o Forge
+
+Instale o Forge **1.20.1 (47.4.20)** com o Java da tabela de requisitos e crie uma instalação nova no seu launcher.
+
+### 3. Copiar as pastas para o jogo
+
+Copie para a pasta `.minecraft` do jogo (ou a pasta da instalação do seu launcher), **a partir de `.minecraft` do repositório**:
+
+| Pasta / arquivo | Para quê |
+|---|---|
+| `mods/` | Todos os mods (só funciona se o passo 1 deu certo) |
+| `config/` | Configurações dos mods e as **missões** (`config/ftbquests/quests/`). Substitui as configs que você já tem |
+| `defaultconfigs/` | Padrões que o Forge aplica a **mundos e configs novos** (por exemplo Recruits e Guard Villagers) |
+| `configureddefaults/` | Configurações iniciais copiadas só se ainda não existirem (inclui o `options.txt` com as teclas) |
+| `kubejs/` | A pasta **inteira**: `server_scripts`, `client_scripts`, `data`, `assets` e `config`, não só uma parte |
+| `resourcepacks/` | Resource packs (opcionais) |
+| `patchouli_books/` | Livros-guia do pack |
+| `spawnbiomes.txt`, `biggerstacks-rules.xml`, `log4j2.xml` | Ajustes soltos |
+
+> 🛠️ O repositório espelha a estrutura de uma pasta `.minecraft`, então cada caminho existe aqui com o mesmo nome. Não copie a pasta `.git`.
+
+### 4. Primeira abertura
+
+Abra o jogo. É esperado que a primeira abertura possa dar erro: se der, feche e abra de novo. Nessa abertura o Configured Defaults copia o `options.txt` (teclas e opções) **só se você ainda não tiver um**; para reaplicar, apague ou renomeie o seu `options.txt` antes.
+
+> 🌍 As configurações de `defaultconfigs/` valem só para **mundos criados depois** da instalação. Mundos antigos guardam a própria cópia em `saves/<mundo>/serverconfig/`, então edite o arquivo de lá se quiser a mudança neles.
+
+### 5. (Recomendado) Memória do launcher
+
+Ajuste a memória do launcher com os argumentos de `config_launcher.txt`, escolhendo a versão certa para os GB de RAM do seu PC.
+
+### ✅ Missões do FTB Quests não aparecem?
+
+As missões são lidas de `config/ftbquests/quests/` dentro da pasta do jogo (o FTB Quests procura exatamente esse caminho). Confira:
+
+1. Essa pasta existe e tem `data.snbt`, `chapter_groups.snbt` e a subpasta `chapters` com os capítulos.
+2. Você copiou a pasta `config` do repositório (passo 3).
+3. Se mesmo assim nada aparecer, o jeito antigo: abra o jogo, crie um mundo, ative o **modo de edição** do FTB Quests, crie uma missão qualquer só para a pasta ser gerada e **saia do modo de edição**. Depois copie os arquivos de `.minecraft/config/ftbquests/quests/` do repositório para essa pasta, garantindo que os capítulos fiquem em `chapters`.
 
 ---
 
@@ -55,23 +100,29 @@ As missões já estão em `.minecraft/config/ftbquests/quests/`. Se elas não ap
 
 | Caminho | O que tem |
 |---|---|
-| `.minecraft/mods/` | Todos os jars do modpack, numa pasta só, prontos para copiar |
+| `.minecraft/mods/` | Todos os jars do modpack, numa pasta só. **São arquivos do Git LFS**: precisam ser baixados com o Git LFS (veja a instalação) |
 | `.minecraft/config/` | Configurações de mods (Distant Horizons, Ice and Fire, Lucky Block, etc.) e as missões em `ftbquests/quests/` |
+| `.minecraft/defaultconfigs/` | Padrões do Forge para mundos e configs novos (Recruits, Guard Villagers e outros) |
 | `.minecraft/configureddefaults/` | Configurações iniciais copiadas só se ainda não existirem (inclui `options.txt` com as teclas) |
 | `.minecraft/kubejs/` | Scripts, datapacks e ajustes de loot, mobs e estruturas |
 | `.minecraft/resourcepacks/` | Resource packs opcionais |
-| `jars corrigidos/` | Cópias de jars ajustados à mão. **Não precisa baixar**, existe só por organização |
+| `.minecraft/patchouli_books/` | Livros-guia do pack (Manual de Sobrevivência) |
+| `jars corrigidos/` | Cópias de jars ajustados à mão (também são do Git LFS). **Não precisa copiar para o jogo**, existe só por organização |
 | `config_launcher.txt` | Argumentos de memória/GC para o launcher (versões de 8 GB e 16 GB) |
 | `lista-de-mods.txt` | Lista simples dos jars do pack |
-| `LISTA-DE-MODS-POR-CATEGORIA.txt` / `.pdf` | Todos os mods organizados por categoria, com o jar de cada um |
+| `LISTA-DE-MODS-POR-CATEGORIA.pdf` | Todos os mods organizados por categoria, com o jar de cada um |
 
 ### O que os scripts do KubeJS fazem
 
 - **Início de jogo:** limpam o inventário inicial e entregam o *Manual de Sobrevivência* (o livro-guia do pack).
 - **Loot:** reforçam o loot de vilas, masmorras e estruturas e dos baús de dragão.
-- **Mobs:** reduzem a frequência de spawn natural de monstros e equipam mobs e guardas.
+- **Mobs:** reduzem a frequência de spawn natural de monstros (cortando ainda mais os do **Lycanites Mobs**, para o mundo não ficar saturado de hostilidade) e equipam mobs e guardas.
 - **Infectious:** desligam a infecção e os efeitos de radiação do mod, e cortam uma entidade auxiliar que causava lag.
 - **Aether:** uma rede de segurança contra queda no vazio.
+
+### Defesa das vilas
+
+O **Guard Villagers** está configurado (em `config/guardvillagers-common.toml`) para gerar guardas também nas vilas do CTOV, Repurposed Structures e Oh The Biomes We've Gone, e o **Recruits** não substitui mais os Iron Golens por recrutas (`OverrideIronGolemSpawn = false`). Isso vale só para vilas e mundos gerados depois da configuração.
 
 ---
 
@@ -81,7 +132,7 @@ As missões já estão em `.minecraft/config/ftbquests/quests/`. Se elas não ap
   - *Camping* → equipa no Curios
   - *Traveler's Backpack* → equipa com botão direito
   - *Sophisticated Backpacks* → não precisa estar equipada, basta estar no inventário
-- **Teclas:** se o `options.txt` não funcionar dentro de `configureddefaults`, tente colocá-lo em `defaultconfigs` ou solto direto na pasta `.minecraft`. A versão para **Mac ainda não foi feita**: usuários de Mac precisam configurar as teclas manualmente.
+- **Teclas e opções:** o `options.txt` de `configureddefaults` só é copiado se você **ainda não tiver** um `options.txt`. Para reaplicar o do pack, apague ou renomeie o seu. A versão para **Mac ainda não foi feita**: usuários de Mac precisam configurar as teclas manualmente.
 - **Resource packs:** são totalmente opcionais.
 - **Distant Horizons:** vem com boa parte dos recursos reduzidos por padrão. Isso é proposital, para reduzir lag em sessões longas. Aumentar os ajustes gráficos dele pode causar quedas de performance perceptíveis.
 - **Versões de mods:** por mais que existam versões mais novas de alguns mods, o pack mantém certas versões mais antigas por compatibilidade e estabilidade.
@@ -100,7 +151,14 @@ As missões já estão em `.minecraft/config/ftbquests/quests/`. Se elas não ap
 
 ## 🗺️ Missões (FTB Quests)
 
-O pack tem uma progressão própria, organizada em **8 grupos e 28 capítulos**, cobrindo praticamente todo o conteúdo relevante. Não é só "mate X, colete Y": cada capítulo tem sua própria introdução e tom, e as recompensas misturam itens de mods diferentes. O capítulo final só abre depois de todos os outros.
+O pack tem uma progressão própria, organizada em **8 grupos, 28 capítulos e 841 missões**, cobrindo praticamente todo o conteúdo relevante. Não é só "mate X, colete Y": cada capítulo tem sua própria introdução e tom, e as recompensas misturam itens de mods diferentes.
+
+**Como a progressão funciona**
+- Os capítulos (exceto o tutorial e o final) começam trancados atrás de uma missão-porta ("Abrir Capitulo"): você entrega um item simples e o capítulo abre.
+- Dentro do capítulo, as missões formam uma árvore: aparecem aos poucos conforme você cumpre as anteriores, e há ramos paralelos, então nunca existe uma rota única obrigatória.
+- Missões de easter egg (Lucky Block, mysti e afins) nunca são requisito para avançar.
+- Cada missão avisa na descrição o que realmente é verificado; o resto é desafio sugerido.
+- O capítulo final só abre depois de todos os outros.
 
 ### 🌱 Fundamentos
 - **Primeiros Passos** - o tutorial do pack: mochilas, sono e acampamento, cozinha, estações do ano, combate, encantamento e os primeiros feitiços.
@@ -150,7 +208,7 @@ O pack tem uma progressão própria, organizada em **8 grupos e 28 capítulos**,
 
 ## 🎒 O que tem pra fazer no pack
 
-Um raio-x dos mods que mais moldam a experiência: os que trazem mundos, criaturas, itens e sistemas novos de verdade. Bibliotecas, compats e mods só de script ficaram de fora desta lista. A lista completa, por categoria, está em [`LISTA-DE-MODS-POR-CATEGORIA.txt`](LISTA-DE-MODS-POR-CATEGORIA.txt) (também em PDF).
+Um raio-x dos mods que mais moldam a experiência: os que trazem mundos, criaturas, itens e sistemas novos de verdade. Bibliotecas, compats e mods só de script ficaram de fora desta lista. A lista completa, por categoria, está em [`LISTA-DE-MODS-POR-CATEGORIA.pdf`](LISTA-DE-MODS-POR-CATEGORIA.pdf).
 
 ### 🌍 Mundos e exploração
 
