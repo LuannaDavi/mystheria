@@ -1,5 +1,9 @@
 // ============================================================
-// clear_starter_junk.js  --  v9  (baseado na v8)
+// clear_starter_junk.js  --  v10 (baseado na v9)
+// Novidade v10: junto com o Manual de Sobrevivencia, entrega o item
+// 'bookofdragons:book_of_dragons' (o Manual de Dragoes), para ninguem ficar
+// sem ele. A conquista raiz do mod dispara por inventory_changed, entao ela
+// tambem e concedida.
 // Mudancas em relacao a v8:
 //  1) O marcador agora e POR JOGADOR (chave 'pack_setup_<uuid>' nos dados do mundo),
 //     nao mais um unico marcador do mundo. Assim, em servidor/LAN, cada pessoa
@@ -57,9 +61,11 @@ ServerEvents.tick(event => {
             console.info('[clear_starter] ' + e.nome + ' passo ' + e.passos + '/' + PASSOS_TOTAIS)
             if (e.passos >= PASSOS_TOTAIS) {
                 e.player.give(Item.of('patchouli:guide_book', { 'patchouli:book': LIVRO_ID }))
+                e.player.give(Item.of('bookofdragons:book_of_dragons'))
                 e.player.server.overworld().getPersistentData().putBoolean(chave(e.player), true)
                 e.player.tell(Text.gold('Seu inventário foi limpo dos itens de tutorial padrão dos mods.'))
                 e.player.tell(Text.gold('Você recebeu o Manual de Sobrevivência do modpack!'))
+                e.player.tell(Text.gold('Você também recebeu o Book of Dragons (Manual de Dragões).'))
                 console.info('[clear_starter] FIM: livro entregue a ' + e.nome)
                 ESTADO.fila.splice(i, 1)
             }
