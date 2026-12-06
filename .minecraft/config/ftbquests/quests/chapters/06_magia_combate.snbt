@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -70,8 +70,8 @@
 				type: "item"
 			}]
 			title: "Arquétipo Mágico"
-			x: 2.0d
-			y: 0.0d
+			x: -1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -123,17 +123,19 @@
 				}
 			]
 			title: "Segundo Grau"
-			x: 4.5d
-			y: 0.0d
+			x: 1.5d
+			y: -3d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["25044E0CCB54F0B9"]
 			description: [
 				"§7Iron's Spellbooks tem feitiços de diferentes escolas:"
 				"§7Fogo, Gelo, Raio, Cura, Sangue, Sombra..."
 				""
 				"§eConsiga um Enchanted Spell Book (tier diamante) e construa um Scroll Forge"
 				"§epra criar seus próprios pergaminhos de feitiço."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Tombe bosses e explore masmorras pra encontrar pergaminhos"
 				"§7raros de escolas poderosas! O jogo não verifica quais feitiços você"
@@ -144,9 +146,8 @@
 			id: "4D0000000000001B"
 			rewards: [
 				{
-					count: 5
 					id: "4D0000000000001C"
-					item: "minecraft:experience_bottle"
+					item: "irons_spellbooks:fire_upgrade_orb"
 					type: "item"
 				}
 				{
@@ -174,11 +175,11 @@
 				}
 			]
 			title: "Mestre de Múltiplas Escolas"
-			x: 6.5d
-			y: 0.0d
+			x: -5.5d
+			y: -3d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["7AF8D83397895DEA"]
 			description: [
 				"§7Existe uma escola que potencializa armas usando energia"
 				"§7cósmica de verdade."
@@ -187,6 +188,8 @@
 				""
 				"§eConstrua um §eStar Monolith §7e ative-o."
 				"§eForje uma peça de armadura §eLunar Stone §7ou §eSolar Crystal§7."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Lunar Stone é defensivo, Solar Crystal é ofensivo!"
 				"§7Acompanhe as fases com Enhanced Celestials para maximizar o efeito."
@@ -226,11 +229,11 @@
 				}
 			]
 			title: "Magia Celestial"
-			x: 8.5d
-			y: 0.0d
+			x: 4.5d
+			y: -8d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["51914A33EF674D78"]
 			description: [
 				"§7Existe um sistema de habilidades"
 				"§7que crescem com uso — magia inclusa!"
@@ -245,9 +248,8 @@
 			id: "4D0000000000003B"
 			rewards: [
 				{
-					count: 5
 					id: "4D0000000000003C"
-					item: "minecraft:experience_bottle"
+					item: "irons_spellbooks:ice_upgrade_orb"
 					type: "item"
 				}
 				{
@@ -263,11 +265,11 @@
 				type: "item"
 			}]
 			title: "Maestria nas Artes"
-			x: 11.0d
-			y: 0.0d
+			x: 5.5d
+			y: 3d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["30AD12B86D097D1F"]
 			description: [
 				"§7Existem artefatos mágicos poderosos escondidos em baús de dungeons."
 				"§eEncontre 2 Relics diferentes: o Bastion Ring e o Arrow Quiver."
@@ -286,9 +288,9 @@
 					type: "item"
 				}
 				{
-					count: 5
+					count: 3
 					id: "4D00000000000041"
-					item: "minecraft:experience_bottle"
+					item: "tconstruct:cobalt_ingot"
 					type: "item"
 				}
 				{
@@ -311,11 +313,11 @@
 				}
 			]
 			title: "Caçador de Relíquias"
-			x: 13.0d
-			y: 0.0d
+			x: 10.5d
+			y: 6d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["0F661DE87FAB8E45"]
 			description: [
 				"§7O mod Artifacts esconde relíquias em acampamentos, dungeons e baús, e"
 				"§7ainda tem baús que mordem."
@@ -331,9 +333,9 @@
 			optional: true
 			rewards: [
 				{
-					count: 8
+					count: 3
 					id: "DEF87B257CAEEF89"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -364,11 +366,11 @@
 				}
 			]
 			title: "Arqueólogo Amador"
-			x: -2d
-			y: 0d
+			x: -10.5d
+			y: -6d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D00000000000049", "5090DF98972CA3FF"]
 			description: [
 				"§7As luas viraram eventos de verdade no céu."
 				"§7Durante a §cLua de Sangue§7, os mobs ficam mais fortes,"
@@ -377,6 +379,8 @@
 				""
 				"§eSobreviva a uma §cLua de Sangue §7e colete um"
 				"§eMeteoro §7que cai durante o evento."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Feitiços de área do §eArs Nouveau §7são ideais."
 				"§7Prepare §eSource Jars §7extras — você vai conjurar muito."
@@ -392,9 +396,9 @@
 			id: "4D00000000000051"
 			rewards: [
 				{
-					count: 8
+					count: 2
 					id: "4D00000000000053"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:alloy_reinforced"
 					type: "item"
 				}
 				{
@@ -410,11 +414,11 @@
 				type: "item"
 			}]
 			title: "Lua de Sangue"
-			x: -4.5d
-			y: 0.0d
+			x: -7.5d
+			y: -13d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D0000000000003F", "5090DF98972CA3FF"]
 			description: [
 				"§7A fusão entre magia e tecnologia é rara, mas poderosa."
 				"§7O §ePlenty of Golems §7deixa você criar golems temáticos"
@@ -435,9 +439,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "4D00000000000058"
-					item: "minecraft:experience_bottle"
+					item: "create:precision_mechanism"
 					type: "item"
 				}
 				{
@@ -453,11 +457,11 @@
 				type: "item"
 			}]
 			title: "Criador de Golems"
-			x: -6.5d
-			y: 0.0d
+			x: 15d
+			y: 0d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D00000000000017"]
 			description: [
 				"§7Existem duas armaduras opostas nessa escola: Solar Crystal"
 				"§7(ofensiva, queima quem te acerta) e Lunar Stone (defensiva,"
@@ -505,11 +509,11 @@
 				type: "item"
 			}]
 			title: "Armadura Celestial"
-			x: -8.5d
-			y: 0.0d
+			x: -3d
+			y: 5.5d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D00000000000090"]
 			description: [
 				"§7Nenhuma dessas lâminas é básica — cada uma tem nome,"
 				"§7personalidade e um conjunto de habilidades só dela."
@@ -558,11 +562,11 @@
 				type: "advancement"
 			}]
 			title: "Frostbound"
-			x: -11.0d
-			y: 0.0d
+			x: 3d
+			y: -5.5d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D0000000000003B"]
 			description: [
 				"§7§eSolaris §7é uma lâmina de fogo puro. Um giro em chamas"
 				"§7queima tudo ao redor, e um avanço deixa um rastro de"
@@ -606,11 +610,11 @@
 				type: "advancement"
 			}]
 			title: "Solaris"
-			x: -13.0d
-			y: 0.0d
+			x: 8d
+			y: 4.5d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D0000000000001B"]
 			description: [
 				"§7§eAquaflora §7é uma arma floral que penetra fileiras"
 				"§7inteiras de inimigos com uma série de estocadas."
@@ -657,11 +661,11 @@
 				type: "advancement"
 			}]
 			title: "Aquaflora"
-			x: 0.0d
-			y: 2.5d
+			x: -8d
+			y: -4.5d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["1B7C2AAA102785A3"]
 			description: [
 				"§7§eBreezebreaker §7é uma arma de vento de altíssimo risco:"
 				"§7enquanto equipada, você ganha um pulo enorme e imunidade"
@@ -705,11 +709,11 @@
 				type: "advancement"
 			}]
 			title: "Breezebreaker"
-			x: 0.0d
-			y: 5.0d
+			x: -6d
+			y: 10.5d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["32B776698697A5FD"]
 			description: [
 				"§7§eCrescentia §7é uma arma lunar que dispara uma barragem"
 				"§7de golpes acompanhada de um show de fogos de artifício —"
@@ -753,11 +757,11 @@
 				type: "advancement"
 			}]
 			title: "Crescentia"
-			x: 0.0d
-			y: 8.0d
+			x: -4.5d
+			y: 8d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D0000000000003F", "5090DF98972CA3FF"]
 			description: [
 				"§7§eKeres §7é a lâmina mais sombria dessa coleção — ela se"
 				"§7alimenta de sangue. Suas habilidades ignoram armadura"
@@ -806,11 +810,11 @@
 				type: "advancement"
 			}]
 			title: "§4§lKeres"
-			x: 0.0d
-			y: 10.5d
+			x: 7.5d
+			y: 13d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D0000000000002E"]
 			description: [
 				"§7§ePoltergeist §7esmaga o chão causando dano em área — e"
 				"§7depois de 10 golpes consecutivos, entra na 'Aberrant Form':"
@@ -855,11 +859,11 @@
 				type: "advancement"
 			}]
 			title: "Poltergeist"
-			x: 0.0d
-			y: 13.0d
+			x: 6d
+			y: -10.5d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["4D00000000000049", "5090DF98972CA3FF"]
 			description: [
 				"§7§eRainfall Serenity §7não é uma espada — é um arco. Ao"
 				"§7soltar totalmente carregado, dispara um laser que atravessa"
@@ -904,11 +908,11 @@
 				type: "advancement"
 			}]
 			title: "§b§lRainfall Serenity"
-			x: 0.0d
-			y: -2.5d
+			x: -15d
+			y: 0d
 		}
 		{
-			dependencies: ["0138F0FE80024B05"]
+			dependencies: ["5090DF98972CA3FF", "4D0000000000003F"]
 			description: [
 				"§7Acima do Celestial existe o §eSupernal §7— fusão de Celestial"
 				"§7Netherite com os núcleos mais raros do mod. É o material"
@@ -944,8 +948,8 @@
 				type: "advancement"
 			}]
 			title: "O Poder Supernal"
-			x: 0.0d
-			y: -5.0d
+			x: -7.5d
+			y: 13d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -990,31 +994,30 @@
 				}
 			]
 			title: "Feitiçaria a Serviço da Colônia"
-			x: 0.0d
-			y: -10.5d
+			x: 3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
 			description: [
-				"§7A Creative Bookshelf potencializa sua mesa de encantamento"
-				"§7melhor que uma estante comum. E o Ancient Book guarda o"
-				"§7conhecimento de um encantamento específico — leia, replique,"
-				"§7e aplique em outro item sem gastar níveis do zero."
+				"§7Quinze Estantes de Livros ao redor da mesa de encantamento liberam o nível máximo (30)."
 				""
-				"§eConstrua uma Creative Bookshelf e obtenha um Ancient Book."
+				"§eReúna 15 Estantes de Livros."
+				""
+				"§6Dica: §7deixe um bloco de espaço entre a mesa e cada estante."
 			]
 			hide_until_deps_complete: true
-			icon: "immersiveenchanting:ancient_book"
+			icon: "minecraft:bookshelf"
 			id: "25044E0CCB54F0B9"
 			rewards: [
 				{
 					id: "6E97D34B4D580941"
-					item: "immersiveenchanting:music_disc_arcane_memories"
+					item: "minecraft:music_disc_relic"
 					type: "item"
 				}
 				{
 					id: "00A6F8D6339C343E"
-					item: "immersiveenchanting:music_disc_biblioclasm"
+					item: "minecraft:music_disc_otherside"
 					type: "item"
 				}
 				{
@@ -1069,19 +1072,15 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "668406D4FF514CA6"
-					item: "immersiveenchanting:creative_bookshelf"
-					type: "item"
-				}
-				{
-					id: "6AC34BCC3AB008D5"
-					item: "immersiveenchanting:ancient_book"
+					count: 15L
+					id: "01B45F244B538F33"
+					item: "minecraft:bookshelf"
 					type: "item"
 				}
 			]
 			title: "Biblioteca Viva"
-			x: 0.0d
-			y: -13.0d
+			x: -3d
+			y: -1.5d
 		}
 	]
 	title: "§cMagia de Batalha"

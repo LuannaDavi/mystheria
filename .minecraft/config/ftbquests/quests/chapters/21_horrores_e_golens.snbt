@@ -57,7 +57,12 @@
 				{
 					id: "22A9C016FDDCF3A7"
 					type: "xp"
-					xp: 200
+					xp: 800
+				}
+				{
+					id: "216D31EA112D6D89"
+					item: "minecraft:shulker_box"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -83,8 +88,8 @@
 				}
 			]
 			title: "Bem-vindo ao Caos"
-			x: 3.5d
-			y: 0d
+			x: -1d
+			y: 3d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -108,7 +113,13 @@
 				{
 					id: "5DA22E32C1861630"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 8
+					id: "E3B5F89A612D10CA"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -134,11 +145,11 @@
 				}
 			]
 			title: "Ferraria das Trevas"
-			x: 1d
-			y: 3.5d
+			x: 1.5d
+			y: 3d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["451F9E5C7985593B"]
 			description: [
 				"§7Um verdadeiro escudeiro das trevas não se contenta com uma"
 				"§7arma só — e a Nightmare Armor completa é o ápice da proteção"
@@ -192,11 +203,11 @@
 				}
 			]
 			title: "Arsenal e Armadura Completos"
-			x: -3d
-			y: 2d
+			x: -6.5d
+			y: 6.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["292650BE2C0081D7"]
 			description: [
 				"§7Os elixires por aqui vão muito além de cura — vampirismo,"
 				"§7proteção contra insetos, e transmutação de espíritos fazem"
@@ -218,7 +229,21 @@
 				{
 					id: "2B49F508AB15D9CE"
 					type: "xp"
-					xp: 500
+					xp: 1100
+				}
+				{
+					id: "7B50E81A1E744A5D"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:power"
+								lvl: 5
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -250,8 +275,8 @@
 				}
 			]
 			title: "Alquimia Sombria"
-			x: -3d
-			y: -2d
+			x: -5.5d
+			y: 3d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -302,8 +327,8 @@
 				}
 			]
 			title: "Bombas e Explosivos"
-			x: 1d
-			y: -3.5d
+			x: -3d
+			y: -1d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -331,7 +356,13 @@
 				{
 					id: "0C4EAE73DD1A0DDD"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 8
+					id: "01311B3000B6AB7C"
+					item: "minecraft:lantern"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -363,11 +394,11 @@
 				}
 			]
 			title: "Doces Amaldiçoados"
-			x: 6.5d
-			y: 2.5d
+			x: 3d
+			y: 1d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["4778145E8EE0EC47"]
 			description: [
 				"§7O Bonescaller convoca esqueletos bebês do nada — mate o"
 				"§7original e o supremo, e depois faça seu próprio bastão pra"
@@ -387,9 +418,9 @@
 			id: "544AE388EDFB1A1E"
 			rewards: [
 				{
-					count: 16
+					count: 3
 					id: "12805A72F2854814"
-					item: "minecraft:bone"
+					item: "iceandfire:dragonbone"
 					type: "item"
 				}
 				{
@@ -421,11 +452,11 @@
 				}
 			]
 			title: "Caçador de Ossos"
-			x: 3.5d
-			y: 6d
+			x: 4.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["4778145E8EE0EC47"]
 			description: [
 				"§7A Mãe das Aranhas comanda um exército, o Phantom Creeper"
 				"§7se divide quando atacado, e as armadilhas de Dire Hound"
@@ -473,11 +504,11 @@
 				}
 			]
 			title: "Aranhas e Armadilhas"
-			x: -1d
-			y: 7d
+			x: 1.5d
+			y: 6d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["292650BE2C0081D7"]
 			description: [
 				"§7Nem todo zumbi por aqui é genérico. Tem palhaço,"
 				"§7pescador, lenhador e um que só quer bater com um machado."
@@ -503,7 +534,13 @@
 				{
 					id: "6FE508557499310C"
 					type: "xp"
-					xp: 400
+					xp: 1000
+				}
+				{
+					count: 4
+					id: "971DCA2F86FDB60C"
+					item: "born_in_chaos_v1:dark_metal_ingot"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -535,11 +572,11 @@
 				}
 			]
 			title: "Zumbis Peculiares"
-			x: -5.5d
-			y: 4.5d
+			x: -4.5d
+			y: -4.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["13B4FEB446A0BDDC"]
 			description: [
 				"§7Existem ameaças que caçam você de volta por aqui."
 				"§7O Nightmare Stalker persegue, o Lifestealer rouba sua vida,"
@@ -554,9 +591,9 @@
 			id: "5738D08AD773586A"
 			rewards: [
 				{
-					count: 2
+					count: 8
 					id: "031DD1A373C964EF"
-					item: "minecraft:ghast_tear"
+					item: "mysticalagriculture:tertium_essence"
 					type: "item"
 				}
 				{
@@ -588,11 +625,11 @@
 				}
 			]
 			title: "Caçado pela Escuridão"
-			x: -7d
-			y: 0d
+			x: -4.5d
+			y: -8d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["4072AA9DC2D9C442"]
 			description: [
 				"§7O Spirit Guide leva almas pro além — mas antes disso, você"
 				"§7pode pegar o sombrero dele. Enquanto isso, os túmulos dos"
@@ -626,7 +663,13 @@
 				{
 					id: "4457710A46CD85E4"
 					type: "xp"
-					xp: 800
+					xp: 1050
+				}
+				{
+					count: 8
+					id: "35F0ADBADB8ADF3F"
+					item: "minecraft:amethyst_shard"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -658,11 +701,11 @@
 				}
 			]
 			title: "A Passagem dos Mortos"
-			x: -5.5d
-			y: -4.5d
+			x: 2.5d
+			y: -9d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["13B4FEB446A0BDDC"]
 			description: [
 				"§7A família Pumpkinhead comanda um pequeno exército montado."
 				"§7Lord e Sir são os dois cavaleiros — e você também pode criar"
@@ -682,9 +725,9 @@
 			id: "69416B4F2C606B84"
 			rewards: [
 				{
-					count: 4
+					count: 8
 					id: "6A3FBBA13FC0578E"
-					item: "minecraft:carved_pumpkin"
+					item: "mysticalagriculture:imperium_essence"
 					type: "item"
 				}
 				{
@@ -716,11 +759,11 @@
 				}
 			]
 			title: "Abóboras Malignas"
-			x: -1d
-			y: -7d
+			x: -9d
+			y: -2.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["544AE388EDFB1A1E"]
 			description: [
 				"§7Esse canto do mundo tem um lado colecionador: chapéus únicos,"
 				"§7charms mágicos e até uma trilha sonora própria pra quem"
@@ -756,7 +799,21 @@
 				{
 					id: "6962B638BDC7D505"
 					type: "xp"
-					xp: 900
+					xp: 1500
+				}
+				{
+					id: "C3EF3EB2C97722D0"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:feather_falling"
+								lvl: 4
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -794,11 +851,11 @@
 				}
 			]
 			title: "Chapéus e Curiosidades"
-			x: 3.5d
-			y: -6d
+			x: 6.5d
+			y: 6.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["5738D08AD773586A", "250A283D5D9B4DC9"]
 			description: [
 				"§7Faça travessuras suficientes e o próprio Krampus vem atrás"
 				"§7de você — algo que, convenhamos, não é exatamente um Papai"
@@ -841,11 +898,11 @@
 				}
 			]
 			title: "Krampus e o Natal Errado"
-			x: 6.5d
-			y: -2.5d
+			x: -3d
+			y: -12d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["5738D08AD773586A", "69416B4F2C606B84"]
 			description: [
 				"§7No fundo do lago, nas trincheiras e num vórtice de pura"
 				"§7escuridão vivem as ameaças mais sérias dessas terras."
@@ -909,11 +966,11 @@
 				}
 			]
 			title: "§c§lHorrores do Caos"
-			x: 10.5d
-			y: 0d
+			x: -8.5d
+			y: -8.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["1DEEC0F2966A28B9"]
 			description: [
 				"§7Guardiões adormecidos ficam espalhados por biomas"
 				"§7específicos — cada um feito do material que domina aquele"
@@ -930,15 +987,19 @@
 			id: "6317914B03557B91"
 			rewards: [
 				{
-					count: 32
 					id: "19583C4A178D0ACA"
-					item: "minecraft:sand"
+					item: "create:goggles"
 					type: "item"
 				}
 				{
 					id: "3645A6BB502CF126"
 					type: "xp"
-					xp: 500
+					xp: 1100
+				}
+				{
+					id: "4418B86EE264FC18"
+					item: "minecraft:shulker_box"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -976,11 +1037,11 @@
 				}
 			]
 			title: "Desperte os Golens Adormecidos"
-			x: 9.5d
-			y: 5d
+			x: 5.5d
+			y: -3d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["79FC80815C522EEE"]
 			description: [
 				"§7Nem todo golem segue o padrão dos 'Firsts'. Obsidiana,"
 				"§7ametista, carvalho negro e um gigante de espruce inteiro"
@@ -994,15 +1055,20 @@
 			id: "215FFAAD46A8A008"
 			rewards: [
 				{
-					count: 6
 					id: "4B9CD156D8F0C57C"
-					item: "minecraft:amethyst_shard"
+					item: "sophisticatedbackpacks:pickup_upgrade"
 					type: "item"
 				}
 				{
 					id: "473AFDDEF45F5D2C"
 					type: "xp"
-					xp: 600
+					xp: 850
+				}
+				{
+					count: 8
+					id: "5B13157E66FFC615"
+					item: "minecraft:tinted_glass"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1035,10 +1101,10 @@
 			]
 			title: "Golens Especiais e o Gigante"
 			x: 6d
-			y: 8.5d
+			y: 1.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["451F9E5C7985593B"]
 			description: [
 				"§7Nem todo golem quer ser seu amigo. O Guardian of the Deep"
 				"§7e o Ancient of Prismarine são hostis de verdade — e o"
@@ -1053,9 +1119,8 @@
 			id: "79260B3DBF303B6E"
 			rewards: [
 				{
-					count: 8
 					id: "47299F0CE03C9EA5"
-					item: "minecraft:prismarine_crystals"
+					item: "sophisticatedbackpacks:stack_upgrade_starter_tier"
 					type: "item"
 				}
 				{
@@ -1087,8 +1152,8 @@
 				}
 			]
 			title: "Guardiões Perigosos"
-			x: 1.5d
-			y: 10.5d
+			x: -9d
+			y: 2.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1112,7 +1177,13 @@
 				{
 					id: "4A5A1829F7395BAB"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 8
+					id: "CA5FC31F6CCBF355"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1138,11 +1209,11 @@
 				}
 			]
 			title: "Golem Empilhado"
-			x: -3.5d
-			y: 10d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["1DEEC0F2966A28B9"]
 			description: [
 				"§7O Dispenser Golem já é útil sozinho — mas com as runas"
 				"§7certas, ele vira uma pequena torre de defesa personalizada."
@@ -1182,78 +1253,11 @@
 				}
 			]
 			title: "Arsenal do Dispenser"
-			x: -8d
-			y: 7d
+			x: 1.5d
+			y: -6d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
-			description: [
-				"§7Alguns golems não lutam — trabalham. Um golem de encantar,"
-				"§7um de biblioteca, e três de ferraria (ferro, ouro e diamante)"
-				"§7tornam a vida muito mais fácil. E tem também o Peter"
-				"§7o'Lantern, que só existe pra ser esquisito mesmo."
-				""
-				"§eConsiga: Smithing Golem (Iron/Gold/Diamond), Enchanting"
-				"§eGolem, Bookshelf Golem e um Peter o'Lantern."
-				"§8§o(Um golem chamado Peter. Ninguém sabe explicar,"
-				"§8§oninguém pediu satisfação.)"
-			]
-			hide_until_deps_complete: true
-			icon: "plenty_of_golems:smithing_golem_diamond_spawn_egg"
-			id: "7E7D021CBF3BEF82"
-			rewards: [
-				{
-					count: 4
-					id: "7849A8EF361F8118"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					id: "560858D74B56FC3C"
-					type: "xp"
-					xp: 500
-				}
-			]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [
-				{
-					id: "45D059FAF86310A5"
-					item: "plenty_of_golems:smithing_golem_iron_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "72154A84BE0BBE48"
-					item: "plenty_of_golems:smithing_golem_gold_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "021C4A36A795D5EF"
-					item: "plenty_of_golems:smithing_golem_diamond_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "6157D6031A1595DD"
-					item: "plenty_of_golems:enchanting_golem_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "72103AC5DE2B2984"
-					item: "plenty_of_golems:bookshelf_golem_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "62079F1FBD916EB3"
-					item: "plenty_of_golems:peter_o_lantern"
-					type: "item"
-				}
-			]
-			title: "Golens Utilitários"
-			x: -10d
-			y: 2.5d
-		}
-		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["27A1D3CFCC2FB037"]
 			description: [
 				"§7Os \"Primeiros\" são golems ancestrais — Basalto, Areia,"
 				"§7Tundra e Vila, cada um guardião de um bioma que o mod"
@@ -1275,7 +1279,13 @@
 				{
 					id: "18926B1B909925CF"
 					type: "xp"
-					xp: 500
+					xp: 1100
+				}
+				{
+					count: 2
+					id: "7C458E80B40E6E16"
+					item: "minecraft:end_crystal"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1307,11 +1317,11 @@
 				}
 			]
 			title: "Os Primeiros"
-			x: -10d
-			y: -2.5d
+			x: 2.5d
+			y: 9d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["215FFAAD46A8A008"]
 			description: [
 				"§7Concreto colorido ganhou vida — vermelho, azul e verde,"
 				"§7cada um do tamanho de uma parede inteira andando."
@@ -1329,7 +1339,21 @@
 				{
 					id: "71B4CA36F8C85828"
 					type: "xp"
-					xp: 350
+					xp: 950
+				}
+				{
+					id: "89073517A6A781C9"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:channeling"
+								lvl: 1
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1360,11 +1384,11 @@
 				}
 			]
 			title: "Golens de Concreto e Andesito"
-			x: -8d
-			y: -7d
+			x: 9d
+			y: 2.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["6317914B03557B91"]
 			description: [
 				"§7Obsidiana, Nether e Endstone — três materiais raros que"
 				"§7ganharam guardiões próprios, cada um só encontrado no"
@@ -1383,7 +1407,21 @@
 				{
 					id: "5AFA6C5DA6A1B44D"
 					type: "xp"
-					xp: 400
+					xp: 1000
+				}
+				{
+					id: "AB8C96772493059B"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:thorns"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1408,11 +1446,11 @@
 				}
 			]
 			title: "Golens de Material Nobre"
-			x: -3.5d
-			y: -10d
+			x: 6.5d
+			y: -6.5d
 		}
 		{
-			dependencies: ["3EDBAEFA26F24379"]
+			dependencies: ["6317914B03557B91"]
 			description: [
 				"§7Slicer corta rápido, Flockersket atira de longe, e"
 				"§7Necromins comanda os dois — um pequeno exército de ossos"
@@ -1431,7 +1469,13 @@
 				{
 					id: "0867F61DC9DBFADE"
 					type: "xp"
-					xp: 400
+					xp: 650
+				}
+				{
+					count: 2
+					id: "BF6F5CB2099C3A58"
+					item: "minecraft:cake"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1456,111 +1500,8 @@
 				}
 			]
 			title: "Pequeno Exército de Ossos"
-			x: 1.5d
-			y: -10.5d
-		}
-		{
-			dependencies: ["3EDBAEFA26F24379"]
-			description: [
-				"§7Nem todo golem quer briga. Composter, Vela, Feno, Mel"
-				"§7e Melancia são golems utilitários — cada um automatiza"
-				"§7uma tarefinha doméstica que ninguém gosta de fazer."
-				""
-				"§6Dica: §7esses golems são pacíficos — se defendem quando"
-				"§7atacados, mas não perseguem o jogador."
-			]
-			hide_until_deps_complete: true
-			icon: "minecraft:composter"
-			id: "39A08BE200601254"
-			rewards: [
-				{
-					count: 8
-					id: "193F3F32B9A59AB8"
-					item: "minecraft:bone_meal"
-					type: "item"
-				}
-				{
-					id: "24ABE9C69C48BC93"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "70D9B20BD9D3BA4F"
-					item: "plenty_of_golems:composter_golem_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "4C1FA16EBCAA4BF6"
-					item: "plenty_of_golems:candle_golem_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "4016F3B53E7EED89"
-					item: "plenty_of_golems:hay_golem_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "3299EDCACB858C29"
-					item: "plenty_of_golems:honey_golem_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "21A52238D3321A36"
-					item: "plenty_of_golems:melon_golem_spawn_egg"
-					type: "item"
-				}
-			]
-			title: "Golens da Casa"
-			x: 6d
-			y: -8.5d
-		}
-		{
-			dependencies: ["3EDBAEFA26F24379"]
-			description: [
-				"§7Carvalho Escuro, Tábua de Selva, Tijolo de Barro — cada"
-				"§7bioma florestal ganhou seu próprio golem de construção,"
-				"§7feito literalmente do material que está por perto."
-			]
-			hide_until_deps_complete: true
-			icon: "minecraft:dark_oak_planks"
-			id: "63DEAF1339BB8407"
-			rewards: [
-				{
-					count: 16
-					id: "0AF7FD65D4DC7B3D"
-					item: "minecraft:dark_oak_log"
-					type: "item"
-				}
-				{
-					id: "6D982D1C4CC4793B"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "062F086A6A1DC8F1"
-					item: "plenty_of_golems:dark_oak_golem_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "7D8DD5849BDEC69E"
-					item: "plenty_of_golems:jungle_plank_golem_spawn_egg"
-					type: "item"
-				}
-				{
-					id: "21B4D95733A0910D"
-					item: "plenty_of_golems:mud_brick_golem_spawn_egg"
-					type: "item"
-				}
-			]
-			title: "Golens de Madeira e Barro"
-			x: 9.5d
-			y: -5d
+			x: 9d
+			y: -2.5d
 		}
 	]
 	title: "§4§lHorrores e Golens"

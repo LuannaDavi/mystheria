@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 14.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["68B8AFCF615C3DAC"]
@@ -81,11 +81,11 @@
 				type: "item"
 			}]
 			title: "Fundação da Colônia"
-			x: 3.5d
-			y: 13.5d
+			x: -3d
+			y: 0d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000002"]
 			description: [
 				"§7O §eBuilder §7é o primeiro colonizador que você precisa."
 				"§7Ele constrói os edifícios da colônia com os materiais que você entrega."
@@ -134,17 +134,19 @@
 				}
 			]
 			title: "O Primeiro Construtor"
-			x: 7.0d
-			y: 12.0d
+			x: -6d
+			y: 0d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["25873E8214A5575E"]
 			description: [
 				"§7Uma colônia precisa de comida para sobreviver."
 				"§7O §eFarmer §7e o §eFisherman §7garantem o sustento."
 				""
 				"§eCrie e construa um §eFarmer's Hut §7na colônia."
 				"§eCrie e construa um §eFisherman's Hut §7também."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7O Farmer precisa de espaço para plantar ao redor!"
 				"§7Coloque o Fisherman perto de um lago ou rio."
@@ -188,11 +190,11 @@
 				}
 			]
 			title: "Sustento da Colônia"
-			x: 10.0d
-			y: 10.0d
+			x: 12d
+			y: -3d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B0000000000000C"]
 			description: [
 				"§7Uma colônia próspera é um alvo. Sem guardas, seus cidadãos"
 				"§7viram vítimas dos primeiros mobs que passarem pela vizinhança."
@@ -207,9 +209,8 @@
 			id: "7B00000000000011"
 			rewards: [
 				{
-					count: 8
 					id: "7B00000000000012"
-					item: "minecraft:iron_ingot"
+					item: "sophisticatedbackpacks:tool_swapper_upgrade"
 					type: "item"
 				}
 				{
@@ -244,16 +245,18 @@
 				}
 			]
 			title: "Guarnição Defensiva"
-			x: 12.0d
-			y: 7.0d
+			x: 15d
+			y: -2d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B0000000000000C"]
 			description: [
 				"§7Existem novos tipos de trabalhadores pra colônia."
 				"§7Mineradores, lenhadores e artesões especializados!"
 				""
 				"§eCrie e construa uma Mine pra seu Miner."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7O Miner pode minerar até Y=-50 com upgrades!"
 				"§7Configure níveis de mineração pra maximizar recursos —"
@@ -290,11 +293,11 @@
 				type: "item"
 			}]
 			title: "Mineradores da Colônia"
-			x: 13.5d
-			y: 3.5d
+			x: 10d
+			y: -11.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["3BBB4B9BE11C62D1"]
 			description: [
 				"§7Existem anões trabalhadores por aí."
 				"§7Eles mineram recursos e forjam Dwarven Steel — um material"
@@ -313,9 +316,8 @@
 			id: "7B00000000000020"
 			rewards: [
 				{
-					count: 16
 					id: "7B00000000000021"
-					item: "minecraft:iron_ingot"
+					item: "artifacts:cloud_in_a_bottle"
 					type: "item"
 				}
 				{
@@ -338,11 +340,11 @@
 				type: "item"
 			}]
 			title: "Os Anões Trabalham"
-			x: 14.0d
-			y: 0.0d
+			x: 16d
+			y: 8.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["37231F0634C38A58", "7B00000000000016"]
 			description: [
 				"§7Existe uma guilda de mercadores com sistema de comércio"
 				"§7e progressão de NPCs mercadores espalhados pelo mundo."
@@ -382,11 +384,11 @@
 				type: "item"
 			}]
 			title: "Guilda dos Mercadores"
-			x: 13.5d
-			y: -3.5d
+			x: 10.5d
+			y: 15d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["461CD41AA65C9793"]
 			description: [
 				"§7Existe um botão de ciclo na tela de"
 				"§7negociação dos aldeões — clique para resetar as ofertas!"
@@ -434,9 +436,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "7B0000000000002B"
-					item: "minecraft:emerald"
+					item: "artifacts:night_vision_goggles"
 					type: "item"
 				}
 				{
@@ -453,11 +454,11 @@
 				type: "advancement"
 			}]
 			title: "Mestre do Comércio"
-			x: 12.0d
-			y: -7.0d
+			x: -13.5d
+			y: 12d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["435860E18C91530A"]
 			description: [
 				"§7As aldeias comuns viraram estruturas"
 				"§7mais complexas e variadas por bioma. Com §eVillager Names§7,"
@@ -473,9 +474,9 @@
 			id: "7B0000000000002E"
 			rewards: [
 				{
-					count: 24
+					count: 4
 					id: "7B0000000000002F"
-					item: "minecraft:emerald"
+					item: "mysticalagriculture:prudentium_essence"
 					type: "item"
 				}
 				{
@@ -499,11 +500,11 @@
 				}
 			]
 			title: "Diplomacia com Aldeões"
-			x: 10.0d
-			y: -10.0d
+			x: 4.5d
+			y: 11.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000075"]
 			description: [
 				"§7Existem novas mesas de profissão"
 				"§7que transformam aldeões em especialistas únicos —"
@@ -511,6 +512,8 @@
 				""
 				"§eConstrua uma §eGardening Table §7e dê essa"
 				"§eprofissão a um aldeão."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Cada mesa de profissão gera trades exclusivos!"
 				"§7Experimente as outras: Mining Bench, Woodworking Table..."
@@ -522,15 +525,13 @@
 			id: "7B00000000000032"
 			rewards: [
 				{
-					count: 3
 					id: "7B00000000000033"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:running_shoes"
 					type: "item"
 				}
 				{
-					count: 10
 					id: "7B00000000000034"
-					item: "minecraft:emerald"
+					item: "relics:hunter_belt"
 					type: "item"
 				}
 				{
@@ -564,11 +565,11 @@
 				}
 			]
 			title: "Novas Profissões"
-			x: 7.0d
-			y: -12.0d
+			x: -11.5d
+			y: -10d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000011"]
 			description: [
 				"§7Uma colônia grande precisa de §eArtesãos §7para processar"
 				"§7os materiais que os mineradores e farmers coletam."
@@ -586,9 +587,8 @@
 			id: "7B00000000000037"
 			rewards: [
 				{
-					count: 16
 					id: "7B00000000000038"
-					item: "minecraft:iron_ingot"
+					item: "relics:horse_flute"
 					type: "item"
 				}
 				{
@@ -617,11 +617,11 @@
 				}
 			]
 			title: "Artesãos da Colônia"
-			x: 3.5d
-			y: -13.5d
+			x: 17.5d
+			y: -4.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000070", "2A2CF950F397906A"]
 			description: [
 				"§7Uma capital precisa de um Town Hall de nível alto."
 				"§7Quanto mais alto o nível, mais cidadãos sua colônia suporta."
@@ -636,15 +636,13 @@
 			id: "7B00000000000041"
 			rewards: [
 				{
-					count: 16
 					id: "7B00000000000042"
-					item: "minecraft:emerald"
+					item: "artifacts:crystal_heart"
 					type: "item"
 				}
 				{
-					count: 10
 					id: "7B00000000000043"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:vampiric_glove"
 					type: "item"
 				}
 				{
@@ -660,17 +658,19 @@
 				type: "item"
 			}]
 			title: "Capital em Crescimento"
-			x: 0.0d
-			y: -14.0d
+			x: -18d
+			y: 0d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["33894055DC598AD4", "7B00000000000032"]
 			description: [
 				"§7Dá pra construir estruturas enormes"
 				"§7rapidamente com ferramentas de construção avançadas."
 				""
 				"§eCrie um Elastic Hand e use-o pra construir uma muralha"
 				"§eao redor da sua colônia."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Radial Mirror duplica sua construção espelhada —"
 				"§7ótimo pra simetria em muralhas e torres."
@@ -704,16 +704,18 @@
 				type: "item"
 			}]
 			title: "Muralha da Civilização"
-			x: -3.5d
-			y: -13.5d
+			x: -10.5d
+			y: -15d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000032", "7B00000000000070"]
 			description: [
 				"§7Existe um sistema de pesquisa avançado pra colônia."
 				"§7Pesquise tecnologias pra melhorar sua colônia."
 				""
 				"§eConstrua uma University e comece a pesquisar tecnologias."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Pesquisas desbloqueiam novos tipos de colonizadores!"
 				"§7Priorize pesquisas militares se sua colônia leva muito raid."
@@ -723,15 +725,13 @@
 			id: "7B0000000000004B"
 			rewards: [
 				{
-					count: 5
 					id: "7B0000000000004C"
-					item: "minecraft:emerald"
+					item: "ars_nouveau:amulet_of_mana_boost"
 					type: "item"
 				}
 				{
-					count: 10
 					id: "7B0000000000004D"
-					item: "minecraft:experience_bottle"
+					item: "ars_nouveau:novice_spell_book"
 					type: "item"
 				}
 				{
@@ -754,11 +754,11 @@
 				}
 			]
 			title: "Pesquisa e Desenvolvimento"
-			x: -7.0d
-			y: -12.0d
+			x: -16d
+			y: -8.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000016", "7B00000000000011"]
 			description: [
 				"§7Conecte sua colônia com outras aldeias pela rede de Waystones."
 				"§7O nome de cada região é anunciado ao entrar nela."
@@ -799,11 +799,11 @@
 				type: "item"
 			}]
 			title: "Rede de Rotas"
-			x: -10.0d
-			y: -10.0d
+			x: 10.5d
+			y: -15d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["3BBB4B9BE11C62D1"]
 			description: [
 				"§7Existem centenas de blocos decorativos"
 				"§7pra embelezar sua civilização."
@@ -846,11 +846,11 @@
 				type: "item"
 			}]
 			title: "Arquitetura da Civilização"
-			x: -12.0d
-			y: -7.0d
+			x: 13.5d
+			y: 12d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000070", "7B00000000000032"]
 			description: [
 				"§7Demorou. Custou recursos. Exigiu planejamento."
 				"§7Mas aqui está — uma civilização funcionando."
@@ -871,9 +871,8 @@
 			id: "7B0000000000005A"
 			rewards: [
 				{
-					count: 20
 					id: "7B0000000000005B"
-					item: "minecraft:experience_bottle"
+					item: "irons_spellbooks:legendary_ink"
 					type: "item"
 				}
 				{
@@ -882,9 +881,9 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 2
 					id: "7B0000000000005D"
-					item: "minecraft:emerald"
+					item: "irons_spellbooks:upgrade_orb"
 					type: "item"
 				}
 				{
@@ -922,11 +921,11 @@
 				}
 			]
 			title: "§a§lImpério"
-			x: -13.5d
-			y: -3.5d
+			x: -17.5d
+			y: -4.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000032", "2A2CF950F397906A"]
 			description: [
 				"§7Existem linhas inteiras de móveis que trazem"
 				"§7centenas de móveis para decorar sua colônia e base."
@@ -977,11 +976,11 @@
 				}
 			]
 			title: "Lar com Estilo"
-			x: -14.0d
-			y: 0.0d
+			x: -17.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000075"]
 			description: [
 				"§7Existe um povo inteiramente novo neste mundo: os Ribbits —"
 				"§7humanoides-sapo que vivem em vilas próprias construídas sobre"
@@ -1006,7 +1005,7 @@
 				{
 					count: 8
 					id: "7B00000000000072"
-					item: "minecraft:emerald"
+					item: "mysticalagriculture:tertium_essence"
 					type: "item"
 				}
 				{
@@ -1022,11 +1021,11 @@
 				type: "item"
 			}]
 			title: "Os Povos da Lagoa"
-			x: -13.5d
-			y: 3.5d
+			x: -15d
+			y: -2d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["55820307E4CE2E7F"]
 			description: [
 				"§7Dá pra transformar qualquer aldeão em"
 				"§7um defensor armado da sua colônia!"
@@ -1086,11 +1085,11 @@
 				}
 			]
 			title: "Guardiões Improvisados"
-			x: -12.0d
-			y: 7.0d
+			x: -9d
+			y: -8d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7CD61DC3D552B572"]
 			description: [
 				"§7Depois de anos minerando pra você de graça, o mínimo que os"
 				"§7anões merecem é ver seu próprio metal virar um bom machado."
@@ -1134,8 +1133,8 @@
 				type: "item"
 			}]
 			title: "Aço Anão"
-			x: -10.0d
-			y: 10.0d
+			x: 6d
+			y: 0.5d
 		}
 		{
 			dependencies: ["68B8AFCF615C3DAC"]
@@ -1153,9 +1152,8 @@
 			id: "7CD61DC3D552B572"
 			rewards: [
 				{
-					count: 4
 					id: "19F0D5DA932DA1DE"
-					item: "minecraft:gold_ingot"
+					item: "artifacts:umbrella"
 					type: "item"
 				}
 				{
@@ -1178,11 +1176,11 @@
 				}
 			]
 			title: "Ferramentas do Arquiteto"
-			x: -7.0d
-			y: 12.0d
+			x: 3d
+			y: 0.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["216CD5E130CD7416"]
 			description: [
 				"§7Por que ter um Miner de MineColonies E uma mina manual"
 				"§7de Create? Combine os dois: deixe os colonos cuidarem"
@@ -1224,11 +1222,11 @@
 				}
 			]
 			title: "Colônia Automatizada"
-			x: -3.5d
-			y: 13.5d
+			x: -2d
+			y: 15d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["461CD41AA65C9793"]
 			description: [
 				"§7Uma colônia que só produz recursos não sobrevive sozinha."
 				"§7Escola, Hospital e Biblioteca cuidam do que a força bruta"
@@ -1275,11 +1273,11 @@
 				}
 			]
 			title: "Educação e Cura"
-			x: -1.5d
-			y: 7.0d
+			x: -10.5d
+			y: 15d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000032", "2A2CF950F397906A"]
 			description: [
 				"§7Uma Guard Tower sozinha não seguraria um ataque sério."
 				"§7Quartéis, uma academia de combate, arqueiros e um portão"
@@ -1294,9 +1292,9 @@
 			id: "671F832EE10C9242"
 			rewards: [
 				{
-					count: 16
+					count: 3
 					id: "5052F5F4D5B8D094"
-					item: "minecraft:iron_ingot"
+					item: "twilightforest:knightmetal_ingot"
 					type: "item"
 				}
 				{
@@ -1335,11 +1333,11 @@
 				}
 			]
 			title: "Defesa Avançada"
-			x: 1.5d
-			y: 7.0d
+			x: -13.5d
+			y: -12d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["37231F0634C38A58"]
 			description: [
 				"§7Madeira crua, pedra bruta e minério em estado natural não"
 				"§7servem de muito sozinhos. Serraria, pedreiro, peneira,"
@@ -1394,11 +1392,11 @@
 				}
 			]
 			title: "Produção de Materiais"
-			x: 4.0d
-			y: 6.0d
+			x: 2d
+			y: 18d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["33894055DC598AD4"]
 			description: [
 				"§7Colonos não vivem só de trabalho. Uma taverna pra relaxar,"
 				"§7uma cozinha decente, um jeito de lidar com o lixo orgânico"
@@ -1453,11 +1451,11 @@
 				}
 			]
 			title: "Vida na Colônia"
-			x: 6.0d
-			y: 4.0d
+			x: -6.5d
+			y: -17d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["3BBB4B9BE11C62D1"]
 			description: [
 				"§7Nem todo trabalho da colônia é sobre comida ou defesa."
 				"§7Fletcher, vidreiro, tintureiro, mecânico e misturador de"
@@ -1512,11 +1510,11 @@
 				}
 			]
 			title: "Artesãos Especializados"
-			x: 7.0d
-			y: 1.5d
+			x: 17.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["37231F0634C38A58"]
 			description: [
 				"§7Nem tudo numa colônia é prático. Um cemitério pros que se"
 				"§7foram, uma torre de alquimia e um Mystical Site que"
@@ -1532,9 +1530,9 @@
 			id: "06C65E64B0A44C37"
 			rewards: [
 				{
-					count: 8
+					count: 3
 					id: "3DE789F549C07C0C"
-					item: "minecraft:experience_bottle"
+					item: "iceandfire:dragonbone"
 					type: "item"
 				}
 				{
@@ -1563,11 +1561,11 @@
 				}
 			]
 			title: "Fé e Mistério"
-			x: 7.0d
-			y: -1.5d
+			x: 6.5d
+			y: 17d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000011", "7B00000000000016"]
 			description: [
 				"§7Sua colônia pode se estender além do Overworld. Uma mina"
 				"§7no Nether e plantações extras garantem recursos que o"
@@ -1617,11 +1615,11 @@
 				}
 			]
 			title: "Fronteiras Distantes"
-			x: 6.0d
-			y: -4.0d
+			x: 16d
+			y: -8.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000011"]
 			description: [
 				"§7Farm cuida das plantações — mas ovelhas, porcos, vacas,"
 				"§7galinhas e coelhos precisam de gente própria pra cuidar"
@@ -1676,11 +1674,11 @@
 				}
 			]
 			title: "Fazenda Animal"
-			x: 4.0d
-			y: -6.0d
+			x: 18d
+			y: 0d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000007"]
 			description: [
 				"§7Os cavalos foram reconstruídos do zero, com muito mais"
 				"§7opções de sela, manta e cuidado do que o vanilla oferece."
@@ -1727,11 +1725,11 @@
 				}
 			]
 			title: "Cuidados com o Cavalo"
-			x: 1.5d
-			y: -7.0d
+			x: -6d
+			y: 7d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["216CD5E130CD7416"]
 			description: [
 				"§7Um bom criador de cavalos sabe que a genética importa —"
 				"§7cruze dois cavalos de raça e veja o que nasce."
@@ -1762,11 +1760,11 @@
 				type: "advancement"
 			}]
 			title: "Potrinhos a Caminho"
-			x: -1.5d
-			y: -7.0d
+			x: -8.5d
+			y: 12.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["216CD5E130CD7416"]
 			description: [
 				"§7Existem 8 profissões novas pros aldeões por aqui —"
 				"§7cada uma com sua própria estação de trabalho e linha de"
@@ -1781,15 +1779,20 @@
 			id: "2A2CF950F397906A"
 			rewards: [
 				{
-					count: 8
 					id: "051E69323D7967B9"
-					item: "minecraft:emerald"
+					item: "sophisticatedbackpacks:pickup_upgrade"
 					type: "item"
 				}
 				{
 					id: "10229131CDCFAA8F"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 4
+					id: "1263141EDCE0CB2F"
+					item: "minecraft:phantom_membrane"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1837,11 +1840,11 @@
 				}
 			]
 			title: "Novas Profissões da Vila"
-			x: -4.0d
-			y: -6.0d
+			x: -14d
+			y: 5.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000016", "2A2CF950F397906A"]
 			description: [
 				"§7Comerciar com um aldeão é fácil. Comerciar com todas as"
 				"§7profissões novas do mod, incluindo as que vivem no Nether"
@@ -1867,7 +1870,12 @@
 				{
 					id: "6CF4885C0661A4F4"
 					type: "xp"
-					xp: 500
+					xp: 750
+				}
+				{
+					id: "A8695C5D50DA249C"
+					item: "minecraft:clock"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1905,11 +1913,11 @@
 				}
 			]
 			title: "Mestre do Comércio Global"
-			x: -6.0d
-			y: -4.0d
+			x: 6.5d
+			y: -17d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["33894055DC598AD4"]
 			description: [
 				"§7Algumas profissões novas vendem mapas especiais — um leva"
 				"§7direto a um Bastion, outro a uma End City. E as vilas em"
@@ -1931,7 +1939,13 @@
 				{
 					id: "541B393D15D8DD9D"
 					type: "xp"
-					xp: 450
+					xp: 700
+				}
+				{
+					count: 8
+					id: "1C31B84F8F14463F"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1963,11 +1977,11 @@
 				}
 			]
 			title: "Mapas e Novos Vilarejos"
-			x: -7.0d
-			y: -1.5d
+			x: -2d
+			y: -18d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B0000000000000C"]
 			description: [
 				"§7Todo vilarejo tem gente sem emprego só esperando uma chance."
 				"§7Construa uma mesa de recrutamento perto de um aldeão"
@@ -1978,6 +1992,8 @@
 				""
 				"§eConstrua uma Recruit's Table."
 				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
+				""
 				"§6Dica: §7Depois de contratado, o recruta segue você e luta ao"
 				"§7seu lado. Clique nele pra abrir o menu e trocar o equipamento."
 			]
@@ -1986,9 +2002,8 @@
 			id: "3BBB4B9BE11C62D1"
 			rewards: [
 				{
-					count: 16
 					id: "0F2CE4CD1D73806A"
-					item: "minecraft:emerald"
+					item: "artifacts:snowshoes"
 					type: "item"
 				}
 				{
@@ -2015,11 +2030,11 @@
 				type: "item"
 			}]
 			title: "Primeiro Recruta"
-			x: -7.0d
-			y: 1.5d
+			x: 13.5d
+			y: 7d
 		}
 		{
-			dependencies: ["3BBB4B9BE11C62D1"]
+			dependencies: ["7B00000000000070", "2A2CF950F397906A"]
 			description: [
 				"§7Um recruta sozinho é guarda-costas. Um exército de"
 				"§7especialistas — arqueiros, cavalaria, escudeiros — é"
@@ -2033,9 +2048,9 @@
 			id: "4DC68CD8697F2A6E"
 			rewards: [
 				{
-					count: 32
+					count: 3
 					id: "6560E71DD50B1F8B"
-					item: "minecraft:emerald"
+					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
@@ -2084,8 +2099,8 @@
 				}
 			]
 			title: "Um Exército Sob seu Comando"
-			x: -6.0d
-			y: 4.0d
+			x: -16d
+			y: 8.5d
 		}
 		{
 			dependencies: ["68B8AFCF615C3DAC"]
@@ -2097,16 +2112,16 @@
 				"§7Eles não gostam de apanhar (e quem gostaria?), mas se você"
 				"§7preferir saquear em vez de negociar, a escolha é sua."
 				""
-				"§eCruze caminho com um Goblin Trader e um Vein Goblin Trader."
+				"§eEncontre os Goblin Traders. A missão só confere se você derrotar um de cada, mas são comerciantes: é opcional."
 			]
+			optional: true
 			hide_until_deps_complete: true
 			icon: "goblintraders:goblin_trader_spawn_egg"
 			id: "127234B0A6D01EE7"
 			rewards: [
 				{
-					count: 24
 					id: "4F0DF857D8EB7E12"
-					item: "minecraft:emerald"
+					item: "sophisticatedbackpacks:feeding_upgrade"
 					type: "item"
 				}
 				{
@@ -2151,24 +2166,25 @@
 				}
 			]
 			title: "Pequenos Mercadores Selvagens"
-			x: -4.0d
-			y: 6.0d
+			x: 0.5d
+			y: -3d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["19A061C5AD23E95D"]
 			description: [
 				"§7Uma colônia grande demais vira bagunça rápido — colono"
 				"§7cortando árvore no meio da plantação, minerador cavando"
 				"§7dentro da própria casa. A Ferramenta de Zoneamento resolve"
 				"§7isso: marque dois cantos e prenda o colono na área certa."
 			]
+			hide_until_deps_complete: true
 			icon: "minecolonies_compatibility:restrict_tool"
 			id: "25873E8214A5575E"
 			rewards: [
 				{
-					count: 8
+					count: 3
 					id: "3BA164EDCB38B8D6"
-					item: "minecraft:emerald"
+					item: "twilightforest:ironwood_ingot"
 					type: "item"
 				}
 				{
@@ -2184,11 +2200,11 @@
 				type: "item"
 			}]
 			title: "Ferramenta de Zoneamento"
-			x: -5.0d
-			y: 7.5d
+			x: 9d
+			y: -2d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["19A061C5AD23E95D"]
 			description: [
 				"§7A colônia ganhou profissões novas: Açougueiro, Pomarista,"
 				"§7Gerente de Fluidos e até um Comandante de Guarda — cada"
@@ -2197,6 +2213,7 @@
 				"§6Dica: §7equipe seus guardas com armadura de placas pra"
 				"§7colônias que enfrentam ataques frequentes de bárbaros."
 			]
+			hide_until_deps_complete: true
 			icon: {
 				Count: 1
 				id: "minecolonies:chiefsword"
@@ -2247,11 +2264,11 @@
 				type: "item"
 			}]
 			title: "Arsenal do Colono"
-			x: -6.0d
-			y: 9.0d
+			x: 3.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B0000000000002E"]
 			description: [
 				"§7Nem toda Waystone precisa ser feita de pedra comum."
 				"§7Blackstone aguenta o clima do Nether, Deepslate combina"
@@ -2292,11 +2309,11 @@
 				}
 			]
 			title: "Variantes Regionais de Waystone"
-			x: -9.0d
-			y: -12.0d
+			x: 5.5d
+			y: 14d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000075"]
 			description: [
 				"§7Sharestone é uma Waystone que sua equipe inteira pode"
 				"§7compartilhar — cada cor identifica um destino diferente"
@@ -2328,11 +2345,11 @@
 				type: "item"
 			}]
 			title: "Sharestone — A Waystone do Time"
-			x: -11.0d
-			y: -12.0d
+			x: -3.5d
+			y: -15d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000007"]
 			description: [
 				"§7Warp Stone amplifica teleporte. Warp Plate estabiliza a"
 				"§7chegada. Warp Dust é o pó residual de quem já teleportou"
@@ -2380,11 +2397,11 @@
 				}
 			]
 			title: "Pedra e Placa de Deformação"
-			x: -9.0d
-			y: -14.0d
+			x: -7d
+			y: -6d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["3021A9BC86562D48"]
 			description: [
 				"§7Return Scroll leva de volta pro último ponto marcado."
 				"§7Bound Scroll é mais específico — vincula pra uma Waystone"
@@ -2413,11 +2430,11 @@
 				type: "item"
 			}]
 			title: "Pergaminhos de Retorno"
-			x: -11.0d
-			y: -14.0d
+			x: -8d
+			y: 9d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["770260BF83C45A27"]
 			description: [
 				"§7Uma rede de cabos conectando baú, fornalha e máquina —"
 				"§7tudo acessível de um terminal só, sem precisar caminhar"
@@ -2456,11 +2473,11 @@
 				}
 			]
 			title: "Rede de Armazenamento"
-			x: -13.0d
-			y: -12.0d
+			x: -2d
+			y: 18d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["461CD41AA65C9793"]
 			description: [
 				"§7O Terminal de Crafting puxa ingrediente de qualquer baú"
 				"§7conectado à rede — não precisa mais carregar material"
@@ -2489,11 +2506,11 @@
 				type: "item"
 			}]
 			title: "Terminal de Crafting"
-			x: -13.0d
-			y: -14.0d
+			x: -6.5d
+			y: 17d
 		}
 		{
-			dependencies: ["68B8AFCF615C3DAC"]
+			dependencies: ["7B00000000000016", "7B00000000000011"]
 			description: [
 				"§7Terminal sem fio: acesso à rede inteira de armazenamento"
 				"§7de qualquer lugar do mapa, sem precisar estar perto de"
@@ -2522,8 +2539,8 @@
 				type: "item"
 			}]
 			title: "Terminal Sem Fio"
-			x: -15.0d
-			y: -13.0d
+			x: 13.5d
+			y: -12d
 		}
 	]
 	title: "§eCivilizações"

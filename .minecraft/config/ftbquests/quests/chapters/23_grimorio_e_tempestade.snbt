@@ -40,8 +40,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["5FE5C4FA0EF0C15F"]
@@ -76,8 +76,8 @@
 				type: "item"
 			}]
 			title: "Grimório em Branco"
-			x: 0.0d
-			y: -4.5d
+			x: 2.5d
+			y: -2d
 		}
 		{
 			dependencies: ["5FE5C4FA0EF0C15F"]
@@ -108,11 +108,11 @@
 				type: "item"
 			}]
 			title: "Bigorna Arcana"
-			x: 4.5d
-			y: 0.0d
+			x: -3d
+			y: 1.5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["4665B9B6DDB338A7"]
 			description: [
 				"§7Robes de mago não são só estética — cada peça amplifica seu"
 				"§7poder de conjuração de um jeito que armadura pesada nunca vai."
@@ -189,8 +189,8 @@
 				}
 			]
 			title: "Vestes de Aprendiz"
-			x: 0.0d
-			y: 4.5d
+			x: -6d
+			y: 0d
 		}
 		{
 			dependencies: ["5FE5C4FA0EF0C15F"]
@@ -222,8 +222,8 @@
 				type: "item"
 			}]
 			title: "Escola do Fogo"
-			x: 0.0d
-			y: -9.0d
+			x: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["5FE5C4FA0EF0C15F"]
@@ -254,11 +254,11 @@
 				type: "item"
 			}]
 			title: "Escola do Gelo"
-			x: 4.87d
-			y: -7.57d
+			x: -2d
+			y: -2.5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["0683FF1761FFC1E4"]
 			description: [
 				"§7Rápido, alto dano, e com uma taxa de erro de mira que"
 				"§7ninguém no clã do trovão gosta de admitir em voz alta."
@@ -286,11 +286,11 @@
 				type: "item"
 			}]
 			title: "Escola do Raio"
-			x: 8.19d
-			y: -3.74d
+			x: 6d
+			y: -1.5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["0683FF1761FFC1E4"]
 			description: [
 				"§7Cura, proteção, e dano extra contra tudo que já foi morto"
 				"§7uma vez e decidiu que gostou tanto que voltou."
@@ -318,11 +318,11 @@
 				type: "item"
 			}]
 			title: "Escola Sagrada"
-			x: 8.91d
-			y: 1.28d
+			x: 4d
+			y: -5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["0683FF1761FFC1E4"]
 			description: [
 				"§7Raízes, espinhos e um lembrete gentil de que a floresta"
 				"§7também sabe se defender."
@@ -350,11 +350,11 @@
 				type: "item"
 			}]
 			title: "Escola da Natureza"
-			x: 6.8d
-			y: 5.89d
+			x: 1.5d
+			y: -6d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["4665B9B6DDB338A7"]
 			description: [
 				"§7Teleporte, confunda, desapareça. A escola favorita de quem"
 				"§7prefere resolver problemas fugindo deles com estilo."
@@ -382,11 +382,11 @@
 				type: "item"
 			}]
 			title: "Escola Ender"
-			x: 2.54d
-			y: 8.64d
+			x: -5d
+			y: 4d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["19A9C0D3B1E34B26"]
 			description: [
 				"§7Invoque aliados espectrais pra lutar por você — ou pra"
 				"§7morrer no seu lugar, dependendo de como o dia estiver indo."
@@ -414,11 +414,11 @@
 				type: "item"
 			}]
 			title: "Escola da Evocação"
-			x: -2.54d
-			y: 8.64d
+			x: -2.5d
+			y: -5.5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["19A9C0D3B1E34B26"]
 			description: [
 				"§7Poder que se paga com a própria vida. A escola menos discutida"
 				"§7em festas, e a mais eficaz em masmorras."
@@ -453,11 +453,11 @@
 				}
 			]
 			title: "Escola do Sangue"
-			x: -6.8d
-			y: 5.89d
+			x: -5.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["7AF5AF37B501DC39"]
 			description: [
 				"§7Conhecimento que resiste a ser entendido. Ler demais dele"
 				"§7de uma vez costuma dar em dor de cabeça — ou pior."
@@ -485,11 +485,11 @@
 				type: "item"
 			}]
 			title: "Manuscrito Eldritch"
-			x: 3.8d
-			y: -12.95d
+			x: 1.5d
+			y: 6d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["7AF5AF37B501DC39"]
 			description: [
 				"§7Cada anel afina seu corpo pra uma escola específica — reduz"
 				"§7o custo de mana daquele tipo de magia, dobrando pra baixo"
@@ -518,11 +518,11 @@
 				type: "item"
 			}]
 			title: "Anéis de Afinidade"
-			x: -4.5d
-			y: 0.0d
+			x: 5.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["51C887BBD44C3004"]
 			description: [
 				"§7Grimórios ganham nível como qualquer outra coisa que vale"
 				"§7a pena. Cada orbe de upgrade abre mais um espaço de feitiço."
@@ -556,11 +556,11 @@
 				type: "item"
 			}]
 			title: "Câmara de Ascensão"
-			x: 10.2d
-			y: -8.84d
+			x: 5.5d
+			y: -7d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["27A27D1698ECAC0D"]
 			description: [
 				"§7A primeira escola nova: controle de água, correntes e"
 				"§7afogamento à distância. Nadadores profissionais, cuidado."
@@ -595,11 +595,11 @@
 				}
 			]
 			title: "Correntes de Aquamante"
-			x: -4.87d
-			y: -7.57d
+			x: -8.5d
+			y: 4d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["1A739087F54BC8E8"]
 			description: [
 				"§7Lava não é só dano de contato — pra quem domina essa escola,"
 				"§7ela também é arma à distância. Bolas de magma guiadas,"
@@ -631,11 +631,11 @@
 				type: "item"
 			}]
 			title: "Magma em Erupção"
-			x: -8.91d
-			y: 1.28d
+			x: -5.5d
+			y: -7d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["7C28404150B03696"]
 			description: [
 				"§7Magia de luz e purificação — cura quem precisa, queima"
 				"§7quem não deveria estar ali. A escola preferida de quem"
@@ -667,11 +667,11 @@
 				type: "item"
 			}]
 			title: "Evangelho do Amanhecer"
-			x: -8.19d
-			y: -3.74d
+			x: 8.5d
+			y: -4d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["7C28404150B03696"]
 			description: [
 				"§7Magia que vem de baixo pra cima — literalmente. Pilares,"
 				"§7terremotos localizados, e uma resistência a dano de queda"
@@ -700,11 +700,11 @@
 				type: "item"
 			}]
 			title: "Coração de Pedra"
-			x: 13.36d
-			y: -1.92d
+			x: 9d
+			y: 0d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["681787ECA643FF7F"]
 			description: [
 				"§7A escola mais silenciosa de todas. Poucos a estudam,"
 				"§7e os que estudam raramente falam sobre o que viram."
@@ -732,11 +732,11 @@
 				type: "item"
 			}]
 			title: "Grimório Sem Estrelas"
-			x: 12.28d
-			y: 5.61d
+			x: -9d
+			y: 0d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["6B452C0BE944D774"]
 			description: [
 				"§7Fogo comum queima o inimigo. Isso aqui queima você também —"
 				"§7e é exatamente por isso que funciona tão bem."
@@ -770,11 +770,11 @@
 				}
 			]
 			title: "Chama Infernal"
-			x: 7.3d
-			y: 11.36d
+			x: 2d
+			y: -9d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["1A739087F54BC8E8"]
 			description: [
 				"§7Um metal que parece ter sido forjado no fundo de algum"
 				"§7lugar que preferia continuar sem nome."
@@ -821,11 +821,11 @@
 				}
 			]
 			title: "Liga de Abyssium"
-			x: 0.0d
-			y: 13.5d
+			x: -2d
+			y: -9d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["5B9439B3923B716B"]
 			description: [
 				"§7Mais leve que abyssium, igualmente teimoso em quebrar"
 				"§7ferramentas comuns que tentam trabalhar com ele."
@@ -872,11 +872,11 @@
 				}
 			]
 			title: "Liga de Ceranium"
-			x: -7.3d
-			y: 11.36d
+			x: -2d
+			y: 9d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["5B9439B3923B716B"]
 			description: [
 				"§7Ninguém no time de lore conseguiu explicar como uma espada"
 				"§7de luz acabou num mod de magia medieval. Ela simplesmente"
@@ -920,11 +920,11 @@
 				type: "item"
 			}]
 			title: "O Sabre que Não Deveria Existir"
-			x: -12.28d
-			y: 5.61d
+			x: 4d
+			y: 8.5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["15E21569DDCC6688"]
 			description: [
 				"§7Ninguém sabe por que ele é chamado de proibido. A julgar"
 				"§7pelo peso, provavelmente é só porque ninguém mais consegue"
@@ -968,11 +968,11 @@
 				type: "item"
 			}]
 			title: "O Martelo Proibido"
-			x: -13.36d
-			y: -1.92d
+			x: 8.5d
+			y: 4d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["6340C89B1933E44B"]
 			description: [
 				"§7A escola mais recente a se juntar ao grimório coletivo:"
 				"§7vento que corta, empurra e transforma o campo de batalha"
@@ -1008,11 +1008,11 @@
 				}
 			]
 			title: "O Livro das Tempestades"
-			x: -10.2d
-			y: -8.84d
+			x: -8.5d
+			y: -4d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["27A27D1698ECAC0D"]
 			description: [
 				"§7Leves, resistentes ao vento que você mesmo vai conjurar,"
 				"§7e surpreendentemente boas pra sobreviver a uma queda de altura."
@@ -1086,11 +1086,11 @@
 				}
 			]
 			title: "Vestes do Aeromante"
-			x: -3.8d
-			y: -12.95d
+			x: -5.5d
+			y: 7d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["718AF53A98393D1C", "1861B341D4480D4D"]
 			description: [
 				"§7Não é o maior grimório. Não é o mais bonito. É, sem dúvida,"
 				"§7o mais consciente de que talvez não devesse ter sido escrito."
@@ -1118,11 +1118,11 @@
 				type: "item"
 			}]
 			title: "O Necronomicon"
-			x: -2.5d
-			y: 17.0d
+			x: 7.5d
+			y: 9.5d
 		}
 		{
-			dependencies: ["5FE5C4FA0EF0C15F"]
+			dependencies: ["718AF53A98393D1C", "11030C9062D8C1BE"]
 			description: [
 				"§7Ele morreu há muito tempo. Isso nunca foi um problema real"
 				"§7pra ele. A filacteria é o que mantém sua vontade presa a"
@@ -1151,7 +1151,7 @@
 			}]
 			title: "O Rei Morto Ainda Governa"
 			x: 2.5d
-			y: 17.0d
+			y: 12d
 		}
 	]
 	title: "§dTintas e Tempestades"

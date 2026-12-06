@@ -80,10 +80,10 @@
 			}]
 			title: "A Floresta Encantada"
 			x: 0d
-			y: 3.5d
+			y: 3d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000016"]
 			description: [
 				"§7A Twilight Forest tem um sistema de progressão de bosses."
 				"§7Comece pelo §eNaga §7— a serpente que ronda a floresta."
@@ -129,11 +129,11 @@
 				type: "advancement"
 			}]
 			title: "A Serpente da Floresta"
-			x: 0d
-			y: 6.5d
+			x: 5.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B0000000000002E"]
 			description: [
 				"§7O Lich é o segundo boss da Twilight Forest."
 				"§7Ele habita uma torre alta e lança feitiços mortais."
@@ -178,11 +178,11 @@
 				type: "advancement"
 			}]
 			title: "O Lich Eterno"
-			x: 0d
-			y: 9.5d
+			x: 7d
+			y: 6d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B0000000000020B"]
 			description: [
 				"§7O Snow Queen é o terceiro boss maior da Twilight Forest."
 				"§7Ela habita o Glacier Palace, um palácio de gelo."
@@ -197,15 +197,13 @@
 			id: "2B0000000000005B"
 			rewards: [
 				{
-					count: 16
 					id: "2B0000000000005C"
-					item: "minecraft:packed_ice"
+					item: "ars_nouveau:archmage_spell_book"
 					type: "item"
 				}
 				{
-					count: 10
 					id: "2B0000000000005D"
-					item: "minecraft:experience_bottle"
+					item: "create:netherite_diving_helmet"
 					type: "item"
 				}
 				{
@@ -222,11 +220,11 @@
 				type: "advancement"
 			}]
 			title: "A Rainha do Gelo"
-			x: 0d
-			y: 12.5d
+			x: 15d
+			y: -2d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000207"]
 			description: [
 				"§7O §eUrghast §7é o boss final da Twilight Forest."
 				"§7Uma criatura colossal de fogo que guarda as Dark Towers."
@@ -252,9 +250,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "2B00000000000062"
-					item: "minecraft:experience_bottle"
+					item: "mysticalagriculture:imperium_essence"
 					type: "item"
 				}
 				{
@@ -271,11 +269,11 @@
 				type: "advancement"
 			}]
 			title: "O Urghast das Sombras"
-			x: 2d
-			y: -7d
+			x: 8d
+			y: 13d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["0667C531AA2E39A5"]
 			description: [
 				"§7No coração do §eLabirinto da Floresta Crepuscular§7"
 				"§7existe o §cMinoshroom §7— um minotauro-cogumelo que guarda"
@@ -330,11 +328,11 @@
 				type: "advancement"
 			}]
 			title: "A Hidra das Chamas"
-			x: -2.5d
-			y: -7.5d
+			x: -4.5d
+			y: 14.5d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000033"]
 			description: [
 				"§7Os §eKnight Phantoms §7são os guardiões do §eCastelo do Caos§7."
 				"§7São cavaleiros fantasmas que só tomam dano de um tipo de arma"
@@ -370,11 +368,11 @@
 				type: "advancement"
 			}]
 			title: "Cavaleiros Fantasmas"
-			x: -2d
-			y: -11d
+			x: 9d
+			y: 8d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000033"]
 			description: [
 				"§7O §eAlpha Yeti §7habita as geleiras mais altas da Twilight Forest."
 				"§7Ele lança blocos de gelo como projéteis e invoca Yetis menores."
@@ -409,11 +407,11 @@
 				type: "advancement"
 			}]
 			title: "O Yeti das Geleiras"
-			x: 2.5d
-			y: -10.5d
+			x: 12d
+			y: -1.5d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["3052A536174029DE"]
 			description: [
 				"§7O §eTroll §7é o boss mais alto da Twilight Forest —"
 				"§7literalmente. Ele vive no §eTroll Cave §7nos penhascos glaciais."
@@ -447,9 +445,9 @@
 					type: "item"
 				}
 				{
-					count: 10
+					count: 4
 					id: "2B00000000000211"
-					item: "minecraft:experience_bottle"
+					item: "mysticalagriculture:supremium_essence"
 					type: "item"
 				}
 				{
@@ -466,11 +464,11 @@
 				type: "advancement"
 			}]
 			title: "O Gigante das Cavernas"
-			x: -1.5d
-			y: -3.5d
+			x: 11.5d
+			y: -10d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000201", "2B00000000000060"]
 			description: [
 				"§c§lDesafio VI: Senhor da Floresta Crepuscular"
 				""
@@ -521,9 +519,9 @@
 					type: "item"
 				}
 				{
-					count: 20
+					count: 3
 					id: "5FDC3FA02E49A22B"
-					item: "minecraft:experience_bottle"
+					item: "tconstruct:queens_slime_ingot"
 					type: "item"
 				}
 				{
@@ -572,11 +570,11 @@
 				}
 			]
 			title: "§2Senhor da Floresta Crepuscular"
-			x: -5.5d
-			y: -7.5d
+			x: 0d
+			y: 18d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["7DD743A027A9EB06"]
 			description: [
 				"§c§l✦ DESAFIO FINAL II: O Caçador Supremo ✦"
 				""
@@ -643,9 +641,8 @@
 					type: "item"
 				}
 				{
-					count: 48
 					id: "1FDF129136ED11AD"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:jetpack"
 					type: "item"
 				}
 				{
@@ -702,11 +699,11 @@
 				}
 			]
 			title: "§2§lO Fim da Floresta"
-			x: -4.5d
-			y: -12.5d
+			x: 0d
+			y: 21d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["72F9FAFF45FF75AB"]
 			description: [
 				"§6§l✦ ✦ ✦ O LENDÁRIO ✦ ✦ ✦"
 				""
@@ -775,9 +772,8 @@
 					type: "item"
 				}
 				{
-					count: 64
 					id: "7A5EBDB79361959C"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:vampiric_glove"
 					type: "item"
 				}
 				{
@@ -818,11 +814,11 @@
 				}
 			]
 			title: "§6§l✦ O Lendário ✦"
-			x: 1.5d
-			y: -14.5d
+			x: 0d
+			y: 24d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000016"]
 			description: [
 				"§7A §eTwilight Forest §7tem biomas únicos: Mushroom Forest,"
 				"§7Dark Forest, Snowy Forest, Fire Swamp, Glacier..."
@@ -858,11 +854,11 @@
 				type: "advancement"
 			}]
 			title: "O Mapa Mágico"
-			x: 5.5d
-			y: -10.5d
+			x: -5.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000033"]
 			description: [
 				"§7O §eHedge Maze §7e o §eLarge Hollow Hill §7são estruturas"
 				"§7de progressão intermediária da Twilight Forest."
@@ -902,11 +898,11 @@
 				type: "item"
 			}]
 			title: "O Labirinto e o Minoshroom"
-			x: 4.5d
-			y: -5.5d
+			x: -3.5d
+			y: 11.5d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000201"]
 			description: [
 				"§7A §eArmadura Fiery §7usa §eFiery Ingots §7obtidos da Hydra."
 				"§7O conjunto completo §eimuniza ao fogo §7— essencial para o Ur-Ghast."
@@ -965,11 +961,11 @@
 				}
 			]
 			title: "Armadura Fiery"
-			x: -8d
-			y: -5.5d
+			x: -10d
+			y: 15.5d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000207"]
 			description: [
 				"§7A Twilight Forest dropa armas únicas em cada boss:"
 				"§7§eFiery Sword §7— cauteriza cabeças da Hydra e derrete gelo."
@@ -1035,56 +1031,11 @@
 				}
 			]
 			title: "Armas da Floresta"
-			x: -8.5d
-			y: -11d
+			x: 14d
+			y: 6.5d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
-			description: [
-				"§7A §eTwilight Forest §7usa um sistema de §eProgressão por Portais§7."
-				"§7Cada boss colocado no §eTrophy Pedestal §7abre regiões novas."
-				"§7Sem seguir a ordem, campos mágicos §eimpedem qualquer dano§7"
-				"§7nos bosses posteriores — a sequência é obrigatória."
-				""
-				"§eComplete a progressão até o §eUr-Ghast §7(derrote §e6 bosses§7)."
-				""
-				"§6Dica: §7Naga→Lich→Minoshroom→Hydra→Knights→Yeti→SnowQueen→Ur-Ghast."
-				"§7O Trophy Pedestal fica nos biomas centrais da floresta."
-			]
-			hide_until_deps_complete: true
-			icon: "twilightforest:ur_ghast_trophy"
-			id: "7777A143B75F6F50"
-			rewards: [
-				{
-					id: "36119F8073154E11"
-					item: "twilightforest:ur_ghast_trophy"
-					type: "item"
-				}
-				{
-					count: 4
-					id: "6D62BF370D83AFEB"
-					item: "twilightforest:fiery_tears"
-					type: "item"
-				}
-				{
-					id: "5A294BB5AB92A95C"
-					type: "xp"
-					xp: 1500
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				advancement: "twilightforest:progress_ur_ghast"
-				criterion: "ghast"
-				id: "390FC1F632EBD436"
-				type: "advancement"
-			}]
-			title: "A Progressão da Floresta"
-			x: -5d
-			y: -15.5d
-		}
-		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B0000000000002E"]
 			description: [
 				"§7Plante um feijão mágico e veja o que cresce. No Twilight"
 				"§7Forest, isso significa um caule gigante levando direto"
@@ -1097,9 +1048,9 @@
 			id: "1F4A28A2CA11A8AE"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "77057E5502A97D42"
-					item: "minecraft:emerald"
+					item: "tconstruct:amethyst_bronze_ingot"
 					type: "item"
 				}
 				{
@@ -1116,11 +1067,11 @@
 				type: "advancement"
 			}]
 			title: "Pé de Feijão Gigante"
-			x: 0.5d
-			y: -17d
+			x: 2.5d
+			y: -9d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000033", "1F4A28A2CA11A8AE"]
 			description: [
 				"§7Giants habitam as Hollow Hills — versões enormes de"
 				"§7jogadores comuns, com picaretas do tamanho de uma árvore."
@@ -1157,11 +1108,11 @@
 				type: "advancement"
 			}]
 			title: "Terra dos Gigantes"
-			x: 6.5d
-			y: -15d
+			x: 9d
+			y: -8d
 		}
 		{
-			dependencies: ["48BF449A5DA017A7"]
+			dependencies: ["2B00000000000016"]
 			description: [
 				"§7Nem toda clareira da Floresta Crepuscular está vazia. Algumas"
 				"§7esconderam vilas inteiras esse tempo todo — alquimistas,"
@@ -1170,6 +1121,7 @@
 				"§eEncontre uma vila crepuscular e traga uma Mesa de Alquimia"
 				"§ecomo prova."
 			]
+			hide_until_deps_complete: true
 			icon: "tf_dnv:alchemy_table"
 			id: "4EBD3897AA9CC1B0"
 			rewards: [
@@ -1192,8 +1144,8 @@
 				type: "item"
 			}]
 			title: "Vilas do Crepúsculo"
-			x: 9d
-			y: -9.5d
+			x: -4.5d
+			y: -4d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1204,6 +1156,7 @@
 				""
 				"§6Dica: §7ele não é hostil — aproveite pra negociar."
 			]
+			hide_until_deps_complete: true
 			icon: "tf_dnv:trader_token"
 			id: "478904ED46E63192"
 			rewards: [
@@ -1231,8 +1184,8 @@
 				type: "item"
 			}]
 			title: "O Mercador Itinerante"
-			x: 7.5d
-			y: -4.5d
+			x: -7d
+			y: -6d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1240,6 +1193,7 @@
 				"§7Musgo comum não corta pedra. Musgo da Floresta Crepuscular,"
 				"§7moldado por um ferreiro da vila, corta."
 			]
+			hide_until_deps_complete: true
 			icon: {
 				Count: 1
 				id: "tf_dnv:moss_pickaxe"
@@ -1250,9 +1204,9 @@
 			id: "41360E1949CDB191"
 			rewards: [
 				{
-					count: 4
+					count: 8
 					id: "1FBDD7E6BB1270DB"
-					item: "minecraft:emerald"
+					item: "create:andesite_alloy"
 					type: "item"
 				}
 				{
@@ -1274,8 +1228,8 @@
 				type: "item"
 			}]
 			title: "Picareta de Musgo"
-			x: 2.5d
-			y: -1d
+			x: -2.5d
+			y: -9d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1286,6 +1240,7 @@
 				""
 				"§8§o(Sim, funciona debaixo d'água também. Não perguntem como.)"
 			]
+			hide_until_deps_complete: true
 			icon: "tf_dnv:shroombrella"
 			id: "5E41D83C754CB696"
 			rewards: [
@@ -1307,7 +1262,7 @@
 				type: "item"
 			}]
 			title: "Guarda-chuva Fungoide"
-			x: -4d
+			x: -9d
 			y: -1.5d
 		}
 	]

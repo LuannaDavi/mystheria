@@ -79,7 +79,7 @@
 			}]
 			title: "Aço para as Estrelas"
 			x: 3d
-			y: 0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -111,10 +111,10 @@
 			}]
 			title: "Fornalha Etriônica"
 			x: -3d
-			y: 0d
+			y: -0.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["0CE991C16070CA77"]
 			description: [
 				"§7Chapas metálicas prensadas são a base de quase toda tecnologia"
 				"§7espacial — do casco dos foguetes às paredes das estações."
@@ -142,11 +142,11 @@
 				type: "item"
 			}]
 			title: "Compressor de Chapas"
-			x: 3.5d
-			y: 2d
+			x: 2d
+			y: 6d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["4A71978306440F67"]
 			description: [
 				"§7Onde plantas de foguetes, trajes e módulos ganham forma."
 				"§7Nada decola sem passar por aqui primeiro."
@@ -170,11 +170,11 @@
 				type: "item"
 			}]
 			title: "Bancada de Engenharia Orbital"
-			x: -3.5d
-			y: -2d
+			x: -5.5d
+			y: 3d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["274F6D884DDF3334"]
 			description: [
 				"§7Lá fora não existe ar. O traje espacial completo é a única coisa"
 				"§7entre você e o vácuo absoluto."
@@ -251,13 +251,15 @@
 			]
 			title: "Traje Selado"
 			x: 3d
-			y: 4.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["5AC42265FBF79063"]
 			description: [
 				"§7Uma base espacial sem distribuição de oxigênio é só um túmulo"
 				"§7bem decorado. Construa o sistema antes de construir o resto."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "ad_astra:oxygen_distributor"
@@ -289,11 +291,11 @@
 				}
 			]
 			title: "Bolha de Ar Artificial"
-			x: -3d
-			y: -4.5d
+			x: -6d
+			y: -7d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["4A71978306440F67"]
 			description: [
 				"§7Todo foguete precisa de uma base sólida de onde partir —"
 				"§7e pra onde, com sorte, você vai voltar."
@@ -313,11 +315,11 @@
 				type: "item"
 			}]
 			title: "Plataforma de Lançamento"
-			x: 0.5d
-			y: 6d
+			x: -4d
+			y: -4.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["794F7A1DA6250994"]
 			description: [
 				"§7O primeiro degrau. Modesto, barulhento, e absolutamente"
 				"§7aterrorizante na primeira vez que você aperta o botão de ignição."
@@ -345,11 +347,11 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 1"
-			x: -0.5d
-			y: -6d
+			x: -9d
+			y: 1.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["00ED46DCE1E27B24"]
 			description: [
 				"§7Sem atmosfera, sem som, sem volta fácil. Só você, o traje,"
 				"§7e um oceano de poeira cinzenta se estendendo até o horizonte."
@@ -382,11 +384,11 @@
 				type: "item"
 			}]
 			title: "Poeira Cinzenta"
-			x: -3d
-			y: 6.5d
+			x: 3d
+			y: -8.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["00ED46DCE1E27B24"]
 			description: [
 				"§7Um metal escuro e denso, encontrado só sob a poeira lunar."
 				"§7Mais resistente que aço, e essencial pra ir além da Lua."
@@ -415,11 +417,11 @@
 				type: "item"
 			}]
 			title: "Minério de Desh"
-			x: 3d
-			y: -6.5d
+			x: 9d
+			y: -1.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["0CE991C16070CA77"]
 			description: [
 				"§7Andar a pé em baixa gravidade é engraçado por cinco minutos e"
 				"§7frustrante depois disso. Um rover resolve os dois problemas."
@@ -441,11 +443,11 @@
 				type: "item"
 			}]
 			title: "Rover Lunar"
-			x: -6.5d
-			y: 5d
+			x: 5.5d
+			y: -3d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["794F7A1DA6250994"]
 			description: [
 				"§7Combustível bruto não alimenta motor nenhum. Refine antes"
 				"§7de tentar ir mais longe do que a Lua."
@@ -473,11 +475,11 @@
 				type: "item"
 			}]
 			title: "Refinaria de Combustível"
-			x: 6.5d
-			y: -5d
+			x: -6d
+			y: 7d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["4C6524A872D2BBE2"]
 			description: [
 				"§7Motores maiores, tanques maiores, medo proporcionalmente maior."
 				""
@@ -506,14 +508,15 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 2"
-			x: -9d
-			y: 1.5d
+			x: 12d
+			y: 2d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["042B969A5799F34C"]
 			description: [
 				"§7Ferrugem até onde a vista alcança. Sob a areia vermelha,"
 				"§7depósitos de ostrum esperam quem souber cavar fundo."
+				"§6Dica: §7Pra levar o minério inteiro (e não só o drop), use Silk Touch."
 			]
 			hide_until_deps_complete: true
 			icon: "ad_astra:mars_diamond_ore"
@@ -547,11 +550,11 @@
 				}
 			]
 			title: "Areias Vermelhas de Marte"
-			x: 9d
-			y: -1.5d
+			x: -10.5d
+			y: -6d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["2CAF894EE0B7F619"]
 			description: [
 				"§7O calor aqui derrete metal fraco e a atmosfera corrói o que sobra."
 				"§7Mas é o único lugar onde o calorite se forma naturalmente."
@@ -561,6 +564,7 @@
 				""
 				"§8§o(A pressão atmosférica de Vênus esmagaria uma sonda comum."
 				"§8§oSeu traje aparentemente discorda dessa física.)"
+				"§6Dica: §7Pra levar o minério inteiro (e não só o drop), use Silk Touch."
 			]
 			hide_until_deps_complete: true
 			icon: "ad_astra:venus_gold_ore"
@@ -594,11 +598,11 @@
 				}
 			]
 			title: "Nuvens Ácidas de Vênus"
-			x: -9.5d
-			y: -3.5d
+			x: 8d
+			y: 9.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["625A0AA457D0B47B"]
 			description: [
 				"§7Combustível comum congela e falha nas distâncias que faltam"
 				"§7percorrer. Combustível criogênico não tem esse problema."
@@ -626,11 +630,11 @@
 				type: "item"
 			}]
 			title: "Congelador Criogênico"
-			x: 9.5d
-			y: 3.5d
+			x: -12d
+			y: 2d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["178C34358A22E2AE", "2CAF894EE0B7F619"]
 			description: [
 				"§7Mercúrio é pequeno, quente de um lado e congelante do outro,"
 				"§7e só se deixa visitar por quem já provou que sabe sobreviver."
@@ -658,14 +662,15 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 3"
-			x: -7.5d
-			y: -8.5d
+			x: -8d
+			y: 9.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["4C6524A872D2BBE2", "10561B76335973C7"]
 			description: [
 				"§7Sem atmosfera, sem proteção, e mais perto do sol do que qualquer"
 				"§7lugar são deveria estar. Mercúrio não perdoa erro de cálculo."
+				"§6Dica: §7Pra levar o minério inteiro (e não só o drop), use Silk Touch."
 			]
 			hide_until_deps_complete: true
 			icon: "ad_astra:mercury_iron_ore"
@@ -691,11 +696,11 @@
 				type: "item"
 			}]
 			title: "O Planeta de Ferro"
-			x: 7.5d
-			y: 8.5d
+			x: 10.5d
+			y: -6d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["2CAF894EE0B7F619"]
 			description: [
 				"§7Ferramentas comuns racham no frio de Vênus e no vácuo de Mercúrio."
 				"§7Calorite forjado aguenta os dois sem reclamar."
@@ -748,11 +753,11 @@
 				}
 			]
 			title: "Ferramentas de Calorite"
-			x: -2.5d
-			y: -12d
+			x: 0d
+			y: 12d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["042B969A5799F34C"]
 			description: [
 				"§7Ninguém sabe ao certo quem descobriu que fundir desh com ostrum"
 				"§7cria uma liga mais forte que as duas juntas. Só sabem que funciona."
@@ -786,11 +791,11 @@
 				type: "item"
 			}]
 			title: "Liga Deshtrum"
-			x: 2.5d
-			y: 12d
+			x: -4d
+			y: -11.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["10561B76335973C7"]
 			description: [
 				"§7O ápice da metalurgia extraterrestre: uma arma forjada a partir"
 				"§7de três metais que não deveriam existir no mesmo planeta."
@@ -823,10 +828,10 @@
 			}]
 			title: "A Lâmina Fundida"
 			x: 4d
-			y: -13d
+			y: -11.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["71C335CD7CFF3625", "2A2EEA35C85BEC62"]
 			description: [
 				"§7O último degrau da engenharia conhecida. A partir daqui,"
 				"§7só resta um destino: o mundo mais distante do sistema."
@@ -854,11 +859,11 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 4"
-			x: -4d
-			y: 13d
+			x: 0d
+			y: 15d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["1CD967359010EEDE", "1D2A4FCBED4DBC04"]
 			description: [
 				"§7O único mundo, além do seu, onde é possível tirar o capacete"
 				"§7e respirar ar de verdade. Gelado, hostil, e estranhamente pacífico."
@@ -887,11 +892,11 @@
 				type: "item"
 			}]
 			title: "O Único Céu Respirável"
-			x: 10.5d
-			y: -10.5d
+			x: -5d
+			y: -14.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["0120E0BFF02575BC", "1CD967359010EEDE"]
 			description: [
 				"§7Quando nem o vácuo, nem o fogo do núcleo de um vulcão alienígena"
 				"§7conseguem te parar, é porque o traje que você veste já não é"
@@ -932,11 +937,11 @@
 				type: "item"
 			}]
 			title: "Traje de Netherite Espacial"
-			x: -10.5d
-			y: 10.5d
+			x: -13d
+			y: -7.5d
 		}
 		{
-			dependencies: ["0EFCD1B737AC8948"]
+			dependencies: ["628EEFD645FECA45", "71C335CD7CFF3625"]
 			description: [
 				"§7Cinco mundos catalogados, e ainda assim naves continuam"
 				"§7voltando com minério que não bate com nenhum deles. Centauro,"
@@ -968,8 +973,8 @@
 				type: "item"
 			}]
 			title: "Rumo às Estrelas Desconhecidas"
-			x: 15d
-			y: -4.5d
+			x: 10d
+			y: 11.5d
 		}
 	]
 	title: "§9§lFronteira Estelar"

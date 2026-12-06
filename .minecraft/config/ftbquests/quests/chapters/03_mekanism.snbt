@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -85,8 +85,8 @@
 				}
 			]
 			title: "Osmium e Aço"
-			x: -2.77d
-			y: 4.8d
+			x: -1d
+			y: -3.5d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -129,11 +129,11 @@
 				}
 			]
 			title: "A Câmara de Enriquecimento"
-			x: 2.77d
-			y: 4.8d
+			x: 3.5d
+			y: -0.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["1D7681406D885F08"]
 			description: [
 				"§7Máquinas Mekanism precisam de §eenergia elétrica (Forge Energy)§7."
 				"§7O §eBasic Energy Cube §7armazena e o §eUniversal Cable §7transporta."
@@ -183,11 +183,11 @@
 				}
 			]
 			title: "Rede de Energia"
-			x: 5.54d
-			y: 0.0d
+			x: 4.5d
+			y: -5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["2ABAA6A5E69465A9"]
 			description: [
 				"§7Os §eCircuitos de Controle §7são os componentes mais usados."
 				"§7Basic → Advanced → Elite → Ultimate — cada nível exige o anterior"
@@ -236,11 +236,11 @@
 				}
 			]
 			title: "Circuitos de Controle"
-			x: 2.77d
-			y: -4.8d
+			x: 6.5d
+			y: 1d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["0800FEA0AA8F39F6"]
 			description: [
 				"§7O §eMetallurgic Infuser §7processa metais com catalisadores"
 				"§7para criar as §eLigas (Alloys)§7 — materiais compostos únicos:"
@@ -282,11 +282,11 @@
 				type: "advancement"
 			}]
 			title: "Ligas e o Metallurgic Infuser"
-			x: -2.77d
-			y: -4.8d
+			x: -6.5d
+			y: 1d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["06D8F88ADEB476A5"]
 			description: [
 				"§7§eFábricas §7são versões paralelas das máquinas de processamento."
 				"§7Basic (3x), Advanced (5x), Elite (7x) e Ultimate (9x simultâneos."
@@ -328,11 +328,11 @@
 				}
 			]
 			title: "Fábricas de Processamento"
-			x: -5.54d
-			y: 0.0d
+			x: 0d
+			y: 6.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["0800FEA0AA8F39F6"]
 			description: [
 				"§7O §eLogistical Transporter §7move itens automaticamente"
 				"§7entre máquinas por redes de cor configuráveis."
@@ -382,11 +382,11 @@
 				}
 			]
 			title: "Transporte Logístico"
-			x: -5.54d
-			y: 9.6d
+			x: -5.5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["1D7681406D885F08"]
 			description: [
 				"§7Mekanism tem sistema completo de §eGases e Produtos Químicos§7."
 				"§7Chemical Tank armazena, Pressurized Tube transporta."
@@ -435,11 +435,11 @@
 				}
 			]
 			title: "Química Industrial"
-			x: 0.0d
-			y: 9.6d
+			x: 1.5d
+			y: -6.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["2ABAA6A5E69465A9"]
 			description: [
 				"§7O §eDigital Miner §7minera automaticamente uma área de"
 				"§7até §e63 blocos de raio §7com filtros precisos."
@@ -475,11 +475,11 @@
 				type: "advancement"
 			}]
 			title: "O Minerador Digital"
-			x: 5.54d
-			y: 9.6d
+			x: 6d
+			y: -2.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["3EC100DE4F69BF8D"]
 			description: [
 				"§7O §eJetpack do Mekanism §7usa §eHidrogênio §7como combustível."
 				"§7O H₂ é produzido na §eElectrolytic Separator §7separando água."
@@ -528,11 +528,11 @@
 				}
 			]
 			title: "Voando com Hidrogênio"
-			x: 8.31d
-			y: 4.8d
+			x: -1.5d
+			y: -6.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["5D7F02A9102085FE"]
 			description: [
 				"§7O §eQIO §7armazena §ebilhões §7de itens por Drive."
 				"§7O §ePortable QIO Dashboard §7acessa o inventário de qualquer lugar."
@@ -575,11 +575,11 @@
 				}
 			]
 			title: "QIO — Armazenamento Quântico"
-			x: 11.09d
-			y: 0.0d
+			x: -9d
+			y: -3.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["1835B2A99A67F4C6"]
 			description: [
 				"§7O §eTeleporter §7permite teletransporte entre pontos fixos"
 				"§7na mesma §eFrequência §7— sem Ender Pearls, só energia."
@@ -622,11 +622,11 @@
 				}
 			]
 			title: "Teleportação"
-			x: 8.31d
-			y: -4.8d
+			x: -9.5d
+			y: 1d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["3217A1518CC8B331"]
 			description: [
 				"§7A §eAtomic Alloy §7é o material de tier máximo —"
 				"§7exige materiais processados em condições especiais"
@@ -676,11 +676,11 @@
 				}
 			]
 			title: "Liga Atômica"
-			x: 5.54d
-			y: -9.6d
+			x: -2.5d
+			y: -9.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["5D7F02A9102085FE"]
 			description: [
 				"§7O §eMekaSuit §7é a armadura de tier máximo — totalmente modular,"
 				"§7usa energia para absorver dano, voar, respirar e mais."
@@ -723,11 +723,11 @@
 				type: "advancement"
 			}]
 			title: "MekaSuit — Armadura do Futuro"
-			x: 0.0d
-			y: -9.6d
+			x: -6.5d
+			y: -7d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["52A7AED3B54979E9"]
 			description: [
 				"§7A §eInduction Matrix §7é o maior banco de energia do Mekanism —"
 				"§7um multi-bloco de 3x3x3 a 18x18x18 blocos."
@@ -775,11 +775,11 @@
 				}
 			]
 			title: "Induction Matrix"
-			x: -5.54d
-			y: -9.6d
+			x: 6.5d
+			y: -7d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["1CEF3BADEC42B942"]
 			description: [
 				"§7O §ePellet of Antimatter §7é o pico da progressão química."
 				"§7O caminho: Urânio → Plutônio (Fission Reactor) →"
@@ -813,11 +813,11 @@
 				type: "advancement"
 			}]
 			title: "Antimatéria"
-			x: -8.31d
-			y: -4.8d
+			x: 2.5d
+			y: -9.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["06D8F88ADEB476A5"]
 			description: [
 				"§7Osmium, Steel e Lead são a base de praticamente toda receita"
 				"§7avançada do Mekanism — de Circuitos a Ligas, tudo passa por"
@@ -866,11 +866,11 @@
 				}
 			]
 			title: "A Tríade dos Metais"
-			x: -11.09d
-			y: 0.0d
+			x: 3d
+			y: 6d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["074B8C058FB1AB54"]
 			description: [
 				"§7O §eMekaSuit §7é modular — cada peça funciona sozinha antes"
 				"§7de você montar o conjunto completo. Comece pelo capacete:"
@@ -904,8 +904,8 @@
 				type: "item"
 			}]
 			title: "Mekasuit: O Traje Definitivo"
-			x: -8.31d
-			y: 4.8d
+			x: 5.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -943,8 +943,8 @@
 				}
 			]
 			title: "Ventos e Sol"
-			x: -8.31d
-			y: 14.4d
+			x: 3d
+			y: 2d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -982,8 +982,8 @@
 				}
 			]
 			title: "Calor e Biomassa"
-			x: -2.77d
-			y: 14.4d
+			x: -3.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -1006,11 +1006,11 @@
 				type: "item"
 			}]
 			title: "Turbina a Gás"
-			x: 2.77d
-			y: 14.4d
+			x: 1.5d
+			y: -3d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["0800FEA0AA8F39F6"]
 			description: [
 				"§7Um reator de verdade, com casco reforçado, hastes de controle"
 				"§7e uma turbina industrial pronta pra converter o vapor gerado"
@@ -1061,11 +1061,11 @@
 				}
 			]
 			title: "O Núcleo de Fissão"
-			x: 8.31d
-			y: 14.4d
+			x: -5.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["1434A31CE9FEC99D"]
+			dependencies: ["06D8F88ADEB476A5"]
 			description: [
 				"§7O topo absoluto da geração de energia. Hohlraum comprimido,"
 				"§7deutério e trítio combinados numa reação que, tecnicamente,"
@@ -1086,7 +1086,12 @@
 				{
 					id: "5F28A00B5EEEE0F7"
 					type: "xp"
-					xp: 700
+					xp: 950
+				}
+				{
+					id: "FF7C306D31071A21"
+					item: "minecraft:music_disc_5"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1110,8 +1115,8 @@
 				}
 			]
 			title: "Fusão e Hohlraum"
-			x: 11.09d
-			y: 9.6d
+			x: -3d
+			y: 6d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -1173,8 +1178,8 @@
 				}
 			]
 			title: "Ferramentas de Osmium"
-			x: 13.86d
-			y: 4.8d
+			x: 0d
+			y: 3.5d
 		}
 	]
 	title: "§bAs Leis da Física Quântica"

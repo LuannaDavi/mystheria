@@ -31,11 +31,11 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["462C6BB28D44DB1D"]
 			description: [
 				"§7Mystical Agriculture + Create = farm de recursos automática."
 				"§7Depois do Inferium, o próximo tier é o Prudentium — mais"
@@ -76,11 +76,11 @@
 				type: "item"
 			}]
 			title: "Agricultura x Indústria"
-			x: 0.0d
-			y: -6.0d
+			x: -8.5d
+			y: -5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["4634C6B854B72A95"]
 			description: [
 				"§7O §eMystical Agriculture §7tem 5 tiers de essências:"
 				"§eInferium → Prudentium → Tertium → Imperium → Supremium§7."
@@ -124,11 +124,11 @@
 				}
 			]
 			title: "A Escada das Essências"
-			x: -1.5d
-			y: -2.0d
+			x: 8.5d
+			y: 5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["5E797F18A14ABDC2", "1DDCE80D6AB96033"]
 			description: [
 				"§7O §eSupremium §7é o tier máximo da progressão."
 				"§7§eAwakened Supremium §7é a versão encantada ainda mais forte."
@@ -170,11 +170,11 @@
 				}
 			]
 			title: "Supremium — O Topo da Agricultura"
-			x: -5.5d
-			y: -2.0d
+			x: 15.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["41B03200423AF939"]
 			description: [
 				"§7Existem sementes mágicas pra quase tudo —"
 				"§7incluindo mob drops: Blaze Rod, Ender Pearl, e mais."
@@ -216,8 +216,8 @@
 				}
 			]
 			title: "Sementes de Mob Drops"
-			x: -2.5d
-			y: 1.0d
+			x: -6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -264,11 +264,11 @@
 				}
 			]
 			title: "Sementes pra Tudo"
-			x: -3.5d
-			y: 5.0d
+			x: -2.5d
+			y: 3d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["2AE5D84DAD8BA4C9"]
 			description: [
 				"§7Soulium não vem de minério nenhum — vem de uma semente"
 				"§7que aparentemente aprendeu a crescer alma. Ferramentas feitas"
@@ -317,11 +317,11 @@
 				}
 			]
 			title: "Ferramentas e Armas Vivas"
-			x: 0.0d
-			y: 2.5d
+			x: 6.5d
+			y: 1d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["5AE6FD0667DCE4FE"]
 			description: [
 				"§7Uma ferramenta só que faz o trabalho de cinco. Cada tier de"
 				"§7essência tem seu próprio paxel — e cada um mais absurdo que"
@@ -355,11 +355,11 @@
 				}
 			]
 			title: "Paxels da Colheita"
-			x: 3.5d
-			y: 5.0d
+			x: 2.5d
+			y: -6d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["4634C6B854B72A95"]
 			description: [
 				"§7Alguém, em algum momento, decidiu que uma Nether Star deveria"
 				"§7ser plantável. Ninguém questionou. Agora ela cresce em fileiras"
@@ -377,7 +377,12 @@
 				{
 					id: "5304A54766FB2E51"
 					type: "xp"
-					xp: 600
+					xp: 850
+				}
+				{
+					id: "52DA09BD35A8C946"
+					item: "minecraft:smithing_table"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -396,11 +401,11 @@
 				}
 			]
 			title: "A Estrela que Cresce"
-			x: 2.5d
-			y: 1.0d
+			x: 8.5d
+			y: -5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["3C00000000000201", "70D02C36FA4BC804"]
 			description: [
 				"§7O Dragon Egg sempre foi único — um por mundo, impossível de"
 				"§7duplicar. Isso deixou de ser verdade no exato momento em que"
@@ -437,11 +442,11 @@
 				}
 			]
 			title: "O Ovo que Brota"
-			x: 5.5d
-			y: -2.0d
+			x: 12.5d
+			y: 2d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["70D02C36FA4BC804", "3C00000000000201"]
 			description: [
 				"§7Nêutrons, cristais instáveis, draconium desperto e o espírito"
 				"§7de algo que provavelmente não deveria ter sido colhido — as"
@@ -491,11 +496,11 @@
 				}
 			]
 			title: "Culturas Impossíveis"
-			x: 1.5d
-			y: -2.0d
+			x: 11d
+			y: -6.5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["767C90105FC324AA", "5E797F18A14ABDC2"]
 			description: [
 				"§7Quando Supremium deixa de ser suficiente, alguém decide que"
 				"§7precisa existir um tier acima — e chama de Insanium sem"
@@ -532,8 +537,8 @@
 				}
 			]
 			title: "Insanium: Além do Supremium"
-			x: 0.0d
-			y: -3.5d
+			x: 10d
+			y: 12d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -571,8 +576,8 @@
 				type: "item"
 			}]
 			title: "Primeira Colheita"
-			x: -5.5d
-			y: 5.0d
+			x: -3d
+			y: -2d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -604,8 +609,8 @@
 				type: "item"
 			}]
 			title: "O Reprocessador"
-			x: -7.5d
-			y: 5.0d
+			x: 0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -647,11 +652,11 @@
 				}
 			]
 			title: "Solo Acelerado"
-			x: -3.5d
-			y: 3.0d
+			x: 3.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["0560B930A37735EC"]
 			description: [
 				"§7Prudentium não é só essência — é uma linha inteira de"
 				"§7ferramentas e armadura própria, um degrau real acima do"
@@ -705,11 +710,11 @@
 				}
 			]
 			title: "Arsenal Prudentium"
-			x: -6.0d
-			y: 2.0d
+			x: -5.5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["0560B930A37735EC"]
 			description: [
 				"§7Um degrau acima do Prudentium. A armadura Tertium já"
 				"§7aguenta o tranco de biomas mais hostis sem precisar de"
@@ -763,11 +768,11 @@
 				}
 			]
 			title: "Conjunto Tertium"
-			x: -8.0d
-			y: 2.0d
+			x: -6.5d
+			y: 1d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["45E0E709825CF2FC"]
 			description: [
 				"§7Esmeralda, lápis, redstone, carvão — os minérios mais"
 				"§7comuns de comércio e encantamento, todos disponíveis numa"
@@ -817,11 +822,11 @@
 				}
 			]
 			title: "Fazenda dos Minérios de Comércio"
-			x: -5.0d
-			y: 7.0d
+			x: 0d
+			y: 6.5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["6177227AA9105943"]
 			description: [
 				"§7Steeleaf, Slimesteel, Pig Iron, Queen's Slime — materiais"
 				"§7de mods de ferramentas modulares, disponíveis igual"
@@ -868,11 +873,11 @@
 				}
 			]
 			title: "Sementes de Ferramentas Modulares"
-			x: -7.0d
-			y: 7.0d
+			x: -4d
+			y: 5d
 		}
 		{
-			dependencies: ["49DA8823123BE733"]
+			dependencies: ["0560B930A37735EC"]
 			description: [
 				"§7O Altar de Infusão acelera a produção de essência através"
 				"§7de um ritual — quatro pedestais ao redor, energia mágica"
@@ -901,11 +906,11 @@
 				type: "item"
 			}]
 			title: "Altar de Infusão"
-			x: 3.5d
-			y: 3.0d
+			x: -2.5d
+			y: -6d
 		}
 		{
-			dependencies: ["1DE9947939F4B163"]
+			dependencies: ["3C00000000000201", "70D02C36FA4BC804"]
 			description: [
 				"§7O Altar do Despertar é o último passo antes do Awakened"
 				"§7Supremium — o mod inteiro converge pra essa estrutura."
@@ -934,11 +939,11 @@
 				type: "item"
 			}]
 			title: "Altar do Despertar"
-			x: -3.5d
-			y: -5.0d
+			x: 8d
+			y: 9.5d
 		}
 		{
-			dependencies: ["4634C6B854B72A95"]
+			dependencies: ["49DA8823123BE733"]
 			description: [
 				"§7Vara de pesca que nunca precisa de isca, fio que nunca"
 				"§7arrebenta. Curiosamente prática pra quem já domina o resto"
@@ -979,8 +984,8 @@
 				type: "item"
 			}]
 			title: "Vara de Pescar Mística"
-			x: 0.0d
-			y: 4.0d
+			x: 1d
+			y: -3.5d
 		}
 	]
 	title: "§2A Colheita Impossível"

@@ -78,7 +78,7 @@
 				{
 					count: 4L
 					id: "1E644F4DC8CD2B78"
-					item: "iceandfire:copper_ingot"
+					item: "minecraft:copper_ingot"
 					type: "item"
 				}
 				{
@@ -89,8 +89,8 @@
 				}
 			]
 			title: "Cobre e Prata"
-			x: 0d
-			y: -3d
+			x: 1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["19502E0497E47D51"]
@@ -130,7 +130,7 @@
 				}
 			]
 			title: "Joias da Terra"
-			x: 2.5d
+			x: 3d
 			y: -1.5d
 		}
 		{
@@ -162,11 +162,11 @@
 				}
 			]
 			title: "O Bestiário"
-			x: 2.5d
-			y: 1.5d
+			x: -3d
+			y: -0.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["3D9D9E3251AC2CE1"]
 			description: [
 				"§7Doze cores diferentes, três elementos, um só destino: virar"
 				"§7uma fera do tamanho de uma casa se você tiver paciência"
@@ -199,8 +199,8 @@
 				type: "item"
 			}]
 			title: "Ovo de Dragão"
-			x: 0d
-			y: 3d
+			x: -6d
+			y: -0.5d
 		}
 		{
 			dependencies: ["1DDCBDDD6DAA9609"]
@@ -232,11 +232,11 @@
 				type: "item"
 			}]
 			title: "Chifre de Dragão"
-			x: -2.5d
-			y: 1.5d
+			x: -9d
+			y: -1d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["3D9D9E3251AC2CE1"]
 			description: [
 				"§7Dragões de fogo não perdoam erro de cálculo. O coração"
 				"§7deles ainda pulsa quente por um bom tempo depois de morto."
@@ -273,11 +273,11 @@
 				}
 			]
 			title: "Coração de Fogo"
-			x: -2.5d
-			y: -1.5d
+			x: -6d
+			y: 2d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["3D9D9E3251AC2CE1"]
 			description: [
 				"§7O tipo de dragão que transforma o chão ao redor do ninho"
 				"§7em gelo permanente, só de existir por perto."
@@ -314,11 +314,11 @@
 				}
 			]
 			title: "Coração de Gelo"
-			x: 0d
-			y: -6d
+			x: -2.5d
+			y: 5.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["3D9D9E3251AC2CE1"]
 			description: [
 				"§7Voa mais rápido, ataca mais rápido, e claramente não tem"
 				"§7paciência pra esperar você recarregar a armadura."
@@ -355,14 +355,11 @@
 				}
 			]
 			title: "Coração do Raio"
-			x: 5d
-			y: -3d
+			x: -4.5d
+			y: 4d
 		}
 		{
-			dependencies: [
-				"10F0657B21C1C3E4"
-				"161E8E58D79FF5A4"
-			]
+			dependencies: ["10F0657B21C1C3E4", "161E8E58D79FF5A4"]
 			description: [
 				"§7Osso de dragão sozinho já é mais resistente que ferro comum."
 				"§7Forjado em ferramenta, vira algo que nenhum minério natural"
@@ -416,11 +413,11 @@
 				}
 			]
 			title: "Ossos que Viram Aço"
-			x: 5d
-			y: 3d
+			x: -3.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["7DDE42CFFBD9E584"]
+			dependencies: ["7DDE42CFFBD9E584", "6F70E338F12B9EE6"]
 			description: [
 				"§7Funda osso de dragão com o coração do elemento certo e"
 				"§7consegue um metal que não deveria existir na tabela"
@@ -444,7 +441,13 @@
 				{
 					id: "5F9E08AAC2EC4108"
 					type: "xp"
-					xp: 700
+					xp: 950
+				}
+				{
+					count: 32
+					id: "E127A633784D816E"
+					item: "minecraft:string"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -469,8 +472,8 @@
 				}
 			]
 			title: "Dragonsteel: As Três Fúrias"
-			x: 0d
-			y: 6d
+			x: -5d
+			y: 11d
 		}
 		{
 			dependencies: ["6F69FC90A2F3199E"]
@@ -501,11 +504,11 @@
 				type: "item"
 			}]
 			title: "Armadura de Dragão"
-			x: -5d
-			y: 3d
+			x: -6d
+			y: 14d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["3D9D9E3251AC2CE1"]
 			description: [
 				"§7Um golpe certeiro no olho único resolve praticamente"
 				"§7qualquer discussão com essa criatura."
@@ -553,11 +556,11 @@
 				}
 			]
 			title: "O Olho do Ciclope"
-			x: -5d
-			y: -3d
+			x: -3.5d
+			y: -5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["06B49DAF3860FEEA"]
 			description: [
 				"§7Corte uma cabeça, outras duas aparecem — pelo menos é o"
 				"§7que a lenda promete. Na prática, ela só tem várias desde"
@@ -595,11 +598,11 @@
 				}
 			]
 			title: "As Cabeças da Hidra"
-			x: -2d
-			y: -7d
+			x: -5.5d
+			y: -7.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["231517092658B4B8"]
 			description: [
 				"§7Não olhe diretamente pra ela. Sério. Isso não é força de"
 				"§7expressão nesse mod — é literal."
@@ -639,11 +642,11 @@
 				type: "item"
 			}]
 			title: "O Olhar que Petrifica"
-			x: 2d
-			y: -7d
+			x: -7d
+			y: -10d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["06B49DAF3860FEEA"]
 			description: [
 				"§7Metade galo, metade réptil, cem por cento capaz de"
 				"§7transformar você em estátua num piscar de olhos."
@@ -685,11 +688,11 @@
 				}
 			]
 			title: "Bico de Cockatrice"
-			x: 5d
-			y: -5.5d
+			x: -8d
+			y: -4.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["12C82E97669FA863"]
 			description: [
 				"§7Metade cavalo, metade águia, monta que voa. Um dos poucos"
 				"§7companheiros desse mod que não parece estar tentando"
@@ -724,11 +727,11 @@
 				}
 			]
 			title: "Ovo de Hipogrifo"
-			x: 7.5d
-			y: -1.5d
+			x: 2.5d
+			y: -5.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["12C82E97669FA863"]
 			description: [
 				"§7Metade cavalo, metade peixe. O oceano desse mod claramente"
 				"§7não segue as mesmas regras de anatomia que o resto do jogo."
@@ -772,11 +775,11 @@
 				}
 			]
 			title: "Nadadeira do Hipocampo"
-			x: 7.5d
-			y: 1.5d
+			x: 6d
+			y: -0.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["5545766D7D28E838"]
 			description: [
 				"§7Gigante, escamosa, e absolutamente capaz de virar seu"
 				"§7barco se você chegar perto demais do território dela."
@@ -813,11 +816,11 @@
 				}
 			]
 			title: "Escamas da Serpente Marinha"
-			x: 5d
-			y: 5.5d
+			x: 9d
+			y: -1d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["068BECA928B5F3A8"]
 			description: [
 				"§7O canto dela hipnotiza qualquer um que ouvir. A dica óbvia"
 				"§7é: não ouça. A dica menos óbvia é: use tampão de ouvido."
@@ -864,11 +867,11 @@
 				}
 			]
 			title: "Lágrima da Sereia"
-			x: 2d
-			y: 7d
+			x: 12d
+			y: -1.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["44435B3BC1FC763F"]
 			description: [
 				"§7Um bando inteiro de pássaros com penas de metal afiadas"
 				"§7como lâmina. Coletar as penas é mais fácil que sobreviver"
@@ -911,11 +914,11 @@
 				}
 			]
 			title: "Penas do Pássaro de Estínfalo"
-			x: -2d
-			y: 7d
+			x: 2.5d
+			y: -12d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["219FF37C1D70C423"]
 			description: [
 				"§7Uma serpente alada colorida que parece ter saído direto"
 				"§7de uma lenda mesoamericana — porque foi exatamente de lá"
@@ -958,11 +961,11 @@
 				}
 			]
 			title: "Pena da Anfíptere"
-			x: -5d
-			y: 5.5d
+			x: 2d
+			y: -9d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["06B49DAF3860FEEA"]
 			description: [
 				"§7Floresta, gelo ou montanha — não importa o bioma, troll"
 				"§7é sempre grande, sempre burro, e sempre com muita presa"
@@ -1007,11 +1010,11 @@
 				}
 			]
 			title: "Presas de Troll"
-			x: -7.5d
-			y: 1.5d
+			x: -2d
+			y: -9d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["60AD3F428C431226"]
 			description: [
 				"§7Vive debaixo da areia do deserto e ataca sem aviso nenhum."
 				"§7A língua bifurcada é praticamente um troféu de guerra nessa"
@@ -1055,11 +1058,11 @@
 				}
 			]
 			title: "Língua do Verme da Morte"
-			x: -7.5d
-			y: -1.5d
+			x: 3.5d
+			y: 5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["09C97C8789F41C14"]
 			description: [
 				"§7Formigas gigantes com hierarquia própria — operária,"
 				"§7sentinela, realeza e rainha. Mexer com uma é mexer"
@@ -1106,11 +1109,11 @@
 				}
 			]
 			title: "Colônia do Deserto"
-			x: -5d
-			y: -5.5d
+			x: 7d
+			y: 6d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["09C97C8789F41C14"]
 			description: [
 				"§7A versão da selva da mesma colônia organizada — resina"
 				"§7mais grudenta, ninho mais escondido, mesma disposição"
@@ -1154,11 +1157,11 @@
 				}
 			]
 			title: "Colônia da Selva"
-			x: 0d
-			y: -9d
+			x: 3.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["60AD3F428C431226"]
 			description: [
 				"§7Fantasmas perambulam por cemitérios e casas abandonadas."
 				"§7O que sobra depois de exorcizar um é uma gosma"
@@ -1188,11 +1191,11 @@
 				type: "item"
 			}]
 			title: "Ectoplasma"
-			x: 8d
-			y: -4.5d
+			x: 0d
+			y: 6d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["541EFDAB1E9D2070"]
 			description: [
 				"§7O Lich não é um esqueleto qualquer — é alguém que decidiu"
 				"§7que morrer era um detalhe menor demais pra deixar de"
@@ -1228,11 +1231,11 @@
 				type: "item"
 			}]
 			title: "Osso Amaldiçoado"
-			x: 8d
-			y: 4.5d
+			x: 0d
+			y: 9d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["219FF37C1D70C423"]
 			description: [
 				"§7Pequenas, rápidas, e vivem em casinhas minúsculas que elas"
 				"§7mesmas constroem. O pó que soltam ao voar tem mais uso"
@@ -1270,11 +1273,11 @@
 				type: "item"
 			}]
 			title: "Pó de Fada"
-			x: 0d
-			y: 9d
+			x: 5.5d
+			y: -7.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["5545766D7D28E838"]
 			description: [
 				"§7Forjado nas profundezas, pesado o suficiente pra afundar"
 				"§7quem tentar roubar sem saber nadar direito."
@@ -1314,11 +1317,11 @@
 				type: "item"
 			}]
 			title: "O Tridente das Marés"
-			x: -8d
-			y: 4.5d
+			x: 8d
+			y: -4.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["5545766D7D28E838"]
 			description: [
 				"§7Pra quando vara de pescar é rápida demais e você prefere"
 				"§7resolver o problema com um arpão."
@@ -1358,14 +1361,11 @@
 				type: "item"
 			}]
 			title: "Lança de Pesca"
-			x: -8d
-			y: -4.5d
+			x: 8.5d
+			y: 3d
 		}
 		{
-			dependencies: [
-				"33AB9EA0EBA7159F"
-				"01242E07F981472D"
-			]
+			dependencies: ["33AB9EA0EBA7159F", "01242E07F981472D"]
 			description: [
 				"§7Um portal feito de pedra que não deveria existir na"
 				"§7superfície leva direto pro Reino Dread — e ninguém"
@@ -1405,8 +1405,8 @@
 				}
 			]
 			title: "O Portal Sombrio"
-			x: -2d
-			y: -10d
+			x: -7.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["265DE87B1CFFE980"]
@@ -1451,11 +1451,11 @@
 				}
 			]
 			title: "Pedra do Reino Dread"
-			x: 2d
-			y: -10d
+			x: -8.5d
+			y: 19.5d
 		}
 		{
-			dependencies: ["19502E0497E47D51"]
+			dependencies: ["2C959956BBEE38CF"]
 			description: [
 				"§7O que espera no fim do Reino Dread não pede licença nem"
 				"§7dá segunda chance. Derrote a Rainha e prove que sobreviveu"
@@ -1499,8 +1499,8 @@
 				type: "item"
 			}]
 			title: "A Rainha do Dread"
-			x: 8d
-			y: -7d
+			x: -10d
+			y: 22d
 		}
 	]
 	title: "§3Gelo e Fogo"

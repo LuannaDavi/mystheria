@@ -31,11 +31,11 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["51BA47FB361AD997"]
 			description: [
 				"§7Com Blaze Rods e Ender Pearls, você tem os ingredientes"
 				"§7para criar §eOlhos do End §7e encontrar a Fortaleza."
@@ -76,19 +76,18 @@
 				type: "advancement"
 			}]
 			title: "Porta para o Fim"
-			x: 0.0d
-			y: -11.0d
+			x: -1.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["55FEE6A7AB6003C3"]
 			description: [
 				"§7O End expandido pelo §eThe Outer End §7tem:"
 				"§7- Florestas Azure com madeira própria"
 				"§7- Cristais Cobalto, Menta e Rosa, cada um com armadura única"
 				"§7- O Stalker, uma criatura nova rondando as ilhas"
 				""
-				"§eForje uma peça de armadura de §eCobalt Crystal§7,"
-				"§eo material de tier mais alto do mod."
+				"§eForje o peitoral de Cobalt Crystal, o material de tier mais alto do mod."
 				""
 				"§6Dica: §7Os cristais aparecem como veios (buds) nas ilhas —"
 				"§7explore com cuidado, o Stalker é hostil e persistente."
@@ -104,9 +103,8 @@
 			id: "3DCA41D3099C142D"
 			rewards: [
 				{
-					count: 16
 					id: "2367760BF0588D98"
-					item: "minecraft:chorus_fruit"
+					item: "ars_nouveau:amulet_of_mana_boost"
 					type: "item"
 				}
 				{
@@ -124,42 +122,24 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "5096D9346055E5DA"
-					item: {
-						Count: 1
-						id: "outer_end:cobalt_crystal_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "4552889C70954039"
-					item: {
-						Count: 1
-						id: "outer_end:cobalt_crystal_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "B56CF7634BFC7873"
+					item: "outer_end:cobalt_crystal_chestplate"
 					type: "item"
 				}
 			]
 			title: "O Fim Expandido"
-			x: 2.22d
-			y: -6.11d
+			x: 3.5d
+			y: -7d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["100DB72AEB2814D0"]
 			description: [
 				"§7Existem três famílias de cristais nesse End mais distante:"
 				"§7§eCobalt §7(azul, o mais poderoso), §eMint §7(verde,"
 				"§7com propriedades de velocidade) e §eRose §7(rosa, resistência)."
 				"§7Cada cristal tem armadura, arcos e lanternas exclusivas."
 				""
-				"§eComplete o conjunto: colete pelo menos §e1 armadura"
-				"§ede §eMint Crystal §7(capacete ou peitoral)."
+				"§eForje o peitoral de Mint Crystal."
 				""
 				"§6Dica: §7Cristais aparecem como buds (flores) nas paredes"
 				"§7das ilhas flutuantes — procure brilho azulado ou rosado."
@@ -189,34 +169,17 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "08D0000000000504"
-					item: {
-						Count: 1
-						id: "outer_end:mint_crystal_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "703DE899F6E13E53"
-					item: {
-						Count: 1
-						id: "outer_end:mint_crystal_leggings"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "B0280E8030B81380"
+					item: "outer_end:mint_crystal_chestplate"
 					type: "item"
 				}
 			]
 			title: "Cristais do Fim"
-			x: 7.07d
-			y: -8.43d
+			x: 7d
+			y: -3d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["51BA47FB361AD997"]
 			description: [
 				"§7Existem estruturas únicas escondidas pelo End —"
 				"§7ruínas, torres e construções antigas do povo Enderman,"
@@ -258,17 +221,19 @@
 				type: "item"
 			}]
 			title: "Ruínas do Fim"
-			x: 5.63d
-			y: -3.25d
+			x: -6.5d
+			y: -4.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["55FEE6A7AB6003C3"]
 			description: [
 				"§7A ilha principal do End foi refeita do zero"
 				"§7tornando-a muito mais imponente e detalhada."
 				""
 				"§eExplore a §eMain End Island §7renovada pelo YUNG's."
 				"§eEncontre o §eDragon's Nest §7(ninho do dragão) único."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7A ilha reformulada tem áreas secretas!"
 				"§7Explore cada canto antes de enfrentar o dragão."
@@ -324,11 +289,11 @@
 				type: "item"
 			}]
 			title: "A Ilha Renovada"
-			x: 10.83d
-			y: -1.91d
+			x: 5.5d
+			y: -5.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["0C092C2801D0D459"]
 			description: [
 				"§7O §eEnder Dragon §7é o boss final do End vanilla."
 				"§7Destrua os §eEnd Crystals §7nas torres antes de atacar o dragão."
@@ -346,12 +311,12 @@
 			rewards: [
 				{
 					id: "02B72A0B973DFCBE"
-					item: "minecraft:dragon_egg"
+					item: "sophisticatedbackpacks:stack_upgrade_starter_tier"
 					type: "item"
 				}
 				{
 					id: "6240E1935176DD95"
-					item: "minecraft:end_crystal"
+					item: "ars_nouveau:archmage_spell_book"
 					type: "item"
 				}
 				{
@@ -368,11 +333,11 @@
 				type: "advancement"
 			}]
 			title: "O Dragão do Fim"
-			x: 6.4d
-			y: 1.13d
+			x: 9d
+			y: 6d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["6701564232D0A003"]
 			description: [
 				"§7Após matar o Dragão, o End externo abre — ilhas flutuantes"
 				"§7com End Cities e End Ships. O End Ship de cada city tem um"
@@ -406,9 +371,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "1BA63C34A297A04C"
-					item: "minecraft:firework_rocket"
+					item: "create:netherite_diving_helmet"
 					type: "item"
 				}
 				{
@@ -425,11 +389,11 @@
 				type: "advancement"
 			}]
 			title: "End Cities e Elytra"
-			x: 9.53d
-			y: 5.5d
+			x: 6.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["0C092C2801D0D459"]
 			description: [
 				"§7§eShulkers §7são os habitantes das End Cities."
 				"§7Eles disparam projéteis que causam §eLevitation §7— efeito de levitação."
@@ -437,6 +401,8 @@
 				"§7craftar §eShulker Boxes §7— o melhor inventário portátil do jogo."
 				""
 				"§eDerrote §e4 Shulkers §7e colete §e2 Shulker Shells§7."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Shulkers se fecham na concha quando tomam dano —"
 				"§7espere abrirem para atacar novamente."
@@ -446,15 +412,13 @@
 			id: "42E0D831F085D1CE"
 			rewards: [
 				{
-					count: 2
 					id: "2D5D0FA66CD45022"
-					item: "minecraft:shulker_box"
+					item: "relics:hunter_belt"
 					type: "item"
 				}
 				{
-					count: 16
 					id: "47DCAC27A94A1A72"
-					item: "minecraft:purpur_block"
+					item: "relics:horse_flute"
 					type: "item"
 				}
 				{
@@ -478,14 +442,11 @@
 				}
 			]
 			title: "Shulkers e Caixas"
-			x: 4.18d
-			y: 4.98d
+			x: 10.5d
+			y: 2.5d
 		}
 		{
-			dependencies: [
-				"0E0976C3E5AC564D"
-				"6D8D23FCEACD9E34"
-			]
+			dependencies: ["40FD166EC60389ED"]
 			description: [
 				"§7O §eEnder Dragon §7pode ser reinvocado colocando §e4 End Crystals"
 				"§7nos 4 lados do portal central do End."
@@ -502,9 +463,8 @@
 			id: "7038415B738C2035"
 			rewards: [
 				{
-					count: 4
 					id: "3FF5388756D82875"
-					item: "minecraft:dragon_breath"
+					item: "relics:rage_glove"
 					type: "item"
 				}
 				{
@@ -521,11 +481,11 @@
 				type: "advancement"
 			}]
 			title: "Respirar o Dragão de Novo"
-			x: 0.0d
-			y: -3.0d
+			x: -10.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["6701564232D0A003"]
 			description: [
 				"§7Existe um End mais distante, com ilhas de §eCristais§7:"
 				"§eCobalt §7(azul, mais forte), §eMint §7(verde, velocidade)"
@@ -568,34 +528,32 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "0737B4D2075FBA4F"
-					item: {
-						Count: 1
-						id: "outer_end:cobalt_crystal_chestplate"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "9CD9E49F69573882"
+					item: "outer_end:cobalt_crystal_helmet"
 					type: "item"
 				}
 				{
-					id: "5934BD8BA38AD2B9"
-					item: {
-						Count: 1
-						id: "outer_end:cobalt_crystal_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
+					id: "21A814B1D6C6AC9C"
+					item: "outer_end:cobalt_crystal_chestplate"
+					type: "item"
+				}
+				{
+					id: "63F153641D263FA8"
+					item: "outer_end:cobalt_crystal_leggings"
+					type: "item"
+				}
+				{
+					id: "E3667733DC722827"
+					item: "outer_end:cobalt_crystal_boots"
 					type: "item"
 				}
 			]
 			title: "O Cristal Cobalto — Outer End"
-			x: 3.76d
-			y: 10.34d
+			x: -3.5d
+			y: 10d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["6701564232D0A003"]
 			description: [
 				"§7Com §eElytra §7e a dimensão do End explorada, você domina o espaço entre mundos."
 				"§7§eEnd Gateways §7teleportam para ilhas externas mais distantes,"
@@ -610,9 +568,8 @@
 			id: "40BC34A26B608549"
 			rewards: [
 				{
-					count: 16
 					id: "4C5EDD80BF0D433F"
-					item: "minecraft:chorus_fruit"
+					item: "relics:magic_mirror"
 					type: "item"
 				}
 				{
@@ -635,11 +592,11 @@
 				type: "advancement"
 			}]
 			title: "Além das Estrelas"
-			x: 0.0d
-			y: 6.5d
+			x: -6.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["40FD166EC60389ED"]
 			description: [
 				"§7Existe também um boss temático do End por aí —"
 				"§7o Ender Protector guarda um tesouro próprio, diferente"
@@ -670,11 +627,11 @@
 				type: "advancement"
 			}]
 			title: "O Protetor do Fim"
-			x: -3.76d
-			y: 10.34d
+			x: -8d
+			y: -7.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["100DB72AEB2814D0"]
 			description: [
 				"§7Você já tem o peitoral. Complete o conjunto Rose Crystal"
 				"§7pra ativar o bônus completo do set do Outer End."
@@ -732,11 +689,11 @@
 				}
 			]
 			title: "Conjunto Completo: Rosa"
-			x: -4.18d
-			y: 4.98d
+			x: 7d
+			y: 3d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["100DB72AEB2814D0"]
 			description: [
 				"§7Você já tem o peitoral de Menta. Complete o resto do"
 				"§7conjunto pra ativar o bônus de velocidade completo."
@@ -791,11 +748,11 @@
 				}
 			]
 			title: "Conjunto Completo: Menta"
-			x: -9.53d
-			y: 5.5d
+			x: 8d
+			y: -0.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["55FEE6A7AB6003C3"]
 			description: [
 				"§7O Fim distante tem fauna própria: o Entombed guarda ruínas"
 				"§7soterradas, o Himmelite paira nas alturas, o Stalker"
@@ -820,7 +777,13 @@
 				{
 					id: "45CE47A02DF69E8E"
 					type: "xp"
-					xp: 600
+					xp: 1200
+				}
+				{
+					count: 8
+					id: "EB177959F61E61CF"
+					item: "outer_end:rose_crystal_shard"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -851,11 +814,11 @@
 				}
 			]
 			title: "Fauna do Fim Distante"
-			x: -6.4d
-			y: 1.13d
+			x: 1.5d
+			y: -7.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["11DDBC23897B6A43"]
 			description: [
 				"§7O Purpur Golem é o guardião silencioso das construções"
 				"§7roxas do End — não ataca sem motivo, mas não recua também."
@@ -884,8 +847,8 @@
 				value: 1L
 			}]
 			title: "O Guardião de Púrpura"
-			x: -10.83d
-			y: -1.91d
+			x: 8d
+			y: -7.5d
 		}
 		{
 			dependencies: ["6D8D23FCEACD9E34"]
@@ -918,8 +881,8 @@
 				type: "item"
 			}]
 			title: "Lampiões de Cristal"
-			x: -5.63d
-			y: -3.25d
+			x: 1.5d
+			y: -3d
 		}
 		{
 			dependencies: ["6D8D23FCEACD9E34"]
@@ -952,8 +915,8 @@
 				type: "item"
 			}]
 			title: "Bagas Cristalinas"
-			x: -7.07d
-			y: -8.43d
+			x: -3d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6D8D23FCEACD9E34"]
@@ -986,11 +949,11 @@
 				type: "item"
 			}]
 			title: "Vidro do Fim"
-			x: -2.22d
-			y: -6.11d
+			x: 3d
+			y: 0.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["40FD166EC60389ED"]
 			description: [
 				"§7Uma Cidade Antiga não deveria existir no vazio entre as"
 				"§7ilhas do Fim — e mesmo assim ela está aqui, tão silenciosa"
@@ -1020,11 +983,11 @@
 				type: "structure"
 			}]
 			title: "Cidade Antiga Entre as Estrelas"
-			x: -8.0d
-			y: -13.0d
+			x: -5d
+			y: -9.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["40FD166EC60389ED"]
 			description: [
 				"§7Um naufrágio inteiro flutuando no vazio, sem nenhum mar"
 				"§7por perto — como se o barco tivesse sido arrancado do"
@@ -1053,11 +1016,11 @@
 				type: "structure"
 			}]
 			title: "Naufrágio Flutuante no Vazio"
-			x: -5.0d
-			y: -13.0d
+			x: -11d
+			y: -1d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["40FD166EC60389ED"]
 			description: [
 				"§7O mesmo posto avançado de illager, agora construído com"
 				"§7pedra roxa e sob um céu que não tem nem sol nem lua."
@@ -1067,9 +1030,8 @@
 			id: "037C73BC6ABFC7C7"
 			rewards: [
 				{
-					count: 3
 					id: "4CEF166FCF4E1390"
-					item: "minecraft:emerald"
+					item: "artifacts:night_vision_goggles"
 					type: "item"
 				}
 				{
@@ -1085,11 +1047,11 @@
 				type: "structure"
 			}]
 			title: "Posto Avançado das Estrelas"
-			x: -2.0d
-			y: -13.0d
+			x: -2d
+			y: -10.5d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["6701564232D0A003"]
 			description: [
 				"§7Uma pirâmide de deserto inteira, com todas as armadilhas"
 				"§7de TNT originais, suspensa entre ilhas flutuantes onde"
@@ -1118,11 +1080,11 @@
 				type: "structure"
 			}]
 			title: "Pirâmide Suspensa"
-			x: 1.0d
-			y: -13.0d
+			x: 3.5d
+			y: 10d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["6701564232D0A003"]
 			description: [
 				"§7Um portal do Nether quebrado, mas aqui, no Fim — como se"
 				"§7alguém tivesse tentado abrir caminho entre as duas"
@@ -1151,11 +1113,11 @@
 				type: "structure"
 			}]
 			title: "Portal Quebrado do Fim"
-			x: 4.0d
-			y: -13.0d
+			x: 0d
+			y: 11d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["6701564232D0A003"]
 			description: [
 				"§7Biblioteca, masmorra e corredores de fortaleza — só que"
 				"§7feitos de purpur e end stone, flutuando sem nenhuma"
@@ -1184,11 +1146,11 @@
 				type: "structure"
 			}]
 			title: "Fortaleza Cristalina"
-			x: 7.0d
-			y: -13.0d
+			x: -9d
+			y: 6d
 		}
 		{
-			dependencies: ["6D8D23FCEACD9E34"]
+			dependencies: ["40FD166EC60389ED"]
 			description: [
 				"§7Trilhos, carrinhos de minério e teia de aranha — só que"
 				"§7cavados em end stone, sem nenhuma pedra comum ou minério"
@@ -1217,8 +1179,8 @@
 				type: "structure"
 			}]
 			title: "Minas do Fim"
-			x: -3.5d
-			y: -15.0d
+			x: -10d
+			y: -4.5d
 		}
 	]
 	title: "§8§lO Fim e Além"

@@ -31,11 +31,11 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 7.0d
-			y: 6.0d
+			x: 0d
+			y: 0d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["0A47C17861C87C05"]
 			description: [
 				"§7Existem §eduas dimensões §7celestiais além do que você já conhece:"
 				"§7- §eEverbright §7— mundo eterno de luz e neve"
@@ -79,11 +79,11 @@
 				type: "advancement"
 			}]
 			title: "Além das Nuvens"
-			x: 9.0d
-			y: 1.0d
+			x: -15d
+			y: 2.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["19773EED111748D3"]
 			description: [
 				"§7Existem criaturas, recursos e estruturas únicos"
 				"§7em CADA dimensão — Everbright e Everdawn são mundos diferentes."
@@ -133,11 +133,11 @@
 				}
 			]
 			title: "Duas Faces do Céu"
-			x: 8.0d
-			y: -4.0d
+			x: 10.5d
+			y: -6d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["5E01C350E7050FE2", "474BD769AB883020"]
 			description: [
 				"§7Existem bosses dimensionais próprios por aqui. O §eSummoner§7,"
 				"§7guardião do Everbright, invoca aliados e ataca à distância."
@@ -170,11 +170,11 @@
 				type: "advancement"
 			}]
 			title: "O Invocador do Everbright"
-			x: 5.0d
-			y: -7.5d
+			x: 10d
+			y: 11.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["474BD769AB883020"]
 			description: [
 				"§7Cada dimensão do §eBlue Skies §7tem seu próprio mineral."
 				"§eFalsite §7é o material do Everbright — brilha no escuro."
@@ -226,11 +226,11 @@
 				}
 			]
 			title: "Minérios das Alturas"
-			x: 0.0d
-			y: -9.0d
+			x: 13d
+			y: -7.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["474BD769AB883020", "5E01C350E7050FE2"]
 			description: [
 				"§7O §eStarlit Crusher §7é o boss do §eEverbright —"
 				"§7uma construção de pedra viva que guarda a Nature Dungeon."
@@ -267,11 +267,11 @@
 				type: "advancement"
 			}]
 			title: "Destruidor de Estrelas"
-			x: -5.0d
-			y: -7.5d
+			x: 15d
+			y: 2.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["474BD769AB883020", "5E01C350E7050FE2"]
 			description: [
 				"§7O §eAlchemist §7é o boss do §eEverdawn §7— um feiticeiro"
 				"§7que usa transmutação para criar itens mágicos."
@@ -306,11 +306,11 @@
 				type: "advancement"
 			}]
 			title: "O Alquimista do Crepúsculo"
-			x: -8.0d
-			y: -4.0d
+			x: 5d
+			y: -14.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["579018B31576D2D2"]
 			description: [
 				"§7O §eEverbright §7é um mundo de luz eterna — nunca anoitece."
 				"§7Tem flora única: §eWinter Leaves§7, §ePine Trees§7, §eStar Flowers§7."
@@ -355,11 +355,11 @@
 				}
 			]
 			title: "Flora do Everbright"
-			x: -9.0d
-			y: 1.0d
+			x: 8d
+			y: 4.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["2AB773A920DD6229"]
 			description: [
 				"§7O §eEverdawn §7é um eterno crepúsculo roxo — nunca amanhece."
 				"§7§eBrewberries §7crescem em arbustos — ingrediente de poções únicas."
@@ -396,11 +396,11 @@
 				type: "item"
 			}]
 			title: "Flora do Everdawn"
-			x: -7.0d
-			y: 6.0d
+			x: -3d
+			y: -8.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["483CD9B2575AA66C"]
 			description: [
 				"§7§eFalsite §7é o mineral do Everbright — brilha no escuro"
 				"§7e é bonito, mas não serve pra ferramentas nem armadura,"
@@ -435,11 +435,11 @@
 				type: "item"
 			}]
 			title: "Minerando Falsite"
-			x: 6.0d
-			y: 3.0d
+			x: 2d
+			y: 6d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["0A47C17861C87C05"]
 			description: [
 				"§7§eHorizonite §7é o mineral do Everdawn — mais raro que Falsite."
 				"§7A §eArmadura de Horizonite §7tem §eRegeneração Passiva §7lenta."
@@ -498,11 +498,11 @@
 				}
 			]
 			title: "Armadura de Horizonite"
-			x: 7.0d
-			y: -1.0d
+			x: -13d
+			y: -7.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["5E01C350E7050FE2", "7D66ABD6AB7F09F1"]
 			description: [
 				"§7Existem dois arcos exclusivos de boss por aqui:"
 				"§7§eNature Arc §7— necessário para o §eStarlit Crusher§7."
@@ -552,11 +552,11 @@
 				}
 			]
 			title: "Os Arcos dos Mundos"
-			x: 4.5d
-			y: -4.5d
+			x: 0d
+			y: 15d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["2D7D6ABA22A1090F"]
 			description: [
 				"§7Blue Skies tem 5 gemas próprias espalhadas pelas duas"
 				"§7dimensões: Aquite, Charoite, Diopside, Moonstone e Pyrope."
@@ -573,9 +573,8 @@
 			id: "0A47C17861C87C05"
 			rewards: [
 				{
-					count: 8
 					id: "4C101443D447B896"
-					item: "minecraft:emerald"
+					item: "artifacts:running_shoes"
 					type: "item"
 				}
 				{
@@ -613,11 +612,11 @@
 				}
 			]
 			title: "Gemas dos Dois Céus"
-			x: 0.0d
-			y: -4.5d
+			x: -12d
+			y: -2d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["483CD9B2575AA66C"]
 			description: [
 				"§7Com o Summoning Tome certo, é possível convocar um golem"
 				"§7artificial no Everbright — proteção extra pra sua base"
@@ -660,11 +659,11 @@
 				type: "advancement"
 			}]
 			title: "Golem Artificial"
-			x: -2.5d
-			y: -1.0d
+			x: -2d
+			y: -6d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["19773EED111748D3"]
 			description: [
 				"§7O Everdawn tem uma variedade generosa (e nojenta) de"
 				"§7insetos hostis: Arachnarch, Emberback, Infested Swarmer,"
@@ -700,11 +699,11 @@
 				type: "advancement"
 			}]
 			title: "Extermínio de Insetos"
-			x: -1.5d
-			y: 3.0d
+			x: 4d
+			y: 11.5d
 		}
 		{
-			dependencies: ["764AE93E857BEC7D"]
+			dependencies: ["7D66ABD6AB7F09F1"]
 			description: [
 				"§7Você já tem o peitoral e o capacete. Complete a armadura"
 				"§7de Horizonite pra ativar a regeneração passiva completa."
@@ -759,11 +758,11 @@
 				}
 			]
 			title: "Armadura de Horizonite Completa"
-			x: 9.0d
-			y: -1.0d
+			x: -10d
+			y: 11.5d
 		}
 		{
-			dependencies: ["0DFA071C8513FD4D"]
+			dependencies: ["579018B31576D2D2"]
 			description: [
 				"§7Diopside é uma das cinco gemas raras de Blue Skies — e"
 				"§7tem linha de ferramentas própria, esquecida por quem só"
@@ -817,8 +816,8 @@
 				}
 			]
 			title: "Ferramentas de Diopside"
-			x: 2.5d
-			y: -1.0d
+			x: -9d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0DFA071C8513FD4D"]
@@ -851,11 +850,11 @@
 				type: "item"
 			}]
 			title: "Torta de Bagas do Cometa"
-			x: 2.5d
-			y: 8.0d
+			x: 0d
+			y: 3d
 		}
 		{
-			dependencies: ["579018B31576D2D2"]
+			dependencies: ["19773EED111748D3"]
 			description: [
 				"§7A Forja de Horizonite processa o mineral mais raro do"
 				"§7Everdawn com eficiência maior que qualquer fornalha comum."
@@ -883,8 +882,8 @@
 				type: "item"
 			}]
 			title: "Forja de Horizonite"
-			x: 5.0d
-			y: 5.0d
+			x: -8d
+			y: 9.5d
 		}
 	]
 	title: "§9Além das Nuvens"

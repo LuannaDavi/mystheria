@@ -82,11 +82,11 @@
 				type: "advancement"
 			}]
 			title: "Entre Mundos"
-			x: -8d
-			y: -13d
+			x: -3.5d
+			y: -1d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["2B700D5045AE1FE4"]
 			description: [
 				"§7Existem ruínas e estruturas antigas escondidas pelo Nether."
 				"§7Existem biomas ardentes únicos como Magma Wastes,"
@@ -127,11 +127,11 @@
 				type: "advancement"
 			}]
 			title: "As Profundezas Flamejantes"
-			x: -5d
-			y: -13d
+			x: -4.5d
+			y: -5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
 			description: [
 				"§7O Nether foi reconstruído por inteiro, com biomas próprios:"
 				"§7Ash Barrens, Infernal Dunes, Quartz Flats e mais."
@@ -157,9 +157,8 @@
 			id: "6A3858589CC1A739"
 			rewards: [
 				{
-					count: 4
 					id: "0CED3BEDEE96929D"
-					item: "minecraft:blaze_powder"
+					item: "relics:rage_glove"
 					type: "item"
 				}
 				{
@@ -168,9 +167,8 @@
 					type: "item"
 				}
 				{
-					count: 10
 					id: "30E8FFCC1D6CFA25"
-					item: "minecraft:experience_bottle"
+					item: "relics:magic_mirror"
 					type: "item"
 				}
 				{
@@ -187,11 +185,11 @@
 				type: "advancement"
 			}]
 			title: "O Conquistador do Castelo"
-			x: -2d
-			y: -13d
+			x: -10.5d
+			y: 11.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["2274CAC82D4AFD1D"]
 			description: [
 				"§7As §eInfernal Dunes §7são um dos biomas mais hostis do"
 				"§7Incendium — dunas de areia vermelha com estruturas"
@@ -212,9 +210,9 @@
 			id: "08D0000000000401"
 			rewards: [
 				{
-					count: 16
+					count: 2
 					id: "08D0000000000402"
-					item: "minecraft:gold_ingot"
+					item: "irons_spellbooks:rare_ink"
 					type: "item"
 				}
 				{
@@ -224,18 +222,20 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "incendium:infernal_dunes/root"
-				criterion: "incendium:infernal_dunes"
-				id: "08D0000000000404"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					advancement: "incendium:infernal_dunes/pipeline/root"
+					criterion: ""
+					id: "373C7B44E3E10725"
+					type: "advancement"
+				}
+			]
 			title: "Dunas do Inferno"
-			x: 1d
-			y: -13d
+			x: -8.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
 			description: [
 				"§7O Nether foi reimaginado com §e8 biomas únicos§7:"
 				"§7Infernal Dunes, Quartz Flats, Toxic Heap,"
@@ -264,9 +264,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "08D0000000000407"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:crystal_heart"
 					type: "item"
 				}
 				{
@@ -283,11 +282,11 @@
 				type: "advancement"
 			}]
 			title: "Explorador do Nether"
-			x: 4d
-			y: -13d
+			x: -14d
+			y: 7d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["4BFC08B7435FE016"]
 			description: [
 				"§7A §eNether Fortress §7é a estrutura mais importante do Nether vanilla."
 				"§7Blazes, Wither Skeletons, e o loot necessário para a progressão."
@@ -303,15 +302,14 @@
 			id: "5CACDAEC4BC31CFC"
 			rewards: [
 				{
-					count: 16
+					count: 2
 					id: "543DE84064E97C81"
-					item: "minecraft:blaze_powder"
+					item: "mekanism:alloy_reinforced"
 					type: "item"
 				}
 				{
-					count: 8
 					id: "615DDC07F7F45947"
-					item: "minecraft:fire_charge"
+					item: "sophisticatedbackpacks:magnet_upgrade"
 					type: "item"
 				}
 				{
@@ -336,11 +334,11 @@
 				}
 			]
 			title: "A Fortaleza do Nether"
-			x: 7d
-			y: -13d
+			x: 3.5d
+			y: 5.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["5CACDAEC4BC31CFC"]
 			description: [
 				"§7Os §eBastion Remnants §7são as ruínas onde Piglins habitam."
 				"§7Têm alguns dos melhores baús do jogo — e os Piglins mais agressivos."
@@ -367,9 +365,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "021F8ACFF148D3D4"
-					item: "minecraft:crying_obsidian"
+					item: "irons_spellbooks:epic_ink"
 					type: "item"
 				}
 				{
@@ -394,11 +391,11 @@
 				}
 			]
 			title: "Bastião dos Piglins"
-			x: 8d
-			y: -11d
+			x: 0d
+			y: 9.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["71DAC18FECC1211E"]
 			description: [
 				"§7O §eWither §7é o boss invocável mais poderoso do Overworld/Nether."
 				"§7Invocado com §e3 Wither Skeleton Skulls §7e §eSouls Sand§7,"
@@ -432,18 +429,20 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				advancement: "minecraft:nether/summon_wither"
-				criterion: "summon_wither"
-				id: "5179A5F6257D5094"
-				type: "advancement"
-			}]
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					id: "6652E5C4D5057F89"
+					type: "kill"
+					value: 1L
+				}
+			]
 			title: "Wither — O Chefe do Nether"
-			x: 8d
-			y: -8d
+			x: -2d
+			y: -9.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["78D3361C39EA6A95", "642555BCF7005DD0"]
 			description: [
 				"§7O §eNetherite §7é obtido fundindo §eAncient Debris §7no Nether."
 				"§7Ancient Debris aparece nas §ecamadas Y=8 a Y=22§7."
@@ -494,18 +493,18 @@
 					type: "item"
 				}
 			]
-			title: "Netherrite — O Material Supremo"
-			x: 8d
-			y: -5d
+			title: "Netherite — O Material Supremo"
+			x: -8d
+			y: -13.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["3199159549C5704C"]
 			description: [
 				"§7O §eIncendium §7transforma o Nether em §e8 biomas únicos§7."
 				"§7O §eQuartz Flats §7é um deserto de quartzo com §eTemples §7escondidos"
 				"§7cheios de loot e puzzles de Quartz."
 				""
-				"§eExplore o bioma §eQuartz Flats §7e encontre um §eQuartz Temple§7."
+				"§eExplore o bioma §eQuartz Flats §7(entrar nele já vale) §ee procure os templos de quartzo."
 				""
 				"§6Dica: §7Quartz Flats são planícies brancas e lisas."
 				"§7Os Temples têm Piglins guardando — leve armadura de ouro!"
@@ -515,15 +514,13 @@
 			id: "7F3F647E3214E811"
 			rewards: [
 				{
-					count: 16
 					id: "0B719851454FF303"
-					item: "minecraft:quartz_block"
+					item: "irons_spellbooks:upgrade_orb"
 					type: "item"
 				}
 				{
-					count: 32
 					id: "0E25AB23B33E587D"
-					item: "minecraft:quartz"
+					item: "irons_spellbooks:ice_upgrade_orb"
 					type: "item"
 				}
 				{
@@ -540,17 +537,19 @@
 				type: "advancement"
 			}]
 			title: "Templos das Quartz Flats"
-			x: 8d
-			y: -2d
+			x: 5d
+			y: -8d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["514AC446E1FEB418"]
 			description: [
 				"§7O §eWithered Forest §7é um bioma de árvores carbonizadas"
 				"§7onde §eBlaze §7e §eWithered Husks §7vagam sem parar."
 				"§7Tem as §eSoul Blossom §7— flores que produzem fogo de alma."
 				""
 				"§eExplore o §eWithered Forest §7e colete recursos únicos do bioma."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Fogo de Alma causa §eduplo dano §7em Piglins e mortos-vivos."
 				"§7Soul Campfire e Soul Torch usam Soul Sand + Coal."
@@ -560,15 +559,13 @@
 			id: "3199159549C5704C"
 			rewards: [
 				{
-					count: 2
 					id: "4275E95D350AE605"
-					item: "minecraft:soul_campfire"
+					item: "sophisticatedbackpacks:smelting_upgrade"
 					type: "item"
 				}
 				{
-					count: 16
 					id: "523CB5F64C2226DE"
-					item: "minecraft:soul_torch"
+					item: "artifacts:night_vision_goggles"
 					type: "item"
 				}
 				{
@@ -593,11 +590,11 @@
 				}
 			]
 			title: "A Floresta Murcha"
-			x: 8d
-			y: 1d
+			x: 5.5d
+			y: -4d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
 			description: [
 				"§7O Nether ganhou biomas próprios além dos comuns — as"
 				"§7Infernal Dunes escondem o §eInferno§7, o desafio mais brutal"
@@ -620,9 +617,8 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "0DAD378CF996DFC0"
-					item: "minecraft:blaze_rod"
+					item: "relics:elytra_booster"
 					type: "item"
 				}
 				{
@@ -639,11 +635,11 @@
 				type: "advancement"
 			}]
 			title: "O Inferno das Dunas Ardentes"
-			x: 8d
-			y: 4d
+			x: -15.5d
+			y: 1.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["78D3361C39EA6A95", "642555BCF7005DD0"]
 			description: [
 				"§7Um §eBeacon §7alimentado por uma §eNether Star §7e coberto"
 				"§7por um §epirâmide de mineral §7concede §ebuffs permanentes§7:"
@@ -661,7 +657,7 @@
 			rewards: [
 				{
 					id: "4B9659EDE04A92E5"
-					item: "minecraft:beacon"
+					item: "sophisticatedbackpacks:stack_upgrade_starter_tier"
 					type: "item"
 				}
 				{
@@ -678,8 +674,8 @@
 				type: "advancement"
 			}]
 			title: "Beacon — A Torre de Luz"
-			x: 8d
-			y: 7d
+			x: -15d
+			y: -4.5d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -726,11 +722,11 @@
 				type: "item"
 			}]
 			title: "Netherite Dourada"
-			x: 8d
-			y: 10d
+			x: 2d
+			y: 3d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["08D0000000000401"]
 			description: [
 				"§7Antes das fortalezas e bastiões que você já conhece,"
 				"§7existiam catacumbas, cidadelas e mansões de piglin —"
@@ -797,11 +793,11 @@
 				}
 			]
 			title: "Ruínas do Nether Antigo"
-			x: 8d
-			y: 13d
+			x: -11.5d
+			y: 5.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["07764185FA405C10"]
 			description: [
 				"§7Piglins prisioneiros esperando resgate, cavalos-esqueleto"
 				"§7montáveis, endermans com um crescimento estranho na"
@@ -833,7 +829,21 @@
 				{
 					id: "4F8905835236DDB3"
 					type: "xp"
-					xp: 500
+					xp: 1100
+				}
+				{
+					id: "CFBE62695D814A5F"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:aqua_affinity"
+								lvl: 1
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -865,11 +875,11 @@
 				}
 			]
 			title: "Curiosidades do Nether Antigo"
-			x: 5d
-			y: 13d
+			x: -10d
+			y: -7.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["71DAC18FECC1211E"]
 			description: [
 				"§7No bioma Withered Forest do Incendium, espíritos vagam"
 				"§7entre árvores mortas — os \"Spirits\" são hostis fantasmagóricos"
@@ -882,9 +892,8 @@
 			id: "07764185FA405C10"
 			rewards: [
 				{
-					count: 16
 					id: "25B9470AF656F97D"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:running_shoes"
 					type: "item"
 				}
 				{
@@ -901,11 +910,11 @@
 				type: "advancement"
 			}]
 			title: "Aparições da Floresta Murcha"
-			x: 2d
-			y: 13d
+			x: -7.5d
+			y: -6d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["2B700D5045AE1FE4"]
 			description: [
 				"§7O Sanctum, escondido nas Quartz Flats, guarda cofres"
 				"§7trancados cheios de loot valioso — mas raramente sem"
@@ -937,8 +946,8 @@
 				type: "advancement"
 			}]
 			title: "Caçador de Cofres"
-			x: -1d
-			y: 13d
+			x: -6d
+			y: 3d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -954,9 +963,9 @@
 			id: "514AC446E1FEB418"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "73730C37D9C3080A"
-					item: "minecraft:ghast_tear"
+					item: "tconstruct:rose_gold_ingot"
 					type: "item"
 				}
 				{
@@ -973,11 +982,11 @@
 				type: "advancement"
 			}]
 			title: "Estourador de Ghasts"
-			x: -4d
-			y: 13d
+			x: 3d
+			y: -2d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["78D3361C39EA6A95"]
 			description: [
 				"§7A Sentry guarda o Pipeline nas Infernal Dunes — uma criatura"
 				"§7blindada que definitivamente não é \"só um blaze\", apesar"
@@ -1011,11 +1020,11 @@
 				type: "advancement"
 			}]
 			title: "Não é Bem um Blaze"
-			x: -7d
-			y: 13d
+			x: -12.5d
+			y: -9.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["5CACDAEC4BC31CFC"]
 			description: [
 				"§7Vilarejos inteiros brotaram em meio ao carmesim e ao"
 				"§7distorcido — casas construídas com o material local,"
@@ -1060,11 +1069,11 @@
 				}
 			]
 			title: "Vilas Ardentes"
-			x: -8d
-			y: 11d
+			x: 3.5d
+			y: 9d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["5CACDAEC4BC31CFC"]
 			description: [
 				"§7Uma Cidade Antiga cresceu debaixo do Nether — o mesmo"
 				"§7silêncio do Warden, só que com lava batendo nas paredes."
@@ -1104,11 +1113,11 @@
 				}
 			]
 			title: "Cidade e Metrópole em Chamas"
-			x: -8d
-			y: 8d
+			x: 6.5d
+			y: 7d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["5CACDAEC4BC31CFC"]
 			description: [
 				"§7Cinco variações do mesmo templo, cada uma erguida num"
 				"§7material diferente: basalto, carmesim, alma, distorcido"
@@ -1128,7 +1137,21 @@
 				{
 					id: "75DC0D9405FCED02"
 					type: "xp"
-					xp: 500
+					xp: 1100
+				}
+				{
+					id: "92461FDBF2A4AE1C"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:mending"
+								lvl: 1
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1160,8 +1183,8 @@
 				}
 			]
 			title: "Templos do Fogo Eterno"
-			x: -8d
-			y: 5d
+			x: 8.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1183,7 +1206,13 @@
 				{
 					id: "20B823CCB4A73AB9"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 8
+					id: "4978A053777D5FB9"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1210,8 +1239,8 @@
 				}
 			]
 			title: "Ruínas e Naufrágios na Lava"
-			x: -8d
-			y: 2d
+			x: -1.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1225,15 +1254,20 @@
 			id: "192154D06ED9BCF0"
 			rewards: [
 				{
-					count: 4
 					id: "5C7B6A0E14A05871"
-					item: "minecraft:emerald"
+					item: "sophisticatedbackpacks:tool_swapper_upgrade"
 					type: "item"
 				}
 				{
 					id: "056020ED9F6BB2A1"
 					type: "xp"
-					xp: 400
+					xp: 650
+				}
+				{
+					count: 8
+					id: "90E8F0C3D6066D84"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1255,8 +1289,8 @@
 				}
 			]
 			title: "Postos Avançados Vermelhos"
-			x: -8d
-			y: -1d
+			x: 0.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1270,9 +1304,9 @@
 			id: "1C7E3A23A891C21B"
 			rewards: [
 				{
-					count: 6
+					count: 3
 					id: "5E28A30E4174CA6F"
-					item: "minecraft:prismarine_crystals"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -1289,11 +1323,11 @@
 				type: "structure"
 			}]
 			title: "Monumento Afogado em Magma"
-			x: -8d
-			y: -4d
+			x: 3.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["3199159549C5704C"]
 			description: [
 				"§7Fortalezas normalmente ficam enterradas fundo debaixo da"
 				"§7pedra comum. Essa aqui achou um jeito de se formar direto"
@@ -1304,9 +1338,8 @@
 			id: "72741319051E0D00"
 			rewards: [
 				{
-					count: 6
 					id: "0FD5517EA69B648E"
-					item: "minecraft:iron_ingot"
+					item: "artifacts:cloud_in_a_bottle"
 					type: "item"
 				}
 				{
@@ -1322,11 +1355,11 @@
 				type: "structure"
 			}]
 			title: "Fortaleza Enterrada em Brasa"
-			x: -8d
-			y: -7d
+			x: 7.5d
+			y: -6d
 		}
 		{
-			dependencies: ["041D84286D528FFC"]
+			dependencies: ["3199159549C5704C"]
 			description: [
 				"§7Túneis de mineração abandonados, cheios de trilho"
 				"§7quebrado e teia de aranha — só que talhados em netherrack,"
@@ -1337,15 +1370,21 @@
 			id: "2BE94BE7DF13806E"
 			rewards: [
 				{
-					count: 16
+					count: 2
 					id: "7AFAF9B36C6CB8F3"
-					item: "minecraft:rail"
+					item: "irons_spellbooks:uncommon_ink"
 					type: "item"
 				}
 				{
 					id: "4DAEFA8CBBC4C536"
 					type: "xp"
-					xp: 300
+					xp: 550
+				}
+				{
+					count: 8
+					id: "1F414BD7D01618E1"
+					item: "minecraft:glow_ink_sac"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1367,8 +1406,8 @@
 				}
 			]
 			title: "Minas nas Profundezas Vermelhas"
-			x: -8d
-			y: -10d
+			x: 9d
+			y: -2.5d
 		}
 	]
 	title: "§4§lO Nether e Suas Profundezas"

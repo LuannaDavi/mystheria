@@ -39,8 +39,8 @@
 				}
 			]
 			title: "Abrir Capitulo"
-			x: -13d
-			y: -5d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["811C8E414BA8B2A0"]
@@ -83,7 +83,7 @@
 				}
 			]
 			title: "Manual do Ferreiro"
-			x: -10d
+			x: 1d
 			y: -5d
 		}
 		{
@@ -126,8 +126,8 @@
 				}
 			]
 			title: "Bancada e Estação"
-			x: -7d
-			y: -5d
+			x: 5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["38190B8DDE013516"]
@@ -173,8 +173,8 @@
 				}
 			]
 			title: "Primeira Ferramenta"
-			x: -4d
-			y: -5d
+			x: 8d
+			y: 2d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -216,8 +216,8 @@
 				}
 			]
 			title: "Ferramentas de Ofício"
-			x: -1d
-			y: -5d
+			x: 10.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -254,8 +254,8 @@
 				}
 			]
 			title: "Upgrade de Respeito"
-			x: 2d
-			y: -5d
+			x: 9.5d
+			y: 6d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -297,8 +297,8 @@
 				}
 			]
 			title: "Roupa de Viajante"
-			x: 5d
-			y: -5d
+			x: 11d
+			y: -1d
 		}
 		{
 			dependencies: ["811C8E414BA8B2A0"]
@@ -345,8 +345,8 @@
 				}
 			]
 			title: "A Fundição"
-			x: 0d
-			y: 0d
+			x: -5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["159162E3F87BE648"]
@@ -395,8 +395,8 @@
 				}
 			]
 			title: "Moldes de Areia e Ouro"
-			x: 8d
-			y: -5d
+			x: -8d
+			y: -0.5d
 		}
 		{
 			dependencies: ["159162E3F87BE648"]
@@ -432,8 +432,8 @@
 				}
 			]
 			title: "Bigorna do Ferreiro"
-			x: 11d
-			y: -5d
+			x: -8d
+			y: 2d
 		}
 		{
 			dependencies: ["A42050090ABD1CF3"]
@@ -484,8 +484,8 @@
 				}
 			]
 			title: "Forja Pesada"
-			x: 13d
-			y: -4.5d
+			x: -11d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7FF98B887DEE7E9C"]
@@ -530,8 +530,8 @@
 				}
 			]
 			title: "Coleção de Moldes"
-			x: 13d
-			y: -1.5d
+			x: -11d
+			y: -1d
 		}
 		{
 			dependencies: ["159162E3F87BE648"]
@@ -581,8 +581,8 @@
 				}
 			]
 			title: "Ligas do Ferreiro"
-			x: 10d
-			y: 0d
+			x: -5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["159162E3F87BE648"]
@@ -640,8 +640,8 @@
 				}
 			]
 			title: "Metais de Outros Mundos"
-			x: 7.5d
-			y: 1d
+			x: -7d
+			y: 4.5d
 		}
 		{
 			dependencies: ["811C8E414BA8B2A0"]
@@ -677,8 +677,8 @@
 				}
 			]
 			title: "Cobalto"
-			x: 5.5d
-			y: 3d
+			x: 1.5d
+			y: 5d
 		}
 		{
 			dependencies: ["159162E3F87BE648" "5BCBF4CE9CDF4825"]
@@ -714,8 +714,8 @@
 				}
 			]
 			title: "Hepatizon"
-			x: 4d
-			y: 5.5d
+			x: -2.5d
+			y: 8d
 		}
 		{
 			dependencies: ["159162E3F87BE648" "5BCBF4CE9CDF4825"]
@@ -760,8 +760,8 @@
 				}
 			]
 			title: "Manyullyn — O Ápice"
-			x: 6.5d
-			y: 7.5d
+			x: -7.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["159162E3F87BE648" "5BCBF4CE9CDF4825"]
@@ -808,8 +808,8 @@
 				}
 			]
 			title: "Gosma Metálica"
-			x: 7d
-			y: 9d
+			x: 0d
+			y: 8d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -846,7 +846,7 @@
 				}
 			]
 			title: "Nível Netherite"
-			x: 4d
+			x: 7d
 			y: 9d
 		}
 		{
@@ -892,8 +892,8 @@
 				}
 			]
 			title: "Um Golpe Só"
-			x: 1d
-			y: 9d
+			x: 8.5d
+			y: 11d
 		}
 		{
 			dependencies: ["811C8E414BA8B2A0"]
@@ -950,8 +950,8 @@
 				}
 			]
 			title: "Ilhas de Gosma"
-			x: -2d
-			y: 9d
+			x: 3d
+			y: -4d
 		}
 		{
 			dependencies: ["CCFD9EB6ED78A9DD"]
@@ -999,8 +999,8 @@
 				}
 			]
 			title: "Ilhas Raras"
-			x: -5d
-			y: 9d
+			x: 6d
+			y: -5.5d
 		}
 		{
 			dependencies: ["CCFD9EB6ED78A9DD"]
@@ -1042,8 +1042,8 @@
 				}
 			]
 			title: "Coletor de Gosma"
-			x: -7.5d
-			y: 9d
+			x: 4d
+			y: -7d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -1078,8 +1078,8 @@
 				}
 			]
 			title: "Porquinho de Carga"
-			x: -5.5d
-			y: 7d
+			x: 11d
+			y: 2.5d
 		}
 		{
 			dependencies: ["1D6DC590059EE52E"]
@@ -1121,8 +1121,8 @@
 				}
 			]
 			title: "Armadura de Gosma"
-			x: -4.5d
-			y: 4.5d
+			x: 5.5d
+			y: -10d
 		}
 		{
 			dependencies: ["159162E3F87BE648" "5BCBF4CE9CDF4825"]
@@ -1160,8 +1160,8 @@
 				}
 			]
 			title: "A Fantastic Foundry"
-			x: -6d
-			y: 2d
+			x: -4d
+			y: -7d
 		}
 		{
 			dependencies: ["093511B0D7573DB5"]
@@ -1205,8 +1205,8 @@
 				}
 			]
 			title: "Combustível de Sangue"
-			x: -8.5d
-			y: 0.5d
+			x: -2d
+			y: -11d
 		}
 		{
 			dependencies: ["093511B0D7573DB5" "23F0B44394B130CB"]
@@ -1247,8 +1247,8 @@
 				}
 			]
 			title: "Armadura de Placa"
-			x: -11d
-			y: -0.5d
+			x: -5.5d
+			y: -10d
 		}
 		{
 			dependencies: ["093511B0D7573DB5" "23F0B44394B130CB"]
@@ -1293,8 +1293,8 @@
 				}
 			]
 			title: "Lanternas de Manyullyn"
-			x: -13d
-			y: -2d
+			x: -8d
+			y: -7.5d
 		}
 	]
 	title: "§6Ferreiro Modular"

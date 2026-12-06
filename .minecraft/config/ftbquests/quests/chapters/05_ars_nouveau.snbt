@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -56,7 +56,7 @@
 				{
 					count: 4
 					id: "328D3EA0884A6726"
-					item: "minecraft:experience_bottle"
+					item: "create:brass_ingot"
 					type: "item"
 				}
 				{
@@ -80,8 +80,8 @@
 				type: "item"
 			}]
 			title: "Despertar Arcano"
-			x: 0.0d
-			y: -10.0d
+			x: -2.5d
+			y: 2d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -94,6 +94,8 @@
 				""
 				"§6Como criar glifos: §7Use a Scribing Table com Mana Essence!"
 				"§7Combine glifos de §eLançamento + Efeito §7para criar magias."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "ars_nouveau:novice_spell_book"
@@ -131,8 +133,8 @@
 				}
 			]
 			title: "Novato nas Artes"
-			x: -2.5d
-			y: -3.5d
+			x: 1.5d
+			y: -3d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -144,6 +146,8 @@
 				""
 				"§6Exemplo de combo: §7Touch + Fire = queima o alvo ao tocar."
 				"§7Touch + Heal = cura ao tocar. Experimente combinações!"
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "ars_nouveau:blank_glyph"
@@ -181,8 +185,8 @@
 				}
 			]
 			title: "Primeiros Feitiços"
-			x: -9.5d
-			y: -3.0d
+			x: 0d
+			y: 3d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -226,11 +230,11 @@
 				type: "item"
 			}]
 			title: "Reservatório de Mana"
-			x: -4.0d
-			y: 1.0d
+			x: -2.5d
+			y: -2d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["2C5D3B67C1EFF1FB"]
 			description: [
 				"§7O Apprentice Spell Book é uma evolução do Novice."
 				"§7Ele armazena mais glifos e tem mais poder de conjuração."
@@ -268,11 +272,11 @@
 				type: "item"
 			}]
 			title: "Aprendiz de Feiticeiro"
-			x: -6.0d
-			y: 8.0d
+			x: -7d
+			y: 5.5d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["0A49AADF0B80B170"]
 			description: [
 				"§7Magos de verdade não trabalham sozinhos."
 				"§7§eDrygmys §7coletam drops de mobs próximos sem matar ninguém."
@@ -280,6 +284,8 @@
 				"§7§eWhirlisprig §7protegem fazendas e se alimentam de flores."
 				""
 				"§eCrie um §eDrygmy Charm §7e invoque seu primeiro familiar."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Drygmys precisam de um §eSummon Henge §7e de mobs"
 				"§7próximos (vivos!) para coletar drops — não mate os mobs."
@@ -316,11 +322,11 @@
 				}
 			]
 			title: "Familiar Mágico"
-			x: 0.0d
-			y: 4.0d
+			x: 5d
+			y: 4d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["06E92F7AB5A9DA98"]
 			description: [
 				"§7Com Ars Nouveau, você pode encantar suas armaduras"
 				"§7com buffs mágicos permanentes!"
@@ -372,11 +378,11 @@
 				type: "item"
 			}]
 			title: "Mago Blindado"
-			x: 6.0d
-			y: 8.0d
+			x: -9d
+			y: -2d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["630407020DA1BA41"]
 			description: [
 				"§7O Archmage Spell Book é o ápice do Ars Nouveau."
 				"§7Com ele, feitiços ganham uma dimensão extra de poder."
@@ -397,9 +403,8 @@
 					type: "item"
 				}
 				{
-					count: 10
 					id: "4D00000000000034"
-					item: "minecraft:experience_bottle"
+					item: "relics:rage_glove"
 					type: "item"
 				}
 				{
@@ -415,11 +420,11 @@
 				type: "item"
 			}]
 			title: "Arquimago"
-			x: 4.0d
-			y: 1.0d
+			x: 9d
+			y: -2d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["5F7BF09CC2D06605"]
 			description: [
 				"§7Com todo esse poder arcano, sua base merece uma Torre de Mago"
 				"§7de verdade — não é obrigatório, mas Source Jars espalhadas"
@@ -467,11 +472,11 @@
 				}
 			]
 			title: "Torre do Arquimago"
-			x: 9.5d
-			y: -3.0d
+			x: -4d
+			y: -8.5d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["4D00000000000025"]
 			description: [
 				"§7A magia pode automatizar coisas que a tecnologia não consegue."
 				"§7Combine Ars Nouveau + Create para criar sistemas híbridos!"
@@ -518,11 +523,11 @@
 				}
 			]
 			title: "Automação Arcana"
-			x: 2.5d
-			y: -3.5d
+			x: 7d
+			y: 5.5d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["4D00000000000020", "4D00000000000029"]
 			description: [
 				"§7O Arquimago Supremo usa magia pra tudo: combate, exploração,"
 				"§7automação e defesa."
@@ -537,9 +542,8 @@
 			id: "4D0000000000005B"
 			rewards: [
 				{
-					count: 16
 					id: "E8FFB6A8E03DDC89"
-					item: "minecraft:experience_bottle"
+					item: "relics:magic_mirror"
 					type: "item"
 				}
 				{
@@ -583,11 +587,11 @@
 				}
 			]
 			title: "§dO Arquimago Supremo"
-			x: 0d
-			y: -5.5d
+			x: -9.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["4D00000000000011"]
 			description: [
 				"§7Rituais em Ars Nouveau usam um §eArcane Pedestal §7pra seguir"
 				"§7uma receita: coloque o item base no pedestal, ligue um"
@@ -595,9 +599,11 @@
 				"§7ao longo do tempo — tipo um forno mágico, só que mais chique."
 				""
 				"§7O §eEnchanter's Eye §7é diferente: é um item lançável que"
-				"§7\"cataloga\" bosses e estruturas ao acertá-los, revelando fraquezas."
+				"§7\\\"cataloga\\\" bosses e estruturas ao acertá-los, revelando fraquezas."
 				""
 				"§eConstrua um Arcane Pedestal, um Ritual Brazier e um Enchanter's Eye."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "ars_nouveau:arcane_pedestal"
@@ -634,8 +640,8 @@
 				}
 			]
 			title: "Ritual e Enfeitiçamento"
-			x: -1.0d
-			y: -1.5d
+			x: -2.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -696,11 +702,11 @@
 				}
 			]
 			title: "Vestes do Fogo"
-			x: -5.0d
-			y: -1.5d
+			x: 3d
+			y: 0.5d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["4D0000000000000C"]
 			description: [
 				"§7Correntes, ondas e uma resistência a afogamento que quem"
 				"§7já perdeu item numa caverna alagada vai apreciar bastante."
@@ -757,11 +763,11 @@
 				}
 			]
 			title: "Vestes da Água"
-			x: -3.0d
-			y: 4.5d
+			x: 0d
+			y: 6d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["4D00000000000002"]
 			description: [
 				"§7Pesada, literalmente. Magia de terra prioriza durabilidade"
 				"§7e controle de área sobre velocidade — combina bem com quem"
@@ -819,11 +825,11 @@
 				}
 			]
 			title: "Vestes da Terra"
-			x: 0.0d
-			y: 2.0d
+			x: -5d
+			y: 4d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["4D00000000000006"]
 			description: [
 				"§7A mais leve das quatro. Feitiços de ar priorizam mobilidade —"
 				"§7empurrões, quedas amortecidas, e uma facilidade suspeita"
@@ -881,15 +887,17 @@
 				}
 			]
 			title: "Vestes do Ar"
-			x: 3.0d
-			y: 4.5d
+			x: 2.5d
+			y: -5.5d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["0A49AADF0B80B170"]
 			description: [
 				"§7Torretas automáticas, uma pra cada elemento. Plante, ligue,"
 				"§7e deixe que atirem feitiços em qualquer coisa hostil que"
 				"§7passar perto — sem precisar da sua atenção constante."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "ars_elemental:fire_turret"
@@ -923,11 +931,11 @@
 				}
 			]
 			title: "Torres Elementais"
-			x: 5.0d
+			x: 6d
 			y: -1.5d
 		}
 		{
-			dependencies: ["06E050829D76E12B"]
+			dependencies: ["4D00000000000011"]
 			description: [
 				"§7Alguém teve a ideia de colocar um starbuncle numa roda de"
 				"§7hamster conectada ao Create. Funciona. Ninguém questiona"
@@ -948,7 +956,7 @@
 				type: "item"
 			}]
 			title: "A Roda do Starbuncle"
-			x: 1.0d
+			x: -6d
 			y: -1.5d
 		}
 	]

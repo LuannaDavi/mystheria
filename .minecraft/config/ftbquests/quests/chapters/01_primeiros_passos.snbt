@@ -56,8 +56,8 @@
 				}
 			]
 			title: "Bem-vindo ao Mundo"
-			x: 0d
-			y: 0d
+			x: 1.5d
+			y: -6d
 		}
 		{
 			description: [
@@ -101,8 +101,8 @@
 				}
 			]
 			title: "Dormir em Qualquer Lugar"
-			x: 0d
-			y: -5d
+			x: 4d
+			y: -4d
 		}
 		{
 			description: [
@@ -147,8 +147,8 @@
 				}
 			]
 			title: "Casa Dobrável"
-			x: 2d
-			y: -2.5d
+			x: 6d
+			y: -1.5d
 		}
 		{
 			description: [
@@ -209,8 +209,8 @@
 				}
 			]
 			title: "Arte Culinária"
-			x: 3.5d
-			y: 0.5d
+			x: 6d
+			y: 1.5d
 		}
 		{
 			description: [
@@ -276,8 +276,8 @@
 				}
 			]
 			title: "Fazenda de Estação"
-			x: 5.5d
-			y: 3d
+			x: 4d
+			y: 4d
 		}
 		{
 			description: [
@@ -325,8 +325,8 @@
 				}
 			]
 			title: "As Quatro Estações"
-			x: 3d
-			y: 3.5d
+			x: 1.5d
+			y: 6d
 		}
 		{
 			description: [
@@ -376,24 +376,24 @@
 				}
 			]
 			title: "Estilo de Luta"
-			x: 1d
-			y: 1.5d
+			x: -1.5d
+			y: 6d
 		}
 		{
 			description: [
-				"§7Este modpack usa o Immersive Enchanting, que deixa a mesa de encantamento"
-				"§7mais interativa, e também tem a Enchanting Infuser."
+				"§7A Mesa de Encantamentos transforma lápis-lazúli e níveis de XP em encantamentos."
 				""
-				"§eFabrique uma Mesa de Encantamentos e uma Enchanting Infuser, e encante um item."
+				"§eFabrique uma Mesa de Encantamentos e encante qualquer item."
 				""
-				"§6Dica: §7estantes de livros ao redor da mesa aumentam o nível disponível."
+				"§6Dica: §7estantes de livros ao redor da mesa (com um bloco de espaço entre elas) aumentam o nível disponível."
 			]
-			icon: "enchantinginfuser:enchanting_infuser"
+			icon: "minecraft:enchanting_table"
 			id: "1A0000000000002C"
 			rewards: [
 				{
+					count: 8
 					id: "54759506FF4FD35A"
-					item: "immersiveenchanting:ancient_book"
+					item: "minecraft:bookshelf"
 					type: "item"
 				}
 				{
@@ -411,25 +411,20 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "EA4878B5D3D1DD03"
+					id: "A0D79112520F7044"
 					item: "minecraft:enchanting_table"
-					type: "item"
-				}
-				{
-					id: "0C2BAB178B4250CE"
-					item: "enchantinginfuser:enchanting_infuser"
 					type: "item"
 				}
 				{
 					advancement: "minecraft:story/enchant_item"
 					criterion: ""
-					id: "ADC0632B90A8668B"
+					id: "9B21219180E9F1E4"
 					type: "advancement"
 				}
 			]
 			title: "Palavras de Poder"
-			x: -1d
-			y: 1.5d
+			x: -4d
+			y: 4d
 		}
 		{
 			description: [
@@ -470,8 +465,8 @@
 				}
 			]
 			title: "Primeiras Palavras Arcanas"
-			x: -3d
-			y: 3.5d
+			x: -6d
+			y: 1.5d
 		}
 		{
 			description: [
@@ -513,8 +508,8 @@
 				}
 			]
 			title: "Agricultura Mística"
-			x: -5.5d
-			y: 3d
+			x: -6d
+			y: -1.5d
 		}
 		{
 			description: [
@@ -557,8 +552,8 @@
 				}
 			]
 			title: "Aldeões com Nome"
-			x: -3.5d
-			y: 0.5d
+			x: -4d
+			y: -4d
 		}
 		{
 			description: [
@@ -611,8 +606,8 @@
 				}
 			]
 			title: "O Mundo é Seu"
-			x: -2d
-			y: -2.5d
+			x: -1.5d
+			y: -6d
 		}
 	]
 	title: "§aPrimeiros Passos"

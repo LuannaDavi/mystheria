@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.5d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -79,7 +79,13 @@
 				{
 					id: "5E00000000000005"
 					type: "xp"
-					xp: 200
+					xp: 450
+				}
+				{
+					count: 8
+					id: "CCCB590B9F5A915B"
+					item: "minecraft:candle"
+					type: "item"
 				}
 			]
 			shape: "gear"
@@ -111,11 +117,11 @@
 				}
 			]
 			title: "Batismo de Fogo"
-			x: -0.5d
-			y: -2.0d
+			x: 0.5d
+			y: -4d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5B6F8092A2096A49"]
 			description: [
 				"§7Existem bosses únicos espalhados pelo mundo:"
 				"§7a §eSmith do Caos§7, o §eMutant Zombie §7e outros."
@@ -137,9 +143,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5E0000000000000E"
-					item: "minecraft:experience_bottle"
+					item: "create:goggles"
 					type: "item"
 				}
 				{
@@ -156,11 +161,11 @@
 				value: 1L
 			}]
 			title: "Filho do Caos"
-			x: -3.0d
-			y: -0.5d
+			x: -6d
+			y: 8d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["67B1C1D84F017BCE", "5230DF3886187AA0"]
 			description: [
 				"§7Existem bosses variados espalhados pelo mundo,"
 				"§7cada um com arena e mecânica própria — alguns são gigantes"
@@ -176,9 +181,8 @@
 			id: "5E00000000000011"
 			rewards: [
 				{
-					count: 8
 					id: "5E00000000000012"
-					item: "minecraft:emerald"
+					item: "mekanism:jetpack"
 					type: "item"
 				}
 				{
@@ -187,9 +191,9 @@
 					type: "item"
 				}
 				{
-					count: 10
+					count: 3
 					id: "5E00000000000013"
-					item: "minecraft:experience_bottle"
+					item: "tconstruct:queens_slime_ingot"
 					type: "item"
 				}
 				{
@@ -206,11 +210,11 @@
 				type: "advancement"
 			}]
 			title: "Caçador de Bosses"
-			x: -3.0d
-			y: 2.0d
+			x: 7d
+			y: -17.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5B6F8092A2096A49"]
 			description: [
 				"§7Mais de 80 criaturas únicas vivem por essas terras."
 				"§7Cada uma tem comportamentos, drops e interações especiais."
@@ -224,9 +228,9 @@
 			id: "5E00000000000020"
 			rewards: [
 				{
-					count: 5
+					count: 2
 					id: "5E00000000000021"
-					item: "minecraft:experience_bottle"
+					item: "irons_spellbooks:rare_ink"
 					type: "item"
 				}
 				{
@@ -237,7 +241,21 @@
 				{
 					id: "5E00000000000023"
 					type: "xp"
-					xp: 400
+					xp: 1000
+				}
+				{
+					id: "9C421937A121E77B"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:punch"
+								lvl: 2
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -274,8 +292,8 @@
 				}
 			]
 			title: "Caçador de Espécies"
-			x: -1.0d
-			y: 4.5d
+			x: 6d
+			y: 8d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -315,7 +333,7 @@
 				{
 					count: 8
 					id: "5E00000000000027"
-					item: "minecraft:experience_bottle"
+					item: "mysticalagriculture:imperium_essence"
 					type: "item"
 				}
 				{
@@ -332,11 +350,11 @@
 				value: 1L
 			}]
 			title: "A Fera do Gelo"
-			x: 2.0d
-			y: 4.5d
+			x: -3d
+			y: 2.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["0581D3E6B07B982E"]
 			description: [
 				"§7Barako é o Xamã boss das savanas quentes."
 				"§7Ele conjura raios e mobs para se defender."
@@ -356,9 +374,9 @@
 					type: "item"
 				}
 				{
-					count: 10
+					count: 4
 					id: "5E0000000000002C"
-					item: "minecraft:experience_bottle"
+					item: "mysticalagriculture:supremium_essence"
 					type: "item"
 				}
 				{
@@ -375,11 +393,11 @@
 				value: 1L
 			}]
 			title: "O Chefe do Sol"
-			x: 4.5d
-			y: 3.5d
+			x: -9.5d
+			y: 1.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["65E44CD209E8D811"]
 			description: [
 				"§7Os Ilusionistas não atacam ao acaso."
 				"§7Eles planejam, coordenam e visam os mais fracos."
@@ -403,15 +421,13 @@
 			id: "5E0000000000002F"
 			rewards: [
 				{
-					count: 16
 					id: "5E00000000000030"
-					item: "minecraft:emerald"
+					item: "irons_spellbooks:epic_ink"
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5E00000000000031"
-					item: "minecraft:experience_bottle"
+					item: "irons_spellbooks:upgrade_orb"
 					type: "item"
 				}
 				{
@@ -428,11 +444,11 @@
 				type: "advancement"
 			}]
 			title: "Defensor da Aldeia"
-			x: 6.0d
-			y: 1.0d
+			x: -6d
+			y: 14.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5E00000000000052"]
 			description: [
 				"§7O §eHaunted Knight §7ronda a Abandoned Crypt — um cavaleiro"
 				"§7morto-vivo preso em armadura enferrujada, ainda lutando"
@@ -478,11 +494,11 @@
 				type: "advancement"
 			}]
 			title: "Lendário Caído"
-			x: 6.0d
-			y: -2.0d
+			x: -18.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["270D3DBE09366A16"]
 			description: [
 				"§7O §eLeader Goblin §7comanda as tribos goblin da região —"
 				"§7mais forte e melhor equipado que os goblins de caverna comuns,"
@@ -498,15 +514,13 @@
 			id: "5E00000000000039"
 			rewards: [
 				{
-					count: 3
 					id: "5E0000000000003A"
-					item: "minecraft:gold_ingot"
+					item: "sophisticatedbackpacks:stack_upgrade_starter_tier"
 					type: "item"
 				}
 				{
-					count: 10
 					id: "5E0000000000003B"
-					item: "minecraft:experience_bottle"
+					item: "ars_nouveau:archmage_spell_book"
 					type: "item"
 				}
 				{
@@ -523,11 +537,11 @@
 				value: 1L
 			}]
 			title: "Rei dos Goblins"
-			x: 5.0d
-			y: -5.0d
+			x: -12d
+			y: 5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["0581D3E6B07B982E"]
 			description: [
 				"§7Existe uma sociedade inteira de goblins por aqui —"
 				"§7com suas próprias estruturas, esconderijos e um jeito bem"
@@ -582,11 +596,11 @@
 				}
 			]
 			title: "Primeiro Encontro Goblin"
-			x: 2.5d
-			y: -7.0d
+			x: -7d
+			y: -7d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["3C6E02661BB10473"]
 			description: [
 				"§7Nem toda missão precisa de força. Um bom disfarce te deixa"
 				"§7andar entre os goblins sem levantar suspeita — até você"
@@ -646,11 +660,11 @@
 				}
 			]
 			title: "Disfarce e Infiltração"
-			x: -0.5d
-			y: -7.5d
+			x: 10d
+			y: -8d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["1B42D384F48D5A75"]
 			description: [
 				"§7O bar goblin serve de tudo — licor comum, licor goblin,"
 				"§7licor em chamas (que não é tão seguro quanto parece) e"
@@ -680,7 +694,21 @@
 				{
 					id: "354BD062441AB88E"
 					type: "xp"
-					xp: 400
+					xp: 1000
+				}
+				{
+					id: "D05FB0E74A606D2D"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:looting"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -718,11 +746,11 @@
 				}
 			]
 			title: "Bar do Goblin"
-			x: -3.5d
-			y: -7.0d
+			x: 1.5d
+			y: 12.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["7A7C0298A3C13BA7"]
 			description: [
 				"§7Nem todo goblin quer briga. Alguns só querem vender"
 				"§7suas coisas — pro mercador fixo ou pro goblin errante"
@@ -736,9 +764,9 @@
 			id: "3C6E02661BB10473"
 			rewards: [
 				{
-					count: 4
+					count: 6
 					id: "7CD443B0E90F76BD"
-					item: "minecraft:gold_ingot"
+					item: "aether:ambrosium_shard"
 					type: "item"
 				}
 				{
@@ -770,11 +798,11 @@
 				}
 			]
 			title: "Comércio Goblin"
-			x: -6.0d
-			y: -5.5d
+			x: 6d
+			y: -8d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["10421EF83D3D48CF"]
 			description: [
 				"§7Goblins adoram explosivo. A bancada do engenheiro produz"
 				"§7bombas de fogo, de veneno, e uma bolsa cheia de surpresas"
@@ -807,7 +835,13 @@
 				{
 					id: "186B23DBE52EE41B"
 					type: "xp"
-					xp: 450
+					xp: 700
+				}
+				{
+					count: 8
+					id: "66778CFBD2B6A180"
+					item: "minecraft:amethyst_shard"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -845,11 +879,11 @@
 				}
 			]
 			title: "Engenharia Explosiva"
-			x: -8.0d
-			y: -3.5d
+			x: 16d
+			y: 0d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["105A46CF8771A287"]
 			description: [
 				"§7O Glitteron é o besouro de estimação favorito dos"
 				"§7goblins — domesticável e equipável com armadura própria."
@@ -901,7 +935,12 @@
 				{
 					id: "645CA5B053C26F0B"
 					type: "xp"
-					xp: 700
+					xp: 950
+				}
+				{
+					id: "C1978358202CA2FB"
+					item: "minecraft:smithing_table"
+					type: "item"
 				}
 			]
 			shape: "diamond"
@@ -945,11 +984,11 @@
 				}
 			]
 			title: "§6§lO Glitteron e o Protótipo"
-			x: -9.0d
-			y: -0.5d
+			x: 2d
+			y: 15.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["0B4A31C5279929D1", "7F84405B3B6578D5"]
 			description: [
 				"§7Existem masmorras geradas proceduralmente com bosses únicos"
 				"§7escondidas por aí."
@@ -957,6 +996,8 @@
 				""
 				"§eExplore uma dessas masmorras e encontre o"
 				"§eMusic Disc Slither §7escondido nela."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Essas masmorras escalam com seu equipamento!"
 				"§7Leve comida extra, tochas e itens de cura."
@@ -971,15 +1012,13 @@
 					type: "item"
 				}
 				{
-					count: 5
 					id: "6A9D0C8E731F452B"
-					item: "minecraft:emerald"
+					item: "create:netherite_diving_helmet"
 					type: "item"
 				}
 				{
-					count: 12
 					id: "5E00000000000040"
-					item: "minecraft:experience_bottle"
+					item: "relics:elytra_booster"
 					type: "item"
 				}
 				{
@@ -995,17 +1034,19 @@
 				type: "item"
 			}]
 			title: "Mestre de Masmorras"
-			x: -9.0d
-			y: 2.5d
+			x: 21.5d
+			y: 3d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["7A2EF12076CF8048"]
 			description: [
 				"§7Depois de derrotar Malkuth no Despertar de Qliphoth, o troféu"
 				"§7dele guarda um segredo: serve de ingrediente pra receitas"
 				"§7culinárias especiais do Farmer's Delight Bosses."
 				""
 				"§eUse o Malkuth Trophy numa receita do FDB."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Drops únicos de boss geralmente têm receita própria —"
 				"§7confira o livro de receitas ou o JEI/EMI."
@@ -1021,9 +1062,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5E00000000000045"
-					item: "minecraft:experience_bottle"
+					item: "irons_spellbooks:fire_upgrade_orb"
 					type: "item"
 				}
 				{
@@ -1039,11 +1079,11 @@
 				type: "item"
 			}]
 			title: "O Cozinheiro dos Bosses"
-			x: -6.0d
-			y: 7.5d
+			x: -9.5d
+			y: -12.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5FF82C6430B5B93A"]
 			description: [
 				"§7Não tem boss aqui — é uma forja de armaduras"
 				"§7temáticas gigantesca: dezenas de sets diferentes, do Warlord"
@@ -1078,9 +1118,8 @@
 					type: "item"
 				}
 				{
-					count: 10
 					id: "5E0000000000004A"
-					item: "minecraft:experience_bottle"
+					item: "relics:rage_glove"
 					type: "item"
 				}
 				{
@@ -1102,11 +1141,11 @@
 				type: "item"
 			}]
 			title: "Quebra-Cavaleiros"
-			x: -3.5d
-			y: 9.5d
+			x: 15d
+			y: 11.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["08F0E79F7D8F49C8", "0B4A31C5279929D1"]
 			description: [
 				"§7Além do End que você já conhece, existe um End mais distante"
 				"§7ainda — ilhas flutuantes escondendo estruturas e recursos"
@@ -1140,9 +1179,8 @@
 					type: "item"
 				}
 				{
-					count: 12
 					id: "5E0000000000004F"
-					item: "minecraft:experience_bottle"
+					item: "relics:magic_mirror"
 					type: "item"
 				}
 				{
@@ -1170,32 +1208,33 @@
 				}
 			]
 			title: "Além do Fim"
-			x: -0.5d
-			y: 10.5d
+			x: 20d
+			y: 8.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["595C97287861CE09"]
 			description: [
 				"§7Estas não são mobs — são estátuas decorativas"
 				"§7de esqueletos em poses variadas, ótimas pra decorar suas construções"
 				"§7ou dar um clima mais sombrio à sua base."
 				""
 				"§eColete 3 esqueletos decorativos diferentes: Comum, Cristal e Queimado."
+				""
+				"§6Dica: §7Esses esqueletos já nascem espalhados pelo mundo e só dropam com Silk Touch — quebre com uma picareta encantada."
 			]
 			hide_until_deps_complete: true
 			icon: "realmrpg_skeletons:crystal_skeleton"
 			id: "5E00000000000052"
 			rewards: [
 				{
-					count: 5
 					id: "5E00000000000053"
-					item: "minecraft:bone"
+					item: "irons_spellbooks:ice_upgrade_orb"
 					type: "item"
 				}
 				{
-					count: 8
+					count: 3
 					id: "5E00000000000054"
-					item: "minecraft:experience_bottle"
+					item: "tconstruct:cobalt_ingot"
 					type: "item"
 				}
 				{
@@ -1223,11 +1262,11 @@
 				}
 			]
 			title: "Caçador de Mortos"
-			x: 2.5d
-			y: 10.5d
+			x: -15.5d
+			y: -4d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5E00000000000011", "465319924D10FC34"]
 			description: [
 				"§7Você provou seu valor em combate contra criaturas de mods."
 				"§7Agora prove que você é o §l§cCaçador Supremo§r§7."
@@ -1249,9 +1288,8 @@
 			id: "5E00000000000057"
 			rewards: [
 				{
-					count: 20
 					id: "5E00000000000058"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:crystal_heart"
 					type: "item"
 				}
 				{
@@ -1309,11 +1347,11 @@
 				}
 			]
 			title: "§c§lO Caçador Supremo"
-			x: 5.0d
-			y: 9.5d
+			x: 8.5d
+			y: -20d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["2BEB42C7243D765F"]
 			description: [
 				"§7Existem criaturas titânicas próprias com mecânicas de fases"
 				"§7e arenas exclusivas geradas pelo mundo, incluindo um dragão próprio."
@@ -1344,9 +1382,8 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "5E00000000000060"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:vampiric_glove"
 					type: "item"
 				}
 				{
@@ -1363,11 +1400,11 @@
 				type: "advancement"
 			}]
 			title: "A Ascensão"
-			x: 7.5d
-			y: 8.0d
+			x: 2.5d
+			y: 18.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["15AB6BAD7D65301F"]
 			description: [
 				"§7Existem criaturas colossais totalmente novas por aqui,"
 				"§7escondidas em estruturas próprias espalhadas pelo mundo —"
@@ -1403,11 +1440,11 @@
 				type: "advancement"
 			}]
 			title: "Encontrando o Lendário"
-			x: 10.0d
-			y: 5.5d
+			x: -9d
+			y: -9d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["678DBBD94CF15A7F", "7F84405B3B6578D5"]
 			description: [
 				"§7O §eFrostbitten Golem §7guarda o Templo Congelado — um colosso"
 				"§7de gelo que ataca em área e ignora resistência ao frio comum."
@@ -1454,11 +1491,11 @@
 				type: "advancement"
 			}]
 			title: "O Golem Glacial"
-			x: 11.0d
-			y: 3.0d
+			x: 21.5d
+			y: -3d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5E00000000000048", "5E0000000000005E"]
 			description: [
 				"§7O §eAncient Guardian §7é um Guardião do Oceano evoluído: §7tamanho"
 				"§7triplo, raio laser que atravessa armadura, e Fadiga de Mineração III"
@@ -1505,11 +1542,11 @@
 				type: "advancement"
 			}]
 			title: "O Guardião Antigo"
-			x: 11.5d
-			y: 0.0d
+			x: 17.5d
+			y: 13.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5E00000000000034", "77B4398E224AA466"]
 			description: [
 				"§7O §eSkeletosaurus §7Lendário é um esqueleto-dinossauro colossal"
 				"§7que usa o §eDinosaur Bone Club §7para causar dano em área."
@@ -1555,11 +1592,11 @@
 				type: "advancement"
 			}]
 			title: "O Dragão de Osso"
-			x: 11.5d
-			y: -3.0d
+			x: -21.5d
+			y: -3d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5E0000000000005E", "77B4398E224AA466"]
 			description: [
 				"§7O §eCloud Golem §7vive no Templo das Nuvens e invoca relâmpagos"
 				"§7constantemente. Solta a Axe of Lightning — cada golpe da machado"
@@ -1601,11 +1638,11 @@
 				type: "advancement"
 			}]
 			title: "O Relâmpago"
-			x: 10.5d
-			y: -6.0d
+			x: -3d
+			y: 21.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["040E725ECABCD822", "77B4398E224AA466"]
 			description: [
 				"§7O §eWithered Abomination §7ronda as Ruínas da Fortaleza da Alma —"
 				"§7um horror necrótico que solta a Withered Scythe, foice amaldiçoada"
@@ -1646,11 +1683,11 @@
 				type: "advancement"
 			}]
 			title: "A Foice Amaldiçoada"
-			x: 9.0d
+			x: -20d
 			y: -8.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5E00000000000043"]
 			description: [
 				"§7Nem todo gigante vive nas mesmas terras. Alguns dormem"
 				"§7enterrados na areia, outros esperam em ilhas flutuantes"
@@ -1700,7 +1737,21 @@
 				{
 					id: "382E1F7D61D7190D"
 					type: "xp"
-					xp: 900
+					xp: 1500
+				}
+				{
+					id: "8AE9C5F4CB7B3349"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:flame"
+								lvl: 1
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1738,11 +1789,11 @@
 				}
 			]
 			title: "Feras Esquecidas"
-			x: 7.0d
-			y: -10.5d
+			x: -11.5d
+			y: -15d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["72883C842DFD4479", "5E00000000000011"]
 			description: [
 				"§7Guardas que já morreram há muito tempo ainda protegem seus"
 				"§7postos. Enquanto isso, o calor do Nether e o verde denso da"
@@ -1792,7 +1843,19 @@
 				{
 					id: "1D7DFC1A54D5885F"
 					type: "xp"
-					xp: 1000
+					xp: 2500
+				}
+				{
+					count: 6
+					id: "BB62D2D7C4642E60"
+					item: "legendary_monsters:bronzite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "186501B002ED24D2"
+					item: "minecraft:diamond_block"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1836,11 +1899,11 @@
 				}
 			]
 			title: "Mortos-Vivos e Fúria Selvagem"
-			x: 4.5d
-			y: -12.0d
+			x: -8.5d
+			y: -20d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5230DF3886187AA0"]
 			description: [
 				"§7Antes de qualquer luta, tem a busca. Cada gigante lendário"
 				"§7tem seu próprio covil escondido — alguns tão bem escondidos"
@@ -1868,7 +1931,19 @@
 				{
 					id: "7D5CAA31EAA85A24"
 					type: "xp"
-					xp: 800
+					xp: 2300
+				}
+				{
+					count: 6
+					id: "29C80AD04EAA960B"
+					item: "legendary_monsters:bronzite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3E4C60BEC8E35685"
+					item: "minecraft:diamond_block"
+					type: "item"
 				}
 			]
 			shape: "diamond"
@@ -1942,11 +2017,11 @@
 				}
 			]
 			title: "Exploradores de Ruínas Esquecidas"
-			x: 1.5d
-			y: -13.0d
+			x: -7d
+			y: -17.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["314186A86F95AA95"]
 			description: [
 				"§7Existem novos tipos de illager: Alquimistas,"
 				"§7Necromantes, Invocadores... a vila nunca mais foi segura."
@@ -1984,8 +2059,8 @@
 				}
 			]
 			title: "A Segunda Invasão"
-			x: -1.5d
-			y: -13.0d
+			x: 13d
+			y: 0d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -2000,9 +2075,8 @@
 			id: "5B6F8092A2096A49"
 			rewards: [
 				{
-					count: 8
 					id: "585C164477DD987D"
-					item: "minecraft:lily_pad"
+					item: "artifacts:umbrella"
 					type: "item"
 				}
 				{
@@ -2025,8 +2099,8 @@
 				}
 			]
 			title: "Sapos Contratados"
-			x: -4.5d
-			y: -12.5d
+			x: 2d
+			y: 3.5d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -2072,8 +2146,8 @@
 				}
 			]
 			title: "Bando Goblin"
-			x: -7.0d
-			y: -11.5d
+			x: -3.5d
+			y: -2d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -2093,9 +2167,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "20F84447B33D59FC"
-					item: "minecraft:honeycomb"
+					item: "artifacts:snowshoes"
 					type: "item"
 				}
 				{
@@ -2118,11 +2191,11 @@
 				}
 			]
 			title: "Exército de Golems"
-			x: -9.5d
-			y: -10.0d
+			x: 3d
+			y: -3d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["0581D3E6B07B982E"]
 			description: [
 				"§7Essa fauna finalmente ganha o destaque que merece:"
 				"§7talismãs elementais e uma Mesa de Invocação pra chamar"
@@ -2159,11 +2232,11 @@
 				}
 			]
 			title: "Talismãs Animais"
-			x: -11.5d
-			y: -8.0d
+			x: -9d
+			y: 4d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["1B42D384F48D5A75"]
 			description: [
 				"§7Nem tudo no Animalistic é natural puro. Tem lobo mecânico"
 				"§7uivando ondas de rádio, morcego vampiro alfa, e ninfas"
@@ -2183,7 +2256,7 @@
 				{
 					count: 4
 					id: "3B7E1A9D604C852F"
-					item: "minecraft:redstone"
+					item: "mekanism:ingot_steel"
 					type: "item"
 				}
 				{
@@ -2215,11 +2288,11 @@
 				}
 			]
 			title: "Fauna Elemental"
-			x: -13.0d
-			y: -5.0d
+			x: -5d
+			y: 12d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["15AB6BAD7D65301F"]
 			description: [
 				"§7Pandas vermelhos, tigres (incluindo uma variante albina),"
 				"§7preguiças sonolentas e o Quetzal de penas azuis vívidas —"
@@ -2238,15 +2311,21 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "4FB9003A60831E82"
-					item: "minecraft:sweet_berries"
+					item: "tconstruct:rose_gold_ingot"
 					type: "item"
 				}
 				{
 					id: "7D08B68D8886B5CA"
 					type: "xp"
-					xp: 300
+					xp: 550
+				}
+				{
+					count: 4
+					id: "7CEE3351B05B48B9"
+					item: "minecraft:redstone_block"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2278,11 +2357,11 @@
 				}
 			]
 			title: "Selva e Savana"
-			x: -14.0d
-			y: -2.5d
+			x: -12.5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["15AB6BAD7D65301F"]
 			description: [
 				"§7Nem tudo que parece um bicho comum é o que aparenta."
 				"§7Aquele pato ali pode ser, na real, um baú andante — e a"
@@ -2301,15 +2380,21 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 3
 					id: "5E8A0D9C617B3F42"
-					item: "minecraft:feather"
+					item: "irons_spellbooks:common_ink"
 					type: "item"
 				}
 				{
 					id: "30B51070964118A8"
 					type: "xp"
-					xp: 300
+					xp: 550
+				}
+				{
+					count: 3
+					id: "E0E65AEFC5312C95"
+					item: "minecraft:iron_block"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2341,11 +2426,11 @@
 				}
 			]
 			title: "Aves e Peculiaridades"
-			x: -14.5d
-			y: 0.5d
+			x: -3.5d
+			y: -12.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["7A7E090FA79706E1"]
 			description: [
 				"§7No fundo d'água mora o maior desafio do Animalistic: um"
 				"§7dragão azul que só aparece pra quem tem coragem de mergulhar"
@@ -2391,11 +2476,11 @@
 				}
 			]
 			title: "§1§lO Dragão das Profundezas"
-			x: -14.5d
-			y: 3.5d
+			x: -4d
+			y: -15.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["01C060AC5EC9847B", "465319924D10FC34"]
 			description: [
 				"§7Existe uma trindade de chefes cabalísticos:"
 				"§7Chesed, Geburah e Malkuth. Cada um tem uma arena e"
@@ -2414,9 +2499,8 @@
 					type: "item"
 				}
 				{
-					count: 32
 					id: "0C45C4CA065A65C9"
-					item: "minecraft:experience_bottle"
+					item: "irons_spellbooks:legendary_ink"
 					type: "item"
 				}
 				{
@@ -2447,11 +2531,11 @@
 				}
 			]
 			title: "O Despertar de Qliphoth"
-			x: -13.5d
-			y: 6.5d
+			x: -17.5d
+			y: -13.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["093AAEF879470068"]
 			description: [
 				"§7Alguns bosses clássicos foram reimaginados com fases,"
 				"§7arenas e um senso de humor peculiar pra quem gosta de sofrer."
@@ -2468,9 +2552,9 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 3
 					id: "613D6B02F59EE7BD"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
@@ -2487,11 +2571,11 @@
 				type: "advancement"
 			}]
 			title: "Abaixo o Rei"
-			x: -12.0d
-			y: 9.0d
+			x: 15d
+			y: -11.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["7A2EF12076CF8048"]
 			description: [
 				"§7Nem todo boss é orgânico. O Tank of Scrap é uma máquina"
 				"§7de guerra improvisada — pesada, lenta, mas absurdamente"
@@ -2524,11 +2608,11 @@
 				type: "advancement"
 			}]
 			title: "O Tanque de Ferro-Velho"
-			x: -10.0d
-			y: 11.5d
+			x: -12.5d
+			y: -9.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["24E25B35D1FEE2F5"]
 			description: [
 				"§7Um anel dourado que convoca por si só, e uma matilha de"
 				"§7cães infernais que uiva antes de atacar — nem todo perigo"
@@ -2554,7 +2638,21 @@
 				{
 					id: "53340F0A193A9E28"
 					type: "xp"
-					xp: 700
+					xp: 1300
+				}
+				{
+					id: "1611F8118F02C361"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:piercing"
+								lvl: 4
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2586,11 +2684,11 @@
 				}
 			]
 			title: "Anéis e Presas"
-			x: -8.0d
-			y: 13.5d
+			x: 6d
+			y: -14.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["0094DC542A22551A"]
 			description: [
 				"§7Um culto inteiro dedicado a um olho de esmeralda, e um"
 				"§7necromante que sussurra pros mortos — nem tudo que se"
@@ -2627,7 +2725,21 @@
 				{
 					id: "3E7564ED86F86F2F"
 					type: "xp"
-					xp: 800
+					xp: 1400
+				}
+				{
+					id: "92BA16DBEB2E020E"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:quick_charge"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2659,11 +2771,11 @@
 				}
 			]
 			title: "Cultos e Necromancia"
-			x: -5.0d
-			y: 15.0d
+			x: 18.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5E00000000000052"]
 			description: [
 				"§7Múmias de cripta, guerreiros que se recusam a ficar"
 				"§7mortos, e um rei afogado que ainda espera por seu trono —"
@@ -2695,7 +2807,21 @@
 				{
 					id: "422F31149961808D"
 					type: "xp"
-					xp: 900
+					xp: 1500
+				}
+				{
+					id: "F27D7C8B81E1F878"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:blast_protection"
+								lvl: 4
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2733,11 +2859,11 @@
 				}
 			]
 			title: "Guerreiros Caídos e Reis Afogados"
-			x: -2.5d
-			y: 15.5d
+			x: -17.5d
+			y: -7d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["736870EF7577832E"]
 			description: [
 				"§7A floresta tem seus próprios guardiões — uma máquina"
 				"§7coberta de musgo e um protetor florestal de verdade,"
@@ -2783,7 +2909,21 @@
 				{
 					id: "642F3BB29E015DE7"
 					type: "xp"
-					xp: 800
+					xp: 1400
+				}
+				{
+					id: "CF534C609296DFCD"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:lure"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2815,11 +2955,11 @@
 				}
 			]
 			title: "Florestas e Musgo"
-			x: 0.5d
-			y: 16.0d
+			x: 17.5d
+			y: 7d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5E0000000000002F"]
 			description: [
 				"§7Uma ruína que sabe de tudo, um homem feito de pureza"
 				"§7pura, e uma criatura de coro que vive no End — cada um"
@@ -2867,7 +3007,19 @@
 				{
 					id: "72894DDEEFA9E85E"
 					type: "xp"
-					xp: 900
+					xp: 2400
+				}
+				{
+					count: 2
+					id: "A93B4E3E44949AAB"
+					item: "bossominium:dimensional_shard"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "E4BAD897BA9598D3"
+					item: "bossominium:end_shard"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2911,11 +3063,11 @@
 				}
 			]
 			title: "Enigmas Antigos"
-			x: 3.5d
-			y: 16.0d
+			x: -7d
+			y: 17.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["73D5D035578188CA"]
 			description: [
 				"§7Um tornado inteiro feito de ossos, um ceifador de mil"
 				"§7almas perdidas, e um comerciante vingativo que não"
@@ -2954,7 +3106,19 @@
 				{
 					id: "076DEB35DC9ED4FE"
 					type: "xp"
-					xp: 900
+					xp: 2400
+				}
+				{
+					count: 2
+					id: "34ADD3047AB2AA25"
+					item: "bossominium:dimensional_shard"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "EB2AA4D61A73B23A"
+					item: "bossominium:end_shard"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2998,11 +3162,11 @@
 				}
 			]
 			title: "Tempestades e Almas"
-			x: 6.5d
-			y: 15.0d
+			x: -15d
+			y: -11.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["7F84405B3B6578D5", "0B4A31C5279929D1"]
 			description: [
 				"§7Nem todo boss segue o padrão de convocar e depois lutar."
 				"§7O coração de netherrack já nasce pronto pra briga, e a"
@@ -3047,11 +3211,11 @@
 				}
 			]
 			title: "§6§lAmeaças Solitárias"
-			x: 9.5d
-			y: 13.5d
+			x: 17.5d
+			y: -13.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["2961040683162661"]
 			description: [
 				"§7Nem toda ameaça da selva é um boss com nome em luzes."
 				"§7Sanguessugas gigantes, plantas carnívoras, tartarugas de"
@@ -3095,7 +3259,13 @@
 				{
 					id: "1EE856D22E97EABE"
 					type: "xp"
-					xp: 600
+					xp: 850
+				}
+				{
+					count: 2
+					id: "3BBFF05FDB4AA277"
+					item: "mowziesmobs:ice_crystal"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -3133,11 +3303,11 @@
 				}
 			]
 			title: "Feras Esquecidas da Selva"
-			x: 11.5d
-			y: 12.0d
+			x: 12.5d
+			y: -9.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5230DF3886187AA0"]
 			description: [
 				"§7Nem tudo se resolve na porrada. Um disfarce bem feito"
 				"§7engana até uma tribo inteira, um roubo bem planejado tira"
@@ -3206,11 +3376,11 @@
 				}
 			]
 			title: "Astúcia Acima de Força"
-			x: 13.5d
-			y: 9.5d
+			x: -2.5d
+			y: -18.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["4B1C4299A6E47555"]
 			description: [
 				"§7O Sandworm titânico emerge da areia sem aviso —"
 				"§7um verme titânico que engole tudo no caminho."
@@ -3255,11 +3425,11 @@
 				type: "advancement"
 			}]
 			title: "A Serpente das Dunas"
-			x: 15.5d
-			y: 7.0d
+			x: 14.5d
+			y: 6d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["4B1C4299A6E47555"]
 			description: [
 				"§7O Yeti titânico domina o gelo — ataques em área"
 				"§7que congelam o chão ao redor dele."
@@ -3301,11 +3471,11 @@
 				type: "advancement"
 			}]
 			title: "O Gelo que Anda"
-			x: 16.5d
-			y: 4.5d
+			x: 12.5d
+			y: 9.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["0094DC542A22551A"]
 			description: [
 				"§7O Underworld Knight é um dos bosses mais equipados do"
 				"§7Esse Underworld Knight luta como um jogador de verdade, com"
@@ -3351,11 +3521,11 @@
 				type: "advancement"
 			}]
 			title: "O Cavaleiro do Submundo"
-			x: 17.0d
-			y: 1.5d
+			x: 18.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["428ED251CD167552", "040E725ECABCD822"]
 			description: [
 				"§7Matar esses quatro gigantes é uma coisa. Fazer isso sem"
 				"§7levar um único golpe é bem diferente — prova de que você"
@@ -3392,7 +3562,12 @@
 				{
 					id: "48F17E1BA5AE3C5B"
 					type: "xp"
-					xp: 1200
+					xp: 1450
+				}
+				{
+					id: "C8D179E8F38AF4C5"
+					item: "minecraft:smithing_table"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -3430,11 +3605,11 @@
 				}
 			]
 			title: "Vitórias Impecáveis"
-			x: 17.5d
-			y: -1.5d
+			x: -13.5d
+			y: -17.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["465319924D10FC34", "5E00000000000011"]
 			description: [
 				"§7A prova final: enfrentar os quatro gigantes, um atrás do"
 				"§7outro, sem que ninguém no grupo leve um único golpe em"
@@ -3485,11 +3660,11 @@
 				type: "advancement"
 			}]
 			title: "§6§lO Invicto"
-			x: 17.0d
-			y: -4.5d
+			x: -3d
+			y: -21.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["3C6E02661BB10473"]
 			description: [
 				"§7A Cave Centipede tem pernas o suficiente pra andar em"
 				"§7qualquer superfície — e a Cave Centipede Leggings feita"
@@ -3509,9 +3684,9 @@
 			id: "32EA6114B69490F2"
 			rewards: [
 				{
-					count: 16
+					count: 2
 					id: "4034B9E5DC5A4CC9"
-					item: "minecraft:scaffolding"
+					item: "irons_spellbooks:uncommon_ink"
 					type: "item"
 				}
 				{
@@ -3533,11 +3708,11 @@
 				type: "item"
 			}]
 			title: "Escalador de Paredes"
-			x: 16.0d
-			y: -7.5d
+			x: 8d
+			y: -10d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["5B6F8092A2096A49"]
 			description: [
 				"§7O Professor Alex Khaan documentou dezenas de espécies"
 				"§7num só livro. Colecione o Animal Dictionary e um item"
@@ -3574,11 +3749,11 @@
 				}
 			]
 			title: "Catálogo do Professor Khaan"
-			x: 15.0d
-			y: -10.0d
+			x: 9.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["0028DC3943F492EA"]
+			dependencies: ["7A7C0298A3C13BA7"]
 			description: [
 				"§7Todo açougueiro começa do mesmo jeito: mate um animal"
 				"§7segurando o cutelo pra pegar a carcaça, pendure num gancho,"
@@ -3649,14 +3824,11 @@
 				}
 			]
 			title: "Primeiro Corte"
-			x: 13.0d
-			y: -12.5d
+			x: 9d
+			y: -4d
 		}
 		{
-			dependencies: [
-				"74348016DB9B83E2"
-				"0028DC3943F492EA"
-			]
+			dependencies: ["5B6F8092A2096A49"]
 			description: [
 				"§7Da carcaça drenada até virar couro de verdade tem um processo"
 				"§7inteiro: pele com a faca certa, sal, água, e paciência —"
@@ -3676,9 +3848,9 @@
 			id: "1B42D384F48D5A75"
 			rewards: [
 				{
-					count: 8
+					count: 2
 					id: "3CC0AD2514141F02"
-					item: "minecraft:leather"
+					item: "waystones:warp_stone"
 					type: "item"
 				}
 				{
@@ -3695,7 +3867,21 @@
 				{
 					id: "791BD9494CB70A39"
 					type: "xp"
-					xp: 250
+					xp: 850
+				}
+				{
+					id: "5B93AEA46FC186FC"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:fortune"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -3732,14 +3918,11 @@
 				}
 			]
 			title: "Do Couro ao Curtume"
-			x: 11.0d
-			y: -14.5d
+			x: 0d
+			y: 10d
 		}
 		{
-			dependencies: [
-				"74348016DB9B83E2"
-				"0028DC3943F492EA"
-			]
+			dependencies: ["314186A86F95AA95"]
 			description: [
 				"§7Depois de drenada e pelada, a carcaça ainda rende bastante:"
 				"§7corte o resto com o cutelo, moa no triturador, encape"
@@ -3782,7 +3965,12 @@
 				{
 					id: "384602531FBE4A6F"
 					type: "xp"
-					xp: 350
+					xp: 950
+				}
+				{
+					id: "E8961D66400160F9"
+					item: "minecraft:ender_chest"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -3825,15 +4013,11 @@
 				}
 			]
 			title: "Açougue de Verdade"
-			x: 8.5d
-			y: -16.5d
+			x: 11d
+			y: 6.5d
 		}
 		{
-			dependencies: [
-				"1B42D384F48D5A75"
-				"4B1C4299A6E47555"
-				"0028DC3943F492EA"
-			]
+			dependencies: ["3C6E02661BB10473"]
 			description: [
 				"§7Monte uma sala de troféus com as cabeças que você caçou,"
 				"§7e cuide da limpeza — um Blood Grate embaixo do gancho evita"
@@ -3869,7 +4053,12 @@
 				{
 					id: "5759AC21AA118862"
 					type: "xp"
-					xp: 400
+					xp: 650
+				}
+				{
+					id: "23F7D1F83D0E8821"
+					item: "minecraft:bell"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -3900,8 +4089,327 @@
 				}
 			]
 			title: "Sala de Troféus e Segredos"
+			x: 5d
+			y: -12d
+		}
+		{
+			dependencies: ["5E0000000000005E"]
+			description: [
+				"§7O Hard Mobs adiciona monstros de elite com armas e golpes próprios."
+				""
+				"§eDerrote um Emberling, um Bone Brute, um Shade Stalker e um Stone Maul."
+				""
+				"§7A missão confere só o que está listado (conquista do Hard Mobs)."
+				""
+				"§6Dica: §7o Emberling aparece em regiões quentes, o Shade Stalker no escuro; leve poção de cura."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:diamond_sword"
+			id: "5054B738209F3D44"
+			rewards: [
+				{
+					count: 3
+					id: "A09B36A78BADA92B"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "AC0188A29B78834A"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "D0C5D57D3EF91CAC"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "circle"
+			size: 2d
+			tasks: [
+				{
+					advancement: "hardmobs:elite_hunter"
+					criterion: ""
+					id: "B32130F2DAF7715A"
+					type: "advancement"
+				}
+			]
+			title: "Elites do Hard Mobs"
 			x: 5.5d
-			y: -17.5d
+			y: 21d
+		}
+		{
+			dependencies: ["5054B738209F3D44"]
+			description: [
+				"§7Três chefes só respondem a totens: Cinzas, Gelo e Vazio."
+				""
+				"§eTenha no inventário o Ashen Totem, o Frost Totem e o Void Totem."
+				""
+				"§7A missão confere só o que está listado (conquista do Hard Mobs)."
+				""
+				"§6Dica: §7o Ashen Totem usa Cinder Dust, Blaze Rod e Magma Block; veja os outros no JEI (U sobre o item)."
+			]
+			hide_until_deps_complete: true
+			icon: "hardmobs:ashen_totem"
+			id: "283AE9043B416613"
+			rewards: [
+				{
+					count: 32
+					id: "F5210255D0F4B1F0"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "996AA59E3C415FD7"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "2FFDF46BDEE47B35"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "circle"
+			size: 2d
+			tasks: [
+				{
+					advancement: "hardmobs:ritual_ready"
+					criterion: ""
+					id: "F68A0DB884E99CD8"
+					type: "advancement"
+				}
+			]
+			title: "Totens do Ritual"
+			x: 6.5d
+			y: 24d
+		}
+		{
+			dependencies: ["283AE9043B416613"]
+			description: [
+				"§7Cada totem invoca um chefe: o Monarca das Cinzas, o Soberano do Gelo e o Colosso do Vazio."
+				""
+				"§eDerrote os três chefes do Hard Mobs."
+				""
+				"§7A missão confere só o que está listado (conquista do Hard Mobs)."
+				""
+				"§6Dica: §7leve armadura encantada, poções e um lugar aberto; são lutas de arena."
+			]
+			hide_until_deps_complete: true
+			icon: "hardmobs:doom_helmet"
+			id: "FE8A5158C5D71912"
+			rewards: [
+				{
+					count: 2
+					id: "837D692F234F916B"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "B4A3F9D628FE8936"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "D86E56834A77C665"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "C370B7AFEDB88BB7"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "circle"
+			size: 2d
+			tasks: [
+				{
+					advancement: "hardmobs:three_crowns"
+					criterion: ""
+					id: "994970186B1E911D"
+					type: "advancement"
+				}
+			]
+			title: "As Três Coroas"
+			x: 7d
+			y: 27d
+		}
+		{
+			dependencies: ["FE8A5158C5D71912"]
+			description: [
+				"§7Os chefes deixam o minério que forja o Doom Ingot."
+				""
+				"§eForje um Doom Ingot."
+				""
+				"§7A missão confere só o que está listado (conquista do Hard Mobs)."
+			]
+			hide_until_deps_complete: true
+			icon: "hardmobs:doom_ingot"
+			id: "2CF6BD062F78DE12"
+			rewards: [
+				{
+					count: 4
+					id: "A6B13B3198A33DF5"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "049AEFC174B7EBCE"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "circle"
+			size: 2d
+			tasks: [
+				{
+					advancement: "hardmobs:doom_smith"
+					criterion: ""
+					id: "D10C25169BDD4D72"
+					type: "advancement"
+				}
+			]
+			title: "Ferreiro da Perdição"
+			x: 8d
+			y: 30d
+		}
+		{
+			dependencies: ["2CF6BD062F78DE12"]
+			description: [
+				"§7A armadura completa de Doom Ingots."
+				""
+				"§eTenha elmo, peitoral, calças e botas de Doom."
+				""
+				"§7A missão confere só o que está listado (conquista do Hard Mobs)."
+			]
+			hide_until_deps_complete: true
+			icon: "hardmobs:doom_chestplate"
+			id: "E5ACB12390B37D61"
+			rewards: [
+				{
+					id: "F998B71E61BD1E10"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:protection"
+								lvl: 4
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "CA28281DB8FBF7AA"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:blast_protection"
+								lvl: 4
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6F43D2EDBA07E20B"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					id: "93F5ED99F6D89A64"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "circle"
+			size: 2d
+			tasks: [
+				{
+					advancement: "hardmobs:fully_doomed"
+					criterion: ""
+					id: "09B4C8D5C56900B9"
+					type: "advancement"
+				}
+			]
+			title: "Armadura da Perdição"
+			x: 4.5d
+			y: 33.5d
+		}
+		{
+			dependencies: ["2CF6BD062F78DE12"]
+			description: [
+				"§7A lâmina final do Hard Mobs junta as armas de cada chefe: Emberblade, Frostmaul, Void Reaper e Stormcaller, com Doom Ingots."
+				""
+				"§eFabrique a Doomblade."
+				""
+				"§7A missão confere só o que está listado (conquista do Hard Mobs)."
+			]
+			hide_until_deps_complete: true
+			icon: "hardmobs:doomblade"
+			id: "E9BCED71C934CF25"
+			rewards: [
+				{
+					id: "9C733BEA6DD27690"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:sweeping_edge"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "D43A1D2DB72AFFF1"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:looting"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "C774BF5B9D579911"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "C07407C1D736F91B"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			shape: "circle"
+			size: 2d
+			tasks: [
+				{
+					advancement: "hardmobs:the_doomblade"
+					criterion: ""
+					id: "AC67FAEC8F0FA31F"
+					type: "advancement"
+				}
+			]
+			title: "A Doomblade"
+			x: 13d
+			y: 31d
 		}
 	]
 	title: "§4Criaturas e Bosses"

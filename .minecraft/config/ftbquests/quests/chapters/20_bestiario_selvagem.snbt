@@ -35,7 +35,7 @@
 			y: 0d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["3AE306B0F463F13C"]
 			description: [
 				"§7O surto começou devagar, mas já tomou tudo. Os mortos que"
 				"§7andam por aí não são só monstros sem rosto — muitos ainda"
@@ -63,7 +63,13 @@
 				{
 					id: "7751781247913325"
 					type: "xp"
-					xp: 150
+					xp: 400
+				}
+				{
+					count: 8
+					id: "6A3FFE28ECEE09C2"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -75,7 +81,7 @@
 				value: 20L
 			}]
 			title: "Primeiro Contato"
-			x: 3.5d
+			x: -6.5d
 			y: 1.5d
 		}
 		{
@@ -128,8 +134,8 @@
 				}
 			]
 			title: "Kit de Primeiros Socorros"
-			x: 1.5d
-			y: 3.5d
+			x: -3d
+			y: 0d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -223,11 +229,11 @@
 				}
 			]
 			title: "Arsenal Improvisado"
-			x: -1.5d
-			y: 3.5d
+			x: -2d
+			y: -2.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["594DB97731EE379D"]
 			description: [
 				"§7Chega uma hora que porrada não resolve mais."
 				"§7Munição é rara, mas nada bate a segurança de uma boa arma."
@@ -246,9 +252,8 @@
 			id: "552AD45E55FE74B6"
 			rewards: [
 				{
-					count: 16
 					id: "2CCDAF942C2E802E"
-					item: "minecraft:iron_ingot"
+					item: "ars_nouveau:novice_spell_book"
 					type: "item"
 				}
 				{
@@ -302,8 +307,8 @@
 				}
 			]
 			title: "Poder de Fogo"
-			x: -3.5d
-			y: 1.5d
+			x: 0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -368,11 +373,11 @@
 				}
 			]
 			title: "Mobilidade Urbana"
-			x: -3.5d
-			y: -1.5d
+			x: -1d
+			y: 3d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["3AE306B0F463F13C"]
 			description: [
 				"§7Hazmat suits foram feitos pra conter exatamente esse tipo"
 				"§7de desastre biológico. Tarde demais pra eles — a tempo pra você."
@@ -451,11 +456,11 @@
 				}
 			]
 			title: "Traje de Contenção"
-			x: -1.5d
-			y: -3.5d
+			x: -6.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["141CD6AC162F5CF2"]
 			description: [
 				"§7Todo mundo que trabalhava na cidade virou ameaça — cada um"
 				"§7do seu jeito. O cozinheiro ainda segura a faca. O pintor"
@@ -477,7 +482,21 @@
 				{
 					id: "613FDAA5D6D6E704"
 					type: "xp"
-					xp: 600
+					xp: 1200
+				}
+				{
+					id: "57803AE9DD36AB95"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:fire_protection"
+								lvl: 4
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -516,10 +535,10 @@
 			]
 			title: "Perigos Ocupacionais"
 			x: 1.5d
-			y: -3.5d
+			y: -6.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["594DB97731EE379D"]
 			description: [
 				"§7Farda não significa segurança. Policiais, soldados e time"
 				"§7de choque também foram infectados — e ainda estão bem"
@@ -546,7 +565,21 @@
 				{
 					id: "72C062E45E2D1FF7"
 					type: "xp"
-					xp: 700
+					xp: 1300
+				}
+				{
+					id: "483F316E4D2E2F69"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:loyalty"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -578,11 +611,11 @@
 				}
 			]
 			title: "Fardas Contaminadas"
-			x: 3.5d
-			y: -1.5d
+			x: -3.5d
+			y: 5.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["225F4B4F7D9989C8"]
 			description: [
 				"§7Alguns zumbis pegaram algo além da infecção comum — fogo,"
 				"§7gelo, ácido, radiação. O apocalipse não foi só biológico."
@@ -603,7 +636,21 @@
 				{
 					id: "3B2EDB41F078C7DF"
 					type: "xp"
-					xp: 700
+					xp: 1300
+				}
+				{
+					id: "D552E969A78E7D9A"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:bane_of_arthropods"
+								lvl: 5
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -641,11 +688,11 @@
 				}
 			]
 			title: "Zumbis Elementais"
-			x: -6.5d
-			y: -3d
+			x: -2d
+			y: -9.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["225F4B4F7D9989C8"]
 			description: [
 				"§7A infecção não escolheu só gente. Ursos, javalis, lobos e"
 				"§7até galinhas viraram ameaça — a fazenda inteira virou perigo."
@@ -666,7 +713,21 @@
 				{
 					id: "5AF3A74311C99264"
 					type: "xp"
-					xp: 500
+					xp: 1100
+				}
+				{
+					id: "7BE848478F0140E1"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:projectile_protection"
+								lvl: 4
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -704,11 +765,11 @@
 				}
 			]
 			title: "Fauna Infectada"
-			x: -8.5d
-			y: -1d
+			x: -5.5d
+			y: -8d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["225F4B4F7D9989C8"]
 			description: [
 				"§7Nem tudo que anda por aí é fruto da infecção moderna."
 				"§7Algumas coisas já estavam erradas muito antes disso —"
@@ -734,7 +795,13 @@
 				{
 					id: "4EBDACA41BA30B61"
 					type: "xp"
-					xp: 1200
+					xp: 1450
+				}
+				{
+					count: 8
+					id: "8DDDD606CBA48D3C"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -760,11 +827,11 @@
 				}
 			]
 			title: "Antiguidade Amaldiçoada"
-			x: -11d
-			y: -1.5d
+			x: -8d
+			y: -5.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["31E1C6398CD242F3", "7D115F5331D1E94D"]
 			description: [
 				"§7No fim, tem um zumbi que é diferente de todos os outros —"
 				"§7o paciente zero, aquele que começou tudo. Matá-lo não"
@@ -774,7 +841,8 @@
 				"§ee tenha uma §cNuke §eem mãos como prova de que você"
 				"§epoderia ter acabado com tudo, se precisasse."
 				""
-				"§6Dica: §7A Nuke é extremamente perigosa — nunca use ela"
+				"§6Dica: §7A Nuke não tem receita. Pelo código do mod, o item sai do Doom Zombie (veja a missão Antiguidade Amaldiçoada) ou de interagir com uma Nuke ativa."
+				"§7A Nuke é extremamente perigosa — nunca use ela"
 				"§7perto da sua base."
 				"§8§o(Você tem uma bomba nuclear no bolso. Isso deveria"
 				"§8§ote preocupar mais do que preocupa.)"
@@ -816,11 +884,11 @@
 				}
 			]
 			title: "§c§lQuarentena Completa"
-			x: -11d
-			y: -4.5d
+			x: 8.5d
+			y: 13d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["1CCAEF6FDB469434"]
 			description: [
 				"§7Nem toda vida selvagem por aí quer ser sua amiga."
 				"§7Serpentes, jacarés e outros predadores vão te atacar"
@@ -842,7 +910,13 @@
 				{
 					id: "0B7C02A54FE5ED8E"
 					type: "xp"
-					xp: 200
+					xp: 450
+				}
+				{
+					count: 4
+					id: "64782AABAB602846"
+					item: "minecraft:scute"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -862,11 +936,11 @@
 				}
 			]
 			title: "Fauna Perigosa"
-			x: -8.5d
-			y: -5d
+			x: 5.5d
+			y: -8d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["594DB97731EE379D"]
 			description: [
 				"§7Elefantes e gorilas estão entre as maiores e mais"
 				"§7inteligentes criaturas do mod — e podem ser domesticados"
@@ -910,11 +984,11 @@
 				}
 			]
 			title: "Gigantes da Savana"
-			x: -1d
-			y: -9.5d
+			x: -5.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["552AD45E55FE74B6"]
 			description: [
 				"§7Grizzly Bears podem virar guarda-costas leais. Tigres e"
 				"§7Snow Leopards, por outro lado, preferem te ver como refeição."
@@ -926,15 +1000,19 @@
 			id: "652CC91F79131877"
 			rewards: [
 				{
-					count: 6
 					id: "68F7A1BE9C2C9E3C"
-					item: "minecraft:honey_bottle"
+					item: "relics:horse_flute"
 					type: "item"
 				}
 				{
 					id: "597D809E66A00486"
 					type: "xp"
-					xp: 600
+					xp: 850
+				}
+				{
+					id: "C83B8F9E229A07C8"
+					item: "minecraft:music_disc_5"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -960,11 +1038,11 @@
 				}
 			]
 			title: "Ursos e Grandes Felinos"
-			x: -3d
-			y: -7.5d
+			x: 2d
+			y: 9.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["367A4D904A55C2A8"]
 			description: [
 				"§7Uma Bald Eagle domesticada, equipada com luva e capuz,"
 				"§7vira o item finder mais eficiente do jogo — ela busca"
@@ -1010,11 +1088,11 @@
 				}
 			]
 			title: "A Arte da Falcoaria"
-			x: -5.5d
-			y: -8d
+			x: -3.5d
+			y: -5.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["6F48561E1C02E9B3"]
 			description: [
 				"§7Nem tudo no oceano quer te matar. Uma Cachalot Whale presa"
 				"§7numa rede pode ser resgatada, uma Orca pode ser cavalgada,"
@@ -1028,9 +1106,9 @@
 			id: "0D194A810F60D89A"
 			rewards: [
 				{
-					count: 16
+					count: 3
 					id: "326A0ED429D0C1FC"
-					item: "minecraft:prismarine_shard"
+					item: "tconstruct:queens_slime_ingot"
 					type: "item"
 				}
 				{
@@ -1062,11 +1140,11 @@
 				}
 			]
 			title: "Vida Marinha Amigável"
-			x: -5.5d
-			y: -11d
+			x: -8d
+			y: 5.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["1CCAEF6FDB469434"]
 			description: [
 				"§7Nem toda vida marinha é amigável. Tubarões-martelo,"
 				"§7tubarões-de-babado e lulas gigantes patrulham as águas"
@@ -1087,7 +1165,13 @@
 				{
 					id: "345EE3E742FCFA9F"
 					type: "xp"
-					xp: 600
+					xp: 850
+				}
+				{
+					count: 8
+					id: "D903789EF3A66A79"
+					item: "minecraft:copper_block"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1113,11 +1197,11 @@
 				}
 			]
 			title: "Predadores das Profundezas"
-			x: -3d
-			y: -11.5d
+			x: 9.5d
+			y: -2d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["141CD6AC162F5CF2"]
 			description: [
 				"§7Criar essas espécies vai muito além de trigo e"
 				"§7cenoura — cada espécie tem sua própria receita de amor."
@@ -1163,11 +1247,11 @@
 				}
 			]
 			title: "Criação Exótica"
-			x: 6d
-			y: -9.5d
+			x: 6.5d
+			y: 0d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["1CCAEF6FDB469434"]
 			description: [
 				"§7Nem todo bichinho de estimação precisa ser prático."
 				"§7Um Capuchin Monkey rouba suas coisas, um Mantis Shrimp"
@@ -1215,8 +1299,8 @@
 				}
 			]
 			title: "Companheiros Peculiares"
-			x: 4d
-			y: -7.5d
+			x: 5.5d
+			y: 8d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -1245,7 +1329,13 @@
 				{
 					id: "4AE8568F4ED881BF"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 8
+					id: "F0A603B18C92E305"
+					item: "minecraft:copper_block"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1277,11 +1367,11 @@
 				}
 			]
 			title: "Pragas e Estripulias"
-			x: 1.5d
-			y: -8d
+			x: 3d
+			y: -0.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["1CCAEF6FDB469434"]
 			description: [
 				"§7A selva por aqui esconde alguns dos predadores mais"
 				"§7pacientes do mod. Anacondas espremem, jacarés-do-pântano"
@@ -1294,15 +1384,28 @@
 			id: "5D7B6CD2FF495A7C"
 			rewards: [
 				{
-					count: 10
 					id: "639C6C62B6A175B8"
-					item: "minecraft:leather"
+					item: "ars_nouveau:amulet_of_mana_boost"
 					type: "item"
 				}
 				{
 					id: "1F1E52067ED62A7B"
 					type: "xp"
-					xp: 550
+					xp: 1150
+				}
+				{
+					id: "183F0CA7C0A24902"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:multishot"
+								lvl: 1
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1328,11 +1431,11 @@
 				}
 			]
 			title: "Selva Perigosa"
-			x: 1.5d
-			y: -11d
+			x: 8d
+			y: -5.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["544ACB211B22C300"]
 			description: [
 				"§7O Nether também tem sua própria vida selvagem estranha:"
 				"§7mosquitos gigantes que sugam sangue, sapos deformados,"
@@ -1385,11 +1488,11 @@
 				}
 			]
 			title: "Fauna do Nether"
-			x: 4d
-			y: -11.5d
+			x: 7d
+			y: 10.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["54098D652C6B7FD8", "544ACB211B22C300"]
 			description: [
 				"§7O End é hostil de um jeito diferente por aqui:"
 				"§7vermes que se multiplicam quando cortados, moscos"
@@ -1406,9 +1509,8 @@
 			id: "0015497259A2242B"
 			rewards: [
 				{
-					count: 8
 					id: "060B37CE15E07E37"
-					item: "minecraft:ender_pearl"
+					item: "artifacts:vampiric_glove"
 					type: "item"
 				}
 				{
@@ -1440,11 +1542,11 @@
 				}
 			]
 			title: "Ameaças do Fim"
-			x: 11.5d
-			y: -3d
+			x: 10.5d
+			y: 7d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["552AD45E55FE74B6"]
 			description: [
 				"§7Nas profundezas, minerar demais tem consequências."
 				"§7O Underminer aparece pra punir quem cava rápido demais,"
@@ -1466,7 +1568,13 @@
 				{
 					id: "4F8E28A707FD2E8D"
 					type: "xp"
-					xp: 700
+					xp: 950
+				}
+				{
+					count: 8
+					id: "C4F9D0410B50806D"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1492,11 +1600,11 @@
 				}
 			]
 			title: "O Chamado da Caverna"
-			x: 9.5d
-			y: -1d
+			x: -2d
+			y: 9.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["1CCAEF6FDB469434"]
 			description: [
 				"§7Straddlers começam como girinos chamados Stradpoles."
 				"§7Alimente um até crescer, depois monte nele com a sela certa"
@@ -1556,11 +1664,11 @@
 				}
 			]
 			title: "Montaria Exótica"
-			x: 7d
-			y: -1.5d
+			x: 9d
+			y: 3.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["54098D652C6B7FD8", "544ACB211B22C300"]
 			description: [
 				"§7Algumas criaturas raras por aí concedem bênçãos"
 				"§7de verdade a quem consegue chegar perto delas sem ser morto"
@@ -1605,11 +1713,11 @@
 				}
 			]
 			title: "§6§lBênçãos Selvagens"
-			x: 7d
-			y: -4.5d
+			x: 12.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["619E2FBAEF9EA9EF"]
+			dependencies: ["55330B86880D0E01", "544ACB211B22C300"]
 			description: [
 				"§7No fundo do mar e nas profundezas mais sombrias existem"
 				"§7lendas locais: um navio fantasma tripulado por um esqueleto"
@@ -1651,8 +1759,8 @@
 				}
 			]
 			title: "§c§lLendas Selvagens"
-			x: 9.5d
-			y: -5d
+			x: -2.5d
+			y: 12.5d
 		}
 	]
 	title: "§2Bestiário Selvagem"

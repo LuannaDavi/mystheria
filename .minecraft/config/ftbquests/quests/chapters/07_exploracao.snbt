@@ -61,7 +61,7 @@
 				{
 					count: 4
 					id: "2B00000000000004"
-					item: "minecraft:ender_pearl"
+					item: "mekanism:ingot_steel"
 					type: "item"
 				}
 				{
@@ -82,11 +82,11 @@
 				type: "item"
 			}]
 			title: "O Mundo Chama"
-			x: 3d
-			y: 0d
+			x: -2.5d
+			y: 2d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["4240DC2132303E9A"]
 			description: [
 				"§7Oh The Biomes We've Gone adiciona mais de 80 biomas novos."
 				"§7Cada um tem flora, fauna e recursos exclusivos."
@@ -102,9 +102,9 @@
 			id: "2B00000000000007"
 			rewards: [
 				{
-					count: 3
+					count: 2
 					id: "2B00000000000008"
-					item: "minecraft:emerald"
+					item: "tconstruct:rose_gold_ingot"
 					type: "item"
 				}
 				{
@@ -126,11 +126,11 @@
 				type: "advancement"
 			}]
 			title: "Colecionador de Paisagens"
-			x: 0d
-			y: 3d
+			x: 8.5d
+			y: -4d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B00000000000024"]
 			description: [
 				"§7Existem ruínas e estruturas escondidas nos oceanos."
 				"§7Ship wrecks, templos aquáticos e ilhas perdidas"
@@ -138,6 +138,8 @@
 				""
 				"§eExplore um Templo Aquático."
 				"§eDerrote o Elder Guardian e colete sua recompensa."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Poções de Respiração Aquática e Visão Noturna são essenciais!"
 			]
@@ -170,16 +172,18 @@
 				type: "item"
 			}]
 			title: "Profundezas do Mar"
-			x: -3d
-			y: 0d
+			x: -9.5d
+			y: -7.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["7DAEDB761BEA0365"]
 			description: [
 				"§7Waystones são pedras mágicas que permitem teletransporte instantâneo."
 				"§7Você pode ativar pedras encontradas no mundo ou criar as suas."
 				""
 				"§eCrie uma Waystone própria e coloque na sua base."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Vá ativando toda Waystone que encontrar pelo caminho —"
 				"§7o jogo não confere quantas você já achou, mas seu futuro eu agradece."
@@ -213,11 +217,11 @@
 				type: "item"
 			}]
 			title: "Rede de Teletransporte"
-			x: 0d
-			y: -3d
+			x: -7d
+			y: -5.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B0000000000001B", "158A53446D2A142A"]
 			description: [
 				"§7Dá pra pilotar biplanos e"
 				"§7girodinos construíveis — mais rápidos que Elytra, capazes"
@@ -233,9 +237,8 @@
 			id: "2B00000000000042"
 			rewards: [
 				{
-					count: 5
 					id: "2B00000000000043"
-					item: "minecraft:experience_bottle"
+					item: "sophisticatedbackpacks:magnet_upgrade"
 					type: "item"
 				}
 				{
@@ -267,11 +270,11 @@
 				type: "item"
 			}]
 			title: "Aviador de Biplano"
-			x: 2d
-			y: 2d
+			x: -9.5d
+			y: -12d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B00000000000056", "6A1A5E331BE801E7"]
 			description: [
 				"§7Com sua aeronave, você pode explorar o mundo"
 				"§7em escala muito maior em pouco tempo."
@@ -287,9 +290,8 @@
 			id: "2B00000000000047"
 			rewards: [
 				{
-					count: 10
 					id: "2B00000000000048"
-					item: "minecraft:emerald"
+					item: "sophisticatedbackpacks:smelting_upgrade"
 					type: "item"
 				}
 				{
@@ -311,11 +313,11 @@
 				type: "advancement"
 			}]
 			title: "Cartógrafo do Mundo"
-			x: -2d
-			y: 2d
+			x: 7.5d
+			y: 9.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["4B0EBA82C839AD6F", "2148B207112156E1"]
 			description: [
 				"§7A pesca por aqui foi reinventada por completo — centenas de"
 				"§7peixes novos, varas especiais e uma bancada dedicada"
@@ -375,11 +377,11 @@
 				}
 			]
 			title: "Os Sete Mares"
-			x: -2d
-			y: -2d
+			x: -9.5d
+			y: 12d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["0D0BF2F72822BF42"]
 			description: [
 				"§7Você pode montar cavalos, lhamas e muito mais com §eSWEM§7."
 				"§7O mod adiciona mecânicas profundas de equitação e criação."
@@ -425,11 +427,11 @@
 				}
 			]
 			title: "Cavaleiro Errante"
-			x: 2d
-			y: -2d
+			x: 8.5d
+			y: 4d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["698DC679F0106A74"]
 			description: [
 				"§7Existe um gancho de escalada que"
 				"§7transforma qualquer parede em superfície escalável —"
@@ -437,6 +439,8 @@
 				""
 				"§eCrie um §eGrappling Hook §7e use-o para escalar"
 				"§eum penhasco ou montanha alta."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Versões aprimoradas (Motor Hook, Rocket Hook)"
 				"§7lançam mais longe e retraem mais rápido!"
@@ -477,11 +481,11 @@
 				type: "item"
 			}]
 			title: "Escalador de Montanhas"
-			x: 6d
+			x: -9d
 			y: 0d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["799E9D909D6DF9E7"]
 			description: [
 				"§7Existe um scanner que revela minérios e"
 				"§7estruturas próximas sem precisar escavar no escuro."
@@ -492,6 +496,8 @@
 				"§eCrie uma §eLuneta §7e use-a para observar o horizonte"
 				"§eà distância pelo menos uma vez."
 				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
+				""
 				"§6Dica: §7Combine com o Scanner para localizar minérios"
 				"§7escondidos em cavernas antes de descer até elas!"
 			]
@@ -500,9 +506,9 @@
 			id: "2B00000000000070"
 			rewards: [
 				{
-					count: 16
+					count: 3
 					id: "2B00000000000071"
-					item: "minecraft:iron_ingot"
+					item: "irons_spellbooks:common_ink"
 					type: "item"
 				}
 				{
@@ -524,8 +530,8 @@
 				type: "item"
 			}]
 			title: "Olhos no Horizonte"
-			x: 0d
-			y: 6d
+			x: -1.5d
+			y: -6d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -570,8 +576,8 @@
 				}
 			]
 			title: "Paraíso Tropical"
-			x: -6d
-			y: 0d
+			x: 0d
+			y: 3d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -587,9 +593,9 @@
 			id: "2AD4EE8A9E868F3F"
 			rewards: [
 				{
-					count: 8
+					count: 2
 					id: "4FFA441542A50124"
-					item: "minecraft:iron_ingot"
+					item: "irons_spellbooks:uncommon_ink"
 					type: "item"
 				}
 				{
@@ -612,8 +618,8 @@
 				}
 			]
 			title: "Pontes Decentes"
-			x: 0d
-			y: -6d
+			x: 2d
+			y: -2.5d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -652,11 +658,11 @@
 				}
 			]
 			title: "Acampamento de Verdade"
-			x: 4d
-			y: 4d
+			x: 3d
+			y: 1.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2AD4EE8A9E868F3F"]
 			description: [
 				"§7Existem biomas demais pra contar: mais de 90"
 				"§7biomas novos, cada um com árvores, flores e blocos próprios."
@@ -699,8 +705,8 @@
 				}
 			]
 			title: "Um Mundo de Biomas"
-			x: -4d
-			y: 4d
+			x: 2.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -740,11 +746,11 @@
 				}
 			]
 			title: "Herbário Impossível"
-			x: -4d
-			y: -4d
+			x: -3d
+			y: -1.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["4BB80F843B2C07AE"]
 			description: [
 				"§7Uma boa fazenda de cavalos precisa de mais que um cercado."
 				"§7Existem baias, celeiros de grão e tudo mais por aí."
@@ -781,11 +787,11 @@
 				}
 			]
 			title: "Estábulo Completo"
-			x: 4d
+			x: -5d
 			y: -4d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B00000000000002"]
 			description: [
 				"§7Voar de Elytra é pra amador. §eImmersive Aircraft §7te dá"
 				"§7biplanos, zepelins e helicópteros de verdade pra pilotar."
@@ -828,11 +834,11 @@
 				}
 			]
 			title: "Peças de Aeronave"
-			x: 9d
-			y: 0d
+			x: -5d
+			y: 4d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["20645A9C06C4DBFD"]
 			description: [
 				"§7A pesca foi reformulada por inteiro: mais de 100 peixes novos,"
 				"§7cada um pescável com equipamento específico."
@@ -875,10 +881,10 @@
 			]
 			title: "Aquário do Pescador"
 			x: 0d
-			y: 9d
+			y: 6d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["17B658ABFBDE5864"]
 			description: [
 				"§7Existem aviões montáveis de verdade por aí —"
 				"§7desde biplanos vermelhos até modelos econômicos que"
@@ -891,9 +897,9 @@
 			id: "0D0BF2F72822BF42"
 			rewards: [
 				{
-					count: 8
+					count: 2
 					id: "372D52EB650A41BF"
-					item: "minecraft:iron_ingot"
+					item: "waystones:warp_stone"
 					type: "item"
 				}
 				{
@@ -909,8 +915,8 @@
 				type: "item"
 			}]
 			title: "Aviador Amador"
-			x: -9d
-			y: 0d
+			x: 5.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -948,11 +954,11 @@
 				type: "item"
 			}]
 			title: "Base Avançada"
-			x: 0d
-			y: -9d
+			x: -0.5d
+			y: -3d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B00000000000070"]
 			description: [
 				"§7Um saco de dormir e uma barraca resolvem o acampamento —"
 				"§7mas carregar tralha de um jeito prático é outra história."
@@ -979,7 +985,12 @@
 				{
 					id: "157D41EE7D4BD76A"
 					type: "xp"
-					xp: 300
+					xp: 550
+				}
+				{
+					id: "85F69168F4FC09D6"
+					item: "minecraft:compass"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1023,11 +1034,11 @@
 				}
 			]
 			title: "Mochilas pra Todo Gosto"
-			x: 5.5d
-			y: 5.5d
+			x: -2d
+			y: -9d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["321A62663BAC3687"]
 			description: [
 				"§7Um bom multitool substitui meia caixa de ferramentas —"
 				"§7e até serve pra tosquiar ovelha na emergência. A Sheepbag,"
@@ -1066,7 +1077,13 @@
 				{
 					id: "1E91D9CA637DECB3"
 					type: "xp"
-					xp: 300
+					xp: 550
+				}
+				{
+					count: 8
+					id: "8EF304CB950FC10B"
+					item: "minecraft:quartz_block"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1098,11 +1115,11 @@
 				}
 			]
 			title: "Ferramentas de Trilha"
-			x: -5.5d
+			x: -7d
 			y: 5.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["01B0F18C0BDA7B40"]
 			description: [
 				"§7Explorar sem rede de transporte e sem espaço de carga"
 				"§7é sofrimento. Waystones resolvem o transporte —"
@@ -1118,9 +1135,9 @@
 			id: "6A1A5E331BE801E7"
 			rewards: [
 				{
-					count: 8
+					count: 16
 					id: "2D27E7BA137DBFC3"
-					item: "minecraft:ender_pearl"
+					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
 				{
@@ -1143,11 +1160,11 @@
 				}
 			]
 			title: "Explorador Preparado"
-			x: -5.5d
-			y: -5.5d
+			x: 0d
+			y: 9d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["158A53446D2A142A", "5D6D7D50D7AC0228"]
 			description: [
 				"§7Dezenas de biomas novos surgiram no Overworld — cada um"
 				"§7com sua própria vida, estruturas"
@@ -1195,11 +1212,11 @@
 				}
 			]
 			title: "Explore os Biomas Perdidos"
-			x: 5.5d
-			y: -5.5d
+			x: 3.5d
+			y: -15d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B00000000000056", "2B00000000000007"]
 			description: [
 				"§7Cada bioma novo trouxe sua própria comida — mirtilos,"
 				"§7chapéus de cogumelo puffball, e até uma maçã verde"
@@ -1222,7 +1239,12 @@
 				{
 					id: "097BA867A5209305"
 					type: "xp"
-					xp: 450
+					xp: 700
+				}
+				{
+					id: "8C10805D864DE497"
+					item: "minecraft:clock"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1264,7 +1286,7 @@
 			y: 0d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["6A1A5E331BE801E7"]
 			description: [
 				"§7Nem tudo em biomas novos é bonito — areia movediça de"
 				"§7verdade te puxa pra baixo, e cozinhar uma Cattail no"
@@ -1291,7 +1313,13 @@
 				{
 					id: "635E9E9958A53574"
 					type: "xp"
-					xp: 400
+					xp: 650
+				}
+				{
+					count: 8
+					id: "005A46F1E23F0571"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1317,11 +1345,11 @@
 				}
 			]
 			title: "Perigos e Curiosidades"
-			x: 0d
+			x: 2.5d
 			y: 12d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2AD4EE8A9E868F3F"]
 			description: [
 				"§7A pesca por aqui foi reconstruída do zero — mais de 100"
 				"§7espécies de"
@@ -1366,11 +1394,11 @@
 				type: "advancement"
 			}]
 			title: "Primeira Pescaria"
-			x: -12d
-			y: 0d
+			x: 5.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["6A1A5E331BE801E7"]
 			description: [
 				"§7Nem toda pescaria acontece num lago tranquilo. Dá pra"
 				"§7pescar em lugares que nenhum peixe deveria existir"
@@ -1427,11 +1455,11 @@
 				}
 			]
 			title: "Pesca Fora do Comum"
-			x: 0d
-			y: -12d
+			x: -2.5d
+			y: 12d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["44EEC8D851BD411B"]
 			description: [
 				"§7Cada vara de pesca tem sua própria vantagem —"
 				"§7velocidade, sorte, alcance. Um pescador completo tem"
@@ -1468,11 +1496,11 @@
 				type: "advancement"
 			}]
 			title: "Arsenal de Varas"
-			x: 15d
-			y: 0d
+			x: 5.5d
+			y: -11d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["662AF4CFC39AD769"]
 			description: [
 				"§7Nem todo peixe raro precisa ser mantido no aquário. O"
 				"§7Devils Hole Pupfish é uma espécie real, criticamente"
@@ -1522,11 +1550,11 @@
 				}
 			]
 			title: "Preservação e Ciência"
-			x: 0d
-			y: 15d
+			x: -11d
+			y: 5.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B00000000000047", "5982239922FEC3C8"]
 			description: [
 				"§7O diário de pesca tem mais de 100 espécies pra"
 				"§7catalogar. Chegar na metade já é uma prova de dedicação."
@@ -1562,11 +1590,11 @@
 				type: "advancement"
 			}]
 			title: "Diário Aquático pela Metade"
-			x: -15d
-			y: 0d
+			x: 9.5d
+			y: 12d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["158A53446D2A142A", "5D6D7D50D7AC0228"]
 			description: [
 				"§7Peixes lendários não aparecem por acaso — são raros de"
 				"§7verdade, e pescar um é sorte pura (ou muita persistência)."
@@ -1609,11 +1637,11 @@
 				type: "advancement"
 			}]
 			title: "§6Um em um Milhão"
-			x: 0d
-			y: -15d
+			x: 9.5d
+			y: -12d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B0000000000001B", "158A53446D2A142A"]
 			description: [
 				"§7A prova final de qualquer pescador de verdade: catalogar"
 				"§7absolutamente todas as espécies do mod, e fechar o ciclo"
@@ -1628,9 +1656,8 @@
 			id: "680122A59A2E6585"
 			rewards: [
 				{
-					count: 4
 					id: "186BB33E3E64E07B"
-					item: "minecraft:gold_block"
+					item: "relics:magic_mirror"
 					type: "item"
 				}
 				{
@@ -1678,11 +1705,11 @@
 				}
 			]
 			title: "§b§lO Círculo Completo"
-			x: 11d
-			y: 2d
+			x: -13.5d
+			y: -6.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["4BB80F843B2C07AE"]
 			description: [
 				"§7Um paraglider abre no ar e transforma qualquer queda numa"
 				"§7planagem controlada — equipa no slot de Curios e usa a"
@@ -1690,6 +1717,8 @@
 				"§7e Re-Enforced Paper."
 				""
 				"§eCrie um Basic Paraglider."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -1731,11 +1760,11 @@
 				type: "item"
 			}]
 			title: "Primeiro Voo"
-			x: 9d
-			y: 6d
+			x: -6d
+			y: 0d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["2B00000000000056"]
 			description: [
 				"§7No topo da linha, o paraglider de Netherite aguenta o que"
 				"§7pouca coisa aguenta — reforçado com Copper e Nether Upgrade,"
@@ -1743,6 +1772,8 @@
 				""
 				"§eCrie um Netherite Paraglider e instale o Copper Upgrade"
 				"§ee o Nether Upgrade."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -1784,11 +1815,11 @@
 				type: "item"
 			}]
 			title: "Vento e Fogo"
-			x: 6d
-			y: 9d
+			x: 11d
+			y: 5.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["1DD8919D1C09A5F0"]
 			description: [
 				"§7A bússola comum aponta pro spawn. Essas duas apontam pro"
 				"§7que você realmente procura: a Explorer's Compass mira numa"
@@ -1831,11 +1862,11 @@
 				}
 			]
 			title: "Bússolas do Sábio"
-			x: 2d
-			y: 11d
+			x: 4d
+			y: -8.5d
 		}
 		{
-			dependencies: ["07B3BCD271AE7863"]
+			dependencies: ["662AF4CFC39AD769", "6A1A5E331BE801E7"]
 			description: [
 				"§7O mundo esconde relíquias em ruínas, masmorras e no fundo"
 				"§7do oceano — cada uma com um truque só seu: o Magic Mirror"
@@ -1908,8 +1939,8 @@
 				}
 			]
 			title: "O Relicário"
-			x: -2d
-			y: 11d
+			x: -7.5d
+			y: 9.5d
 		}
 	]
 	title: "§3O Mundo e seus Biomas"

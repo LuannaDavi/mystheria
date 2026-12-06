@@ -31,11 +31,11 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: -12.0d
-			y: 8.0d
+			x: 0d
+			y: 0d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["2B00000000000011"]
 			description: [
 				"§7O mundo esconde dezenas de estruturas únicas — cada uma"
 				"§7com seu próprio design, loot e"
@@ -65,9 +65,9 @@
 					type: "item"
 				}
 				{
-					count: 12
+					count: 2
 					id: "2E8D0C9A736F154B"
-					item: "minecraft:arrow"
+					item: "tconstruct:amethyst_bronze_ingot"
 					type: "item"
 				}
 				{
@@ -93,11 +93,11 @@
 				}
 			]
 			title: "Fortalezas de Bandidos"
-			x: -12.0d
-			y: 4.0d
+			x: -6d
+			y: 0d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["778FA8F17D9CD7B3", "2B00000000000029"]
 			description: [
 				"§7Os Illagers não vivem só em Woodland Mansions — eles têm"
 				"§7acampamentos, fortes, moinhos e até navios corsários"
@@ -117,15 +117,20 @@
 			id: "2178A6CCBB8E31EA"
 			rewards: [
 				{
-					count: 12
 					id: "0718A1D0148FBC0C"
-					item: "minecraft:emerald"
+					item: "sophisticatedbackpacks:tool_swapper_upgrade"
 					type: "item"
 				}
 				{
 					id: "7098474EF274D86B"
 					type: "xp"
-					xp: 500
+					xp: 750
+				}
+				{
+					count: 8
+					id: "7B1B4DBC62EE0531"
+					item: "minecraft:pumpkin_pie"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -157,11 +162,11 @@
 				}
 			]
 			title: "Domínio Illager"
-			x: -12.0d
-			y: 0.0d
+			x: -6d
+			y: -12d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47B3C7BDD7C8AE96"]
 			description: [
 				"§7Nem tudo relacionado a cogumelo fica na Mushroom Island"
 				"§7vanilla — existe um reino inteiro construído"
@@ -175,15 +180,20 @@
 			id: "31A63BAFB274CA7C"
 			rewards: [
 				{
-					count: 8
 					id: "7A9F3C9EB0C326C4"
-					item: "minecraft:mycelium"
+					item: "create:goggles"
 					type: "item"
 				}
 				{
 					id: "386F708D187498FB"
 					type: "xp"
-					xp: 450
+					xp: 700
+				}
+				{
+					count: 2
+					id: "BD0B8E1EF254DC95"
+					item: "minecraft:cake"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -215,11 +225,11 @@
 				}
 			]
 			title: "Reino dos Cogumelos"
-			x: -12.0d
-			y: -4.0d
+			x: 1.5d
+			y: 10.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["09A31D45D4BCA255", "02BF69709BCFF210"]
 			description: [
 				"§7No céu, três torres guardam desafios progressivamente"
 				"§7mais difíceis. Chegar ao topo de todas prova que você"
@@ -244,9 +254,9 @@
 			id: "32C22295B407591D"
 			rewards: [
 				{
-					count: 6
+					count: 2
 					id: "1358F15B242EC9B2"
-					item: "minecraft:phantom_membrane"
+					item: "irons_spellbooks:rare_ink"
 					type: "item"
 				}
 				{
@@ -278,11 +288,11 @@
 				}
 			]
 			title: "§e§lTorres Celestiais"
-			x: -12.0d
-			y: -8.0d
+			x: 9.5d
+			y: -13.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7Navios fantasmas tripulados por piratas mortos-vivos,"
 				"§7faróis abandonados e poços dos desejos — a costa esconde"
@@ -304,7 +314,13 @@
 				{
 					id: "3144F142A7AAEA9C"
 					type: "xp"
-					xp: 450
+					xp: 700
+				}
+				{
+					count: 8
+					id: "E5D56C022152FC71"
+					item: "minecraft:tinted_glass"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -336,11 +352,11 @@
 				}
 			]
 			title: "Lendas do Mar"
-			x: -7.0d
-			y: 8.0d
+			x: 5d
+			y: -9d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["5F36BA517C606AEF", "778FA8F17D9CD7B3"]
 			description: [
 				"§7Templos abandonados, um manicômio esquecido e ruínas"
 				"§7infestadas por algo que definitivamente não deveria estar"
@@ -354,15 +370,20 @@
 			id: "09A31D45D4BCA255"
 			rewards: [
 				{
-					count: 10
 					id: "707B452990E5086B"
-					item: "minecraft:bone"
+					item: "artifacts:cloud_in_a_bottle"
 					type: "item"
 				}
 				{
 					id: "596CE61ED4D50AB6"
 					type: "xp"
-					xp: 500
+					xp: 750
+				}
+				{
+					count: 8
+					id: "BD7D8952A9DC87AD"
+					item: "minecraft:pumpkin_pie"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -394,11 +415,11 @@
 				}
 			]
 			title: "Ruínas Amaldiçoadas"
-			x: -7.0d
-			y: 6.0d
+			x: 5d
+			y: -12.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["0CA16B2552F16AE6", "02BF69709BCFF210"]
 			description: [
 				"§7Antes da era da tecnologia moderna já existia gente"
 				"§7construindo fundições, minas e ninhos mecânicos gigantes"
@@ -412,15 +433,20 @@
 			id: "1AB598D20E97A0F2"
 			rewards: [
 				{
-					count: 16
 					id: "4D785C5BD7EAD10F"
-					item: "minecraft:iron_ingot"
+					item: "relics:horse_flute"
 					type: "item"
 				}
 				{
 					id: "5758A553E8709554"
 					type: "xp"
-					xp: 500
+					xp: 750
+				}
+				{
+					count: 16
+					id: "A7844D74DEFC7B45"
+					item: "minecraft:sweet_berries"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -452,11 +478,11 @@
 				}
 			]
 			title: "Complexo Industrial Perdido"
-			x: -7.0d
-			y: 3.5d
+			x: -9.5d
+			y: 13.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["2B0000000000003D"]
 			description: [
 				"§7Nem toda estrutura precisa ser hostil. Um pub no meio da"
 				"§7floresta, uma casa de campo, uma casa de banhos e um"
@@ -478,7 +504,13 @@
 				{
 					id: "6513E03E560025E3"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 4
+					id: "229E310846E082E8"
+					item: "minecraft:scute"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -510,11 +542,11 @@
 				}
 			]
 			title: "Vida no Interior"
-			x: -7.0d
-			y: 1.5d
+			x: 0.5d
+			y: 6d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["09A31D45D4BCA255", "2178A6CCBB8E31EA"]
 			description: [
 				"§7Uma corça dourada digna dos trabalhos de Hércules, um"
 				"§7forte guardado por Kayra, torres cobertas de espinhos e"
@@ -531,15 +563,28 @@
 			id: "5F0FB0A953111F0F"
 			rewards: [
 				{
-					count: 10
 					id: "73DCEF451B7CAF98"
-					item: "minecraft:gold_ingot"
+					item: "irons_spellbooks:epic_ink"
 					type: "item"
 				}
 				{
 					id: "059CFDD9389A9426"
 					type: "xp"
-					xp: 600
+					xp: 1200
+				}
+				{
+					id: "6232B2D23884E479"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:protection"
+								lvl: 4
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -577,11 +622,11 @@
 				}
 			]
 			title: "Mitologia Perdida"
-			x: -7.0d
-			y: -1.0d
+			x: 6d
+			y: -15.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7Vilas e postos avançados comuns foram reconstruídos pra"
 				"§7combinar com cada bioma —"
@@ -626,11 +671,11 @@
 				}
 			]
 			title: "Vilarejos Redescobertos"
-			x: -2.5d
-			y: 8.0d
+			x: -9d
+			y: 5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7Portais quebrados e ruínas cobertas de água ganharam"
 				"§7dezenas de variações — e até as próprias Ancient Cities"
@@ -652,7 +697,13 @@
 				{
 					id: "2245C5B39CC63844"
 					type: "xp"
-					xp: 500
+					xp: 750
+				}
+				{
+					count: 8
+					id: "190DB5B3E23484E0"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -675,11 +726,11 @@
 				}
 			]
 			title: "Portais e Ruínas"
-			x: -2.5d
-			y: 4.5d
+			x: 8d
+			y: 7d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7Naufrágios e monumentos oceânicos também passaram pela"
 				"§7reforma — cada bioma de oceano ganhou sua própria versão"
@@ -718,11 +769,11 @@
 				}
 			]
 			title: "Tesouros Submersos"
-			x: -2.5d
-			y: 1.0d
+			x: 10d
+			y: -2.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7Nem o Nether escapou da reforma. Bastions e Nether"
 				"§7Fortresses ganharam variações próprias pra cada bioma"
@@ -761,11 +812,11 @@
 				}
 			]
 			title: "Fortalezas do Fogo"
-			x: -2.5d
-			y: -2.0d
+			x: 3.5d
+			y: 9.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7Minas abandonadas e fortalezas do End também têm suas"
 				"§7próprias variações — algumas mais perigosas de navegar"
@@ -805,11 +856,11 @@
 				}
 			]
 			title: "Câmaras Subterrâneas"
-			x: -2.5d
-			y: -5.5d
+			x: 9d
+			y: -5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7Templos da selva e pirâmides do deserto — clássicos do"
 				"§7vanilla, reimaginados em versões que combinam com biomas"
@@ -849,11 +900,11 @@
 				}
 			]
 			title: "Templos e Pirâmides"
-			x: 2.5d
-			y: 8.5d
+			x: -1.5d
+			y: 10.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7Iglus, cabanas de bruxa e até as próprias End Cities"
 				"§7ganharam versões alternativas espalhadas pelo mundo —"
@@ -909,11 +960,11 @@
 				}
 			]
 			title: "Refúgios Gelados e Sombrios"
-			x: 2.5d
-			y: 6.5d
+			x: -3.5d
+			y: 9.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["2B0000000000003D"]
 			description: [
 				"§7Existem estruturas únicas e cuidadosamente desenhadas"
 				"§7pelo mundo — pequeno em itens próprios, mas gigante em"
@@ -945,7 +996,13 @@
 				{
 					id: "0CEB2848D0EB524D"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 4
+					id: "F7D3C65C995E4FCB"
+					item: "minecraft:phantom_membrane"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -983,11 +1040,11 @@
 				}
 			]
 			title: "Refúgios dos Viajantes"
-			x: 2.5d
-			y: 5.0d
+			x: 6d
+			y: -0.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7Magos de todo tipo escolheram torres isoladas pra chamar"
 				"§7de lar — cada uma guardando seus próprios segredos e"
@@ -1009,7 +1066,12 @@
 				{
 					id: "19A83260E1152538"
 					type: "xp"
-					xp: 400
+					xp: 1000
+				}
+				{
+					id: "B30F0A7B3A482BFE"
+					item: "minecraft:ender_chest"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1041,11 +1103,11 @@
 				}
 			]
 			title: "Torres de Magia"
-			x: 2.5d
-			y: 3.0d
+			x: -8d
+			y: -7d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
 			description: [
 				"§7Nem todo lugar por aí é acolhedor. A Dread Citadel, a"
 				"§7torre do necromante e o toco amaldiçoado da bruxa esperam"
@@ -1059,15 +1121,20 @@
 			id: "7956AF235526DF2F"
 			rewards: [
 				{
-					count: 2
 					id: "0A4792BCED3B4916"
-					item: "minecraft:soul_lantern"
+					item: "ars_nouveau:amulet_of_mana_boost"
 					type: "item"
 				}
 				{
 					id: "63D3C53056520253"
 					type: "xp"
-					xp: 500
+					xp: 750
+				}
+				{
+					count: 16
+					id: "A149DEF0BF76BCEA"
+					item: "minecraft:sweet_berries"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1099,11 +1166,11 @@
 				}
 			]
 			title: "Covis das Trevas"
-			x: 2.5d
-			y: 1.0d
+			x: -16d
+			y: -4d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["40B570EC374DFBAB"]
 			description: [
 				"§7Minas antigas, pirâmides, navios afundados e castelos"
 				"§7esquecidos — os clássicos da exploração, reimaginados com"
@@ -1125,7 +1192,21 @@
 				{
 					id: "1ADCCEC00587DFE2"
 					type: "xp"
-					xp: 450
+					xp: 1050
+				}
+				{
+					id: "A19815684C8CF34A"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:sharpness"
+								lvl: 5
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1163,11 +1244,11 @@
 				}
 			]
 			title: "Tesouros Escondidos"
-			x: 7.0d
-			y: 8.0d
+			x: -7.5d
+			y: 11d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7Tinkers e pillagers construíram seus próprios domínios —"
 				"§7um pra criar, outro pra saquear."
@@ -1188,7 +1269,13 @@
 				{
 					id: "2A81ED08DA23ECEC"
 					type: "xp"
-					xp: 350
+					xp: 600
+				}
+				{
+					count: 8
+					id: "E14371F1B857E5BC"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1214,11 +1301,11 @@
 				}
 			]
 			title: "Oficinas e Fortalezas"
-			x: 7.0d
-			y: 5.0d
+			x: -6d
+			y: 8.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["2178A6CCBB8E31EA", "09A31D45D4BCA255"]
 			description: [
 				"§7No coração dessas terras existe uma estrutura diferente de"
 				"§7todas as outras — um portão que, segundo o próprio mod,"
@@ -1254,11 +1341,11 @@
 				type: "advancement"
 			}]
 			title: "§d§lThe Nexus"
-			x: 7.0d
-			y: 2.5d
+			x: -6d
+			y: -15.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7Enquanto uns navios afundam e viram destroço, outros ainda"
 				"§7navegam — tripulados, armados e cheios de porão pra saquear."
@@ -1296,7 +1383,13 @@
 				{
 					id: "0F178B3D1ADC586B"
 					type: "xp"
-					xp: 400
+					xp: 650
+				}
+				{
+					count: 16
+					id: "A279324752A9D4A7"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1329,11 +1422,11 @@
 				}
 			]
 			title: "A Frota dos Sete Mares"
-			x: 7.0d
-			y: -0.5d
+			x: 10d
+			y: 2.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7Os vilarejos vanilla foram completamente reconstruídos —"
 				"§7cada bioma tem sua própria arquitetura, e alguns escondem"
@@ -1351,9 +1444,8 @@
 			id: "5A2E310D2E08C855"
 			rewards: [
 				{
-					count: 24
 					id: "6556BA3EF9051B65"
-					item: "minecraft:emerald"
+					item: "ars_nouveau:novice_spell_book"
 					type: "item"
 				}
 				{
@@ -1370,7 +1462,13 @@
 				{
 					id: "1E6C5131B601AD95"
 					type: "xp"
-					xp: 500
+					xp: 750
+				}
+				{
+					count: 16
+					id: "654DB52F62CF0D47"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -1407,11 +1505,11 @@
 				}
 			]
 			title: "Vilarejos ao Redor do Mundo"
-			x: 7.0d
-			y: -3.0d
+			x: 6d
+			y: 8.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7Os Pillager Outposts também ganharam roupagem nova pra"
 				"§7cada bioma — a torre continua sendo perigosa, só que agora"
@@ -1478,11 +1576,11 @@
 				}
 			]
 			title: "Avante-Postos Renovados"
-			x: 12.0d
-			y: 0.0d
+			x: 9d
+			y: 5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["3E6F1302084F3BF8"]
 			description: [
 				"§7As masmorras por aqui não brincam. São enormes,"
 				"§7cheias de armadilhas e habitadas por mobs modificados."
@@ -1533,19 +1631,18 @@
 				type: "advancement"
 			}]
 			title: "Saquear as Profundezas"
-			x: -10.0d
-			y: 11.0d
+			x: 10.5d
+			y: 0d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["09A31D45D4BCA255", "2178A6CCBB8E31EA"]
 			description: [
 				"§7Existem dezenas de estruturas únicas geradas pelo mundo —"
 				"§7do §eShinobi Thieves §7escondido em bambuzal até o"
 				"§7imponente §eShiraz Palace §7nas savanas e o"
 				"§eColiseum §7de pedra nos desertos."
 				""
-				"§eEncontre o §eShiraz Palace §7e saqueie o andar"
-				"§emais alto — os baús de topo são os mais valiosos."
+				"§eEncontre o §eShiraz Palace §7(a missão completa ao achar a estrutura; os baús do andar mais alto são o prêmio extra)."
 				""
 				"§6Dica: §7Explorer's Compass aponta para estruturas próximas."
 				"§7Leve escadas — muitas estruturas têm vários andares!"
@@ -1617,8 +1714,8 @@
 				type: "advancement"
 			}]
 			title: "Palácios e Arenas"
-			x: -7.0d
-			y: 11.0d
+			x: 2d
+			y: -16.5d
 		}
 		{
 			dependencies: ["57B16D1E22F8B706"]
@@ -1638,9 +1735,9 @@
 			id: "2B00000000000011"
 			rewards: [
 				{
-					count: 16
+					count: 4
 					id: "2B00000000000012"
-					item: "minecraft:emerald"
+					item: "create:honeyed_apple"
 					type: "item"
 				}
 				{
@@ -1661,63 +1758,20 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				id: "2B00000000000015"
-				item: {
-					Count: 1
-					id: "minecraft:white_banner"
-					tag: {
-						BlockEntityTag: {
-							Patterns: [
-								{
-									Color: 9
-									Pattern: "mr"
-								}
-								{
-									Color: 8
-									Pattern: "bs"
-								}
-								{
-									Color: 7
-									Pattern: "cs"
-								}
-								{
-									Color: 8
-									Pattern: "bo"
-								}
-								{
-									Color: 15
-									Pattern: "ms"
-								}
-								{
-									Color: 8
-									Pattern: "hh"
-								}
-								{
-									Color: 8
-									Pattern: "mc"
-								}
-								{
-									Color: 15
-									Pattern: "bo"
-								}
-							]
-							id: "minecraft:banner"
-						}
-						HideFlags: 32
-						display: {
-							Name: "{\"color\":\"gold\",\"translate\":\"block.minecraft.ominous_banner\"}"
-						}
-					}
+			tasks: [
+				{
+					advancement: "minecraft:adventure/voluntary_exile"
+					criterion: ""
+					id: "061AD2948EC7F9BA"
+					type: "advancement"
 				}
-				type: "item"
-			}]
+			]
 			title: "Sentinela das Fronteiras"
-			x: -4.0d
-			y: 11.0d
+			x: -3d
+			y: 0d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7Estruturas comuns foram reimaginadas e espalhadas por"
 				"§7biomas onde normalmente não apareceriam."
@@ -1775,11 +1829,11 @@
 				type: "structure"
 			}]
 			title: "Estruturas Redescobertas"
-			x: -1.0d
-			y: 11.0d
+			x: -10d
+			y: 2.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7Naufrágios guardam os melhores mapas do jogo."
 				"§7Siga o mapa e cave até encontrar um baú enterrado —"
@@ -1821,16 +1875,16 @@
 				type: "item"
 			}]
 			title: "Caçador de Tesouros"
-			x: 2.0d
-			y: 11.0d
+			x: -10.5d
+			y: 0d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7Mineshafts, ruínas subterrâneas e cavernas profundas"
 				"§7escondem minérios raros e baús preciosos."
 				""
-				"§eExplore uma Mineshaft Abandonada e colete um baú de minecart."
+				"§eEntre em uma Mineshaft Abandonada."
 				""
 				"§6Dica: §7Tochas ajudam a não se perder nas minas!"
 				"§7Leve comida extra — é fácil ficar preso."
@@ -1840,15 +1894,14 @@
 			id: "2B00000000000038"
 			rewards: [
 				{
-					count: 16
+					count: 4
 					id: "2B00000000000039"
-					item: "minecraft:iron_ingot"
+					item: "iceandfire:silver_ingot"
 					type: "item"
 				}
 				{
-					count: 3
 					id: "2B0000000000003A"
-					item: "minecraft:emerald"
+					item: "farmersdelight:skillet"
 					type: "item"
 				}
 				{
@@ -1858,14 +1911,16 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				id: "2B0000000000003C"
-				item: "minecraft:name_tag"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "EB8050273BD682F7"
+					structure: "minecraft:mineshaft"
+					type: "structure"
+				}
+			]
 			title: "Minas Abandonadas"
-			x: 5.0d
-			y: 11.0d
+			x: -8d
+			y: 7d
 		}
 		{
 			dependencies: ["57B16D1E22F8B706"]
@@ -1931,11 +1986,11 @@
 				type: "advancement"
 			}]
 			title: "Relíquias do Deserto"
-			x: 8.0d
-			y: 11.0d
+			x: 3d
+			y: 0d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["778FA8F17D9CD7B3"]
 			description: [
 				"§7The Graveyard adiciona cemitérios góticos com mortos-vivos"
 				"§7especiais e estruturas únicas como criptas e mausoléus."
@@ -1984,11 +2039,11 @@
 				type: "item"
 			}]
 			title: "Entre os Mortos"
-			x: 11.0d
-			y: 11.0d
+			x: -12d
+			y: -6d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["47806421735DEE16"]
 			description: [
 				"§7O §eThe Graveyard §7não é só estrutura — tem bosses. O Ghoul"
 				"§7e o Nightmare guardam cemitérios maiores. O §eLich §7(\"Corrupted"
@@ -2012,9 +2067,8 @@
 					type: "item"
 				}
 				{
-					count: 10
 					id: "2B00000000000403"
-					item: "minecraft:experience_bottle"
+					item: "ars_nouveau:archmage_spell_book"
 					type: "item"
 				}
 				{
@@ -2031,11 +2085,11 @@
 				value: 1L
 			}]
 			title: "O Lich do Cemitério"
-			x: -8.5d
-			y: 13.5d
+			x: -1.5d
+			y: -10.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["2178A6CCBB8E31EA", "09A31D45D4BCA255"]
 			description: [
 				"§7Cinco cajados de osso, cada um com nome e maldição"
 				"§7próprios: Zatraq'gul, Nortoq'gul, Mynakta'gul, Xaphnok'gul"
@@ -2094,11 +2148,11 @@
 				}
 			]
 			title: "§5§lOs Cajados Amaldiçoados"
-			x: -5.5d
-			y: 13.5d
+			x: -9.5d
+			y: -13.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
 			description: [
 				"§7Nem todo cemitério por aqui é igual. Existem versões"
 				"§7médias, grandes, adaptadas pro deserto, e até uma casa"
@@ -2115,13 +2169,27 @@
 				{
 					count: 8
 					id: "3507384104E92077"
-					item: "minecraft:soul_torch"
+					item: "mysticalagriculture:tertium_essence"
 					type: "item"
 				}
 				{
 					id: "3320BDA6BC737BAD"
 					type: "xp"
-					xp: 500
+					xp: 1100
+				}
+				{
+					id: "46E50B10DA80E9E2"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:impaling"
+								lvl: 5
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2165,11 +2233,11 @@
 				}
 			]
 			title: "Cemitérios Crescentes"
-			x: -2.5d
-			y: 13.5d
+			x: -12.5d
+			y: -11d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["5F36BA517C606AEF"]
 			description: [
 				"§7Sobreviver nesses arredores exige mais que força bruta —"
 				"§7esqueletos escondidos, caixões amaldiçoados e frascos de"
@@ -2192,7 +2260,21 @@
 				{
 					id: "0E9F8ECBB561DE69"
 					type: "xp"
-					xp: 450
+					xp: 1050
+				}
+				{
+					id: "62B62A603D47325D"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:efficiency"
+								lvl: 5
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2230,11 +2312,11 @@
 				}
 			]
 			title: "Artefatos e Rituais Sombrios"
-			x: 0.5d
-			y: 13.5d
+			x: 10d
+			y: -9d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["02BF69709BCFF210", "09A31D45D4BCA255"]
 			description: [
 				"§7Wraiths cegam você antes de atacar, acólitos lutam com"
 				"§7adagas de osso, e uma horda inteira pode aparecer se você"
@@ -2268,7 +2350,13 @@
 				{
 					id: "1AB227DCED900262"
 					type: "xp"
-					xp: 500
+					xp: 750
+				}
+				{
+					count: 32
+					id: "E51F9D2CE99F1F03"
+					item: "minecraft:string"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -2300,11 +2388,11 @@
 				}
 			]
 			title: "Ameaças do Cemitério"
-			x: 3.5d
-			y: 13.5d
+			x: 12.5d
+			y: -11d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
 			description: [
 				"§7Alguém escondeu uma referência a Typhon por aí,"
 				"§7o titã mais mortal da mitologia grega, numa estrutura"
@@ -2352,11 +2440,11 @@
 				type: "advancement"
 			}]
 			title: "A Fera de Typhon"
-			x: 6.5d
-			y: 13.5d
+			x: -14.5d
+			y: -7.5d
 		}
 		{
-			dependencies: ["57B16D1E22F8B706"]
+			dependencies: ["31A63BAFB274CA7C"]
 			description: [
 				"§7Arenas de combate abandonadas, ecoando lutas que já"
 				"§7aconteceram há muito tempo. Perigosas, mas ricas em loot."
@@ -2398,7 +2486,7 @@
 				type: "advancement"
 			}]
 			title: "O Coliseu Perdido"
-			x: 9.5d
+			x: 1.5d
 			y: 13.5d
 		}
 	]

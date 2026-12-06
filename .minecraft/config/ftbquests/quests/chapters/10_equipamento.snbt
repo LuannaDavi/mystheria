@@ -35,7 +35,7 @@
 			y: 0d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000048"]
 			description: [
 				"§7Existem dezenas de armas e armaduras espalhadas por aí."
 				"§7O combate em si também mudou — cada arma agora tem seu"
@@ -88,9 +88,9 @@
 					type: "item"
 				}
 				{
-					count: 5
+					count: 4
 					id: "6A00000000000004"
-					item: "minecraft:experience_bottle"
+					item: "iceandfire:silver_ingot"
 					type: "item"
 				}
 				{
@@ -148,17 +148,19 @@
 				}
 			]
 			title: "Arsenal de Ferro"
-			x: 0d
-			y: 3d
+			x: 7.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["789229AADF1EDA66"]
 			description: [
 				"§7Existem dezenas de armas únicas espalhadas pelo mundo —"
 				"§7Martelos, lanças, machados duplos, alabardas e mais!"
 				""
 				"§eConsiga pelo menos §e2 armas §7de mods de armas (Simple Weapons,"
 				"§eFantasy Weapons ou equivalente) e use-as em combate."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Cada arma tem alcance e combo únicos com BetterCombat!"
 			]
@@ -218,8 +220,8 @@
 				type: "item"
 			}]
 			title: "Arsenal Expandido"
-			x: -8d
-			y: -3d
+			x: -10d
+			y: -2d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -271,7 +273,13 @@
 				{
 					id: "6A00000000000012"
 					type: "xp"
-					xp: 400
+					xp: 650
+				}
+				{
+					count: 16
+					id: "11F9F36F5F893E3A"
+					item: "minecraft:cooked_salmon"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -296,19 +304,18 @@
 				}
 			]
 			title: "Mestre dos Combos"
-			x: -5.5d
+			x: -0.5d
 			y: -3d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000070"]
 			description: [
 				"§7Encantamentos que antes não faziam sentido em certos itens"
 				"§7agora funcionam — Silk Touch e Fortune são mutuamente"
 				"§7exclusivos numa picareta comum, mas o Universal Enchants"
 				"§7deixa colocar os dois juntos."
 				""
-				"§eCrie uma Netherite Pickaxe com Silk Touch E Fortune ao"
-				"§emesmo tempo, usando Universal Enchants."
+				"§eTenha uma Netherite Pickaxe — e use o Universal Enchants pra pôr Silk Touch e Fortune nela (a missão confere a picareta)."
 				""
 				"§6Dica: §7bigorna não deixa combinar os dois normalmente —"
 				"§7você vai precisar do sistema alternativo de encantamento."
@@ -318,9 +325,9 @@
 			id: "6A00000000000019"
 			rewards: [
 				{
-					count: 8
+					count: 3
 					id: "2E01C72198428FA8"
-					item: "minecraft:emerald"
+					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
@@ -380,23 +387,22 @@
 				type: "item"
 			}]
 			title: "Encantamentos Incomuns"
-			x: -3d
-			y: -3d
+			x: -15.5d
+			y: 5.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["68AE25A214613641", "6A0000000000003A"]
 			description: [
-				"§7Existe uma forma de infundir encantamentos diretamente nos"
-				"§7itens, com mais controle do que a mesa normal permite."
+				"§7Livros encantados valem ouro: a Bigorna junta dois livros iguais no nível seguinte."
 				""
-				"§eCrie o §eEnchanting Infuser §7e use-o para infundir"
-				"§epelo menos 2 encantamentos de alto nível."
+				"§eTenha uma Bigorna e 2 Livros Encantados no inventário."
 				""
-				"§6Dica: §7O Infuser permite escolher o encantamento exato!"
-				"§7Muito melhor do que depender da sorte da mesa padrão."
+				"§7✔ A missão confere só os itens acima (ter no inventário). O resto é desafio sugerido e não é verificado."
+				""
+				"§6Dica: §7use a Pedra de Amolar pra limpar o que não quer num item."
 			]
 			hide_until_deps_complete: true
-			icon: "enchantinginfuser:enchanting_infuser"
+			icon: "minecraft:anvil"
 			id: "6A0000000000001D"
 			rewards: [
 				{
@@ -440,17 +446,25 @@
 				}
 			]
 			size: 1.5d
-			tasks: [{
-				id: "6A00000000000021"
-				item: "enchantinginfuser:enchanting_infuser"
-				type: "item"
-			}]
-			title: "Infusão de Poder"
-			x: 3d
-			y: -3d
+			tasks: [
+				{
+					id: "DE12566BE015680A"
+					item: "minecraft:anvil"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "EA95A265F9EAAAB8"
+					item: "minecraft:enchanted_book"
+					type: "item"
+				}
+			]
+			title: "Livros de Poder"
+			x: -12.5d
+			y: -10.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000002"]
 			description: [
 				"§7Bloquear é instinto. §lAparar §r§7é arte."
 				"§7O sistema de combate tem uma janela de parry perfeito —"
@@ -458,8 +472,7 @@
 				"§7bloquear) e o ataque é completamente negado, deixando"
 				"§7o inimigo atordoado por um segundo."
 				""
-				"§eEncante seu escudo com Unbreaking e tenha um Skill Book"
-				"§eem mãos."
+				"§eTenha um escudo e um Skill Book do Epic Fight (encantar com Unbreaking é recomendado, mas não é conferido)."
 				""
 				"§6Dica: §7Pratique em zumbis lentos antes de usar"
 				"§7em bosses. O timing é apertado mas vale a pena."
@@ -486,9 +499,9 @@
 					type: "item"
 				}
 				{
-					count: 5
+					count: 4
 					id: "6A00000000000024"
-					item: "minecraft:experience_bottle"
+					item: "ad_astra:steel_ingot"
 					type: "item"
 				}
 				{
@@ -521,17 +534,16 @@
 				}
 			]
 			title: "Arte da Defesa"
-			x: 5.5d
-			y: -3d
+			x: 10d
+			y: -2d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["282E02740D82A164"]
 			description: [
 				"§7§el2archery §7transforma o arco em uma arma complexa e poderosa."
 				"§7Cargas de flecha, tipos especiais e habilidades de arqueiro."
 				""
-				"§eCrie um arco de alto nível do §el2archery§7."
-				"§eDerrote 20 mobs usando §eapenas o arco§7."
+				"§eCrie um arco de alto nível do l2archery (o Flame Bow). Os 20 mobs a flechadas são desafio pessoal."
 				""
 				"§6Dica: §7Flechas de fogo + Enchant de Flame = devastador!"
 				"§7l2archery tem flechas especiais com efeitos únicos."
@@ -573,11 +585,11 @@
 				type: "item"
 			}]
 			title: "O Arqueiro"
-			x: 8d
-			y: -3d
+			x: 15.5d
+			y: 5.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000070"]
 			description: [
 				"§7Armamento moderno chegou a um mundo que só conhecia espadas."
 				"§7Animações fluidas, sistemas de mira e munição limitada"
@@ -601,9 +613,9 @@
 					type: "item"
 				}
 				{
-					count: 5
+					count: 2
 					id: "6A0000000000002E"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:alloy_reinforced"
 					type: "item"
 				}
 				{
@@ -626,17 +638,16 @@
 				}
 			]
 			title: "Pólvora e Chumbo"
-			x: 0d
-			y: 6d
+			x: -16.5d
+			y: 0d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["68AE25A214613641", "6A0000000000003A"]
 			description: [
 				"§7Existe outro arsenal de fogo por aí, com foco"
 				"§7em rifles de precisão e snipers."
 				""
-				"§eCrie ou encontre uma arma do §ePointBlank§7."
-				"§eDerrote um mob à §edistância de 50+ blocos§7."
+				"§eConsiga uma arma de precisão do PointBlank (o L96A1). Acertar alvos a 50+ blocos fica de desafio pessoal."
 				""
 				"§6Dica: §7Escopo + rifle + mob parado = shot perfeito!"
 				"§7PointBlank tem customização de armas detalhada."
@@ -652,9 +663,9 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 2
 					id: "6A00000000000033"
-					item: "minecraft:experience_bottle"
+					item: "create:precision_mechanism"
 					type: "item"
 				}
 				{
@@ -670,8 +681,8 @@
 				type: "item"
 			}]
 			title: "Sniper do Mundo"
-			x: -1.5d
-			y: -6d
+			x: -8d
+			y: -14d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -689,9 +700,9 @@
 			id: "6A00000000000036"
 			rewards: [
 				{
-					count: 4
+					count: 3
 					id: "60E1C72A8D44BEB4"
-					item: "minecraft:lead"
+					item: "twilightforest:ironwood_ingot"
 					type: "item"
 				}
 				{
@@ -714,16 +725,16 @@
 				}
 			]
 			title: "Caçador de Criaturas"
-			x: 1.5d
-			y: -6d
+			x: -3d
+			y: 0d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A0000000000000A"]
 			description: [
 				"§7Dá pra construir seus próprios planadores."
 				"§7Mais leves que aeronaves e não precisam de combustível!"
 				""
-				"§eCrie um §eGlider §7e voe pelo menos 300 blocos com ele."
+				"§eCrie um Paraglider de diamante. Voar 300 blocos fica de desafio pessoal."
 				""
 				"§6Dica: §7Gliders aproveitam correntes de ar quente!"
 				"§7Lançar de montanhas aumenta muito a distância de voo."
@@ -750,9 +761,8 @@
 					type: "item"
 				}
 				{
-					count: 5
 					id: "6A0000000000003C"
-					item: "minecraft:experience_bottle"
+					item: "sophisticatedbackpacks:magnet_upgrade"
 					type: "item"
 				}
 				{
@@ -774,17 +784,16 @@
 				type: "item"
 			}]
 			title: "Asas de Pano"
-			x: -1.5d
-			y: -9d
+			x: -8.5d
+			y: -10.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["282E02740D82A164"]
 			description: [
 				"§7Existe uma linha de mochilas bem mais avançada que a comum."
 				"§7Com upgrades de sorting, auto-replanting, filtering e mais!"
 				""
-				"§eCrie uma §eSophisticated Backpack §7de ferro."
-				"§eInstale pelo menos §e2 upgrades §7nela."
+				"§eCrie uma Sophisticated Backpack de ferro (instale upgrades nela, vale a pena)."
 				""
 				"§6Dica: §7Pick-Up Upgrade coleta itens do chão automaticamente!"
 				"§7Item Filter Upgrade filtra o que entra e sai."
@@ -819,11 +828,11 @@
 				type: "item"
 			}]
 			title: "Mochila Suprema"
-			x: 1.5d
-			y: -9d
+			x: 12.5d
+			y: 10.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
 			description: [
 				"§7O ferro aguenta o básico. O diamante aguenta o resto da sua vida."
 				"§7Mais espaço, mais automação, e um upgrade que some com o lixo sozinho."
@@ -866,8 +875,8 @@
 				type: "item"
 			}]
 			title: "Cofre Portátil"
-			x: -1.5d
-			y: -12d
+			x: 8d
+			y: -14d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -877,6 +886,8 @@
 				""
 				"§eTenha §e3 baús §7em mãos, prontos para mudar de base"
 				"§ecarregando-os com o Carry On."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Carry On não funciona em baús com Sophisticated Backpacks!"
 				"§7Use para mover seu setup de base de lugar."
@@ -892,9 +903,9 @@
 			id: "6A00000000000048"
 			rewards: [
 				{
-					count: 2
+					count: 6
 					id: "5EF6C17A841CFBCD"
-					item: "minecraft:ender_chest"
+					item: "aether:ambrosium_shard"
 					type: "item"
 				}
 				{
@@ -911,11 +922,11 @@
 				type: "item"
 			}]
 			title: "Carregador de Mundos"
-			x: 1.5d
-			y: -12d
+			x: 3d
+			y: 0d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
 			description: [
 				"§7Suas habilidades crescem com o uso, não só com equipamento."
 				"§7Quanto mais você usa um estilo de jogo,"
@@ -923,8 +934,7 @@
 				"§7No fim, você não joga mais como qualquer aventureiro —"
 				"§7você joga como §lseu §r§7personagem."
 				""
-				"§eAtinja §eNível 20 §7em qualquer habilidade."
-				"§eUse §e5 pontos §7na mesma árvore de especialização."
+				"§eTenha um Scroll do Improvable Skills. Atingir nível 20 numa habilidade fica de meta pessoal."
 				""
 				"§6Dica: §7Mago? Foque em Magia. Atirador? Archery."
 				"§7Especializar é sempre melhor do que diversificar aqui."
@@ -940,9 +950,8 @@
 			id: "6A0000000000004C"
 			rewards: [
 				{
-					count: 10
 					id: "6A0000000000004D"
-					item: "minecraft:experience_bottle"
+					item: "sophisticatedbackpacks:smelting_upgrade"
 					type: "item"
 				}
 				{
@@ -964,18 +973,17 @@
 				type: "item"
 			}]
 			title: "Especialização Máxima"
-			x: -1.5d
-			y: -15d
+			x: 3d
+			y: -16d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["51788C5C08849EF8", "6A0000000000003A"]
 			description: [
 				"§7O sistema de dano por trás de tudo isso mudou bastante."
 				"§7Crits, mitigação, penetração de armadura e mais —"
 				"§7tudo acontece nos bastidores, sem item próprio."
 				""
-				"§eForje uma espada com §eAfiação V §7(Sharpness 5)"
-				"§ee sinta a diferença no próximo combate."
+				"§eTenha uma espada de diamante. Sharpness V é o objetivo, mas a missão confere só a espada."
 				""
 				"§6Dica: §7Machados ignoram parte da armadura do inimigo."
 				"§7Combine encantamentos para maximizar o dano por golpe."
@@ -991,15 +999,14 @@
 			id: "6A00000000000050"
 			rewards: [
 				{
-					count: 3
 					id: "6A00000000000051"
-					item: "minecraft:emerald"
+					item: "mekanism:jetpack"
 					type: "item"
 				}
 				{
-					count: 12
+					count: 3
 					id: "6A00000000000052"
-					item: "minecraft:experience_bottle"
+					item: "tconstruct:queens_slime_ingot"
 					type: "item"
 				}
 				{
@@ -1025,11 +1032,11 @@
 				type: "item"
 			}]
 			title: "Um Golpe Decisivo"
-			x: 1.5d
-			y: -15d
+			x: 12.5d
+			y: -10.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["51788C5C08849EF8", "6A0000000000003A"]
 			description: [
 				"§7O guerreiro lendário possui o arsenal perfeito:"
 				"§7armadura máxima, arma dominante e skills desenvolvidas."
@@ -1053,15 +1060,15 @@
 			id: "6A00000000000055"
 			rewards: [
 				{
-					count: 20
+					count: 8
 					id: "6A00000000000056"
-					item: "minecraft:experience_bottle"
+					item: "mysticalagriculture:imperium_essence"
 					type: "item"
 				}
 				{
-					count: 8
+					count: 4
 					id: "6A00000000000057"
-					item: "minecraft:emerald"
+					item: "mysticalagriculture:supremium_essence"
 					type: "item"
 				}
 				{
@@ -1118,11 +1125,11 @@
 				}
 			]
 			title: "§6§lGuerreiro Lendário"
-			x: -1.5d
-			y: -18d
+			x: 15.5d
+			y: -5.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A0000000000000A"]
 			description: [
 				"§7Existe um arsenal enorme de armas"
 				"§7temáticas — rapieiras, lanças, espadões e mais,"
@@ -1173,9 +1180,8 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "6A00000000000075"
-					item: "minecraft:emerald"
+					item: "farmersdelight:skillet"
 					type: "item"
 				}
 				{
@@ -1210,11 +1216,11 @@
 				}
 			]
 			title: "Arsenal e Ferramentas Alternativas"
-			x: 1.5d
-			y: -18d
+			x: -12.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000022"]
 			description: [
 				"§7Existem espadonas e martelos absurdamente grandes"
 				"§7pra quem acha que um Netherite Sword comum é modéstia demais."
@@ -1256,11 +1262,11 @@
 				type: "item"
 			}]
 			title: "Arsenal Fantástico"
-			x: -1.5d
-			y: -21d
+			x: 10.5d
+			y: -8.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["52F097C138970595"]
 			description: [
 				"§7Existem lanças, katanas e foices —"
 				"§7pra quem cansou de ficar batendo com espada reta feito plebeu."
@@ -1278,9 +1284,9 @@
 			id: "58246ABD66457288"
 			rewards: [
 				{
-					count: 8
+					count: 4
 					id: "253520D3E061D874"
-					item: "minecraft:iron_ingot"
+					item: "create:honeyed_apple"
 					type: "item"
 				}
 				{
@@ -1315,11 +1321,11 @@
 				}
 			]
 			title: "Ferro e Katana"
-			x: 1.5d
-			y: -21d
+			x: -1.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000048"]
 			description: [
 				"§7O escudo de madeira vanilla quebra olhando torto."
 				"§7Existe uma escada inteira de escudos —"
@@ -1380,11 +1386,11 @@
 				}
 			]
 			title: "Escudos de Verdade"
-			x: -1.5d
-			y: -24d
+			x: 1.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000036"]
 			description: [
 				"§7Minerar bloco por bloco é coisa de quem tem tempo sobrando."
 				"§7Existe uma ferramenta que resolve isso com escavação em área 3x3."
@@ -1426,11 +1432,11 @@
 				type: "item"
 			}]
 			title: "Escavação em Massa"
-			x: 1.5d
-			y: -24d
+			x: -7.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000022"]
 			description: [
 				"§7Nem só de espada gigante vive o guerreiro fantástico."
 				"§7Às vezes você só precisa de um bom escudo divino."
@@ -1472,11 +1478,11 @@
 				type: "item"
 			}]
 			title: "Escudo da Deusa"
-			x: -1.5d
-			y: -27d
+			x: 10.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000036"]
 			description: [
 				"§7Existe outro arsenal de fogo por aí — dessa vez com"
 				"§7impressora 3D de armas incluída. O futuro chegou (violentamente)."
@@ -1513,11 +1519,11 @@
 				}
 			]
 			title: "Fábrica de Armas"
-			x: 1.5d
-			y: -27d
+			x: -3.5d
+			y: 6.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A0000000000000A"]
 			description: [
 				"§7Dá pra deixar seu companheiro (ou você mesmo, se for"
 				"§7corajoso) trocar um braço de carne por um de metal."
@@ -1554,8 +1560,8 @@
 				}
 			]
 			title: "Braços Mecânicos"
-			x: -1.5d
-			y: -30d
+			x: -12.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1564,15 +1570,17 @@
 				"§7carregar até sua cama?"
 				""
 				"§eColoque um Sleeping Bag em qualquer cor na sua backpack."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "travelersbackpack:white_sleeping_bag"
 			id: "52F097C138970595"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "6B2586AFE038AE50"
-					item: "minecraft:white_wool"
+					item: "tconstruct:amethyst_bronze_ingot"
 					type: "item"
 				}
 				{
@@ -1588,11 +1596,11 @@
 				type: "item"
 			}]
 			title: "Acampamento Portátil"
-			x: 1.5d
-			y: -30d
+			x: -0.5d
+			y: 3d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A00000000000070"]
 			description: [
 				"§7Vara de madeira vanilla é coisa de amador. §eTide §7tem"
 				"§7uma vara pra cada ocasião — até uma de Netherite."
@@ -1652,11 +1660,11 @@
 				}
 			]
 			title: "Varas de Verdade"
-			x: -1.5d
-			y: -33d
+			x: -12.5d
+			y: 10.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["282E02740D82A164"]
 			description: [
 				"§7Halberd e Katana — pra quem já cansou de espada e lança"
 				"§7comuns e quer variar o estilo de combo."
@@ -1711,11 +1719,11 @@
 				}
 			]
 			title: "Arsenal Alternativo II"
-			x: 1.5d
-			y: -33d
+			x: 8d
+			y: 14d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["4E18DB1B01696FC9"]
 			description: [
 				"§7Cada escudo agora tem uma tier própria — madeira, ferro,"
 				"§7ouro, diamante — cada um bloqueando mais dano que o"
@@ -1740,9 +1748,9 @@
 					type: "item"
 				}
 				{
-					count: 3
+					count: 6
 					id: "51603FE24E1AA636"
-					item: "minecraft:experience_bottle"
+					item: "mekanism:ingot_osmium"
 					type: "item"
 				}
 				{
@@ -1759,11 +1767,11 @@
 				type: "advancement"
 			}]
 			title: "Escudo em Camadas"
-			x: -1.5d
-			y: -36d
+			x: 2d
+			y: 10d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["68AE25A214613641"]
 			description: [
 				"§7No topo da linha está o Netherite Shield — e escondido"
 				"§7em algum lugar da distribuição, um Paragon Shield pra quem"
@@ -1807,11 +1815,11 @@
 				type: "advancement"
 			}]
 			title: "Escudo Lendário"
-			x: 1.5d
-			y: -36d
+			x: -15.5d
+			y: -5.5d
 		}
 		{
-			dependencies: ["1C60DB2B8E20699D"]
+			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
 			description: [
 				"§7Existe o sistema de mochila mais completo por aí."
 				"§7Mochilas com Upgrades de filtro, coleta automática, feeding"
@@ -1819,6 +1827,8 @@
 				"§7Tiers: Iron → Gold → Diamond → Netherite."
 				""
 				"§eCrafite uma Gold Backpack e instale um Pickup Upgrade nela."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Pickup Upgrade coleta itens automaticamente do chão."
 				"§7Feeding Upgrade alimenta você automaticamente — nunca mais fome."
@@ -1859,8 +1869,8 @@
 				}
 			]
 			title: "Sophisticated Backpacks"
-			x: 0d
-			y: -39d
+			x: 16.5d
+			y: 0d
 		}
 	]
 	title: "§7Arsenal e Equipamento"

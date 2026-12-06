@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 12.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -82,11 +82,11 @@
 				type: "advancement"
 			}]
 			title: "Paraíso Celestial"
-			x: 0.0d
-			y: -7.0d
+			x: 0d
+			y: 3d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["09C6F96B9AAC8117"]
 			description: [
 				"§7O §eSun Spirit §7é o primeiro boss do Aether."
 				"§7Ele guarda o §ePhoenix Bow §7— um dos itens mais raros do modpack."
@@ -139,11 +139,11 @@
 				type: "advancement"
 			}]
 			title: "O Espírito do Sol"
-			x: 6.0d
-			y: 3.0d
+			x: 10d
+			y: -11.5d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["08D0000000000301", "0000AE0000000003"]
 			description: [
 				"§7No topo das dungeons douradas do Aether"
 				"§7existe uma sala que poucos chegam a ver."
@@ -199,11 +199,11 @@
 				type: "advancement"
 			}]
 			title: "A Rainha das Valquírias"
-			x: -2.0d
-			y: -4.0d
+			x: 10.5d
+			y: -6d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["527E5085D4D9ED18"]
 			description: [
 				"§7O §eBronze Dungeon §7é a primeira masmorra do Aether —"
 				"§7uma torre cheia de Sliders, criaturas de pedra que"
@@ -248,11 +248,11 @@
 				type: "advancement"
 			}]
 			title: "A Masmorra de Bronze"
-			x: -4.0d
-			y: 9.0d
+			x: 8.5d
+			y: -3d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0000AE0000000003"]
 			description: [
 				"§7O §eGravitite §7é o minério mais valioso do Aether —"
 				"§7ele levita à luz do sol. Mine à noite ou com Silk Touch."
@@ -296,11 +296,11 @@
 				type: "advancement"
 			}]
 			title: "O Minério que Voa"
-			x: 0.0d
-			y: 9.0d
+			x: -2d
+			y: -12d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["325567EB0E986326"]
 			description: [
 				"§7O §eAether §7tem materiais próprios desde o início."
 				"§7§eSkyroot §7substitui madeira. §eHolystone §7substitui pedra."
@@ -350,11 +350,11 @@
 				}
 			]
 			title: "Recursos do Aether"
-			x: -12.0d
-			y: 9.0d
+			x: -3d
+			y: -5.5d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["325567EB0E986326"]
 			description: [
 				"§7O Aether tem fauna única: §eMoas §7(pássaros saltadores),"
 				"§7§eAerbunnies§7, §ePhygses §7(soltam ouro) e §eSwets §7(geléias)."
@@ -388,11 +388,11 @@
 				type: "advancement"
 			}]
 			title: "Criaturas do Paraíso"
-			x: -8.0d
-			y: 9.0d
+			x: -6d
+			y: 1d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0AE0000000000001"]
 			description: [
 				"§7A §eArmadura de Zanite §7fica mais forte quanto menos vida você tiver."
 				"§7Com menos de 5 corações: dano e velocidade de mineração máximos."
@@ -473,11 +473,11 @@
 				}
 			]
 			title: "Armadura de Zanite"
-			x: 4.0d
-			y: 9.0d
+			x: -1.5d
+			y: -9d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0AE0000000000001"]
 			description: [
 				"§7O §eAether §7tem sistema próprio de encantamento via §eEnchanter§7,"
 				"§7um NPC que troca Ambrosium Shards por encantamentos exclusivos:"
@@ -512,11 +512,11 @@
 				type: "item"
 			}]
 			title: "O Encantador do Aether"
-			x: -6.0d
-			y: 6.0d
+			x: -6d
+			y: -7d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0000AE0000000004"]
 			description: [
 				"§7O Aether tem armas únicas que não existem no Overworld:"
 				"§7§eFlaming Sword §7— incendeia com cada golpe."
@@ -578,11 +578,11 @@
 				}
 			]
 			title: "Ferramentas e Armas Únicas"
-			x: -10.0d
-			y: 6.0d
+			x: -9.5d
+			y: -8d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0000AE0000000002"]
 			description: [
 				"§7O §eCockatrice §7é uma das criaturas mais perigosas do Aether:"
 				"§7seu olhar te petrifica, imobilizando por segundos preciosos"
@@ -619,11 +619,11 @@
 				value: 1L
 			}]
 			title: "Cuidado com o Olhar"
-			x: -2.0d
-			y: 6.0d
+			x: -7d
+			y: 6d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["09C6F96B9AAC8117"]
 			description: [
 				"§7A §eValkyrie Lance §7é a arma icônica do Aether —"
 				"§7obtida como drop da §eValkyrie Queen§7 no Silver Dungeon."
@@ -676,11 +676,11 @@
 				type: "item"
 			}]
 			title: "A Lança da Valquíria"
-			x: 4.0d
-			y: -1.0d
+			x: 15d
+			y: 0d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["325567EB0E986326"]
 			description: [
 				"§7Antes de Silver e Gold, existe a Bronze Dungeon — a mais"
 				"§7simples das três, mas ainda guardada por um chefe próprio:"
@@ -711,11 +711,11 @@
 				type: "advancement"
 			}]
 			title: "A Masmorra de Bronze: Slider"
-			x: 8.0d
-			y: 9.0d
+			x: 6d
+			y: 1d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["785C682DBA102E7F"]
 			description: [
 				"§7Enquanto Gravitite é leve e Zanite é resistente, a armadura"
 				"§7Phoenix tem seu próprio nicho — visual e efeitos únicos"
@@ -805,8 +805,8 @@
 				}
 			]
 			title: "Armadura Fênix"
-			x: 2.0d
-			y: 3.0d
+			x: 9d
+			y: -16d
 		}
 		{
 			dependencies: ["35740D78B0D23F9A"]
@@ -863,8 +863,8 @@
 				}
 			]
 			title: "Ferramentas Fênix"
-			x: 1.0d
-			y: 1.0d
+			x: 10.5d
+			y: -18.5d
 		}
 		{
 			dependencies: ["35740D78B0D23F9A"]
@@ -910,11 +910,11 @@
 				type: "item"
 			}]
 			title: "Capa da Fênix"
-			x: 3.0d
-			y: 1.0d
+			x: 16d
+			y: -13.5d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0000AE0000000002"]
 			description: [
 				"§7Conteúdo cortado do jogo original, recuperado e jogado de"
 				"§7volta no céu: uma baleia colossal que nada pelas nuvens"
@@ -958,11 +958,11 @@
 				value: 1L
 			}]
 			title: "O Rei das Baleias-Aéreas"
-			x: 2.0d
-			y: -4.0d
+			x: -8.5d
+			y: -3d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["527E5085D4D9ED18"]
 			description: [
 				"§7Luvas encontradas nas profundezas de uma das masmorras."
 				"§7Ninguém sabe direito quem as forjou, só que dão um"
@@ -1003,11 +1003,11 @@
 				type: "item"
 			}]
 			title: "Luvas de Força"
-			x: 2.0d
-			y: 6.0d
+			x: -1.5d
+			y: 9d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["527E5085D4D9ED18"]
 			description: [
 				"§7Escudos alternativos achados em baús de masmorra — cada"
 				"§7um com um estilo de defesa próprio."
@@ -1047,11 +1047,11 @@
 				type: "item"
 			}]
 			title: "Escudo Sentinela"
-			x: 6.0d
-			y: 6.0d
+			x: 4.5d
+			y: 8d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["08D0000000000301"]
 			description: [
 				"§7Toda masmorra tem sua chave de bônus — a de platina abre"
 				"§7algo que a chave comum não abre."
@@ -1079,11 +1079,11 @@
 				type: "item"
 			}]
 			title: "Chave de Platina"
-			x: 12.0d
-			y: 9.0d
+			x: 9.5d
+			y: 8d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["08D0000000000305"]
 			description: [
 				"§7Zanite é resistente. Gravitite é leve. Reforjar um dos"
 				"§7dois com um molde certo transforma a peça em algo"
@@ -1122,11 +1122,11 @@
 				}
 			]
 			title: "Reforja de Netuno"
-			x: -2.0d
-			y: 3.0d
+			x: -2.5d
+			y: -15d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["35740D78B0D23F9A"]
 			description: [
 				"§7O mesmo molde que reforça a armadura Gravitite com o"
 				"§7calor do lingote Piral — um passo a mais rumo ao"
@@ -1162,11 +1162,11 @@
 				}
 			]
 			title: "Reforja Fênix"
-			x: -4.0d
-			y: -1.0d
+			x: 3.5d
+			y: -21d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0000AE0000000007"]
 			description: [
 				"§7O lingote Valkyrum carrega o mesmo peso da lança das"
 				"§7Valquírias. Reforjar equipamento Gravitite com ele é"
@@ -1202,11 +1202,11 @@
 				}
 			]
 			title: "Reforja da Valquíria"
-			x: 0.0d
-			y: -1.0d
+			x: 18d
+			y: 0d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0000AE0000000002"]
 			description: [
 				"§7Seu Moa carrega você pelos céus há um bom tempo sem nada"
 				"§7de proteção. Uma armadura de Zanite resolve isso."
@@ -1233,11 +1233,11 @@
 				type: "item"
 			}]
 			title: "Armadura do Moa"
-			x: -6.0d
-			y: 3.0d
+			x: -9d
+			y: 0d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["325567EB0E986326"]
 			description: [
 				"§7Uma máscara encontrada em algum canto esquecido do"
 				"§7Aether. Ninguém sabe o propósito original dela."
@@ -1272,8 +1272,8 @@
 				type: "item"
 			}]
 			title: "A Máscara Suada"
-			x: 10.0d
-			y: 6.0d
+			x: -3d
+			y: 5.5d
 		}
 		{
 			dependencies: ["527E5085D4D9ED18"]
@@ -1309,8 +1309,8 @@
 				}
 			]
 			title: "Física? Nunca Ouvi Falar"
-			x: -9d
-			y: 14d
+			x: 1.5d
+			y: 9d
 		}
 		{
 			dependencies: ["785C682DBA102E7F"]
@@ -1350,8 +1350,8 @@
 				}
 			]
 			title: "Piromaníaco"
-			x: -3d
-			y: 14d
+			x: 17d
+			y: -6d
 		}
 		{
 			dependencies: ["09C6F96B9AAC8117"]
@@ -1391,8 +1391,8 @@
 				}
 			]
 			title: "Campeã das Valquírias"
-			x: 3d
-			y: 14d
+			x: 14.5d
+			y: 5d
 		}
 		{
 			dependencies: ["0000AE0000000004"]
@@ -1440,8 +1440,8 @@
 				}
 			]
 			title: "Veridium, Nível Seguinte"
-			x: 9d
-			y: 14d
+			x: -6d
+			y: -10.5d
 		}
 		{
 			dependencies: ["456320AABABCFAD2"]
@@ -1488,11 +1488,11 @@
 				}
 			]
 			title: "Terror do Blight"
-			x: 9d
-			y: 17d
+			x: -7.5d
+			y: -13d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["87CD1F2A78B3FFD5"]
 			description: [
 				"§7Todo mundo conhece essa história. Quase todo mundo acaba mal."
 				""
@@ -1530,11 +1530,11 @@
 				}
 			]
 			title: "Jogue no Fogo!"
-			x: -6d
-			y: 17d
+			x: 20d
+			y: -7.5d
 		}
 		{
-			dependencies: ["0F937D7B23367E19"]
+			dependencies: ["0000AE0000000002"]
 			description: [
 				"§7O Aether Delight transforma bagas, aerfilé e swet em comida de verdade."
 				""
@@ -1592,8 +1592,8 @@
 				}
 			]
 			title: "Cozinha das Nuvens"
-			x: 0d
-			y: 17d
+			x: -8.5d
+			y: 3d
 		}
 	]
 	title: "§fO Paraíso Celestial"

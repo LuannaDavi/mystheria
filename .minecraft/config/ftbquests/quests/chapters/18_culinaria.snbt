@@ -31,11 +31,11 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: -2.0d
-			y: 9.0d
+			x: 0d
+			y: 0d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["3D042849742B1820"]
 			description: [
 				"§7Existem receitas de peixe... peculiares."
 				"§7Alguém, em algum lugar, decidiu que §eJellyfish Jelly"
@@ -76,11 +76,11 @@
 				type: "item"
 			}]
 			title: "O Prato Duvidoso"
-			x: 1.5d
-			y: 9.0d
+			x: 10d
+			y: -7d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["5BDFFFEB3C43FF34", "6F47A8A51B06C6F4"]
 			description: [
 				"§7Cinco mods de comida coexistem neste modpack."
 				"§7Isso é, objetivamente, demais. E está ótimo assim."
@@ -129,11 +129,11 @@
 				type: "item"
 			}]
 			title: "Receita Duvidosa"
-			x: 5.0d
-			y: 7.5d
+			x: 7d
+			y: 13.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["1DD353BCE063F411"]
 			description: [
 				"§7Existem açaí, feijão e bolo de cenoura por aí —"
 				"§7a trindade sagrada de qualquer domingo em família."
@@ -170,8 +170,8 @@
 				}
 			]
 			title: "Sabor Brasileiro"
-			x: 7.0d
-			y: 6.0d
+			x: -7.5d
+			y: -5d
 		}
 		{
 			dependencies: ["6FF849C911BA222A"]
@@ -211,8 +211,8 @@
 				}
 			]
 			title: "Charme da Fazenda"
-			x: 8.0d
-			y: 3.5d
+			x: 2.5d
+			y: 2d
 		}
 		{
 			dependencies: ["6FF849C911BA222A"]
@@ -252,11 +252,11 @@
 				}
 			]
 			title: "Padaria Completa"
-			x: 9.0d
-			y: 1.5d
+			x: -2.5d
+			y: -2d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["0BACF517075F9092"]
 			description: [
 				"§7O tema das abelhas ganhou vida nova, com blocos de mel"
 				"§7cristalizado e tijolos de favo — pra quem quer uma base"
@@ -294,11 +294,11 @@
 				}
 			]
 			title: "Colmeia de Luxo"
-			x: 9.0d
-			y: -1.5d
+			x: 5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["3D042849742B1820"]
 			description: [
 				"§7Chorus Fruit sempre foi estranha de comer crua. Alguém finalmente"
 				"§7teve a decência de transformar isso numa torta decente."
@@ -335,11 +335,11 @@
 				}
 			]
 			title: "Culinária do Fim"
-			x: 8.0d
-			y: -3.5d
+			x: 10d
+			y: 7d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["3CDB0B6FE7191DB9"]
 			description: [
 				"§7Chocolate e pão de mel automatizados usando engrenagens —"
 				"§7porque nem doce escapa da era industrial."
@@ -388,11 +388,11 @@
 				}
 			]
 			title: "Doceria Create"
-			x: 7.0d
-			y: -6.0d
+			x: -5d
+			y: -3.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["5E20D2D8C4E1A5BF"]
 			description: [
 				"§7Pão de queijo é bloco, coxinha é comida — e ambos são"
 				"§7inegociáveis num boteco brasileiro decente."
@@ -429,11 +429,11 @@
 				}
 			]
 			title: "Boteco Mineiro"
-			x: 5.0d
-			y: -7.5d
+			x: 3d
+			y: -12d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["60D786E34FFFA8C5"]
 			description: [
 				"§7Galinha solta pelo mundo é ineficiente. Um Chicken Coop"
 				"§7de verdade resolve isso com estilo rústico."
@@ -470,11 +470,11 @@
 				}
 			]
 			title: "Galinheiro de Respeito"
-			x: 2.5d
-			y: -8.5d
+			x: 2d
+			y: -9d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["60D786E34FFFA8C5"]
 			description: [
 				"§7Croissant e cookie de chocolate são obrigatórios em qualquer"
 				"§7padaria que se preze — mesmo uma no meio do mundo do Minecraft."
@@ -511,11 +511,11 @@
 				}
 			]
 			title: "Café da Padaria"
-			x: 0.0d
-			y: -9.0d
+			x: 6d
+			y: 7d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["3FBE9CC4C01BA614"]
 			description: [
 				"§7Tem prato pra cada gosto por aqui — desde"
 				"§7ratatouille sofisticada até um hambúrguer sem frescura."
@@ -569,11 +569,11 @@
 				}
 			]
 			title: "Banquete do Fazendeiro"
-			x: -2.5d
-			y: -8.5d
+			x: -3.5d
+			y: -15d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["5BDFFFEB3C43FF34"]
 			description: [
 				"§7Quando o clima esfria (ou quando você só quer algo"
 				"§7reconfortante), nada como uma boa sopa."
@@ -586,9 +586,9 @@
 			id: "356A13D3F1DA0F8F"
 			rewards: [
 				{
-					count: 8
+					count: 2
 					id: "7D9C9C939F78C225"
-					item: "minecraft:bowl"
+					item: "irons_spellbooks:uncommon_ink"
 					type: "item"
 				}
 				{
@@ -627,11 +627,11 @@
 				}
 			]
 			title: "Sopas e Guisados"
-			x: -5.0d
-			y: -7.5d
+			x: 12.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["3FBE9CC4C01BA614"]
 			description: [
 				"§7Sobremesa não é opcional. Tem torta,"
 				"§7cheesecake e até picolé de melancia caseiro."
@@ -644,9 +644,8 @@
 			id: "55641B61E803EA04"
 			rewards: [
 				{
-					count: 12
 					id: "1B3034EC3E0050FC"
-					item: "minecraft:sugar"
+					item: "artifacts:umbrella"
 					type: "item"
 				}
 				{
@@ -685,11 +684,11 @@
 				}
 			]
 			title: "Doces da Fazenda"
-			x: -7.0d
-			y: -6.0d
+			x: -10d
+			y: -11.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["4FD422DC83B80014"]
 			description: [
 				"§7Antes de cozinhar de verdade, você precisa montar sua"
 				"§7cozinha: uma tábua de corte, uma panela, uma frigideira,"
@@ -705,9 +704,9 @@
 			id: "711A6D8EA4F25686"
 			rewards: [
 				{
-					count: 6
+					count: 3
 					id: "10C982354D4D771D"
-					item: "minecraft:iron_ingot"
+					item: "irons_spellbooks:common_ink"
 					type: "item"
 				}
 				{
@@ -752,11 +751,11 @@
 				}
 			]
 			title: "Utensílios do Chef"
-			x: -8.0d
-			y: -3.5d
+			x: 3.5d
+			y: -15d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
 			description: [
 				"§7Feijoada, moqueca, coxinha e pão de queijo — os pratos"
 				"§7mais icônicos da culinária brasileira, todos num prato só."
@@ -813,11 +812,11 @@
 				}
 			]
 			title: "§2§lComida di Boteco"
-			x: -9.0d
-			y: -1.5d
+			x: -7d
+			y: 13.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["3FBE9CC4C01BA614", "603E157912D0953A"]
 			description: [
 				"§7Nem só de prato principal vive o Brasil — tem angu,"
 				"§7couscous, salpicão e broa completando a mesa."
@@ -870,11 +869,11 @@
 				}
 			]
 			title: "Sabores do Interior"
-			x: -9.0d
-			y: 1.5d
+			x: -14d
+			y: -5.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
 			description: [
 				"§7A padaria tem muito mais que pão — pudim, quiche, torta"
 				"§7linzer e um bolo de chocolate à altura de qualquer confeiteiro."
@@ -887,9 +886,8 @@
 			id: "471616A805B26BD0"
 			rewards: [
 				{
-					count: 8
 					id: "7BB04D8463BD112B"
-					item: "minecraft:egg"
+					item: "irons_spellbooks:ice_upgrade_orb"
 					type: "item"
 				}
 				{
@@ -928,11 +926,11 @@
 				}
 			]
 			title: "Confeitaria Fina"
-			x: -8.25d
-			y: 3.75d
+			x: 0d
+			y: 15d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["603E157912D0953A", "6F47A8A51B06C6F4"]
 			description: [
 				"§7Isso prova que peixe pode ser alta"
 				"§7gastronomia: da chorba húngara ao clássico fish and chips."
@@ -986,11 +984,11 @@
 				}
 			]
 			title: "Banquete do Mar"
-			x: -6.75d
-			y: 6.0d
+			x: -15d
+			y: 2d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
 			description: [
 				"§7O End também tem sua própria culinária estranhamente"
 				"§7sofisticada — paella de ender, filé de shulker e um curry"
@@ -1009,9 +1007,8 @@
 			id: "6318AA10A88A306E"
 			rewards: [
 				{
-					count: 8
 					id: "76114C7CEA99BB2D"
-					item: "minecraft:chorus_fruit"
+					item: "irons_spellbooks:epic_ink"
 					type: "item"
 				}
 				{
@@ -1050,11 +1047,11 @@
 				}
 			]
 			title: "§5Alta Gastronomia do Fim"
-			x: -4.5d
-			y: 7.5d
+			x: -12.5d
+			y: 8.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["1F733349850C37AD"]
 			description: [
 				"§7Três chocolates, três personalidades: amargo intenso,"
 				"§7branco doce e ruby com aquele toque ácido natural da"
@@ -1119,11 +1116,11 @@
 				}
 			]
 			title: "Chocolate em Três Sabores"
-			x: -9.0d
-			y: 6.5d
+			x: 14d
+			y: -5.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["1F733349850C37AD"]
 			description: [
 				"§7Um bonequinho de gengibre, uma bengala de doce — e sim,"
 				"§7dá pra forjar ferramentas inteiras de bala de bengala."
@@ -1172,11 +1169,11 @@
 				}
 			]
 			title: "Doces de Natal"
-			x: -11.0d
-			y: 6.5d
+			x: 10d
+			y: -11.5d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["236FEC6BEAF7367A"]
 			description: [
 				"§7Marshmallow com chocolate derretido por cima — a sobremesa"
 				"§7mais simples que o Create Confectionery tem, e ainda"
@@ -1206,11 +1203,11 @@
 				type: "item"
 			}]
 			title: "Marshmallow Glaceado"
-			x: -13.0d
-			y: 6.5d
+			x: -8d
+			y: -9d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["5BDFFFEB3C43FF34"]
 			description: [
 				"§7Garrafas de captura: prenda uma abelha, um endermite ou"
 				"§7até um silverfish vivo dentro de vidro — decoração viva"
@@ -1224,9 +1221,9 @@
 			id: "224B2234FB6552A9"
 			rewards: [
 				{
-					count: 4
+					count: 3
 					id: "7AE667BF83AAEB1B"
-					item: "minecraft:glass_bottle"
+					item: "twilightforest:ironwood_ingot"
 					type: "item"
 				}
 				{
@@ -1254,11 +1251,11 @@
 				}
 			]
 			title: "Garrafas de Captura"
-			x: -11.0d
-			y: 2.0d
+			x: 15d
+			y: 2d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["3D042849742B1820"]
 			description: [
 				"§7Pão com mel, maçã com mel, porco glaceado com mel — a"
 				"§7abelha rende mais que só favo de mel comum, se você"
@@ -1299,11 +1296,11 @@
 				}
 			]
 			title: "Tudo com Mel"
-			x: -11.0d
-			y: 4.0d
+			x: -5.5d
+			y: 11d
 		}
 		{
-			dependencies: ["6FF849C911BA222A"]
+			dependencies: ["236FEC6BEAF7367A"]
 			description: [
 				"§7Mel cristalizado guarda tudo do favo, mas numa forma"
 				"§7sólida e brilhante — decoração e ingrediente ao mesmo"
@@ -1332,8 +1329,8 @@
 				type: "item"
 			}]
 			title: "Mel Cristalizado"
-			x: -13.0d
-			y: 4.0d
+			x: -12d
+			y: 1.5d
 		}
 	]
 	title: "§6Culinária do Mundo"

@@ -69,7 +69,13 @@
 				{
 					id: "CB6C8F05BCAA3449"
 					type: "xp"
-					xp: 150
+					xp: 400
+				}
+				{
+					count: 16
+					id: "1C0F06955EE2CEA3"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -88,8 +94,8 @@
 				}
 			]
 			title: "Um Viking com Livros"
-			x: 0d
-			y: -3.5d
+			x: 4.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["C7F71B99F59D5B0C"]
@@ -129,8 +135,8 @@
 				}
 			]
 			title: "Tudo Que Sabemos Está Errado"
-			x: 2d
-			y: -5.5d
+			x: 6.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -183,8 +189,8 @@
 				}
 			]
 			title: "Rastro de Escamas"
-			x: 4.5d
-			y: -7d
+			x: 0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -253,8 +259,8 @@
 				}
 			]
 			title: "Cinco Ninhos"
-			x: 7.5d
-			y: -7.5d
+			x: -9d
+			y: -2d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -301,8 +307,8 @@
 				}
 			]
 			title: "Strike, Stoker, Mystery..."
-			x: 10d
-			y: -7d
+			x: -8d
+			y: 5d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -330,7 +336,13 @@
 				{
 					id: "4AE84DCF5BC9DD46"
 					type: "xp"
-					xp: 400
+					xp: 650
+				}
+				{
+					count: 8
+					id: "4B2A022B36C1C588"
+					item: "minecraft:emerald"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -349,8 +361,8 @@
 				}
 			]
 			title: "Fauna Estranha"
-			x: 12.5d
-			y: -5d
+			x: -5d
+			y: 8d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -393,8 +405,8 @@
 				}
 			]
 			title: "Dentes à Mostra"
-			x: 13d
-			y: -3d
+			x: 6.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["AA24CEECB817619C"]
@@ -448,8 +460,8 @@
 				}
 			]
 			title: "Domador de Primeira Viagem"
-			x: 10d
-			y: -3.5d
+			x: 9d
+			y: 9d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -499,8 +511,8 @@
 				}
 			]
 			title: "Apito e Cajado"
-			x: 8.5d
-			y: -1.5d
+			x: 3d
+			y: 15d
 		}
 		{
 			dependencies: ["899ACB2FD8DC0F3A"]
@@ -547,8 +559,8 @@
 				}
 			]
 			title: "Mais que Montaria"
-			x: 6.5d
-			y: -1d
+			x: 3.5d
+			y: 18d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -582,7 +594,13 @@
 				{
 					id: "0F45CAF4FAC5ECCC"
 					type: "xp"
-					xp: 800
+					xp: 1050
+				}
+				{
+					count: 8
+					id: "A73F2B2B7E2DCABE"
+					item: "minecraft:amethyst_shard"
+					type: "item"
 				}
 			]
 			size: 1.5d
@@ -607,8 +625,8 @@
 				}
 			]
 			title: "Treino de Cavaleiro"
-			x: 5d
-			y: -0.5d
+			x: 8.5d
+			y: 13d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -655,8 +673,8 @@
 				}
 			]
 			title: "Filho do Raio e da Morte"
-			x: 4d
-			y: 2.5d
+			x: 15d
+			y: -3d
 		}
 		{
 			dependencies: ["97D3DE438456C3B0"]
@@ -701,8 +719,8 @@
 				}
 			]
 			title: "A Alma de um Dragão"
-			x: 2d
-			y: 5d
+			x: 18d
+			y: -3.5d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -753,8 +771,8 @@
 				}
 			]
 			title: "Ferraria de Berk"
-			x: 0d
-			y: 7d
+			x: 1d
+			y: -6.5d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -805,8 +823,8 @@
 				}
 			]
 			title: "Pintura de Guerra"
-			x: -2d
-			y: 5d
+			x: -3.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -854,8 +872,8 @@
 				}
 			]
 			title: "Colecionador de Escamas"
-			x: -4d
-			y: 2.5d
+			x: -9d
+			y: 2d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -873,7 +891,7 @@
 			rewards: [
 				{
 					id: "B95FABF2EC13C300"
-					item: "bookofdragons:nightmare_plush_gold"
+					item: "bookofdragons:nightmare_plush"
 					type: "item"
 				}
 				{
@@ -908,8 +926,8 @@
 				}
 			]
 			title: "Um Amigo pra Abraçar"
-			x: -5d
-			y: -0.5d
+			x: -5.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["51BF677A7A1E370F"]
@@ -955,8 +973,8 @@
 				}
 			]
 			title: "Tudo que Sabemos"
-			x: -6.5d
-			y: -1d
+			x: 9d
+			y: -9d
 		}
 		{
 			dependencies: ["765EE15C16C33C55"]
@@ -974,7 +992,7 @@
 				}
 				{
 					id: "0A3113BC25CFADE1"
-					item: "bookofdragons:terror_plush_red"
+					item: "bookofdragons:terror_plush"
 					type: "item"
 				}
 				{
@@ -998,8 +1016,8 @@
 				}
 			]
 			title: "Todos os Dragões que Conhecemos"
-			x: -8.5d
-			y: -1.5d
+			x: 13d
+			y: -8.5d
 		}
 		{
 			dependencies: ["3FBB7017F983E1B1"]
@@ -1044,8 +1062,8 @@
 				}
 			]
 			title: "Mestre dos Dragões"
-			x: -10d
-			y: -3.5d
+			x: 15.5d
+			y: -10d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -1098,8 +1116,8 @@
 				}
 			]
 			title: "Os Caçadores Chegaram"
-			x: -13d
-			y: -3d
+			x: -1d
+			y: -6.5d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -1154,8 +1172,8 @@
 				}
 			]
 			title: "Redes e Lançadores"
-			x: -12.5d
-			y: -5d
+			x: 15d
+			y: 3d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -1216,8 +1234,8 @@
 				}
 			]
 			title: "Cozinha de Berk"
-			x: -10d
-			y: -7d
+			x: -3d
+			y: 15d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -1226,6 +1244,8 @@
 				"§7colônia: Beastmasters cuidam dos dragões e Dragon Riders patrulham."
 				""
 				"§eFunde uma colônia (Town Hall) e construa um Dragon Roost."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "dragoncolonies:blockhutdragonroost"
@@ -1266,20 +1286,22 @@
 				}
 			]
 			title: "Dragão com Carteira Assinada"
-			x: -7.5d
-			y: -7.5d
+			x: 13d
+			y: 8.5d
 		}
 		{
 			dependencies: ["B01BCEB67C5FEFB4"]
 			description: [
-				"§7O Dragon Bond tem um menu próprio (tecla \"Open Bond Menu\"): ali você vê"
+				"§7O Dragon Bond tem um menu próprio (tecla \\\"Open Bond Menu\\\"): ali você vê"
 				"§7o nível de vínculo, chama, renomeia e libera a reprodução de cada dragão."
 				""
-				"§7Com o vínculo alto o bastante, ligue \"Breed\" no menu e alimente o dragão"
+				"§7Com o vínculo alto o bastante, ligue \\\"Breed\\\" no menu e alimente o dragão"
 				"§7com a comida favorita dele. Ele procura o par da mesma espécie mais perto"
 				"§7e a postura vira um ovo."
 				""
 				"§eConsiga um Dragon Egg do Dragon Bond de pais domados e coloque-o pra chocar."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7cada espécie exige uma condição pro ovo (escuridão ou luz). O ovo"
 				"§7mostra o progresso do choque no tooltip."
@@ -1325,8 +1347,8 @@
 				}
 			]
 			title: "Ovo de Família"
-			x: -4.5d
-			y: -7d
+			x: 4d
+			y: 21d
 		}
 		{
 			dependencies: ["765EE15C16C33C55"]
@@ -1376,8 +1398,8 @@
 				}
 			]
 			title: "Luz da Lua Cheia"
-			x: -2d
-			y: -5.5d
+			x: 8.5d
+			y: -13d
 		}
 	]
 	title: "§6Dragões de Berk"

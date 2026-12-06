@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
 			dependencies: ["2CD27B3D08B629F3"]
@@ -73,50 +73,17 @@
 				type: "item"
 			}]
 			title: "Hora do Descanso"
-			x: 0.0d
-			y: -14.0d
+			x: 3d
+			y: 1d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
-			description: [
-				"§7Seu personagem ganhou emotes animados de verdade!"
-				"§7Dance, cumprimente, comemore suas vitórias."
-				""
-				"§eToque um §eNote Block §7para comemorar — combine"
-				"§ecom seus emotes favoritos do Emotecraft."
-				""
-				"§6Dica: §7Configure atalhos de teclado para emotes favoritos!"
-				"§7Perfeito para celebrar ao derrotar um boss difícil."
-				""
-				"§8§o(Ninguém está vendo. Dance assim mesmo.)"
-			]
-			hide_until_deps_complete: true
-			icon: "minecraft:note_block"
-			id: "284E3DAACB6D7712"
-			rewards: [{
-				id: "14CF8B9F376C9094"
-				type: "xp"
-				xp: 100
-			}]
-			size: 1.5d
-			tasks: [{
-				id: "31ADB47CA6452C91"
-				item: "minecraft:note_block"
-				type: "item"
-			}]
-			title: "Dançarino do Mundo"
-			x: -7.0d
-			y: -12.0d
-		}
-		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["7EBCBF9DA1AEDAE1"]
 			description: [
 				"§7Os instrumentos musicais ganharam vida nova"
 				"§7em ferramentas de composição real."
 				"§7Você pode tocar músicas em formato MIDI dentro do jogo."
 				""
-				"§eCrie um instrumento e toque pelo menos uma melodia."
-				"§eTocar para pelo menos §e1 ser vivo §7(aldeão, animal ou mob)."
+				"Crie uma Flauta (Flute) ou outro instrumento. A missão confere só o instrumento no inventário; tocar uma melodia para um ser vivo é desafio sugerido."
 				""
 				"§6Dica: §7Construa um palco. Decore. Convide aldeões."
 				"§7Tem emotes de comemoração escondidos — celebre"
@@ -145,8 +112,8 @@
 				type: "item"
 			}]
 			title: "Músico do Realm"
-			x: -6.5d
-			y: -6.5d
+			x: 6d
+			y: 6.5d
 		}
 		{
 			dependencies: ["2CD27B3D08B629F3"]
@@ -194,80 +161,17 @@
 				}
 			]
 			title: "DJ da Base"
-			x: -12.0d
-			y: -7.0d
+			x: 1.5d
+			y: -3d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
-			description: [
-				"§7As árvores agora soltam folhas que caem suavemente,"
-				"§7tornando as florestas bem mais vivas."
-				"§7Tochas e outros itens agora iluminam ao serem segurados!"
-				""
-				"§eCaminhe por uma floresta densa à noite com uma tocha na mão."
-				"§7Aprecie as folhas caindo ao seu redor."
-				"§eColete 5 tipos diferentes de folha: Carvalho, Bétula, Abeto, Selva e Acácia."
-				""
-				"§6Este é um dos momentos mais bonitos do modpack."
-				"§8§o(Foram precisos uns 15 mods só pra você sentir isso.)"
-			]
-			hide_until_deps_complete: true
-			icon: "minecraft:oak_leaves"
-			id: "2CDBC238ADA56C06"
-			rewards: [
-				{
-					count: 5
-					id: "60A419B1EB48E224"
-					item: "minecraft:oak_sapling"
-					type: "item"
-				}
-				{
-					id: "303E545227113326"
-					type: "xp"
-					xp: 80
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "2C7E47A82716498A"
-					item: "minecraft:oak_leaves"
-					type: "item"
-				}
-				{
-					id: "6CD53149ACF41A42"
-					item: "minecraft:birch_leaves"
-					type: "item"
-				}
-				{
-					id: "5E5D073AD4E022E8"
-					item: "minecraft:spruce_leaves"
-					type: "item"
-				}
-				{
-					id: "2D997DA7D456FDB4"
-					item: "minecraft:jungle_leaves"
-					type: "item"
-				}
-				{
-					id: "75911411BF0AF906"
-					item: "minecraft:acacia_leaves"
-					type: "item"
-				}
-			]
-			title: "Floresta Viva"
-			x: -8.5d
-			y: -2.5d
-		}
-		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["7EEB8A1EC9332A30"]
 			description: [
 				"§7Existem navios piratas construíveis por aí,"
 				"§7batalhas navais e armas temáticas — o mod usa namespace §ehpm§7."
 				"§7Construa um Swashbuckler (navio) e navegue pelos mares!"
 				""
-				"§eConstrua ou encontre um navio do §eSwashbucklers§7."
-				"§eDerrote pelo menos §e1 inimigo §7com estilo pirata."
+				"Consiga o item Swashbuckler. A missão confere só o item; enfrentar piratas com ele é desafio sugerido."
 				""
 				"§6Dica: §7O §eHand Cannon §7é a arma pirata do mod."
 				"§7Swashbucklers tem navios de vários tamanhos — do Raft ao Corvette."
@@ -279,7 +183,7 @@
 				{
 					count: 3
 					id: "0D52BD751DC70F95"
-					item: "minecraft:experience_bottle"
+					item: "irons_spellbooks:common_ink"
 					type: "item"
 				}
 				{
@@ -306,16 +210,16 @@
 				type: "item"
 			}]
 			title: "Ahoy, Pirata!"
-			x: -14.0d
-			y: 0.0d
+			x: -9d
+			y: 7d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["7EBCBF9DA1AEDAE1"]
 			description: [
 				"§7Existem cartas colecionáveis de mobs por aí, com raridades"
 				"§7e variações (holográfica, dourada...) igual card física de verdade."
 				""
-				"§eAbra 3 pacotes de cartas."
+				"Tenha 3 pacotes de cartas (Buddycards). A missão confere só os pacotes no inventário; abri-los fica por sua conta."
 				""
 				"§6Dica: §7Construa um Card Stand ou Display pra expor sua coleção!"
 			]
@@ -324,9 +228,9 @@
 			id: "144A5332E5639DAC"
 			rewards: [
 				{
-					count: 6
+					count: 4
 					id: "40837965E61AEE03"
-					item: "minecraft:emerald"
+					item: "create:brass_ingot"
 					type: "item"
 				}
 				{
@@ -343,11 +247,11 @@
 				type: "item"
 			}]
 			title: "Colecionador de Cartas"
-			x: -8.5d
-			y: 2.5d
+			x: 8.5d
+			y: -2d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["79898617404E06A5"]
 			description: [
 				"§7Existem criaturas por aí que definitivamente"
 				"§7não pertencem a este bioma. Um Quetzal — pássaro"
@@ -357,15 +261,17 @@
 				"§eColete um Aqua Talisman."
 				""
 				"§8§o(Ninguém sabe como ele chegou aqui. Ele também não sabe.)"
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "animalistic_a:quetzal_spawn_egg"
 			id: "398B19298CE0792E"
 			rewards: [
 				{
-					count: 3
+					count: 6
 					id: "10A5504993F4A0CC"
-					item: "minecraft:name_tag"
+					item: "mekanism:ingot_osmium"
 					type: "item"
 				}
 				{
@@ -381,17 +287,16 @@
 				type: "item"
 			}]
 			title: "Visitante Inesperado"
-			x: -12.0d
-			y: 7.0d
+			x: 6.5d
+			y: 9.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["29E2D72F3BAE639C"]
 			description: [
 				"§7Dá pra ter companheiros personalizáveis"
 				"§7que te seguem, carregam itens e te ajudam em combate."
 				""
-				"§eCrie e nomeie um §eCompanion §7do mod Companions."
-				"§eViaje pelo menos §e500 blocos §7junto com ele."
+				"Crie um Empty Puppet Block do mod Companions. A missão confere só o item; nomear o companheiro e viajar 500 blocos com ele é desafio sugerido."
 				""
 				"§6Dica: §7Companions podem ser equipados com armadura!"
 				"§7Configure o comportamento dele em combate."
@@ -421,11 +326,11 @@
 				type: "item"
 			}]
 			title: "Inseparáveis"
-			x: -6.5d
-			y: 6.5d
+			x: 1.5d
+			y: -8.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["136FD511E7699429"]
 			description: [
 				"§7Existem criaturas minúsculas"
 				"§7que vivem nas suas plantações — cada uma baseada"
@@ -460,11 +365,11 @@
 				value: 1L
 			}]
 			title: "Jardineiro e seus Amigos"
-			x: -7.0d
-			y: 12.0d
+			x: -6d
+			y: -6.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["136FD511E7699429"]
 			description: [
 				"§7Existem criaturas reais do mundo todo por aí —"
 				"§7e algumas nem tão reais assim. O §eDrop Bear §7é"
@@ -501,11 +406,11 @@
 				value: 1L
 			}]
 			title: "Cuidado Acima"
-			x: -2.5d
-			y: 8.5d
+			x: -1.5d
+			y: -8.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["5C7E0264DEE2D9F2"]
 			description: [
 				"§7Existe uma §emala mágica §7que te segue por aí!"
 				"§7Ela carrega itens automaticamente e nunca deixa você para trás —"
@@ -514,6 +419,8 @@
 				""
 				"§eCrie uma §eLuggage §7e deixe ela carregar o resto."
 				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
+				""
 				"§6Dica: §7Luggage pode ser equipada com upgrades de velocidade!"
 			]
 			hide_until_deps_complete: true
@@ -521,9 +428,9 @@
 			id: "54D7AF2942169103"
 			rewards: [
 				{
-					count: 3
+					count: 2
 					id: "160BA1EA9CCD01D9"
-					item: "minecraft:name_tag"
+					item: "tconstruct:amethyst_bronze_ingot"
 					type: "item"
 				}
 				{
@@ -539,11 +446,11 @@
 				type: "item"
 			}]
 			title: "A Mala Fiel"
-			x: 0.0d
-			y: 14.0d
+			x: 5d
+			y: -10.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["67B25AFA29F5AF94", "473CEB784BA320A4"]
 			description: [
 				"§7Os efeitos de poção ficaram bem mais visuais —"
 				"§7partículas, brilhos e detalhes que tornam a alquimia viva."
@@ -557,21 +464,22 @@
 				"§ede Fraqueza §7— pronto para qualquer Lua de Sangue."
 				""
 				"§8§o(Use-as ou não. A missão só liga pra você ter o kit.)"
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:lingering_potion"
 			id: "2E24996404693A1E"
 			rewards: [
 				{
-					count: 8
+					count: 3
 					id: "5D659C5CF55AC6B7"
-					item: "minecraft:experience_bottle"
+					item: "iceandfire:dragonbone"
 					type: "item"
 				}
 				{
-					count: 5
 					id: "2C087F9A70079D99"
-					item: "minecraft:blaze_powder"
+					item: "sophisticatedbackpacks:pickup_upgrade"
 					type: "item"
 				}
 				{
@@ -620,11 +528,11 @@
 				}
 			]
 			title: "Alquimista de Batalha"
-			x: 2.5d
-			y: 8.5d
+			x: 15d
+			y: -9d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["5B0B2B995DC57BF6"]
 			description: [
 				"§7O campo deste mundo é cheio de vida graças a vários mods:"
 				"§7Existem novas espécies de abelhas e flores por aí."
@@ -633,29 +541,27 @@
 				"§eAdote um animal de estimação com Deed of Ownership"
 				"§e(Domestication Innovation) e dê um leito (Pet Bed) a ele."
 				""
-				"§8§o(Capivaras não fazem nada de especial. Elas só existem"
-				"§8§opara serem admiradas. É o suficiente.)"
+				"Consiga uma Deed of Ownership (escritura) para um bicho de estimação. A missão confere só o item."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:beehive"
 			id: "4564B3502C9D4DA7"
 			rewards: [
 				{
-					count: 6
+					count: 2
 					id: "468C19DCC6C35F80"
-					item: "minecraft:honeycomb"
+					item: "irons_spellbooks:uncommon_ink"
 					type: "item"
 				}
 				{
-					count: 5
+					count: 2
 					id: "0BF5C141B676E215"
-					item: "minecraft:oak_sapling"
+					item: "waystones:warp_stone"
 					type: "item"
 				}
 				{
-					count: 4
 					id: "32E8167CEB0A199F"
-					item: "minecraft:lead"
+					item: "artifacts:umbrella"
 					type: "item"
 				}
 				{
@@ -676,11 +582,11 @@
 				type: "item"
 			}]
 			title: "Vida no Campo"
-			x: 7.0d
-			y: 12.0d
+			x: -5d
+			y: -10.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["79BD7C0D69F74793"]
 			description: [
 				"§7Em algum lugar do mundo existe um bloco dourado"
 				"§7com um ponto de interrogação."
@@ -718,9 +624,8 @@
 					type: "item"
 				}
 				{
-					count: 5
 					id: "536D80D5433B85A5"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:snowshoes"
 					type: "item"
 				}
 				{
@@ -736,11 +641,11 @@
 				type: "item"
 			}]
 			title: "Sorte ou Azar?"
-			x: 6.5d
-			y: 6.5d
+			x: 12.5d
+			y: -7.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
 			description: [
 				"§8§o..."
 				""
@@ -770,9 +675,8 @@
 					type: "item"
 				}
 				{
-					count: 10
 					id: "04DF05558996847B"
-					item: "minecraft:experience_bottle"
+					item: "artifacts:crystal_heart"
 					type: "item"
 				}
 				{
@@ -789,11 +693,11 @@
 				type: "item"
 			}]
 			title: "§8§o???"
-			x: 12.0d
-			y: 7.0d
+			x: -17d
+			y: -4d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["730F3AE8E817FAF2", "13C33B7E6B04043A"]
 			description: [
 				"§7Todo grande capitão começou pequeno. Do Raft improvisado"
 				"§7até o War Cutter, um navio de guerra de verdade, cada"
@@ -807,15 +711,20 @@
 			id: "343C1D58BA4D3C2D"
 			rewards: [
 				{
-					count: 16
 					id: "70B3D3C74CF6527F"
-					item: "minecraft:oak_planks"
+					item: "create:goggles"
 					type: "item"
 				}
 				{
 					id: "46FAE0873AC4303F"
 					type: "xp"
-					xp: 400
+					xp: 650
+				}
+				{
+					count: 8
+					id: "27A8B9C1F08893DF"
+					item: "minecraft:fire_charge"
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -841,11 +750,11 @@
 				}
 			]
 			title: "Frota em Expansão"
-			x: 8.5d
-			y: 2.5d
+			x: 11.5d
+			y: 9d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
 			description: [
 				"§7Comandar seu próprio navio é uma coisa. Virar pirata de"
 				"§7verdade, tomar um navio de guerra alheio, manter tudo"
@@ -870,15 +779,28 @@
 			id: "1FB0473861647E35"
 			rewards: [
 				{
-					count: 12
 					id: "4377F0EBE34E0C1A"
-					item: "minecraft:iron_ingot"
+					item: "relics:hunter_belt"
 					type: "item"
 				}
 				{
 					id: "0B5AACEDF0DA2E42"
 					type: "xp"
-					xp: 500
+					xp: 1100
+				}
+				{
+					id: "C1A65DD42158FCC0"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:luck_of_the_sea"
+								lvl: 3
+							}]
+						}
+					}
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -922,17 +844,17 @@
 				}
 			]
 			title: "Vida de Pirata"
-			x: 14.0d
-			y: 0.0d
+			x: -5d
+			y: 17d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["29E2D72F3BAE639C"]
 			description: [
 				"§7Enxames de vaga-lumes voam à noite perto de pântanos e"
 				"§7florestas úmidas. Com uma garrafa de vidro na mão, dá pra"
 				"§7guardar um pouco dessa luz — e depois transformar num lampião."
 				""
-				"§eCapture um enxame de vaga-lumes com uma garrafa de vidro."
+				"Capture um enxame de vaga-lumes com uma garrafa de vidro."
 			]
 			hide_until_deps_complete: true
 			icon: "goodending:firefly_bottle"
@@ -964,11 +886,11 @@
 				type: "advancement"
 			}]
 			title: "Luz na Garrafa"
-			x: 8.5d
-			y: -2.5d
+			x: 5d
+			y: -7d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["144A5332E5639DAC"]
 			description: [
 				"§7Tem um mob estranho vivendo no lamaçal — parece um monte de"
 				"§7lodo e vegetação, mas reage se você der uma poção pra ele."
@@ -989,9 +911,9 @@
 					type: "item"
 				}
 				{
-					count: 3
+					count: 4
 					id: "593FDFAD6CD8726C"
-					item: "minecraft:emerald"
+					item: "mekanism:ingot_steel"
 					type: "item"
 				}
 				{
@@ -1008,11 +930,11 @@
 				type: "advancement"
 			}]
 			title: "Presente pro Pântano"
-			x: 12.0d
-			y: -7.0d
+			x: 11d
+			y: -4d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["08BE5A6574363E3A"]
 			description: [
 				"§7A Poção de Imunidade não cura nada — ela impede que um efeito"
 				"§7ruim pegue em você enquanto estiver ativa. Beba antes de tomar"
@@ -1026,20 +948,21 @@
 			id: "13C33B7E6B04043A"
 			rewards: [
 				{
-					count: 4
+					count: 3
 					id: "16776C4991478538"
-					item: "minecraft:blaze_powder"
+					item: "twilightforest:ironwood_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6A8C7BD8F824D3DE"
+					item: "aether:ambrosium_shard"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "6A8C7BD8F824D3DE"
-					item: "minecraft:glowstone_dust"
-					type: "item"
-				}
-				{
 					id: "1E91B667A2291C16"
-					item: "minecraft:nether_wart"
+					item: "iceandfire:silver_ingot"
 					type: "item"
 				}
 				{
@@ -1056,11 +979,11 @@
 				type: "advancement"
 			}]
 			title: "Um Gostinho de Aumento"
-			x: 6.5d
-			y: -6.5d
+			x: 11d
+			y: 4d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["136FD511E7699429"]
 			description: [
 				"§7Cipreste pro pântano, Carvalho Enlameado pra floresta baixa — duas madeiras"
 				"§7novas com todo o conjunto de móveis. E as plantas locais (taboa, algas,"
@@ -1109,11 +1032,11 @@
 				}
 			]
 			title: "Flora Nova do Pântano"
-			x: 7.0d
-			y: -12.0d
+			x: -3.5d
+			y: -7.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["7EBCBF9DA1AEDAE1"]
 			description: [
 				"§7Cama é útil, mas rede é estilo. Pendure uma entre duas"
 				"§7árvores (ou dentro de casa mesmo) e tire uma soneca em"
@@ -1158,8 +1081,8 @@
 				}
 			]
 			title: "Durma com Estilo"
-			x: 2.5d
-			y: -8.5d
+			x: 8d
+			y: 3d
 		}
 		{
 			dependencies: ["2CD27B3D08B629F3"]
@@ -1201,11 +1124,11 @@
 				type: "item"
 			}]
 			title: "Visitante Indesejado"
-			x: 0.0d
-			y: -7.5d
+			x: -3d
+			y: 0d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["7EBCBF9DA1AEDAE1"]
 			description: [
 				"§7Em algum lugar do mundo, gerado como qualquer outro"
 				"§7vilarejo, existe uma vila de Natal inteira — decorada,"
@@ -1248,17 +1171,19 @@
 				type: "structure"
 			}]
 			title: "O Natal Perdido"
-			x: -4.0d
-			y: -6.5d
+			x: 2.5d
+			y: 8d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
 			description: [
 				"§7Dá pra acelerar o tempo dentro de uma área específica."
 				"§7Com ele, suas fazendas crescem muito mais rápido —"
 				"§7horas de espera viram minutos."
 				""
 				"§eCrie um Time in a Bottle."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Combine com Mystical Agriculture pra produção de"
 				"§7essências em escala absurda."
@@ -1297,11 +1222,11 @@
 				type: "item"
 			}]
 			title: "Dono do Tempo"
-			x: -3.5d
-			y: -3.5d
+			x: -10d
+			y: 14.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
 			description: [
 				"§7Sua fábrica é incrível — mas para de funcionar quando"
 				"§7você se afasta e os chunks descarregam."
@@ -1310,8 +1235,7 @@
 				"§7uma área de chunks"
 				"§7sempre carregada, mesmo com você longe ou offline (em servidores)."
 				""
-				"§eCrie e instale um Lodestone perto da sua fábrica principal"
-				"§ee vincule um Data Anchor a ele."
+				"Consiga um Lodestone para marcar o ponto da sua fábrica principal. A missão confere só o item; vincular um Data Anchor a ele é desafio sugerido."
 				""
 				"§6Dica: §7Combine com Create Jetpack Curios pra voar com o jetpack"
 				"§7sem ocupar o peitoral — armadura completa + propulsão!"
@@ -1322,13 +1246,13 @@
 			rewards: [
 				{
 					id: "3C00000000000076"
-					item: "minecraft:lodestone"
+					item: "ars_nouveau:novice_spell_book"
 					type: "item"
 				}
 				{
-					count: 10
+					count: 8
 					id: "3C00000000000077"
-					item: "minecraft:experience_bottle"
+					item: "mysticalagriculture:tertium_essence"
 					type: "item"
 				}
 				{
@@ -1344,62 +1268,19 @@
 				type: "item"
 			}]
 			title: "A Fábrica que Nunca Dorme"
-			x: -5.0d
-			y: -1.5d
+			x: -16.5d
+			y: 6.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
-			description: [
-				"§7Existem instrumentos musicais tocáveis de verdade:"
-				"§7§eLute§7, §ePiano§7, §eBagpipe§7, §eFlute§7, §eHandpan§7,"
-				"§7§eTiny Drum §7e vários outros — cada um com timbre único."
-				"§7Toque na base, durante exploração, ou só porque quer."
-				""
-				"§eCrafite e toque pelo menos §e2 instrumentos §7do mod."
-				""
-				"§8§o(O modpack tem 245 mods. Um deles é só pra tocar alaúde.)"
-				"§8§o(Prioridades estão em ordem.)"
-			]
-			hide_until_deps_complete: true
-			icon: "immersive_melodies:lute"
-			id: "350A10509E0E92BD"
-			rewards: [
-				{
-					id: "7132B92211903B9B"
-					item: "immersive_melodies:piano"
-					type: "item"
-				}
-				{
-					id: "1EDCF92EFA7A3CE4"
-					type: "xp"
-					xp: 200
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "306F78C03F127760"
-					item: "immersive_melodies:lute"
-					type: "item"
-				}
-				{
-					id: "278F3AD50AA936DD"
-					item: "immersive_melodies:flute"
-					type: "item"
-				}
-			]
-			title: "Imersão no Som — Melodies"
-			x: -5.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["7EEB8A1EC9332A30"]
 			description: [
 				"§7Existe um Scanner que detecta minérios e"
 				"§7estruturas próximas sem precisar escavar — aponta através"
 				"§7das paredes."
 				""
 				"§eCrafite um Scanner."
+				""
+				"§7✔ A missão confere só as tarefas abaixo (ter os itens no inventário). O resto é desafio sugerido e não é verificado."
 				""
 				"§6Dica: §7Combine com JEI/EMI pra saber quais ores priorizar."
 				"§7Scanner funciona por Bateria — recarregue antes de usar"
@@ -1410,9 +1291,9 @@
 			id: "51120A04316AA54A"
 			rewards: [
 				{
-					count: 16
+					count: 2
 					id: "5D5142B75E50BC5A"
-					item: "minecraft:iron_ingot"
+					item: "tconstruct:rose_gold_ingot"
 					type: "item"
 				}
 				{
@@ -1428,16 +1309,16 @@
 				type: "item"
 			}]
 			title: "Scan do Mundo"
-			x: -3.5d
-			y: 3.5d
+			x: -10d
+			y: -6d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["136FD511E7699429"]
 			description: [
 				"§7Não é nada revolucionário — só corrige o que o vanilla deveria"
 				"§7ter feito desde sempre. Sim, estou falando da Trowel."
 				""
-				"§eCrie uma Trowel e colete 4 Glass Shards de cores diferentes."
+				"Crie uma Trowel e colete 4 Glass Shards de cores diferentes (os cacos vêm das cavernas de cristal do Quark). A missão confere a Trowel e 2 cores; as outras são só sugestão."
 			]
 			hide_until_deps_complete: true
 			icon: "quark:trowel"
@@ -1474,109 +1355,11 @@
 				}
 			]
 			title: "Quark: Ferramentas Sensatas"
-			x: -4.0d
-			y: 6.5d
+			x: -7.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
-			description: [
-				"§7Quark tem um sistema inteiro de vidro colorido feito de"
-				"§7fragmentos — ótimo pra quem tem TOC de decoração."
-				""
-				"§eColete 4 Glass Shards de cores diferentes."
-			]
-			hide_until_deps_complete: true
-			icon: "quark:blue_shard"
-			id: "43153B06AAF5D5CD"
-			rewards: [
-				{
-					count: 16
-					id: "50C73B7F152D8EBD"
-					item: "minecraft:glass"
-					type: "item"
-				}
-				{
-					id: "5EF08AEEFE967D11"
-					type: "xp"
-					xp: 100
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "7D468EEF37918ED9"
-					item: "quark:blue_shard"
-					type: "item"
-				}
-				{
-					id: "286C577A692ADCB9"
-					item: "quark:red_shard"
-					type: "item"
-				}
-				{
-					id: "2897E24AEBC2AA27"
-					item: "quark:green_shard"
-					type: "item"
-				}
-				{
-					id: "6043FF2F5BE86F8E"
-					item: "quark:brown_shard"
-					type: "item"
-				}
-			]
-			title: "Quark: Vidro Colorido"
-			x: 0.0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["2CD27B3D08B629F3"]
-			description: [
-				"§7Quark não tenta competir com Create em escala — ele"
-				"§7só conserta os pequenos detalhes que o vanilla esqueceu."
-				"§7Os dois juntos deixam sua base redonda de verdade."
-				""
-				"§eTenha uma Trowel (Quark) e um Andesite Alloy (Create)"
-				"§eao mesmo tempo."
-				""
-				"§6Dica: §7Quark também adiciona Variant Chests que combinam"
-				"§7bem com a estética industrial do Create."
-			]
-			hide_until_deps_complete: true
-			icon: "quark:trowel"
-			id: "4AF322216F9A6F25"
-			rewards: [
-				{
-					count: 8
-					id: "0D7C98704AF45231"
-					item: "minecraft:copper_ingot"
-					type: "item"
-				}
-				{
-					id: "76CBBEB220B796C6"
-					type: "xp"
-					xp: 200
-				}
-			]
-			size: 1.5d
-			tasks: [
-				{
-					id: "5524BA373A9F7D22"
-					item: "quark:trowel"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "604F74ABA2DF65BB"
-					item: "create:andesite_alloy"
-					type: "item"
-				}
-			]
-			title: "Pequenos Ajustes, Grandes Resultados"
-			x: 4.0d
-			y: 6.5d
-		}
-		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["79BD7C0D69F74793"]
 			description: [
 				"§7Luminis brilha mesmo no escuro. Zylex é mais discreto, mas"
 				"§7igualmente essencial — os dois formam a base de tudo que"
@@ -1614,11 +1397,11 @@
 				}
 			]
 			title: "Minérios Brilhantes"
-			x: 3.5d
-			y: 3.5d
+			x: 14d
+			y: -3d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["2357F3239C46113A"]
 			description: [
 				"§7A liga básica de toda a linha de equipamento do mod."
 				"§7Nada extraordinário ainda, mas é o ponto de partida"
@@ -1660,11 +1443,11 @@
 				}
 			]
 			title: "Aço Buddysteel"
-			x: 5.0d
-			y: 1.5d
+			x: 1.5d
+			y: -11.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["26F2182093830004", "343C1D58BA4D3C2D"]
 			description: [
 				"§7O Power Meter transforma buddysteel comum em algo mais forte,"
 				"§7consumindo luminis e zylex no processo. É upgrade de verdade,"
@@ -1693,11 +1476,11 @@
 				type: "item"
 			}]
 			title: "Carregando o Poder"
-			x: 5.0d
-			y: -1.5d
+			x: 10d
+			y: 14.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
 			description: [
 				"§7Crimson luminis e void zylex são versões raras dos minérios"
 				"§7comuns — e são o preço pra alcançar o topo absoluto da"
@@ -1731,11 +1514,11 @@
 				type: "item"
 			}]
 			title: "O Ápice: Perfeito de Verdade"
-			x: 3.5d
-			y: -3.5d
+			x: -17.5d
+			y: 1.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["79898617404E06A5"]
 			description: [
 				"§7Carta sem proteção é carta arranhada. Um bom binder ou deckbox"
 				"§7guarda sua coleção em segurança — e ainda fica bonito na estante."
@@ -1770,16 +1553,13 @@
 				}
 			]
 			title: "Guardando a Coleção"
-			x: 4.0d
-			y: -6.5d
+			x: 9d
+			y: 7d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["5C7E0264DEE2D9F2"]
 			description: [
-				"§7Fornalha de Cobre, Prata, Ouro, Diamante e Esmeralda —"
-				"§7cada tier funde mais rápido e economiza mais combustível"
-				"§7que o anterior. Uma escada inteira antes de chegar na"
-				"§7fornalha de ferro comum virar piada."
+				"Crie uma Fornalha de Cobre, uma de Prata e uma de Ouro. Cada tier funde mais rápido e economiza combustível; as de Diamante e Esmeralda ficam na missão seguinte."
 			]
 			hide_until_deps_complete: true
 			icon: "ironfurnaces:copper_furnace"
@@ -1816,11 +1596,11 @@
 				}
 			]
 			title: "Fornalhas de Metal Precioso"
-			x: -3.0d
-			y: 12.0d
+			x: 8d
+			y: -8.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["3A6D68B9DF6D4FC8"]
 			description: [
 				"§7Diamante e Esmeralda derretem minério tão rápido que"
 				"§7alimentar de combustível vira o verdadeiro gargalo."
@@ -1855,11 +1635,11 @@
 				}
 			]
 			title: "Fornalhas de Gema"
-			x: -1.0d
-			y: 12.0d
+			x: 0d
+			y: 14.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["3A6D68B9DF6D4FC8", "51120A04316AA54A"]
 			description: [
 				"§7Obsidiana resiste ao calor absurdo. Cristal focaliza o"
 				"§7calor num ponto só. Juntas, praticamente derretem"
@@ -1870,9 +1650,9 @@
 			id: "31137341E70CD260"
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "51B63B6C174C3FF1"
-					item: "minecraft:amethyst_shard"
+					item: "irons_spellbooks:rare_ink"
 					type: "item"
 				}
 				{
@@ -1895,11 +1675,11 @@
 				}
 			]
 			title: "Fornalhas de Obsidiana e Cristal"
-			x: 1.0d
-			y: 12.0d
+			x: -12.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
 			description: [
 				"§7O topo absoluto da linha. Nada funde mais rápido, nada"
 				"§7economiza mais combustível — só falta ela cozinhar sozinha."
@@ -1933,11 +1713,11 @@
 				type: "item"
 			}]
 			title: "A Fornalha Suprema"
-			x: 3.0d
-			y: 12.0d
+			x: -14d
+			y: 11d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["398B19298CE0792E"]
 			description: [
 				"§7Augments encaixam dentro da fornalha e mudam o que ela"
 				"§7faz: velocidade extra, economia de combustível, geração"
@@ -1953,7 +1733,7 @@
 				{
 					count: 4
 					id: "5740C686AF00CF01"
-					item: "minecraft:redstone"
+					item: "ad_astra:steel_ingot"
 					type: "item"
 				}
 				{
@@ -1981,11 +1761,11 @@
 				}
 			]
 			title: "Augments de Fornalha"
-			x: -2.0d
-			y: 14.0d
+			x: 8d
+			y: 12d
 		}
 		{
-			dependencies: ["2CD27B3D08B629F3"]
+			dependencies: ["144A5332E5639DAC"]
 			description: [
 				"§7Um aquecedor portátil — não funde nada, mas mantém você"
 				"§7aquecido em biomas gelados sem precisar ficar perto de"
@@ -2014,74 +1794,8 @@
 				type: "item"
 			}]
 			title: "Aquecedor Portátil"
-			x: 2.0d
-			y: 14.0d
-		}
-		{
-			dependencies: ["2CD27B3D08B629F3"]
-			description: [
-				"§7Escolha exatamente qual encantamento você quer aplicar,"
-				"§7sem depender da sorte de uma mesa comum e um punhado de"
-				"§7lápis-lazúli jogado ao vento."
-			]
-			hide_until_deps_complete: true
-			icon: "enchantment_custom_table:enchanting_custom_table"
-			id: "6288400D2F313D6D"
-			rewards: [
-				{
-					count: 8
-					id: "4ADA27653BD4C72C"
-					item: "minecraft:lapis_lazuli"
-					type: "item"
-				}
-				{
-					id: "0C7E1B47060BC641"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "61C02DB7F04A5136"
-				item: "enchantment_custom_table:enchanting_custom_table"
-				type: "item"
-			}]
-			title: "Mesa de Encantamento Customizada"
-			x: 0.0d
-			y: 16.0d
-		}
-		{
-			dependencies: ["2CD27B3D08B629F3"]
-			description: [
-				"§7Errou o encantamento? Item veio de um baú com bônus que"
-				"§7você não queria? A Mesa de Conversão transfere encantamento"
-				"§7de um item pro outro, sem gastar um livro novo."
-			]
-			hide_until_deps_complete: true
-			icon: "enchantment_custom_table:enchantment_conversion_table"
-			id: "4C841C19E64C8259"
-			rewards: [
-				{
-					count: 4
-					id: "3323F02D7F3F087C"
-					item: "minecraft:book"
-					type: "item"
-				}
-				{
-					id: "0C0E227556DF0BA8"
-					type: "xp"
-					xp: 300
-				}
-			]
-			size: 1.5d
-			tasks: [{
-				id: "0D3452A7FB564344"
-				item: "enchantment_custom_table:enchantment_conversion_table"
-				type: "item"
-			}]
-			title: "Mesa de Conversão de Encantamentos"
-			x: 3.0d
-			y: 16.0d
+			x: 11.5d
+			y: 1d
 		}
 	]
 	title: "§6§oExtras"
