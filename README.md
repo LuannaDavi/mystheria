@@ -44,7 +44,7 @@ Um modpack de Minecraft focado em **fantasia, aventura e tecnologia**, com cerca
 3. Clone o repositório. O Git LFS baixa os jars de verdade durante o clone (~1,9 GB, pode demorar):
 
    ```bash
-   git clone https://github.com/LuannaDavi/mystheria.git
+   git clone https://github.com/LuannaDavi/Projeto-Mine-2.git
    ```
 
 4. **Conferência:** abra `.minecraft/mods` e olhe o tamanho dos arquivos. Os jars de verdade têm vários MB (o `L_Enders_Cataclysm-3.16.jar`, por exemplo, tem uns 128 MB). Se algum tiver ~130 bytes, é um ponteiro: entre na pasta do repositório e rode `git lfs pull`.
@@ -151,7 +151,7 @@ O **Guard Villagers** está configurado (em `config/guardvillagers-common.toml`)
 
 ## 🗺️ Missões (FTB Quests)
 
-O pack tem uma progressão própria, organizada em **8 grupos, 28 capítulos e 841 missões**, cobrindo praticamente todo o conteúdo relevante. Não é só "mate X, colete Y": cada capítulo tem sua própria introdução e tom, e as recompensas misturam itens de mods diferentes.
+O pack tem uma progressão própria, organizada em **8 grupos, 28 capítulos e 853 missões**, cobrindo praticamente todo o conteúdo relevante. Não é só "mate X, colete Y": cada capítulo tem sua própria introdução e tom, e as recompensas misturam itens de mods diferentes.
 
 **Como a progressão funciona**
 - Os capítulos (exceto o tutorial e o final) começam trancados atrás de uma missão-porta ("Abrir Capitulo"): você entrega um item simples e o capítulo abre.
