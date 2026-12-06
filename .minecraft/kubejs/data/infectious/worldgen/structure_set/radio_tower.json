@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "infectious:radio_tower",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 35,
-    "separation": 20,
-    "salt": 690374098,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "infectious:radio_tower",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 31,
+  "separation": 18,
+  "salt": 690374098,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/infectious__radio_tower",
+   "chunk_count": 3
+  }
+ }
 }

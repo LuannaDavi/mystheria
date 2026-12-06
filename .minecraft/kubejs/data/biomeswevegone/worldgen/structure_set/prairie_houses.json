@@ -1,22 +1,26 @@
 {
-  "placement": {
-    "type": "minecraft:random_spread",
-    "salt": 703905857,
-    "separation": 20,
-    "spacing": 44,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "biomeswevegone:prairie_house",
+   "weight": 5
   },
-  "structures": [
-    {
-      "structure": "biomeswevegone:prairie_house",
-      "weight": 5
-    },
-    {
-      "structure": "biomeswevegone:abandoned_prairie_house",
-      "weight": 4
-    }
-  ]
+  {
+   "structure": "biomeswevegone:abandoned_prairie_house",
+   "weight": 4
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 703905857,
+  "separation": 18,
+  "spacing": 39,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/biomeswevegone__prairie_houses",
+   "chunk_count": 4
+  }
+ }
 }

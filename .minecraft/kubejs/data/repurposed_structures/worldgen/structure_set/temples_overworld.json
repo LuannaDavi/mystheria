@@ -1,18 +1,26 @@
 {
-  "structures": [
-    {
-      "structure": "repurposed_structures:temple_taiga",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:temple_ocean",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "salt": 1590755324,
-    "spacing": 163,
-    "separation": 99
+ "structures": [
+  {
+   "structure": "repurposed_structures:temple_taiga",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:temple_ocean",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 1590755324,
+  "spacing": 143,
+  "separation": 87,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/repurposed_structures__temples_overworld",
+   "chunk_count": 3
+  }
+ }
 }

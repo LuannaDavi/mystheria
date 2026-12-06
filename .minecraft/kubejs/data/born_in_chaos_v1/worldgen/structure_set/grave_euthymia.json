@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "born_in_chaos_v1:grave_euthymia",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 88,
+  "separation": 9,
+  "salt": 1667243702,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/born_in_chaos_v1__grave_euthymia",
+   "chunk_count": 3
+  }
+ }
+}

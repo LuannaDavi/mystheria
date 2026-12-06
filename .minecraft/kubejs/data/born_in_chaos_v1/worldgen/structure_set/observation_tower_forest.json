@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "born_in_chaos_v1:observation_tower_forest",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 57,
+  "separation": 11,
+  "salt": 1528432837,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/born_in_chaos_v1__observation_tower_forest",
+   "chunk_count": 3
+  }
+ }
+}

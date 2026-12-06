@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "bakery:bakery",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 246813,
+  "spacing": 113,
+  "separation": 56,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/bakery__bakery",
+   "chunk_count": 3
+  }
+ }
+}

@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "infectious:abandoned_house_medium_2",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 110,
-    "separation": 50,
-    "salt": 140252445,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "infectious:abandoned_house_medium_2",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 97,
+  "separation": 44,
+  "salt": 140252445,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/infectious__abandoned_house_medium_2",
+   "chunk_count": 3
+  }
+ }
 }

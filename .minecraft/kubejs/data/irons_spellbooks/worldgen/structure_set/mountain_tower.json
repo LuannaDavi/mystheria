@@ -1,14 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "irons_spellbooks:mountain_tower",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "salt": 194767080,
-    "spacing": 80,
-    "separation": 50,
-    "type": "minecraft:random_spread"
+ "structures": [
+  {
+   "structure": "irons_spellbooks:mountain_tower",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "salt": 194767080,
+  "spacing": 70,
+  "separation": 44,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/irons_spellbooks__mountain_tower",
+   "chunk_count": 3
+  }
+ }
 }

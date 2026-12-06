@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "born_in_chaos_v1:clown_caravan_savanna",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 79,
+  "separation": 9,
+  "salt": 966731024,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/born_in_chaos_v1__clown_caravan_savanna",
+   "chunk_count": 3
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "born_in_chaos_v1:grave_rotborne",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 85,
+  "separation": 6,
+  "salt": 574383120,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/born_in_chaos_v1__grave_rotborne",
+   "chunk_count": 3
+  }
+ }
+}

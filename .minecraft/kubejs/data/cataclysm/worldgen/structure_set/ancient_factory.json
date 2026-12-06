@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "cataclysm:ancient_factory",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 319514301,
+  "spacing": 99,
+  "separation": 62,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/cataclysm__ancient_factory",
+   "chunk_count": 4
+  }
+ }
+}

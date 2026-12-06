@@ -1,14 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "repurposed_structures:village_mushroom",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "salt": 408231499,
-    "spacing": 70,
-    "separation": 30
+ "structures": [
+  {
+   "structure": "repurposed_structures:village_mushroom",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 408231499,
+  "spacing": 64,
+  "separation": 27,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/repurposed_structures__villages_mushroom",
+   "chunk_count": 5
+  }
+ }
 }

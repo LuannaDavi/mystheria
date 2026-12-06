@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "born_in_chaos_v1:grave_the_gentleman_frog",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 53,
+  "separation": 5,
+  "salt": 40669500,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/born_in_chaos_v1__grave_the_gentleman_frog",
+   "chunk_count": 3
+  }
+ }
+}

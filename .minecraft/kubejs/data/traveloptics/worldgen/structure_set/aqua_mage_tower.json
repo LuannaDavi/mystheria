@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "traveloptics:aqua_mage_tower",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 1248360482,
+  "spacing": 35,
+  "separation": 11,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/traveloptics__aqua_mage_tower",
+   "chunk_count": 3
+  }
+ }
+}

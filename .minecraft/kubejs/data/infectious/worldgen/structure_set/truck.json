@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "infectious:truck",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 120,
-    "separation": 55,
-    "salt": 862999536,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "infectious:truck",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 106,
+  "separation": 48,
+  "salt": 862999536,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/infectious__truck",
+   "chunk_count": 3
+  }
+ }
 }

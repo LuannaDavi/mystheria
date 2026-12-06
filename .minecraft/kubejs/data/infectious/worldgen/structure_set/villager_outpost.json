@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "infectious:villager_outpost",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 140,
-    "separation": 70,
-    "salt": 199811984,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "infectious:villager_outpost",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 129,
+  "separation": 64,
+  "salt": 199811984,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/infectious__villager_outpost",
+   "chunk_count": 5
+  }
+ }
 }

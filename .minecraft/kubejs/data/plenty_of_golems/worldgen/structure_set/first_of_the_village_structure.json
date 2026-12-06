@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "plenty_of_golems:first_of_the_village_structure",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 142,
-    "separation": 64,
-    "salt": 1205896115,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "plenty_of_golems:first_of_the_village_structure",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 125,
+  "separation": 56,
+  "salt": 1205896115,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/plenty_of_golems__first_of_the_village_structure",
+   "chunk_count": 3
+  }
+ }
 }

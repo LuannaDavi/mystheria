@@ -1,38 +1,42 @@
 {
-  "structures": [
-    {
-      "structure": "dungeons_arise:fishing_hut",
-      "weight": 1
-    },
-    {
-      "structure": "dungeons_arise:wishing_well",
-      "weight": 1
-    },
-    {
-      "structure": "dungeons_arise:jungle_tree_house",
-      "weight": 1
-    },
-    {
-      "structure": "dungeons_arise:bathhouse",
-      "weight": 2
-    },
-    {
-      "structure": "dungeons_arise:abandoned_temple",
-      "weight": 1
-    },
-    {
-      "structure": "dungeons_arise:lighthouse",
-      "weight": 2
-    }
-  ],
-  "placement": {
-    "salt": 342415935,
-    "spacing": 112,
-    "separation": 50,
-    "type": "minecraft:random_spread",
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "dungeons_arise:fishing_hut",
+   "weight": 1
+  },
+  {
+   "structure": "dungeons_arise:wishing_well",
+   "weight": 1
+  },
+  {
+   "structure": "dungeons_arise:jungle_tree_house",
+   "weight": 1
+  },
+  {
+   "structure": "dungeons_arise:bathhouse",
+   "weight": 2
+  },
+  {
+   "structure": "dungeons_arise:abandoned_temple",
+   "weight": 1
+  },
+  {
+   "structure": "dungeons_arise:lighthouse",
+   "weight": 2
   }
+ ],
+ "placement": {
+  "salt": 342415935,
+  "spacing": 99,
+  "separation": 44,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/dungeons_arise__minor_structures",
+   "chunk_count": 3
+  }
+ }
 }

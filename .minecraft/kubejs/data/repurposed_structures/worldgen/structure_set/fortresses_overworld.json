@@ -1,14 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "repurposed_structures:fortress_jungle",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "salt": 1694767080,
-    "spacing": 160,
-    "separation": 83
+ "structures": [
+  {
+   "structure": "repurposed_structures:fortress_jungle",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 1694767080,
+  "spacing": 141,
+  "separation": 73,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/repurposed_structures__fortresses_overworld",
+   "chunk_count": 4
+  }
+ }
 }

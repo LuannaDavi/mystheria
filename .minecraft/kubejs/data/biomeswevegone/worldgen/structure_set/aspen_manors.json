@@ -1,22 +1,26 @@
 {
-  "placement": {
-    "type": "minecraft:random_spread",
-    "salt": 372893981,
-    "separation": 40,
-    "spacing": 88,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "biomeswevegone:aspen_manor_1",
+   "weight": 1
   },
-  "structures": [
-    {
-      "structure": "biomeswevegone:aspen_manor_1",
-      "weight": 1
-    },
-    {
-      "structure": "biomeswevegone:aspen_manor_2",
-      "weight": 1
-    }
-  ]
+  {
+   "structure": "biomeswevegone:aspen_manor_2",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 372893981,
+  "separation": 35,
+  "spacing": 77,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/biomeswevegone__aspen_manors",
+   "chunk_count": 4
+  }
+ }
 }

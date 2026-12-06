@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "companions:companions_babayaga",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 168272323,
+  "spacing": 35,
+  "separation": 9,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/companions__companions_babayaga",
+   "chunk_count": 3
+  }
+ }
+}

@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "goblins_tyranny:goblinscamp",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "spacing": 35,
-    "separation": 20,
-    "salt": 1519374798,
-    "super_exclusion_zone": {
-      "other_set": "#repurposed_structures:villages_only_avoid",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "goblins_tyranny:goblinscamp",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 31,
+  "separation": 18,
+  "salt": 1519374798,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/goblins_tyranny__goblinscamp",
+   "chunk_count": 5
+  }
+ }
 }

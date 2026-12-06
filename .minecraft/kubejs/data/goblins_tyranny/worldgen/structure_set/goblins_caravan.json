@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "goblins_tyranny:goblins_caravan",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "spacing": 30,
-    "separation": 15,
-    "salt": 1937604403,
-    "super_exclusion_zone": {
-      "other_set": "#repurposed_structures:villages_only_avoid",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "goblins_tyranny:goblins_caravan",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 26,
+  "separation": 13,
+  "salt": 1937604403,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/goblins_tyranny__goblins_caravan",
+   "chunk_count": 5
+  }
+ }
 }

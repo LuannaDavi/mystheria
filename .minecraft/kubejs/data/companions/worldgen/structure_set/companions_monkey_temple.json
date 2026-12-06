@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "companions:companions_monkey_temple",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 987654321,
+  "spacing": 44,
+  "separation": 18,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/companions__companions_monkey_temple",
+   "chunk_count": 3
+  }
+ }
+}

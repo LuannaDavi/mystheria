@@ -1,58 +1,62 @@
 {
-  "structures": [
-    {
-      "structure": "repurposed_structures:village_badlands",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:village_bamboo",
-      "weight": 4
-    },
-    {
-      "structure": "repurposed_structures:village_birch",
-      "weight": 4
-    },
-    {
-      "structure": "repurposed_structures:village_cherry",
-      "weight": 4
-    },
-    {
-      "structure": "repurposed_structures:village_dark_forest",
-      "weight": 4
-    },
-    {
-      "structure": "repurposed_structures:village_giant_taiga",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:village_jungle",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:village_mountains",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:village_oak",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:village_swamp",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:village_ocean",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "salt": 608450500,
-    "spacing": 30,
-    "separation": 15,
-    "super_exclusion_zone": {
-      "other_set": "#repurposed_structures:overworld_all_custom_structures_avoid",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "repurposed_structures:village_badlands",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:village_bamboo",
+   "weight": 4
+  },
+  {
+   "structure": "repurposed_structures:village_birch",
+   "weight": 4
+  },
+  {
+   "structure": "repurposed_structures:village_cherry",
+   "weight": 4
+  },
+  {
+   "structure": "repurposed_structures:village_dark_forest",
+   "weight": 4
+  },
+  {
+   "structure": "repurposed_structures:village_giant_taiga",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:village_jungle",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:village_mountains",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:village_oak",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:village_swamp",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:village_ocean",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 608450500,
+  "spacing": 26,
+  "separation": 13,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/repurposed_structures__villages_overworld",
+   "chunk_count": 5
+  }
+ }
 }

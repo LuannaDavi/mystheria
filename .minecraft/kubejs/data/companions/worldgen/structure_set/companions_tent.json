@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "companions:companions_tent",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 2143658709,
+  "spacing": 26,
+  "separation": 4,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/companions__companions_tent",
+   "chunk_count": 3
+  }
+ }
+}

@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "infectious:trader_house_undead_collector",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 100,
-    "separation": 45,
-    "salt": 1133056142,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "infectious:trader_house_undead_collector",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 88,
+  "separation": 40,
+  "salt": 1133056142,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/infectious__trader_house_undead_collector",
+   "chunk_count": 3
+  }
+ }
 }

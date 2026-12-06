@@ -1,14 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "irons_spellbooks:ancient_battleground",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "salt": 1111569999,
-    "spacing": 75,
-    "separation": 35,
-    "type": "minecraft:random_spread"
+ "structures": [
+  {
+   "structure": "irons_spellbooks:ancient_battleground",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "salt": 1111569999,
+  "spacing": 66,
+  "separation": 31,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/irons_spellbooks__ancient_battleground",
+   "chunk_count": 4
+  }
+ }
 }

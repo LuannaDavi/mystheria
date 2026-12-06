@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "infectious:green_tank",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 95,
-    "separation": 45,
-    "salt": 1731441052,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "infectious:green_tank",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 84,
+  "separation": 40,
+  "salt": 1731441052,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/infectious__green_tank",
+   "chunk_count": 3
+  }
+ }
 }

@@ -1,34 +1,42 @@
 {
-  "placement": {
-    "type": "minecraft:random_spread",
-    "salt": 437845874,
-    "separation": 8,
-    "spacing": 28
+ "structures": [
+  {
+   "structure": "biomeswevegone:village/forgotten",
+   "weight": 1
   },
-  "structures": [
-    {
-      "structure": "biomeswevegone:village/forgotten",
-      "weight": 1
-    },
-    {
-      "structure": "biomeswevegone:village/skyris",
-      "weight": 1
-    },
-    {
-      "structure": "biomeswevegone:village/salem",
-      "weight": 1
-    },
-    {
-      "structure": "biomeswevegone:village/red_rock",
-      "weight": 1
-    },
-    {
-      "structure": "biomeswevegone:village/pumpkin_patch",
-      "weight": 1
-    },
-    {
-      "structure": "biomeswevegone:village/swamp",
-      "weight": 1
-    }
-  ]
+  {
+   "structure": "biomeswevegone:village/skyris",
+   "weight": 1
+  },
+  {
+   "structure": "biomeswevegone:village/salem",
+   "weight": 1
+  },
+  {
+   "structure": "biomeswevegone:village/red_rock",
+   "weight": 1
+  },
+  {
+   "structure": "biomeswevegone:village/pumpkin_patch",
+   "weight": 1
+  },
+  {
+   "structure": "biomeswevegone:village/swamp",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 437845874,
+  "separation": 7,
+  "spacing": 25,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/biomeswevegone__villages",
+   "chunk_count": 5
+  }
+ }
 }

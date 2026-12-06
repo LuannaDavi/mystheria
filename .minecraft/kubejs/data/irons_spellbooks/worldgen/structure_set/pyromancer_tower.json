@@ -1,14 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "irons_spellbooks:pyromancer_tower",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "salt": 1512684,
-    "spacing": 125,
-    "separation": 75,
-    "type": "minecraft:random_spread"
+ "structures": [
+  {
+   "structure": "irons_spellbooks:pyromancer_tower",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "salt": 1512684,
+  "spacing": 110,
+  "separation": 66,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/irons_spellbooks__pyromancer_tower",
+   "chunk_count": 3
+  }
+ }
 }

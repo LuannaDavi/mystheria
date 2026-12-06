@@ -1,34 +1,42 @@
 {
-  "structures": [
-    {
-      "structure": "repurposed_structures:witch_hut_oak",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:witch_hut_taiga",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:witch_hut_birch",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:witch_hut_dark_forest",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:witch_hut_giant_tree_taiga",
-      "weight": 1
-    },
-    {
-      "structure": "repurposed_structures:witch_hut_mangrove",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "salt": 2043830143,
-    "spacing": 170,
-    "separation": 93
+ "structures": [
+  {
+   "structure": "repurposed_structures:witch_hut_oak",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:witch_hut_taiga",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:witch_hut_birch",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:witch_hut_dark_forest",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:witch_hut_giant_tree_taiga",
+   "weight": 1
+  },
+  {
+   "structure": "repurposed_structures:witch_hut_mangrove",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 2043830143,
+  "spacing": 150,
+  "separation": 82,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/repurposed_structures__witch_huts_overworld",
+   "chunk_count": 3
+  }
+ }
 }

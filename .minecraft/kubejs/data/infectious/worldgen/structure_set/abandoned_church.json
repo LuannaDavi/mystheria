@@ -1,18 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "infectious:abandoned_church",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 130,
-    "separation": 60,
-    "salt": 535631554,
-    "exclusion_zone": {
-      "other_set": "minecraft:villages",
-      "chunk_count": 6
-    }
+ "structures": [
+  {
+   "structure": "infectious:abandoned_church",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 114,
+  "separation": 53,
+  "salt": 535631554,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/infectious__abandoned_church",
+   "chunk_count": 3
+  }
+ }
 }

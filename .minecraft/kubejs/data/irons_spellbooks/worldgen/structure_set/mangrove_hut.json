@@ -1,14 +1,22 @@
 {
-  "structures": [
-    {
-      "structure": "irons_spellbooks:mangrove_hut",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "salt": 169476080,
-    "spacing": 55,
-    "separation": 32,
-    "type": "minecraft:random_spread"
+ "structures": [
+  {
+   "structure": "irons_spellbooks:mangrove_hut",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "salt": 169476080,
+  "spacing": 48,
+  "separation": 28,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/irons_spellbooks__mangrove_hut",
+   "chunk_count": 3
+  }
+ }
 }
