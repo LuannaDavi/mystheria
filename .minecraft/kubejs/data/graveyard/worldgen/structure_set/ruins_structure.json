@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "graveyard:ruins",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 467108394,
+  "spacing": 45,
+  "separation": 33,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/graveyard__ruins_structure",
+   "chunk_count": 3
+  }
+ }
+}

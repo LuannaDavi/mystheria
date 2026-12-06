@@ -1,0 +1,27 @@
+{
+ "structures": [
+  {
+   "structure": "tconstruct:sky_slime_island",
+   "weight": 4
+  },
+  {
+   "structure": "tconstruct:clay_island",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "frequency": 0.5,
+  "salt": 14357800,
+  "separation": 4,
+  "spacing": 31,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/tconstruct__overworld_sky_island",
+   "chunk_count": 3
+  }
+ }
+}

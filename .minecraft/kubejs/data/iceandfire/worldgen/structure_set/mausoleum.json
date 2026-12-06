@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "iceandfire:mausoleum",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 14200531,
+  "spacing": 106,
+  "separation": 53,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/iceandfire__mausoleum",
+   "chunk_count": 3
+  }
+ }
+}

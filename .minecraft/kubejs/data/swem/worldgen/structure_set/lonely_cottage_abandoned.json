@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "swem:lonely_cottage_abandoned",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 123456789,
+  "separation": 88,
+  "spacing": 176,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/swem__lonely_cottage_abandoned",
+   "chunk_count": 3
+  }
+ }
+}

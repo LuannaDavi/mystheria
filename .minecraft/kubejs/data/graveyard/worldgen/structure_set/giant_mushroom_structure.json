@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "graveyard:giant_mushroom",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 365012356,
+  "spacing": 96,
+  "separation": 43,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/graveyard__giant_mushroom_structure",
+   "chunk_count": 3
+  }
+ }
+}

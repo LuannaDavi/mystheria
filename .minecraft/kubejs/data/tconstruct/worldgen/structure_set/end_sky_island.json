@@ -1,0 +1,23 @@
+{
+ "structures": [
+  {
+   "structure": "tconstruct:end_slime_island",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "frequency": 0.5,
+  "salt": 368963602,
+  "separation": 5,
+  "spacing": 22,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/tconstruct__end_sky_island",
+   "chunk_count": 3
+  }
+ }
+}

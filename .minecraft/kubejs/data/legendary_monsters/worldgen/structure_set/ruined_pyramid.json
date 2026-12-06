@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "legendary_monsters:ruined_pyramid",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 62,
+  "separation": 28,
+  "salt": 5792350,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/legendary_monsters__ruined_pyramid",
+   "chunk_count": 3
+  }
+ }
+}

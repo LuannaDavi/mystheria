@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "minecraft:mansion",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 141,
+  "separation": 36,
+  "salt": 10387319,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/minecraft__woodland_mansions",
+   "chunk_count": 4
+  }
+ }
+}

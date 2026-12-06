@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "graveyard:lich_prison",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 258195719,
+  "spacing": 338,
+  "separation": 152,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/graveyard__lich_prison_structure",
+   "chunk_count": 3
+  }
+ }
+}

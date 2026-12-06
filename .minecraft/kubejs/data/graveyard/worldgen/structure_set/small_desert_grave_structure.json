@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "graveyard:small_desert_grave",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 681236914,
+  "spacing": 56,
+  "separation": 26,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/graveyard__small_desert_grave_structure",
+   "chunk_count": 3
+  }
+ }
+}

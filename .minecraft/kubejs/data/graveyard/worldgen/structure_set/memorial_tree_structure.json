@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "graveyard:memorial_tree",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 529239621,
+  "spacing": 40,
+  "separation": 18,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/graveyard__memorial_tree_structure",
+   "chunk_count": 3
+  }
+ }
+}

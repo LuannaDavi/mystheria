@@ -1,0 +1,66 @@
+{
+ "structures": [
+  {
+   "structure": "minecolonies:medieval_birch_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:medieval_oak_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:medieval_spruce_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:medieval_dark_oak_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:asian_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:caledonia_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:lostmesacity_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:desertoasis_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:shire_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:incan_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:colonial_colony",
+   "weight": 1
+  },
+  {
+   "structure": "minecolonies:warpednetherlands_colony",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 1225566777,
+  "spacing": 84,
+  "separation": 40,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/minecolonies__empty_colony",
+   "chunk_count": 4
+  }
+ }
+}

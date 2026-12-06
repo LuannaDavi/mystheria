@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "wind_spellbooks:windmill",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 19637628,
+  "spacing": 75,
+  "separation": 44,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/wind_spellbooks__windmill",
+   "chunk_count": 3
+  }
+ }
+}

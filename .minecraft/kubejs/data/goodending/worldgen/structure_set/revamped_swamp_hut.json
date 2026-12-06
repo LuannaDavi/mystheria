@@ -1,0 +1,23 @@
+{
+ "structures": [
+  {
+   "structure": "goodending:revamped_swamp_hut",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 28,
+  "separation": 7,
+  "salt": 14357618,
+  "spread_type": "linear",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/goodending__revamped_swamp_hut",
+   "chunk_count": 3
+  }
+ }
+}

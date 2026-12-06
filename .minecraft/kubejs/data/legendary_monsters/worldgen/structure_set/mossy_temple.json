@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "legendary_monsters:mossy_temple",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 54,
+  "separation": 24,
+  "salt": 12381234,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/legendary_monsters__mossy_temple",
+   "chunk_count": 3
+  }
+ }
+}

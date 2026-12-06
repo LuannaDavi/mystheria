@@ -1,0 +1,24 @@
+{
+ "structures": [
+  {
+   "structure": "legendary_monsters:space_station",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "frequency": 0.75,
+  "frequency_reduction_method": "legacy_type_1",
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 97,
+  "separation": 66,
+  "salt": 8570437,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/legendary_monsters__space_station",
+   "chunk_count": 4
+  }
+ }
+}

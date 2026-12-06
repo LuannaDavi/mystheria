@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "block_factorys_bosses:underworld_arena",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 42,
+  "separation": 35,
+  "salt": 565960105,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/block_factorys_bosses__underworld_arena",
+   "chunk_count": 4
+  }
+ }
+}

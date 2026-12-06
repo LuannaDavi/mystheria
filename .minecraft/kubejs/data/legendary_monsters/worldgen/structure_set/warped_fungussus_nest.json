@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "legendary_monsters:warped_fungussus_nest",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 23,
+  "separation": 11,
+  "salt": 5546645,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/legendary_monsters__warped_fungussus_nest",
+   "chunk_count": 3
+  }
+ }
+}

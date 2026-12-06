@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "legendary_monsters:frostbitten_temple",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 58,
+  "separation": 26,
+  "salt": 6538645,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/legendary_monsters__frostbitten_temple",
+   "chunk_count": 3
+  }
+ }
+}

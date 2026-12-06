@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "legendary_monsters:lava_eater_spawn",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 22,
+  "separation": 11,
+  "salt": 435246,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/legendary_monsters__lava_eater_spawn",
+   "chunk_count": 3
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "illagerinvasion:labyrinth",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 169476079,
+  "separation": 23,
+  "spacing": 42,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 10
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/illagerinvasion__labyrinth",
+   "chunk_count": 3
+  }
+ }
+}

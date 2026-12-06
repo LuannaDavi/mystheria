@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "fdbosses:malkuth_arena",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 97896464,
+  "separation": 70,
+  "spacing": 88,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/fdbosses__malkuth_arena",
+   "chunk_count": 4
+  }
+ }
+}

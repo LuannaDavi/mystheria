@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "illagerinvasion:illusioner_tower",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 169476081,
+  "separation": 25,
+  "spacing": 37,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 10
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/illagerinvasion__illusioner_tower",
+   "chunk_count": 3
+  }
+ }
+}

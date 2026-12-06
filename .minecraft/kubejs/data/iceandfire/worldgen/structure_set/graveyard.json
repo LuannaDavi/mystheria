@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "iceandfire:graveyard",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 44712661,
+  "spacing": 88,
+  "separation": 44,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/iceandfire__graveyard",
+   "chunk_count": 3
+  }
+ }
+}

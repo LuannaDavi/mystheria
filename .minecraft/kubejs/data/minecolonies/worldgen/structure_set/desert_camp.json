@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "minecolonies:desert_camp",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 852963741,
+  "spacing": 48,
+  "separation": 22,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/minecolonies__desert_camp",
+   "chunk_count": 3
+  }
+ }
+}

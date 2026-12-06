@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "plenty_of_golems:obsidian_golem_structure",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 45,
+  "separation": 44,
+  "salt": 1965410440,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/plenty_of_golems__obsidian_golem_structure",
+   "chunk_count": 3
+  }
+ }
+}

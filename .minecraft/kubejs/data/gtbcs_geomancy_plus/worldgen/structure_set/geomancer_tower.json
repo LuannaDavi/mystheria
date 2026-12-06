@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "gtbcs_geomancy_plus:geomancer_tower",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "salt": 1249472182,
+  "spacing": 35,
+  "separation": 22,
+  "type": "integrated_api:advanced_random_spread",
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/gtbcs_geomancy_plus__geomancer_tower",
+   "chunk_count": 3
+  }
+ }
+}

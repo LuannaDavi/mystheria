@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "iceandfire:gorgon_temple",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 76489509,
+  "spacing": 97,
+  "separation": 48,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/iceandfire__gorgon_temple",
+   "chunk_count": 3
+  }
+ }
+}

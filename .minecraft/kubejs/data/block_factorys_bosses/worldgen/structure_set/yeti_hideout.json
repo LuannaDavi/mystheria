@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "block_factorys_bosses:yeti_hideout",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "spacing": 46,
+  "separation": 20,
+  "salt": 787478644,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/block_factorys_bosses__yeti_hideout",
+   "chunk_count": 3
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "graveyard:dead_tree",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 781897819,
+  "spacing": 79,
+  "separation": 39,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/graveyard__dead_tree_structure",
+   "chunk_count": 3
+  }
+ }
+}
