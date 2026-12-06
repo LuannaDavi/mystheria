@@ -9,6 +9,10 @@
       "text": "$(bold)Mowzie's Mobs$()$(br)Chefes e criaturas com mecânicas próprias."
     },
     {
+      "type": "patchouli:empty",
+      "draw_filler": true
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Ferrous Wroughtnaut$()$(br)Ele guarda câmaras subterrâneas. Só leva dano pelas costas e enquanto se recupera dos ataques: provoque os golpes, contorne e ataque. Solta o Machado e o Capacete Wrought, que nunca quebram. Machado: clique direito para golpe em arco; agachado + clique, onda de choque no chão."
     },
@@ -32,7 +36,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Umvuthi e as máscaras$()$(br)Umvuthi, o Sunbird (Sol Chief nos guias), lidera os Umvuthana. Dá para entrar no bosque disfarçado (\"Sneak into an Umvuthana grove in disguise\"). Máscaras: Fear dá Speed; Rage dá Haste; Misery dá Resistência; Bliss dá Jump Boost; Fury dá Força; Faith dá Health Boost. Sol Visage: com outra máscara na mão, direito invoca minions; direito em um minion o devolve à máscara."
+      "text": "$(bold)Umvuthi e as máscaras$()$(br)Umvuthi, o Sunbird, lidera os Umvuthana. Dá para entrar no bosque disfarçado (\"Sneak into an Umvuthana grove in disguise\"). Máscaras: Fear dá Speed; Rage dá Haste; Misery dá Resistência; Bliss dá Jump Boost; Fury dá Força; Faith dá Health Boost. Sol Visage: com outra máscara na mão, direito invoca minions; direito em um minion o devolve à máscara."
     },
     {
       "type": "patchouli:entity",
@@ -44,6 +48,10 @@
     {
       "type": "patchouli:text",
       "text": "$(bold)Sun's Blessing$()$(br)Item que concede a Bênção do Sol por alguns minutos (a contagem só começa quando usa uma habilidade). Mão vazia: direito no chão = Sunstrike (raio do céu); agachado + esquerdo = Solar Flare (afasta inimigos); agachado + direito = Solar Beam (gasta minutos); Supernova."
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": true
     },
     {
       "type": "patchouli:text",
@@ -64,6 +72,10 @@
       "offset": 0.0
     },
     {
+      "type": "patchouli:empty",
+      "draw_filler": true
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Grottol, Bluff e Sculptor$()$(br)Grottol: matar com picareta de Fortune ou de Silk Touch tem conquistas. Bluff Rod: repara itens de Geomancia, ou entregue ao Sculptor para começar o desafio. Quem cair no desafio morre. Staff do Sculptor: cria três pedras que disparam após um atraso, na direção em que você olha."
     },
@@ -80,6 +92,10 @@
       "name": "Tongbi, o Sculptor",
       "scale": 0.6,
       "offset": 0.0
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": true
     },
     {
       "type": "patchouli:text",

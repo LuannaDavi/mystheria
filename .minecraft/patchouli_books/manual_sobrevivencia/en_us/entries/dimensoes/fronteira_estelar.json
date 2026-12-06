@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Ad Astra$()$(br)Foguetes, planetas e sobrevivência no espaço. Este texto resume o guia do próprio mod, o Astrodux, cuja receita aparece na página seguinte."
+      "text": "$(bold)Ad Astra$()$(br)Foguetes, planetas e sobrevivência no espaço. O mod tem um guia próprio, o Astrodux, cuja receita aparece na página seguinte."
     },
     {
       "type": "patchouli:crafting",

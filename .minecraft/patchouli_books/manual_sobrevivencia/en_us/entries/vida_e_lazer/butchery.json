@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Butchery$()$(br)Abate de animais de verdade: carcaças, sangue, couro curtido e carne processada. Aqui as páginas respondem às dúvidas na ordem em que elas aparecem. Texto baseado no Guia do Açougueiro do próprio mod."
+      "text": "$(bold)Butchery$()$(br)Abate de animais de verdade: carcaças, sangue, couro curtido e carne processada."
     },
     {
       "type": "patchouli:text",

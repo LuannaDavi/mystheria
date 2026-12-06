@@ -150,7 +150,7 @@ key_key.hpm.cannon_right:key.keyboard.j
 key_key.hpm.fire_mortar_key:key.keyboard.h
 key_key.goblins_tyranny.jump_boost:key.keyboard.b
 key_key.toms_storage.open_terminal:key.keyboard.keypad.decimal
-key_key.recruits.command_screen_key:key.keyboard.c
+key_key.recruits.command_screen_key:key.keyboard.apostrophe
 key_key.recruits.team_screen_key:key.keyboard.u
 key_key.recruits.map_screen_key:key.keyboard.m
 key_key.emotecraft.fastchoose:key.keyboard.keypad.subtract

@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Twilight Forest$()$(br)Uma floresta mágica e misteriosa. O mod não traz livro-guia próprio; este resumo usa as descrições das conquistas (advancements) dele, que formam a ordem de progressão. Nomes de chefes e itens aparecem como lacunas nessas conquistas, então não os nomeio aqui."
+      "text": "$(bold)Twilight Forest$()$(br)Uma floresta mágica e misteriosa. As conquistas do mod formam a ordem de progressão."
     },
     {
       "type": "patchouli:text",
@@ -31,6 +31,10 @@
     {
       "type": "patchouli:crafting",
       "recipe": "twilightforest:maze_map"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": true
     },
     {
       "type": "patchouli:text",

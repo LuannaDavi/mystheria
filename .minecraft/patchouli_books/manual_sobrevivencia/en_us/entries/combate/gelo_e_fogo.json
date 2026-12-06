@@ -82,6 +82,10 @@
       "text": "$(bold)Armaduras$()$(br)As Escamas de Dragão dão mais proteção contra o sopro de dragão. O Dragonsteel também tem armadura para dragões (cabeça, pescoço, corpo e cauda)."
     },
     {
+      "type": "patchouli:empty",
+      "draw_filler": true
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Criaturas amigáveis$()$(br)Hipogrifo: soltar patas de coelho perto dele o doma.$(br)Pixie: soltar bolo perto dela faz amizade; um frasco prende uma pixie para coletar pó.$(br)Hipocampo: alimente-o com alga.$(br)Anfítero: derrube-o a tiros e monte nele.$(br)Cocatriz: doma-se a partir do ovo ou encarando-a repetidamente."
     },
@@ -123,6 +127,10 @@
       "name": "Hidra",
       "scale": 0.35,
       "offset": 0.0
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": true
     },
     {
       "type": "patchouli:text",

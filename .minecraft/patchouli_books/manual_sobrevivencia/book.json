@@ -1,8 +1,9 @@
 {
-  "name": "Manual de Mysthéria",
+  "name": "Mysthéria",
   "landing_text": "Guia dos sistemas de Mysthéria: um capítulo por mod, com as receitas e as dúvidas que mais aparecem no jogo.",
   "icon": "minecraft:book",
   "model": "patchouli:book_red",
   "show_progress": false,
-  "dont_generate_book": false
+  "dont_generate_book": false,
+  "subtitle": "Manual do Aventureiro"
 }

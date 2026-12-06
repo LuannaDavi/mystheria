@@ -42,6 +42,10 @@
       "text": "$(bold)Masmorras e chaves$()$(br)Cada chefe tem uma masmorra com um Keystone: reúna 4 chaves iguais dos baús e clique no Keystone para invocar o chefe. Gatekeeper vende chaves: Blinding (6 livros + 1 esmeralda); Nature (6 Nature Stone + 16 mudas Starlit, depois do Summoner); Poison (6 Poison Stone + 16 olhos de aranha, depois do Alchemist). Keystones não funcionam em Pacífico."
     },
     {
+      "type": "patchouli:empty",
+      "draw_filler": true
+    },
+    {
       "type": "patchouli:text",
       "text": "$(bold)Ordem dos chefes$()$(br)Everbright: Summoner (350 HP, invoca lacaios), depois Starlit Crusher (500 HP, 10 de armadura, sem knockback). Everdawn: Alchemist (500 HP, ataca à distância), depois Arachnarch (500 HP, 6 de armadura, veneno)."
     },
@@ -72,6 +76,10 @@
       "name": "Arachnarch",
       "scale": 0.4,
       "offset": 0.0
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": true
     },
     {
       "type": "patchouli:text",
