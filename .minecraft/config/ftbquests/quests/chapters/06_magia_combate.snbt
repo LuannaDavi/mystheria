@@ -70,8 +70,8 @@
 				type: "item"
 			}]
 			title: "Arquétipo Mágico"
-			x: -1.5d
-			y: 3d
+			x: 2d
+			y: 0d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -123,8 +123,8 @@
 				}
 			]
 			title: "Segundo Grau"
-			x: 1.5d
-			y: -3d
+			x: 4.5d
+			y: 0d
 		}
 		{
 			dependencies: ["25044E0CCB54F0B9"]
@@ -175,8 +175,8 @@
 				}
 			]
 			title: "Mestre de Múltiplas Escolas"
-			x: -5.5d
-			y: -3d
+			x: 6.5d
+			y: 0d
 		}
 		{
 			dependencies: ["7AF8D83397895DEA"]
@@ -229,8 +229,8 @@
 				}
 			]
 			title: "Magia Celestial"
-			x: 4.5d
-			y: -8d
+			x: 8.5d
+			y: 0d
 		}
 		{
 			dependencies: ["51914A33EF674D78"]
@@ -265,8 +265,8 @@
 				type: "item"
 			}]
 			title: "Maestria nas Artes"
-			x: 5.5d
-			y: 3d
+			x: 11d
+			y: 0d
 		}
 		{
 			dependencies: ["30AD12B86D097D1F"]
@@ -313,8 +313,8 @@
 				}
 			]
 			title: "Caçador de Relíquias"
-			x: 10.5d
-			y: 6d
+			x: 13d
+			y: 0d
 		}
 		{
 			dependencies: ["0F661DE87FAB8E45"]
@@ -366,8 +366,8 @@
 				}
 			]
 			title: "Arqueólogo Amador"
-			x: -10.5d
-			y: -6d
+			x: -2d
+			y: 0d
 		}
 		{
 			dependencies: ["4D00000000000049", "5090DF98972CA3FF"]
@@ -414,8 +414,8 @@
 				type: "item"
 			}]
 			title: "Lua de Sangue"
-			x: -7.5d
-			y: -13d
+			x: -4.5d
+			y: 0d
 		}
 		{
 			dependencies: ["4D0000000000003F", "5090DF98972CA3FF"]
@@ -457,7 +457,7 @@
 				type: "item"
 			}]
 			title: "Criador de Golems"
-			x: 15d
+			x: -6.5d
 			y: 0d
 		}
 		{
@@ -509,8 +509,8 @@
 				type: "item"
 			}]
 			title: "Armadura Celestial"
-			x: -3d
-			y: 5.5d
+			x: -8.5d
+			y: 0d
 		}
 		{
 			dependencies: ["4D00000000000090"]
@@ -562,8 +562,8 @@
 				type: "advancement"
 			}]
 			title: "Frostbound"
-			x: 3d
-			y: -5.5d
+			x: -11d
+			y: 0d
 		}
 		{
 			dependencies: ["4D0000000000003B"]
@@ -610,8 +610,8 @@
 				type: "advancement"
 			}]
 			title: "Solaris"
-			x: 8d
-			y: 4.5d
+			x: -13d
+			y: 0d
 		}
 		{
 			dependencies: ["4D0000000000001B"]
@@ -661,8 +661,8 @@
 				type: "advancement"
 			}]
 			title: "Aquaflora"
-			x: -8d
-			y: -4.5d
+			x: 0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["1B7C2AAA102785A3"]
@@ -709,8 +709,8 @@
 				type: "advancement"
 			}]
 			title: "Breezebreaker"
-			x: -6d
-			y: 10.5d
+			x: 0d
+			y: 5d
 		}
 		{
 			dependencies: ["32B776698697A5FD"]
@@ -757,7 +757,7 @@
 				type: "advancement"
 			}]
 			title: "Crescentia"
-			x: -4.5d
+			x: 0d
 			y: 8d
 		}
 		{
@@ -810,8 +810,8 @@
 				type: "advancement"
 			}]
 			title: "§4§lKeres"
-			x: 7.5d
-			y: 13d
+			x: 0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["4D0000000000002E"]
@@ -859,8 +859,8 @@
 				type: "advancement"
 			}]
 			title: "Poltergeist"
-			x: 6d
-			y: -10.5d
+			x: 0d
+			y: 13d
 		}
 		{
 			dependencies: ["4D00000000000049", "5090DF98972CA3FF"]
@@ -908,8 +908,8 @@
 				type: "advancement"
 			}]
 			title: "§b§lRainfall Serenity"
-			x: -15d
-			y: 0d
+			x: 0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["5090DF98972CA3FF", "4D0000000000003F"]
@@ -948,8 +948,8 @@
 				type: "advancement"
 			}]
 			title: "O Poder Supernal"
-			x: -7.5d
-			y: 13d
+			x: 0d
+			y: -5d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -994,8 +994,8 @@
 				}
 			]
 			title: "Feitiçaria a Serviço da Colônia"
-			x: 3d
-			y: 1.5d
+			x: 0d
+			y: -10.5d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -1079,8 +1079,8 @@
 				}
 			]
 			title: "Biblioteca Viva"
-			x: -3d
-			y: -1.5d
+			x: 0d
+			y: -13d
 		}
 	]
 	title: "§cMagia de Batalha"

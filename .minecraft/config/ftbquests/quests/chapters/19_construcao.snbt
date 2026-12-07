@@ -71,8 +71,8 @@
 				type: "item"
 			}]
 			title: "Sincronia Perfeita"
-			x: -6.5d
-			y: -6.5d
+			x: 0d
+			y: -12d
 		}
 		{
 			dependencies: ["5758A4A9B1E216E6"]
@@ -111,8 +111,8 @@
 				type: "item"
 			}]
 			title: "Calor do Lar"
-			x: 4.5d
-			y: -11.5d
+			x: 2.5d
+			y: -10d
 		}
 		{
 			dependencies: ["466084FA61CB5F76"]
@@ -156,8 +156,8 @@
 				type: "item"
 			}]
 			title: "Galeria de Arte"
-			x: 3.5d
-			y: 8.5d
+			x: 4.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["362EF6E0DA903C6A"]
@@ -197,8 +197,8 @@
 				}
 			]
 			title: "Mobília de Verdade"
-			x: -3d
-			y: 0d
+			x: 7d
+			y: -6.5d
 		}
 		{
 			dependencies: ["362EF6E0DA903C6A"]
@@ -238,8 +238,8 @@
 				}
 			]
 			title: "Suplementos do Cotidiano"
-			x: 3d
-			y: 1d
+			x: 9.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["362EF6E0DA903C6A"]
@@ -280,8 +280,8 @@
 				}
 			]
 			title: "Blocos Camuflados"
-			x: 1d
-			y: -3d
+			x: 12d
+			y: -2.5d
 		}
 		{
 			dependencies: ["20D11960C2D07DBD"]
@@ -321,7 +321,7 @@
 				}
 			]
 			title: "Jardim Exagerado"
-			x: 6d
+			x: 12d
 			y: 0d
 		}
 		{
@@ -355,8 +355,8 @@
 				type: "item"
 			}]
 			title: "Vitrine de Cartas"
-			x: -4.5d
-			y: 4.5d
+			x: 12d
+			y: 3d
 		}
 		{
 			dependencies: ["573219C1DF103036"]
@@ -396,8 +396,8 @@
 				}
 			]
 			title: "Cozinha Funcional"
-			x: -4.5d
-			y: -4.5d
+			x: 12d
+			y: 6d
 		}
 		{
 			dependencies: ["20D11960C2D07DBD"]
@@ -442,8 +442,8 @@
 				}
 			]
 			title: "Estilo Oriental"
-			x: 2.5d
-			y: 5.5d
+			x: 12d
+			y: 9d
 		}
 		{
 			dependencies: ["3AF369A8998BB993"]
@@ -483,8 +483,8 @@
 				}
 			]
 			title: "Defesas Baratas"
-			x: 2.5d
-			y: -5.5d
+			x: 9d
+			y: 9.5d
 		}
 		{
 			dependencies: ["214E815314E717FE"]
@@ -517,8 +517,8 @@
 				type: "item"
 			}]
 			title: "Formas Impossíveis"
-			x: 3.5d
-			y: -8.5d
+			x: 6d
+			y: 9.5d
 		}
 		{
 			dependencies: ["7B6DE0C2227CFC79"]
@@ -558,8 +558,8 @@
 				}
 			]
 			title: "Travessias Elegantes"
-			x: 9d
-			y: 0d
+			x: 3d
+			y: 9.5d
 		}
 		{
 			dependencies: ["26138E27B9C0DBB1"]
@@ -599,8 +599,8 @@
 				}
 			]
 			title: "Madeira Tropical"
-			x: -6.5d
-			y: 6.5d
+			x: 0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["18C8DBFAADE60F7E"]
@@ -665,8 +665,8 @@
 				}
 			]
 			title: "Curiosidades da Casa"
-			x: -8.5d
-			y: 8.5d
+			x: -3d
+			y: 9.5d
 		}
 		{
 			dependencies: ["0AE8B69949961B62", "26633316F23357DB"]
@@ -734,8 +734,8 @@
 				}
 			]
 			title: "Experimentos Duvidosos"
-			x: 14d
-			y: 6d
+			x: -6d
+			y: 9.5d
 		}
 		{
 			dependencies: ["27D0647DB9C5D3AA", "26633316F23357DB"]
@@ -804,8 +804,8 @@
 				}
 			]
 			title: "Sala de Troféus"
-			x: -14d
-			y: -6d
+			x: -9d
+			y: 9.5d
 		}
 		{
 			dependencies: ["26633316F23357DB", "27D0647DB9C5D3AA"]
@@ -867,8 +867,8 @@
 				}
 			]
 			title: "Móveis pra Casa de Verdade"
-			x: 6d
-			y: -14d
+			x: -12d
+			y: 9d
 		}
 		{
 			dependencies: ["59D4BC0EEFB0C725", "71ABB4C1959BD6BC"]
@@ -930,7 +930,7 @@
 				}
 			]
 			title: "Casa Moderna"
-			x: -14d
+			x: -12d
 			y: 6d
 		}
 		{
@@ -988,8 +988,8 @@
 				}
 			]
 			title: "Cozinha Industrial"
-			x: -6d
-			y: -14d
+			x: -12d
+			y: 3d
 		}
 		{
 			dependencies: ["59D4BC0EEFB0C725", "71ABB4C1959BD6BC"]
@@ -1044,8 +1044,8 @@
 				}
 			]
 			title: "Pizzaria Caseira"
-			x: -6d
-			y: 14d
+			x: -12d
+			y: 0d
 		}
 		{
 			dependencies: ["0AE8B69949961B62", "26633316F23357DB"]
@@ -1102,8 +1102,8 @@
 				}
 			]
 			title: "Um Mineral Novo: Calcite"
-			x: 14d
-			y: -6d
+			x: -12d
+			y: -2.5d
 		}
 		{
 			dependencies: ["71ABB4C1959BD6BC", "59D4BC0EEFB0C725"]
@@ -1159,8 +1159,8 @@
 				}
 			]
 			title: "Telhados e Detalhes do Mundo"
-			x: 6d
-			y: 14d
+			x: -9.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["198FAF7750C6FD0A"]
@@ -1213,8 +1213,8 @@
 				}
 			]
 			title: "Reforma da Casa"
-			x: 12d
-			y: 0d
+			x: -7d
+			y: -6.5d
 		}
 		{
 			dependencies: ["07FC9C400F829FAF"]
@@ -1266,8 +1266,8 @@
 				}
 			]
 			title: "Toque de Modernidade"
-			x: 4.5d
-			y: 11.5d
+			x: -4.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["5F0E9807B505442B"]
@@ -1320,8 +1320,8 @@
 				}
 			]
 			title: "Cantaria Refinada"
-			x: -8.5d
-			y: -8.5d
+			x: -2.5d
+			y: -10d
 		}
 	]
 	title: "§1Construção e Decoração"

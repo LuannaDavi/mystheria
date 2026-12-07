@@ -82,8 +82,8 @@
 				type: "advancement"
 			}]
 			title: "Entre Mundos"
-			x: -3.5d
-			y: -1d
+			x: -8d
+			y: -13d
 		}
 		{
 			dependencies: ["2B700D5045AE1FE4"]
@@ -127,8 +127,8 @@
 				type: "advancement"
 			}]
 			title: "As Profundezas Flamejantes"
-			x: -4.5d
-			y: -5d
+			x: -5d
+			y: -13d
 		}
 		{
 			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
@@ -185,8 +185,8 @@
 				type: "advancement"
 			}]
 			title: "O Conquistador do Castelo"
-			x: -10.5d
-			y: 11.5d
+			x: -2d
+			y: -13d
 		}
 		{
 			dependencies: ["2274CAC82D4AFD1D"]
@@ -231,8 +231,8 @@
 				}
 			]
 			title: "Dunas do Inferno"
-			x: -8.5d
-			y: 4.5d
+			x: 1d
+			y: -13d
 		}
 		{
 			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
@@ -282,8 +282,8 @@
 				type: "advancement"
 			}]
 			title: "Explorador do Nether"
-			x: -14d
-			y: 7d
+			x: 4d
+			y: -13d
 		}
 		{
 			dependencies: ["4BFC08B7435FE016"]
@@ -334,8 +334,8 @@
 				}
 			]
 			title: "A Fortaleza do Nether"
-			x: 3.5d
-			y: 5.5d
+			x: 7d
+			y: -13d
 		}
 		{
 			dependencies: ["5CACDAEC4BC31CFC"]
@@ -391,8 +391,8 @@
 				}
 			]
 			title: "Bastião dos Piglins"
-			x: 0d
-			y: 9.5d
+			x: 8d
+			y: -11d
 		}
 		{
 			dependencies: ["71DAC18FECC1211E"]
@@ -438,8 +438,8 @@
 				}
 			]
 			title: "Wither — O Chefe do Nether"
-			x: -2d
-			y: -9.5d
+			x: 8d
+			y: -8d
 		}
 		{
 			dependencies: ["78D3361C39EA6A95", "642555BCF7005DD0"]
@@ -494,8 +494,8 @@
 				}
 			]
 			title: "Netherite — O Material Supremo"
-			x: -8d
-			y: -13.5d
+			x: 8d
+			y: -5d
 		}
 		{
 			dependencies: ["3199159549C5704C"]
@@ -537,8 +537,8 @@
 				type: "advancement"
 			}]
 			title: "Templos das Quartz Flats"
-			x: 5d
-			y: -8d
+			x: 8d
+			y: -2d
 		}
 		{
 			dependencies: ["514AC446E1FEB418"]
@@ -590,8 +590,8 @@
 				}
 			]
 			title: "A Floresta Murcha"
-			x: 5.5d
-			y: -4d
+			x: 8d
+			y: 1d
 		}
 		{
 			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
@@ -635,8 +635,8 @@
 				type: "advancement"
 			}]
 			title: "O Inferno das Dunas Ardentes"
-			x: -15.5d
-			y: 1.5d
+			x: 8d
+			y: 4d
 		}
 		{
 			dependencies: ["78D3361C39EA6A95", "642555BCF7005DD0"]
@@ -674,8 +674,8 @@
 				type: "advancement"
 			}]
 			title: "Beacon — A Torre de Luz"
-			x: -15d
-			y: -4.5d
+			x: 8d
+			y: 7d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -722,8 +722,8 @@
 				type: "item"
 			}]
 			title: "Netherite Dourada"
-			x: 2d
-			y: 3d
+			x: 8d
+			y: 10d
 		}
 		{
 			dependencies: ["08D0000000000401"]
@@ -793,8 +793,8 @@
 				}
 			]
 			title: "Ruínas do Nether Antigo"
-			x: -11.5d
-			y: 5.5d
+			x: 8d
+			y: 13d
 		}
 		{
 			dependencies: ["07764185FA405C10"]
@@ -875,8 +875,8 @@
 				}
 			]
 			title: "Curiosidades do Nether Antigo"
-			x: -10d
-			y: -7.5d
+			x: 5d
+			y: 13d
 		}
 		{
 			dependencies: ["71DAC18FECC1211E"]
@@ -910,8 +910,8 @@
 				type: "advancement"
 			}]
 			title: "Aparições da Floresta Murcha"
-			x: -7.5d
-			y: -6d
+			x: 2d
+			y: 13d
 		}
 		{
 			dependencies: ["2B700D5045AE1FE4"]
@@ -946,8 +946,8 @@
 				type: "advancement"
 			}]
 			title: "Caçador de Cofres"
-			x: -6d
-			y: 3d
+			x: -1d
+			y: 13d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -982,8 +982,8 @@
 				type: "advancement"
 			}]
 			title: "Estourador de Ghasts"
-			x: 3d
-			y: -2d
+			x: -4d
+			y: 13d
 		}
 		{
 			dependencies: ["78D3361C39EA6A95"]
@@ -1020,8 +1020,8 @@
 				type: "advancement"
 			}]
 			title: "Não é Bem um Blaze"
-			x: -12.5d
-			y: -9.5d
+			x: -7d
+			y: 13d
 		}
 		{
 			dependencies: ["5CACDAEC4BC31CFC"]
@@ -1069,8 +1069,8 @@
 				}
 			]
 			title: "Vilas Ardentes"
-			x: 3.5d
-			y: 9d
+			x: -8d
+			y: 11d
 		}
 		{
 			dependencies: ["5CACDAEC4BC31CFC"]
@@ -1113,8 +1113,8 @@
 				}
 			]
 			title: "Cidade e Metrópole em Chamas"
-			x: 6.5d
-			y: 7d
+			x: -8d
+			y: 8d
 		}
 		{
 			dependencies: ["5CACDAEC4BC31CFC"]
@@ -1183,8 +1183,8 @@
 				}
 			]
 			title: "Templos do Fogo Eterno"
-			x: 8.5d
-			y: 4.5d
+			x: -8d
+			y: 5d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1239,8 +1239,8 @@
 				}
 			]
 			title: "Ruínas e Naufrágios na Lava"
-			x: -1.5d
-			y: 3.5d
+			x: -8d
+			y: 2d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1289,8 +1289,8 @@
 				}
 			]
 			title: "Postos Avançados Vermelhos"
-			x: 0.5d
-			y: -3.5d
+			x: -8d
+			y: -1d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1323,8 +1323,8 @@
 				type: "structure"
 			}]
 			title: "Monumento Afogado em Magma"
-			x: 3.5d
-			y: 0.5d
+			x: -8d
+			y: -4d
 		}
 		{
 			dependencies: ["3199159549C5704C"]
@@ -1355,8 +1355,8 @@
 				type: "structure"
 			}]
 			title: "Fortaleza Enterrada em Brasa"
-			x: 7.5d
-			y: -6d
+			x: -8d
+			y: -7d
 		}
 		{
 			dependencies: ["3199159549C5704C"]
@@ -1406,8 +1406,8 @@
 				}
 			]
 			title: "Minas nas Profundezas Vermelhas"
-			x: 9d
-			y: -2.5d
+			x: -8d
+			y: -10d
 		}
 	]
 	title: "§4§lO Nether e Suas Profundezas"

@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 7d
+			y: 6d
 		}
 		{
 			dependencies: ["0A47C17861C87C05"]
@@ -79,8 +79,8 @@
 				type: "advancement"
 			}]
 			title: "Além das Nuvens"
-			x: -15d
-			y: 2.5d
+			x: 9d
+			y: 1d
 		}
 		{
 			dependencies: ["19773EED111748D3"]
@@ -133,8 +133,8 @@
 				}
 			]
 			title: "Duas Faces do Céu"
-			x: 10.5d
-			y: -6d
+			x: 8d
+			y: -4d
 		}
 		{
 			dependencies: ["5E01C350E7050FE2", "474BD769AB883020"]
@@ -170,8 +170,8 @@
 				type: "advancement"
 			}]
 			title: "O Invocador do Everbright"
-			x: 10d
-			y: 11.5d
+			x: 5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["474BD769AB883020"]
@@ -226,8 +226,8 @@
 				}
 			]
 			title: "Minérios das Alturas"
-			x: 13d
-			y: -7.5d
+			x: 0d
+			y: -9d
 		}
 		{
 			dependencies: ["474BD769AB883020", "5E01C350E7050FE2"]
@@ -267,8 +267,8 @@
 				type: "advancement"
 			}]
 			title: "Destruidor de Estrelas"
-			x: 15d
-			y: 2.5d
+			x: -5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["474BD769AB883020", "5E01C350E7050FE2"]
@@ -306,8 +306,8 @@
 				type: "advancement"
 			}]
 			title: "O Alquimista do Crepúsculo"
-			x: 5d
-			y: -14.5d
+			x: -8d
+			y: -4d
 		}
 		{
 			dependencies: ["579018B31576D2D2"]
@@ -355,8 +355,8 @@
 				}
 			]
 			title: "Flora do Everbright"
-			x: 8d
-			y: 4.5d
+			x: -9d
+			y: 1d
 		}
 		{
 			dependencies: ["2AB773A920DD6229"]
@@ -396,8 +396,8 @@
 				type: "item"
 			}]
 			title: "Flora do Everdawn"
-			x: -3d
-			y: -8.5d
+			x: -7d
+			y: 6d
 		}
 		{
 			dependencies: ["483CD9B2575AA66C"]
@@ -435,8 +435,8 @@
 				type: "item"
 			}]
 			title: "Minerando Falsite"
-			x: 2d
-			y: 6d
+			x: 6d
+			y: 3d
 		}
 		{
 			dependencies: ["0A47C17861C87C05"]
@@ -498,8 +498,8 @@
 				}
 			]
 			title: "Armadura de Horizonite"
-			x: -13d
-			y: -7.5d
+			x: 7d
+			y: -1d
 		}
 		{
 			dependencies: ["5E01C350E7050FE2", "7D66ABD6AB7F09F1"]
@@ -552,8 +552,8 @@
 				}
 			]
 			title: "Os Arcos dos Mundos"
-			x: 0d
-			y: 15d
+			x: 4.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["2D7D6ABA22A1090F"]
@@ -612,8 +612,8 @@
 				}
 			]
 			title: "Gemas dos Dois Céus"
-			x: -12d
-			y: -2d
+			x: 0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["483CD9B2575AA66C"]
@@ -659,8 +659,8 @@
 				type: "advancement"
 			}]
 			title: "Golem Artificial"
-			x: -2d
-			y: -6d
+			x: -2.5d
+			y: -1d
 		}
 		{
 			dependencies: ["19773EED111748D3"]
@@ -699,8 +699,8 @@
 				type: "advancement"
 			}]
 			title: "Extermínio de Insetos"
-			x: 4d
-			y: 11.5d
+			x: -1.5d
+			y: 3d
 		}
 		{
 			dependencies: ["7D66ABD6AB7F09F1"]
@@ -758,8 +758,8 @@
 				}
 			]
 			title: "Armadura de Horizonite Completa"
-			x: -10d
-			y: 11.5d
+			x: 9d
+			y: -1d
 		}
 		{
 			dependencies: ["579018B31576D2D2"]
@@ -816,8 +816,8 @@
 				}
 			]
 			title: "Ferramentas de Diopside"
-			x: -9d
-			y: -1.5d
+			x: 2.5d
+			y: -1d
 		}
 		{
 			dependencies: ["0DFA071C8513FD4D"]
@@ -850,8 +850,8 @@
 				type: "item"
 			}]
 			title: "Torta de Bagas do Cometa"
-			x: 0d
-			y: 3d
+			x: 2.5d
+			y: 8d
 		}
 		{
 			dependencies: ["19773EED111748D3"]
@@ -882,8 +882,8 @@
 				type: "item"
 			}]
 			title: "Forja de Horizonite"
-			x: -8d
-			y: 9.5d
+			x: 5d
+			y: 5d
 		}
 	]
 	title: "§9Além das Nuvens"

@@ -76,8 +76,8 @@
 				type: "advancement"
 			}]
 			title: "Porta para o Fim"
-			x: -1.5d
-			y: 7.5d
+			x: 0d
+			y: -11d
 		}
 		{
 			dependencies: ["55FEE6A7AB6003C3"]
@@ -128,8 +128,8 @@
 				}
 			]
 			title: "O Fim Expandido"
-			x: 3.5d
-			y: -7d
+			x: 2d
+			y: -6d
 		}
 		{
 			dependencies: ["100DB72AEB2814D0"]
@@ -176,7 +176,7 @@
 			]
 			title: "Cristais do Fim"
 			x: 7d
-			y: -3d
+			y: -8.5d
 		}
 		{
 			dependencies: ["51BA47FB361AD997"]
@@ -221,8 +221,8 @@
 				type: "item"
 			}]
 			title: "Ruínas do Fim"
-			x: -6.5d
-			y: -4.5d
+			x: 5.5d
+			y: -3d
 		}
 		{
 			dependencies: ["55FEE6A7AB6003C3"]
@@ -289,8 +289,8 @@
 				type: "item"
 			}]
 			title: "A Ilha Renovada"
-			x: 5.5d
-			y: -5.5d
+			x: 11d
+			y: -2d
 		}
 		{
 			dependencies: ["0C092C2801D0D459"]
@@ -333,8 +333,8 @@
 				type: "advancement"
 			}]
 			title: "O Dragão do Fim"
-			x: 9d
-			y: 6d
+			x: 6.5d
+			y: 1d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -389,8 +389,8 @@
 				type: "advancement"
 			}]
 			title: "End Cities e Elytra"
-			x: 6.5d
-			y: 8.5d
+			x: 9.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["0C092C2801D0D459"]
@@ -442,8 +442,8 @@
 				}
 			]
 			title: "Shulkers e Caixas"
-			x: 10.5d
-			y: 2.5d
+			x: 4d
+			y: 5d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -481,8 +481,8 @@
 				type: "advancement"
 			}]
 			title: "Respirar o Dragão de Novo"
-			x: -10.5d
-			y: 2.5d
+			x: 0d
+			y: -3d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -549,8 +549,8 @@
 				}
 			]
 			title: "O Cristal Cobalto — Outer End"
-			x: -3.5d
-			y: 10d
+			x: 4d
+			y: 10.5d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -592,8 +592,8 @@
 				type: "advancement"
 			}]
 			title: "Além das Estrelas"
-			x: -6.5d
-			y: 8.5d
+			x: 0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -627,8 +627,8 @@
 				type: "advancement"
 			}]
 			title: "O Protetor do Fim"
-			x: -8d
-			y: -7.5d
+			x: -4d
+			y: 10.5d
 		}
 		{
 			dependencies: ["100DB72AEB2814D0"]
@@ -689,8 +689,8 @@
 				}
 			]
 			title: "Conjunto Completo: Rosa"
-			x: 7d
-			y: 3d
+			x: -4d
+			y: 5d
 		}
 		{
 			dependencies: ["100DB72AEB2814D0"]
@@ -748,8 +748,8 @@
 				}
 			]
 			title: "Conjunto Completo: Menta"
-			x: 8d
-			y: -0.5d
+			x: -9.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["55FEE6A7AB6003C3"]
@@ -814,8 +814,8 @@
 				}
 			]
 			title: "Fauna do Fim Distante"
-			x: 1.5d
-			y: -7.5d
+			x: -6.5d
+			y: 1d
 		}
 		{
 			dependencies: ["11DDBC23897B6A43"]
@@ -847,8 +847,8 @@
 				value: 1L
 			}]
 			title: "O Guardião de Púrpura"
-			x: 8d
-			y: -7.5d
+			x: -11d
+			y: -2d
 		}
 		{
 			dependencies: ["6D8D23FCEACD9E34"]
@@ -881,7 +881,7 @@
 				type: "item"
 			}]
 			title: "Lampiões de Cristal"
-			x: 1.5d
+			x: -5.5d
 			y: -3d
 		}
 		{
@@ -915,8 +915,8 @@
 				type: "item"
 			}]
 			title: "Bagas Cristalinas"
-			x: -3d
-			y: 1.5d
+			x: -7d
+			y: -8.5d
 		}
 		{
 			dependencies: ["6D8D23FCEACD9E34"]
@@ -949,8 +949,8 @@
 				type: "item"
 			}]
 			title: "Vidro do Fim"
-			x: 3d
-			y: 0.5d
+			x: -2d
+			y: -6d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -983,8 +983,8 @@
 				type: "structure"
 			}]
 			title: "Cidade Antiga Entre as Estrelas"
-			x: -5d
-			y: -9.5d
+			x: -8d
+			y: -13d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -1016,8 +1016,8 @@
 				type: "structure"
 			}]
 			title: "Naufrágio Flutuante no Vazio"
-			x: -11d
-			y: -1d
+			x: -5d
+			y: -13d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -1048,7 +1048,7 @@
 			}]
 			title: "Posto Avançado das Estrelas"
 			x: -2d
-			y: -10.5d
+			y: -13d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -1080,8 +1080,8 @@
 				type: "structure"
 			}]
 			title: "Pirâmide Suspensa"
-			x: 3.5d
-			y: 10d
+			x: 1d
+			y: -13d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -1113,8 +1113,8 @@
 				type: "structure"
 			}]
 			title: "Portal Quebrado do Fim"
-			x: 0d
-			y: 11d
+			x: 4d
+			y: -13d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -1146,8 +1146,8 @@
 				type: "structure"
 			}]
 			title: "Fortaleza Cristalina"
-			x: -9d
-			y: 6d
+			x: 7d
+			y: -13d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -1179,8 +1179,8 @@
 				type: "structure"
 			}]
 			title: "Minas do Fim"
-			x: -10d
-			y: -4.5d
+			x: -3.5d
+			y: -15d
 		}
 	]
 	title: "§8§lO Fim e Além"

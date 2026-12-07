@@ -80,8 +80,8 @@
 				type: "item"
 			}]
 			title: "Despertar Arcano"
-			x: -2.5d
-			y: 2d
+			x: 0d
+			y: -10d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -133,8 +133,8 @@
 				}
 			]
 			title: "Novato nas Artes"
-			x: 1.5d
-			y: -3d
+			x: -2.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -185,8 +185,8 @@
 				}
 			]
 			title: "Primeiros Feitiços"
-			x: 0d
-			y: 3d
+			x: -9.5d
+			y: -3d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -230,8 +230,8 @@
 				type: "item"
 			}]
 			title: "Reservatório de Mana"
-			x: -2.5d
-			y: -2d
+			x: -4d
+			y: 1d
 		}
 		{
 			dependencies: ["2C5D3B67C1EFF1FB"]
@@ -272,8 +272,8 @@
 				type: "item"
 			}]
 			title: "Aprendiz de Feiticeiro"
-			x: -7d
-			y: 5.5d
+			x: -6d
+			y: 8d
 		}
 		{
 			dependencies: ["0A49AADF0B80B170"]
@@ -322,7 +322,7 @@
 				}
 			]
 			title: "Familiar Mágico"
-			x: 5d
+			x: 0d
 			y: 4d
 		}
 		{
@@ -378,8 +378,8 @@
 				type: "item"
 			}]
 			title: "Mago Blindado"
-			x: -9d
-			y: -2d
+			x: 6d
+			y: 8d
 		}
 		{
 			dependencies: ["630407020DA1BA41"]
@@ -420,8 +420,8 @@
 				type: "item"
 			}]
 			title: "Arquimago"
-			x: 9d
-			y: -2d
+			x: 4d
+			y: 1d
 		}
 		{
 			dependencies: ["5F7BF09CC2D06605"]
@@ -472,8 +472,8 @@
 				}
 			]
 			title: "Torre do Arquimago"
-			x: -4d
-			y: -8.5d
+			x: 9.5d
+			y: -3d
 		}
 		{
 			dependencies: ["4D00000000000025"]
@@ -523,8 +523,8 @@
 				}
 			]
 			title: "Automação Arcana"
-			x: 7d
-			y: 5.5d
+			x: 2.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["4D00000000000020", "4D00000000000029"]
@@ -587,8 +587,8 @@
 				}
 			]
 			title: "§dO Arquimago Supremo"
-			x: -9.5d
-			y: 7.5d
+			x: 0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["4D00000000000011"]
@@ -640,8 +640,8 @@
 				}
 			]
 			title: "Ritual e Enfeitiçamento"
-			x: -2.5d
-			y: -5.5d
+			x: -1d
+			y: -1.5d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -702,8 +702,8 @@
 				}
 			]
 			title: "Vestes do Fogo"
-			x: 3d
-			y: 0.5d
+			x: -5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["4D0000000000000C"]
@@ -763,8 +763,8 @@
 				}
 			]
 			title: "Vestes da Água"
-			x: 0d
-			y: 6d
+			x: -3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["4D00000000000002"]
@@ -825,8 +825,8 @@
 				}
 			]
 			title: "Vestes da Terra"
-			x: -5d
-			y: 4d
+			x: 0d
+			y: 2d
 		}
 		{
 			dependencies: ["4D00000000000006"]
@@ -887,8 +887,8 @@
 				}
 			]
 			title: "Vestes do Ar"
-			x: 2.5d
-			y: -5.5d
+			x: 3d
+			y: 4.5d
 		}
 		{
 			dependencies: ["0A49AADF0B80B170"]
@@ -931,7 +931,7 @@
 				}
 			]
 			title: "Torres Elementais"
-			x: 6d
+			x: 5d
 			y: -1.5d
 		}
 		{
@@ -956,7 +956,7 @@
 				type: "item"
 			}]
 			title: "A Roda do Starbuncle"
-			x: -6d
+			x: 1d
 			y: -1.5d
 		}
 	]

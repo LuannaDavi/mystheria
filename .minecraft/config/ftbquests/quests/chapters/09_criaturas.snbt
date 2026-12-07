@@ -31,7 +31,7 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
+			x: 0.5d
 			y: 0d
 		}
 		{
@@ -117,8 +117,8 @@
 				}
 			]
 			title: "Batismo de Fogo"
-			x: 0.5d
-			y: -4d
+			x: -0.5d
+			y: -2d
 		}
 		{
 			dependencies: ["5B6F8092A2096A49"]
@@ -161,8 +161,8 @@
 				value: 1L
 			}]
 			title: "Filho do Caos"
-			x: -6d
-			y: 8d
+			x: -3d
+			y: -0.5d
 		}
 		{
 			dependencies: ["67B1C1D84F017BCE", "5230DF3886187AA0"]
@@ -210,8 +210,8 @@
 				type: "advancement"
 			}]
 			title: "Caçador de Bosses"
-			x: 7d
-			y: -17.5d
+			x: -3d
+			y: 2d
 		}
 		{
 			dependencies: ["5B6F8092A2096A49"]
@@ -292,8 +292,8 @@
 				}
 			]
 			title: "Caçador de Espécies"
-			x: 6d
-			y: 8d
+			x: -1d
+			y: 4.5d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -350,8 +350,8 @@
 				value: 1L
 			}]
 			title: "A Fera do Gelo"
-			x: -3d
-			y: 2.5d
+			x: 2d
+			y: 4.5d
 		}
 		{
 			dependencies: ["0581D3E6B07B982E"]
@@ -393,8 +393,8 @@
 				value: 1L
 			}]
 			title: "O Chefe do Sol"
-			x: -9.5d
-			y: 1.5d
+			x: 4.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["65E44CD209E8D811"]
@@ -444,8 +444,8 @@
 				type: "advancement"
 			}]
 			title: "Defensor da Aldeia"
-			x: -6d
-			y: 14.5d
+			x: 6d
+			y: 1d
 		}
 		{
 			dependencies: ["5E00000000000052"]
@@ -494,8 +494,8 @@
 				type: "advancement"
 			}]
 			title: "Lendário Caído"
-			x: -18.5d
-			y: -2.5d
+			x: 6d
+			y: -2d
 		}
 		{
 			dependencies: ["270D3DBE09366A16"]
@@ -537,8 +537,8 @@
 				value: 1L
 			}]
 			title: "Rei dos Goblins"
-			x: -12d
-			y: 5d
+			x: 5d
+			y: -5d
 		}
 		{
 			dependencies: ["0581D3E6B07B982E"]
@@ -596,7 +596,7 @@
 				}
 			]
 			title: "Primeiro Encontro Goblin"
-			x: -7d
+			x: 2.5d
 			y: -7d
 		}
 		{
@@ -660,8 +660,8 @@
 				}
 			]
 			title: "Disfarce e Infiltração"
-			x: 10d
-			y: -8d
+			x: -0.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["1B42D384F48D5A75"]
@@ -746,8 +746,8 @@
 				}
 			]
 			title: "Bar do Goblin"
-			x: 1.5d
-			y: 12.5d
+			x: -3.5d
+			y: -7d
 		}
 		{
 			dependencies: ["7A7C0298A3C13BA7"]
@@ -798,8 +798,8 @@
 				}
 			]
 			title: "Comércio Goblin"
-			x: 6d
-			y: -8d
+			x: -6d
+			y: -5.5d
 		}
 		{
 			dependencies: ["10421EF83D3D48CF"]
@@ -879,8 +879,8 @@
 				}
 			]
 			title: "Engenharia Explosiva"
-			x: 16d
-			y: 0d
+			x: -8d
+			y: -3.5d
 		}
 		{
 			dependencies: ["105A46CF8771A287"]
@@ -984,8 +984,8 @@
 				}
 			]
 			title: "§6§lO Glitteron e o Protótipo"
-			x: 2d
-			y: 15.5d
+			x: -9d
+			y: -0.5d
 		}
 		{
 			dependencies: ["0B4A31C5279929D1", "7F84405B3B6578D5"]
@@ -1034,8 +1034,8 @@
 				type: "item"
 			}]
 			title: "Mestre de Masmorras"
-			x: 21.5d
-			y: 3d
+			x: -9d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7A2EF12076CF8048"]
@@ -1079,8 +1079,8 @@
 				type: "item"
 			}]
 			title: "O Cozinheiro dos Bosses"
-			x: -9.5d
-			y: -12.5d
+			x: -6d
+			y: 7.5d
 		}
 		{
 			dependencies: ["5FF82C6430B5B93A"]
@@ -1141,8 +1141,8 @@
 				type: "item"
 			}]
 			title: "Quebra-Cavaleiros"
-			x: 15d
-			y: 11.5d
+			x: -3.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["08F0E79F7D8F49C8", "0B4A31C5279929D1"]
@@ -1208,8 +1208,8 @@
 				}
 			]
 			title: "Além do Fim"
-			x: 20d
-			y: 8.5d
+			x: -0.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["595C97287861CE09"]
@@ -1262,8 +1262,8 @@
 				}
 			]
 			title: "Caçador de Mortos"
-			x: -15.5d
-			y: -4d
+			x: 2.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["5E00000000000011", "465319924D10FC34"]
@@ -1347,8 +1347,8 @@
 				}
 			]
 			title: "§c§lO Caçador Supremo"
-			x: 8.5d
-			y: -20d
+			x: 5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["2BEB42C7243D765F"]
@@ -1400,8 +1400,8 @@
 				type: "advancement"
 			}]
 			title: "A Ascensão"
-			x: 2.5d
-			y: 18.5d
+			x: 7.5d
+			y: 8d
 		}
 		{
 			dependencies: ["15AB6BAD7D65301F"]
@@ -1440,8 +1440,8 @@
 				type: "advancement"
 			}]
 			title: "Encontrando o Lendário"
-			x: -9d
-			y: -9d
+			x: 10d
+			y: 5.5d
 		}
 		{
 			dependencies: ["678DBBD94CF15A7F", "7F84405B3B6578D5"]
@@ -1491,8 +1491,8 @@
 				type: "advancement"
 			}]
 			title: "O Golem Glacial"
-			x: 21.5d
-			y: -3d
+			x: 11d
+			y: 3d
 		}
 		{
 			dependencies: ["5E00000000000048", "5E0000000000005E"]
@@ -1542,8 +1542,8 @@
 				type: "advancement"
 			}]
 			title: "O Guardião Antigo"
-			x: 17.5d
-			y: 13.5d
+			x: 11.5d
+			y: 0d
 		}
 		{
 			dependencies: ["5E00000000000034", "77B4398E224AA466"]
@@ -1592,7 +1592,7 @@
 				type: "advancement"
 			}]
 			title: "O Dragão de Osso"
-			x: -21.5d
+			x: 11.5d
 			y: -3d
 		}
 		{
@@ -1638,8 +1638,8 @@
 				type: "advancement"
 			}]
 			title: "O Relâmpago"
-			x: -3d
-			y: 21.5d
+			x: 10.5d
+			y: -6d
 		}
 		{
 			dependencies: ["040E725ECABCD822", "77B4398E224AA466"]
@@ -1683,7 +1683,7 @@
 				type: "advancement"
 			}]
 			title: "A Foice Amaldiçoada"
-			x: -20d
+			x: 9d
 			y: -8.5d
 		}
 		{
@@ -1789,8 +1789,8 @@
 				}
 			]
 			title: "Feras Esquecidas"
-			x: -11.5d
-			y: -15d
+			x: 7d
+			y: -10.5d
 		}
 		{
 			dependencies: ["72883C842DFD4479", "5E00000000000011"]
@@ -1899,8 +1899,8 @@
 				}
 			]
 			title: "Mortos-Vivos e Fúria Selvagem"
-			x: -8.5d
-			y: -20d
+			x: 4.5d
+			y: -12d
 		}
 		{
 			dependencies: ["5230DF3886187AA0"]
@@ -2017,8 +2017,8 @@
 				}
 			]
 			title: "Exploradores de Ruínas Esquecidas"
-			x: -7d
-			y: -17.5d
+			x: 1.5d
+			y: -13d
 		}
 		{
 			dependencies: ["314186A86F95AA95"]
@@ -2059,8 +2059,8 @@
 				}
 			]
 			title: "A Segunda Invasão"
-			x: 13d
-			y: 0d
+			x: -1.5d
+			y: -13d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -2099,8 +2099,8 @@
 				}
 			]
 			title: "Sapos Contratados"
-			x: 2d
-			y: 3.5d
+			x: -4.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -2146,8 +2146,8 @@
 				}
 			]
 			title: "Bando Goblin"
-			x: -3.5d
-			y: -2d
+			x: -7d
+			y: -11.5d
 		}
 		{
 			dependencies: ["0028DC3943F492EA"]
@@ -2191,8 +2191,8 @@
 				}
 			]
 			title: "Exército de Golems"
-			x: 3d
-			y: -3d
+			x: -9.5d
+			y: -10d
 		}
 		{
 			dependencies: ["0581D3E6B07B982E"]
@@ -2232,8 +2232,8 @@
 				}
 			]
 			title: "Talismãs Animais"
-			x: -9d
-			y: 4d
+			x: -11.5d
+			y: -8d
 		}
 		{
 			dependencies: ["1B42D384F48D5A75"]
@@ -2288,8 +2288,8 @@
 				}
 			]
 			title: "Fauna Elemental"
-			x: -5d
-			y: 12d
+			x: -13d
+			y: -5d
 		}
 		{
 			dependencies: ["15AB6BAD7D65301F"]
@@ -2357,8 +2357,8 @@
 				}
 			]
 			title: "Selva e Savana"
-			x: -12.5d
-			y: -3.5d
+			x: -14d
+			y: -2.5d
 		}
 		{
 			dependencies: ["15AB6BAD7D65301F"]
@@ -2426,8 +2426,8 @@
 				}
 			]
 			title: "Aves e Peculiaridades"
-			x: -3.5d
-			y: -12.5d
+			x: -14.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["7A7E090FA79706E1"]
@@ -2476,8 +2476,8 @@
 				}
 			]
 			title: "§1§lO Dragão das Profundezas"
-			x: -4d
-			y: -15.5d
+			x: -14.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["01C060AC5EC9847B", "465319924D10FC34"]
@@ -2531,8 +2531,8 @@
 				}
 			]
 			title: "O Despertar de Qliphoth"
-			x: -17.5d
-			y: -13.5d
+			x: -13.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["093AAEF879470068"]
@@ -2571,8 +2571,8 @@
 				type: "advancement"
 			}]
 			title: "Abaixo o Rei"
-			x: 15d
-			y: -11.5d
+			x: -12d
+			y: 9d
 		}
 		{
 			dependencies: ["7A2EF12076CF8048"]
@@ -2608,8 +2608,8 @@
 				type: "advancement"
 			}]
 			title: "O Tanque de Ferro-Velho"
-			x: -12.5d
-			y: -9.5d
+			x: -10d
+			y: 11.5d
 		}
 		{
 			dependencies: ["24E25B35D1FEE2F5"]
@@ -2684,8 +2684,8 @@
 				}
 			]
 			title: "Anéis e Presas"
-			x: 6d
-			y: -14.5d
+			x: -8d
+			y: 13.5d
 		}
 		{
 			dependencies: ["0094DC542A22551A"]
@@ -2771,8 +2771,8 @@
 				}
 			]
 			title: "Cultos e Necromancia"
-			x: 18.5d
-			y: 2.5d
+			x: -5d
+			y: 15d
 		}
 		{
 			dependencies: ["5E00000000000052"]
@@ -2859,8 +2859,8 @@
 				}
 			]
 			title: "Guerreiros Caídos e Reis Afogados"
-			x: -17.5d
-			y: -7d
+			x: -2.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["736870EF7577832E"]
@@ -2955,8 +2955,8 @@
 				}
 			]
 			title: "Florestas e Musgo"
-			x: 17.5d
-			y: 7d
+			x: 0.5d
+			y: 16d
 		}
 		{
 			dependencies: ["5E0000000000002F"]
@@ -3063,8 +3063,8 @@
 				}
 			]
 			title: "Enigmas Antigos"
-			x: -7d
-			y: 17.5d
+			x: 3.5d
+			y: 16d
 		}
 		{
 			dependencies: ["73D5D035578188CA"]
@@ -3162,8 +3162,8 @@
 				}
 			]
 			title: "Tempestades e Almas"
-			x: -15d
-			y: -11.5d
+			x: 6.5d
+			y: 15d
 		}
 		{
 			dependencies: ["7F84405B3B6578D5", "0B4A31C5279929D1"]
@@ -3211,8 +3211,8 @@
 				}
 			]
 			title: "§6§lAmeaças Solitárias"
-			x: 17.5d
-			y: -13.5d
+			x: 9.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["2961040683162661"]
@@ -3303,8 +3303,8 @@
 				}
 			]
 			title: "Feras Esquecidas da Selva"
-			x: 12.5d
-			y: -9.5d
+			x: 11.5d
+			y: 12d
 		}
 		{
 			dependencies: ["5230DF3886187AA0"]
@@ -3376,8 +3376,8 @@
 				}
 			]
 			title: "Astúcia Acima de Força"
-			x: -2.5d
-			y: -18.5d
+			x: 13.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["4B1C4299A6E47555"]
@@ -3425,8 +3425,8 @@
 				type: "advancement"
 			}]
 			title: "A Serpente das Dunas"
-			x: 14.5d
-			y: 6d
+			x: 15.5d
+			y: 7d
 		}
 		{
 			dependencies: ["4B1C4299A6E47555"]
@@ -3471,8 +3471,8 @@
 				type: "advancement"
 			}]
 			title: "O Gelo que Anda"
-			x: 12.5d
-			y: 9.5d
+			x: 16.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["0094DC542A22551A"]
@@ -3521,8 +3521,8 @@
 				type: "advancement"
 			}]
 			title: "O Cavaleiro do Submundo"
-			x: 18.5d
-			y: -2.5d
+			x: 17d
+			y: 1.5d
 		}
 		{
 			dependencies: ["428ED251CD167552", "040E725ECABCD822"]
@@ -3605,8 +3605,8 @@
 				}
 			]
 			title: "Vitórias Impecáveis"
-			x: -13.5d
-			y: -17.5d
+			x: 17.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["465319924D10FC34", "5E00000000000011"]
@@ -3660,8 +3660,8 @@
 				type: "advancement"
 			}]
 			title: "§6§lO Invicto"
-			x: -3d
-			y: -21.5d
+			x: 17d
+			y: -4.5d
 		}
 		{
 			dependencies: ["3C6E02661BB10473"]
@@ -3708,8 +3708,8 @@
 				type: "item"
 			}]
 			title: "Escalador de Paredes"
-			x: 8d
-			y: -10d
+			x: 16d
+			y: -7.5d
 		}
 		{
 			dependencies: ["5B6F8092A2096A49"]
@@ -3749,8 +3749,8 @@
 				}
 			]
 			title: "Catálogo do Professor Khaan"
-			x: 9.5d
-			y: 2.5d
+			x: 15d
+			y: -10d
 		}
 		{
 			dependencies: ["7A7C0298A3C13BA7"]
@@ -3824,8 +3824,8 @@
 				}
 			]
 			title: "Primeiro Corte"
-			x: 9d
-			y: -4d
+			x: 13d
+			y: -12.5d
 		}
 		{
 			dependencies: ["5B6F8092A2096A49"]
@@ -3918,8 +3918,8 @@
 				}
 			]
 			title: "Do Couro ao Curtume"
-			x: 0d
-			y: 10d
+			x: 11d
+			y: -14.5d
 		}
 		{
 			dependencies: ["314186A86F95AA95"]
@@ -4013,8 +4013,8 @@
 				}
 			]
 			title: "Açougue de Verdade"
-			x: 11d
-			y: 6.5d
+			x: 8.5d
+			y: -16.5d
 		}
 		{
 			dependencies: ["3C6E02661BB10473"]
@@ -4089,8 +4089,8 @@
 				}
 			]
 			title: "Sala de Troféus e Segredos"
-			x: 5d
-			y: -12d
+			x: 5.5d
+			y: -17.5d
 		}
 		{
 			dependencies: ["5E0000000000005E"]
@@ -4136,8 +4136,8 @@
 				}
 			]
 			title: "Elites do Hard Mobs"
-			x: 5.5d
-			y: 21d
+			x: 10d
+			y: 8d
 		}
 		{
 			dependencies: ["5054B738209F3D44"]
@@ -4183,8 +4183,8 @@
 				}
 			]
 			title: "Totens do Ritual"
-			x: 6.5d
-			y: 24d
+			x: 9.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["283AE9043B416613"]
@@ -4235,8 +4235,8 @@
 				}
 			]
 			title: "As Três Coroas"
-			x: 7d
-			y: 27d
+			x: 7.5d
+			y: 12d
 		}
 		{
 			dependencies: ["FE8A5158C5D71912"]
@@ -4274,8 +4274,8 @@
 				}
 			]
 			title: "Ferreiro da Perdição"
-			x: 8d
-			y: 30d
+			x: 5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["2CF6BD062F78DE12"]
@@ -4341,8 +4341,8 @@
 				}
 			]
 			title: "Armadura da Perdição"
-			x: 4.5d
-			y: 33.5d
+			x: 2.5d
+			y: 13d
 		}
 		{
 			dependencies: ["2CF6BD062F78DE12"]
@@ -4408,8 +4408,8 @@
 				}
 			]
 			title: "A Doomblade"
-			x: 13d
-			y: 31d
+			x: 6.5d
+			y: 17.5d
 		}
 	]
 	title: "§4Criaturas e Bosses"

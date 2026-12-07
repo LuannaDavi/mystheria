@@ -32,7 +32,7 @@
 			}]
 			title: "Abrir Capitulo"
 			x: 0d
-			y: 0d
+			y: 13d
 		}
 		{
 			dependencies: ["3225035F839A0E59"]
@@ -136,8 +136,8 @@
 				}
 			]
 			title: "Eternium: O Metal Eterno"
-			x: -6d
-			y: 13.5d
+			x: 4d
+			y: 12.5d
 		}
 		{
 			dependencies: ["1A523A4016414B3D"]
@@ -240,8 +240,8 @@
 				}
 			]
 			title: "Poseidite: Poder dos Mares"
-			x: 13d
-			y: -7.5d
+			x: 8d
+			y: 10.5d
 		}
 		{
 			dependencies: ["35289871521806C5"]
@@ -344,8 +344,8 @@
 				}
 			]
 			title: "Sculkium: Ecos do Sculk"
-			x: -13d
-			y: -7.5d
+			x: 11d
+			y: 7d
 		}
 		{
 			dependencies: ["67EDDD0961DA18ED"]
@@ -448,8 +448,8 @@
 				}
 			]
 			title: "Shulkerate: Blindagem Shulker"
-			x: 3d
-			y: -14.5d
+			x: 12.5d
+			y: 3d
 		}
 		{
 			dependencies: ["1A523A4016414B3D"]
@@ -569,8 +569,8 @@
 				}
 			]
 			title: "Ouro Totêmico"
-			x: 11d
-			y: 10d
+			x: 13d
+			y: -1d
 		}
 		{
 			dependencies: ["308E800C8BA2278A"]
@@ -628,8 +628,8 @@
 				}
 			]
 			title: "Totens e Runas"
-			x: 2d
-			y: -9d
+			x: 12d
+			y: -5d
 		}
 		{
 			dependencies: ["00E49B90F4328497"]
@@ -699,8 +699,8 @@
 				}
 			]
 			title: "Varinhas Elementais"
-			x: 9d
-			y: 1d
+			x: 9.5d
+			y: -9d
 		}
 		{
 			dependencies: ["5FEA3DAEE127384B", "0F2874D2A46A380B"]
@@ -748,8 +748,8 @@
 				}
 			]
 			title: "§6§lA Bigorna Eterna"
-			x: 7.5d
-			y: 16.5d
+			x: 6d
+			y: -11.5d
 		}
 		{
 			dependencies: ["2EB2997884F4D8C4"]
@@ -828,8 +828,8 @@
 				}
 			]
 			title: "Arco e Flecha: Progressão Básica"
-			x: -5d
-			y: -3d
+			x: 2d
+			y: -13d
 		}
 		{
 			dependencies: ["46157D45E7B6AA0B"]
@@ -896,8 +896,8 @@
 				}
 			]
 			title: "Flechas Elementais"
-			x: -5d
-			y: 11d
+			x: -2d
+			y: -13d
 		}
 		{
 			dependencies: ["0F2874D2A46A380B"]
@@ -966,8 +966,8 @@
 				}
 			]
 			title: "Flechas dos Tiers Materiais"
-			x: -13.5d
-			y: 12d
+			x: -6d
+			y: -11.5d
 		}
 		{
 			dependencies: ["0F3C9112A3EE692F", "0F2874D2A46A380B"]
@@ -1060,8 +1060,8 @@
 				}
 			]
 			title: "§b§lArcos Lendários"
-			x: -18d
-			y: -2d
+			x: -9.5d
+			y: -9d
 		}
 		{
 			dependencies: ["2EB2997884F4D8C4"]
@@ -1121,8 +1121,8 @@
 				}
 			]
 			title: "Pistolas de Bolso"
-			x: 4.5d
-			y: 4d
+			x: -12d
+			y: -5d
 		}
 		{
 			dependencies: ["0F2874D2A46A380B"]
@@ -1186,8 +1186,8 @@
 				}
 			]
 			title: "Rifles de Assalto"
-			x: 0d
-			y: 18d
+			x: -13d
+			y: -1d
 		}
 		{
 			dependencies: ["264402F5D5D2D8F7"]
@@ -1244,8 +1244,8 @@
 				}
 			]
 			title: "Atiradores de Elite"
-			x: 3.5d
-			y: -17.5d
+			x: -12.5d
+			y: 3d
 		}
 		{
 			dependencies: ["0F3C9112A3EE692F"]
@@ -1303,8 +1303,8 @@
 				}
 			]
 			title: "Armas Pesadas"
-			x: -10.5d
-			y: -14.5d
+			x: -11d
+			y: 7d
 		}
 		{
 			dependencies: ["5FEA3DAEE127384B", "1344C5BFF2B12537"]
@@ -1380,8 +1380,8 @@
 				}
 			]
 			title: "§c§lPoder Anti-Blindagem"
-			x: 13.5d
-			y: 12d
+			x: -8d
+			y: 10.5d
 		}
 		{
 			dependencies: ["00E49B90F4328497"]
@@ -1433,8 +1433,8 @@
 				}
 			]
 			title: "Acessórios Táticos"
-			x: -3.5d
-			y: 8d
+			x: -4d
+			y: 12.5d
 		}
 		{
 			dependencies: ["46F28201BED3BB9A"]
@@ -1567,8 +1567,8 @@
 				}
 			]
 			title: "Arsenal Básico"
-			x: -8d
-			y: -4.5d
+			x: -1.5d
+			y: 6d
 		}
 		{
 			dependencies: ["6FC9B324E51DB54B"]
@@ -1651,8 +1651,8 @@
 				}
 			]
 			title: "Ligas Estranhas"
-			x: 12d
-			y: 1.5d
+			x: 1.5d
+			y: 6d
 		}
 		{
 			dependencies: ["0F2874D2A46A380B"]
@@ -1758,8 +1758,8 @@
 				}
 			]
 			title: "Aço das Dimensões"
-			x: -7.5d
-			y: 16.5d
+			x: 4d
+			y: 4.5d
 		}
 		{
 			dependencies: ["1344C5BFF2B12537", "5FEA3DAEE127384B"]
@@ -1847,8 +1847,8 @@
 				}
 			]
 			title: "§d§lA Lâmina do Warden"
-			x: 18d
-			y: -2d
+			x: 5.5d
+			y: 2d
 		}
 		{
 			dependencies: ["569C98D8954BAFB5"]
@@ -1930,8 +1930,8 @@
 				}
 			]
 			title: "Lâminas do Oriente"
-			x: -10.5d
-			y: -6d
+			x: 6d
+			y: -0.5d
 		}
 		{
 			dependencies: ["1344C5BFF2B12537"]
@@ -2024,8 +2024,8 @@
 				}
 			]
 			title: "Espadas Grandiosas"
-			x: 15.5d
-			y: -9d
+			x: 5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["5FEA3DAEE127384B", "1344C5BFF2B12537"]
@@ -2122,8 +2122,8 @@
 				}
 			]
 			title: "§5§lArmas Lendárias"
-			x: 17d
-			y: 5.5d
+			x: 3d
+			y: -5.5d
 		}
 		{
 			dependencies: ["2EB2997884F4D8C4"]
@@ -2209,8 +2209,8 @@
 				}
 			]
 			title: "Emboscada Armada"
-			x: -5.5d
-			y: 2d
+			x: 0d
+			y: -6d
 		}
 		{
 			dependencies: ["0F3C9112A3EE692F"]
@@ -2311,8 +2311,8 @@
 				}
 			]
 			title: "Arsenal Comprado a Ferro e Fogo"
-			x: -15.5d
-			y: -9d
+			x: -3d
+			y: -5.5d
 		}
 		{
 			dependencies: ["2EB2997884F4D8C4"]
@@ -2368,8 +2368,8 @@
 				}
 			]
 			title: "Caçada aos Esquadrões Perdidos"
-			x: -1d
-			y: -6d
+			x: -5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["2EB2997884F4D8C4"]
@@ -2456,8 +2456,8 @@
 				}
 			]
 			title: "Machados e Cajados"
-			x: 1d
-			y: -6d
+			x: -6d
+			y: -0.5d
 		}
 		{
 			dependencies: ["07C03B4221BCB7BC"]
@@ -2555,8 +2555,8 @@
 				}
 			]
 			title: "Acessórios de Poder"
-			x: 2.5d
-			y: -11.5d
+			x: -5.5d
+			y: 2d
 		}
 		{
 			dependencies: ["1344C5BFF2B12537", "264402F5D5D2D8F7"]
@@ -2658,8 +2658,8 @@
 				}
 			]
 			title: "As Cinco Armas Únicas"
-			x: 10.5d
-			y: -14.5d
+			x: -4d
+			y: 4.5d
 		}
 	]
 	title: "§4§oArsenal Avançado"

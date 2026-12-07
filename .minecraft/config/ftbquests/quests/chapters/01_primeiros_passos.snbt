@@ -56,8 +56,8 @@
 				}
 			]
 			title: "Bem-vindo ao Mundo"
-			x: 1.5d
-			y: -6d
+			x: 0d
+			y: 0d
 		}
 		{
 			description: [
@@ -101,8 +101,8 @@
 				}
 			]
 			title: "Dormir em Qualquer Lugar"
-			x: 4d
-			y: -4d
+			x: 0d
+			y: -5d
 		}
 		{
 			description: [
@@ -147,8 +147,8 @@
 				}
 			]
 			title: "Casa Dobrável"
-			x: 6d
-			y: -1.5d
+			x: 2d
+			y: -2.5d
 		}
 		{
 			description: [
@@ -209,8 +209,8 @@
 				}
 			]
 			title: "Arte Culinária"
-			x: 6d
-			y: 1.5d
+			x: 3.5d
+			y: 0.5d
 		}
 		{
 			description: [
@@ -276,8 +276,8 @@
 				}
 			]
 			title: "Fazenda de Estação"
-			x: 4d
-			y: 4d
+			x: 5.5d
+			y: 3d
 		}
 		{
 			description: [
@@ -325,8 +325,8 @@
 				}
 			]
 			title: "As Quatro Estações"
-			x: 1.5d
-			y: 6d
+			x: 3d
+			y: 3.5d
 		}
 		{
 			description: [
@@ -376,8 +376,8 @@
 				}
 			]
 			title: "Estilo de Luta"
-			x: -1.5d
-			y: 6d
+			x: 1d
+			y: 1.5d
 		}
 		{
 			description: [
@@ -423,8 +423,8 @@
 				}
 			]
 			title: "Palavras de Poder"
-			x: -4d
-			y: 4d
+			x: -1d
+			y: 1.5d
 		}
 		{
 			description: [
@@ -465,8 +465,8 @@
 				}
 			]
 			title: "Primeiras Palavras Arcanas"
-			x: -6d
-			y: 1.5d
+			x: -3d
+			y: 3.5d
 		}
 		{
 			description: [
@@ -508,8 +508,8 @@
 				}
 			]
 			title: "Agricultura Mística"
-			x: -6d
-			y: -1.5d
+			x: -5.5d
+			y: 3d
 		}
 		{
 			description: [
@@ -552,8 +552,8 @@
 				}
 			]
 			title: "Aldeões com Nome"
-			x: -4d
-			y: -4d
+			x: -3.5d
+			y: 0.5d
 		}
 		{
 			description: [
@@ -606,8 +606,8 @@
 				}
 			]
 			title: "O Mundo é Seu"
-			x: -1.5d
-			y: -6d
+			x: -2d
+			y: -2.5d
 		}
 	]
 	title: "§aPrimeiros Passos"

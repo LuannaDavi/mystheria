@@ -73,8 +73,8 @@
 				type: "item"
 			}]
 			title: "Hora do Descanso"
-			x: 3d
-			y: 1d
+			x: 0d
+			y: -14d
 		}
 		{
 			dependencies: ["7EBCBF9DA1AEDAE1"]
@@ -112,8 +112,8 @@
 				type: "item"
 			}]
 			title: "Músico do Realm"
-			x: 6d
-			y: 6.5d
+			x: -6.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["2CD27B3D08B629F3"]
@@ -161,8 +161,8 @@
 				}
 			]
 			title: "DJ da Base"
-			x: 1.5d
-			y: -3d
+			x: -12d
+			y: -7d
 		}
 		{
 			dependencies: ["7EEB8A1EC9332A30"]
@@ -210,8 +210,8 @@
 				type: "item"
 			}]
 			title: "Ahoy, Pirata!"
-			x: -9d
-			y: 7d
+			x: -14d
+			y: 0d
 		}
 		{
 			dependencies: ["7EBCBF9DA1AEDAE1"]
@@ -247,8 +247,8 @@
 				type: "item"
 			}]
 			title: "Colecionador de Cartas"
-			x: 8.5d
-			y: -2d
+			x: -8.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["79898617404E06A5"]
@@ -287,8 +287,8 @@
 				type: "item"
 			}]
 			title: "Visitante Inesperado"
-			x: 6.5d
-			y: 9.5d
+			x: -12d
+			y: 7d
 		}
 		{
 			dependencies: ["29E2D72F3BAE639C"]
@@ -326,8 +326,8 @@
 				type: "item"
 			}]
 			title: "Inseparáveis"
-			x: 1.5d
-			y: -8.5d
+			x: -6.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["136FD511E7699429"]
@@ -365,8 +365,8 @@
 				value: 1L
 			}]
 			title: "Jardineiro e seus Amigos"
-			x: -6d
-			y: -6.5d
+			x: -7d
+			y: 12d
 		}
 		{
 			dependencies: ["136FD511E7699429"]
@@ -406,8 +406,8 @@
 				value: 1L
 			}]
 			title: "Cuidado Acima"
-			x: -1.5d
-			y: -8.5d
+			x: -2.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["5C7E0264DEE2D9F2"]
@@ -446,8 +446,8 @@
 				type: "item"
 			}]
 			title: "A Mala Fiel"
-			x: 5d
-			y: -10.5d
+			x: 0d
+			y: 14d
 		}
 		{
 			dependencies: ["67B25AFA29F5AF94", "473CEB784BA320A4"]
@@ -528,8 +528,8 @@
 				}
 			]
 			title: "Alquimista de Batalha"
-			x: 15d
-			y: -9d
+			x: 2.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["5B0B2B995DC57BF6"]
@@ -582,8 +582,8 @@
 				type: "item"
 			}]
 			title: "Vida no Campo"
-			x: -5d
-			y: -10.5d
+			x: 7d
+			y: 12d
 		}
 		{
 			dependencies: ["79BD7C0D69F74793"]
@@ -641,8 +641,8 @@
 				type: "item"
 			}]
 			title: "Sorte ou Azar?"
-			x: 12.5d
-			y: -7.5d
+			x: 6.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
@@ -693,8 +693,8 @@
 				type: "item"
 			}]
 			title: "§8§o???"
-			x: -17d
-			y: -4d
+			x: 12d
+			y: 7d
 		}
 		{
 			dependencies: ["730F3AE8E817FAF2", "13C33B7E6B04043A"]
@@ -750,8 +750,8 @@
 				}
 			]
 			title: "Frota em Expansão"
-			x: 11.5d
-			y: 9d
+			x: 8.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
@@ -844,8 +844,8 @@
 				}
 			]
 			title: "Vida de Pirata"
-			x: -5d
-			y: 17d
+			x: 14d
+			y: 0d
 		}
 		{
 			dependencies: ["29E2D72F3BAE639C"]
@@ -886,8 +886,8 @@
 				type: "advancement"
 			}]
 			title: "Luz na Garrafa"
-			x: 5d
-			y: -7d
+			x: 8.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["144A5332E5639DAC"]
@@ -930,8 +930,8 @@
 				type: "advancement"
 			}]
 			title: "Presente pro Pântano"
-			x: 11d
-			y: -4d
+			x: 12d
+			y: -7d
 		}
 		{
 			dependencies: ["08BE5A6574363E3A"]
@@ -979,8 +979,8 @@
 				type: "advancement"
 			}]
 			title: "Um Gostinho de Aumento"
-			x: 11d
-			y: 4d
+			x: 6.5d
+			y: -6.5d
 		}
 		{
 			dependencies: ["136FD511E7699429"]
@@ -1032,8 +1032,8 @@
 				}
 			]
 			title: "Flora Nova do Pântano"
-			x: -3.5d
-			y: -7.5d
+			x: 7d
+			y: -12d
 		}
 		{
 			dependencies: ["7EBCBF9DA1AEDAE1"]
@@ -1081,8 +1081,8 @@
 				}
 			]
 			title: "Durma com Estilo"
-			x: 8d
-			y: 3d
+			x: 2.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["2CD27B3D08B629F3"]
@@ -1124,8 +1124,8 @@
 				type: "item"
 			}]
 			title: "Visitante Indesejado"
-			x: -3d
-			y: 0d
+			x: 0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["7EBCBF9DA1AEDAE1"]
@@ -1171,8 +1171,8 @@
 				type: "structure"
 			}]
 			title: "O Natal Perdido"
-			x: 2.5d
-			y: 8d
+			x: -4d
+			y: -6.5d
 		}
 		{
 			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
@@ -1222,8 +1222,8 @@
 				type: "item"
 			}]
 			title: "Dono do Tempo"
-			x: -10d
-			y: 14.5d
+			x: -3.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
@@ -1268,8 +1268,8 @@
 				type: "item"
 			}]
 			title: "A Fábrica que Nunca Dorme"
-			x: -16.5d
-			y: 6.5d
+			x: -5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["7EEB8A1EC9332A30"]
@@ -1309,8 +1309,8 @@
 				type: "item"
 			}]
 			title: "Scan do Mundo"
-			x: -10d
-			y: -6d
+			x: -3.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["136FD511E7699429"]
@@ -1355,8 +1355,8 @@
 				}
 			]
 			title: "Quark: Ferramentas Sensatas"
-			x: -7.5d
-			y: 4.5d
+			x: -4d
+			y: 6.5d
 		}
 		{
 			dependencies: ["79BD7C0D69F74793"]
@@ -1397,8 +1397,8 @@
 				}
 			]
 			title: "Minérios Brilhantes"
-			x: 14d
-			y: -3d
+			x: 3.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["2357F3239C46113A"]
@@ -1443,8 +1443,8 @@
 				}
 			]
 			title: "Aço Buddysteel"
-			x: 1.5d
-			y: -11.5d
+			x: 5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["26F2182093830004", "343C1D58BA4D3C2D"]
@@ -1476,8 +1476,8 @@
 				type: "item"
 			}]
 			title: "Carregando o Poder"
-			x: 10d
-			y: 14.5d
+			x: 5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
@@ -1514,8 +1514,8 @@
 				type: "item"
 			}]
 			title: "O Ápice: Perfeito de Verdade"
-			x: -17.5d
-			y: 1.5d
+			x: 3.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["79898617404E06A5"]
@@ -1553,8 +1553,8 @@
 				}
 			]
 			title: "Guardando a Coleção"
-			x: 9d
-			y: 7d
+			x: 4d
+			y: -6.5d
 		}
 		{
 			dependencies: ["5C7E0264DEE2D9F2"]
@@ -1596,8 +1596,8 @@
 				}
 			]
 			title: "Fornalhas de Metal Precioso"
-			x: 8d
-			y: -8.5d
+			x: -3d
+			y: 12d
 		}
 		{
 			dependencies: ["3A6D68B9DF6D4FC8"]
@@ -1635,8 +1635,8 @@
 				}
 			]
 			title: "Fornalhas de Gema"
-			x: 0d
-			y: 14.5d
+			x: -1d
+			y: 12d
 		}
 		{
 			dependencies: ["3A6D68B9DF6D4FC8", "51120A04316AA54A"]
@@ -1675,8 +1675,8 @@
 				}
 			]
 			title: "Fornalhas de Obsidiana e Cristal"
-			x: -12.5d
-			y: 7.5d
+			x: 1d
+			y: 12d
 		}
 		{
 			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
@@ -1713,8 +1713,8 @@
 				type: "item"
 			}]
 			title: "A Fornalha Suprema"
-			x: -14d
-			y: 11d
+			x: 3d
+			y: 12d
 		}
 		{
 			dependencies: ["398B19298CE0792E"]
@@ -1761,8 +1761,8 @@
 				}
 			]
 			title: "Augments de Fornalha"
-			x: 8d
-			y: 12d
+			x: -2d
+			y: 14d
 		}
 		{
 			dependencies: ["144A5332E5639DAC"]
@@ -1794,8 +1794,8 @@
 				type: "item"
 			}]
 			title: "Aquecedor Portátil"
-			x: 11.5d
-			y: 1d
+			x: 2d
+			y: 14d
 		}
 	]
 	title: "§6§oExtras"

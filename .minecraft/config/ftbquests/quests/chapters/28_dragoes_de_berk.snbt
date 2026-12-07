@@ -94,8 +94,8 @@
 				}
 			]
 			title: "Um Viking com Livros"
-			x: 4.5d
-			y: -4.5d
+			x: 0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["C7F71B99F59D5B0C"]
@@ -135,8 +135,8 @@
 				}
 			]
 			title: "Tudo Que Sabemos Está Errado"
-			x: 6.5d
-			y: -6.5d
+			x: 2d
+			y: -5.5d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -189,8 +189,8 @@
 				}
 			]
 			title: "Rastro de Escamas"
-			x: 0d
-			y: 6.5d
+			x: 4.5d
+			y: -7d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -259,8 +259,8 @@
 				}
 			]
 			title: "Cinco Ninhos"
-			x: -9d
-			y: -2d
+			x: 7.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -307,8 +307,8 @@
 				}
 			]
 			title: "Strike, Stoker, Mystery..."
-			x: -8d
-			y: 5d
+			x: 10d
+			y: -7d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -361,8 +361,8 @@
 				}
 			]
 			title: "Fauna Estranha"
-			x: -5d
-			y: 8d
+			x: 12.5d
+			y: -5d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -405,8 +405,8 @@
 				}
 			]
 			title: "Dentes à Mostra"
-			x: 6.5d
-			y: 6.5d
+			x: 13d
+			y: -3d
 		}
 		{
 			dependencies: ["AA24CEECB817619C"]
@@ -460,8 +460,8 @@
 				}
 			]
 			title: "Domador de Primeira Viagem"
-			x: 9d
-			y: 9d
+			x: 10d
+			y: -3.5d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -511,8 +511,8 @@
 				}
 			]
 			title: "Apito e Cajado"
-			x: 3d
-			y: 15d
+			x: 8.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["899ACB2FD8DC0F3A"]
@@ -559,8 +559,8 @@
 				}
 			]
 			title: "Mais que Montaria"
-			x: 3.5d
-			y: 18d
+			x: 6.5d
+			y: -1d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -625,8 +625,8 @@
 				}
 			]
 			title: "Treino de Cavaleiro"
-			x: 8.5d
-			y: 13d
+			x: 4.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -673,8 +673,8 @@
 				}
 			]
 			title: "Filho do Raio e da Morte"
-			x: 15d
-			y: -3d
+			x: 4d
+			y: 2.5d
 		}
 		{
 			dependencies: ["97D3DE438456C3B0"]
@@ -719,8 +719,8 @@
 				}
 			]
 			title: "A Alma de um Dragão"
-			x: 18d
-			y: -3.5d
+			x: 2d
+			y: 5d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -771,8 +771,8 @@
 				}
 			]
 			title: "Ferraria de Berk"
-			x: 1d
-			y: -6.5d
+			x: 0d
+			y: 7d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -823,8 +823,8 @@
 				}
 			]
 			title: "Pintura de Guerra"
-			x: -3.5d
-			y: -5.5d
+			x: -2d
+			y: 5d
 		}
 		{
 			dependencies: ["F125745EF8A9AA9B"]
@@ -872,8 +872,8 @@
 				}
 			]
 			title: "Colecionador de Escamas"
-			x: -9d
-			y: 2d
+			x: -4d
+			y: 2.5d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -926,8 +926,8 @@
 				}
 			]
 			title: "Um Amigo pra Abraçar"
-			x: -5.5d
-			y: -3.5d
+			x: -4.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["51BF677A7A1E370F"]
@@ -973,8 +973,8 @@
 				}
 			]
 			title: "Tudo que Sabemos"
-			x: 9d
-			y: -9d
+			x: -6.5d
+			y: -1d
 		}
 		{
 			dependencies: ["765EE15C16C33C55"]
@@ -1016,8 +1016,8 @@
 				}
 			]
 			title: "Todos os Dragões que Conhecemos"
-			x: 13d
-			y: -8.5d
+			x: -8.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3FBB7017F983E1B1"]
@@ -1062,8 +1062,8 @@
 				}
 			]
 			title: "Mestre dos Dragões"
-			x: 15.5d
-			y: -10d
+			x: -10d
+			y: -3.5d
 		}
 		{
 			dependencies: ["1BD773E0385B0D2A"]
@@ -1116,8 +1116,8 @@
 				}
 			]
 			title: "Os Caçadores Chegaram"
-			x: -1d
-			y: -6.5d
+			x: -13d
+			y: -3d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -1172,8 +1172,8 @@
 				}
 			]
 			title: "Redes e Lançadores"
-			x: 15d
-			y: 3d
+			x: -12.5d
+			y: -5d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -1234,8 +1234,8 @@
 				}
 			]
 			title: "Cozinha de Berk"
-			x: -3d
-			y: 15d
+			x: -10d
+			y: -7d
 		}
 		{
 			dependencies: ["E70680BB86EA98D1"]
@@ -1286,8 +1286,8 @@
 				}
 			]
 			title: "Dragão com Carteira Assinada"
-			x: 13d
-			y: 8.5d
+			x: -7.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["B01BCEB67C5FEFB4"]
@@ -1347,8 +1347,8 @@
 				}
 			]
 			title: "Ovo de Família"
-			x: 4d
-			y: 21d
+			x: -4.5d
+			y: -7d
 		}
 		{
 			dependencies: ["765EE15C16C33C55"]
@@ -1398,8 +1398,8 @@
 				}
 			]
 			title: "Luz da Lua Cheia"
-			x: 8.5d
-			y: -13d
+			x: -2d
+			y: -5.5d
 		}
 	]
 	title: "§6Dragões de Berk"

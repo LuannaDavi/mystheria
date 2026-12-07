@@ -80,7 +80,7 @@
 			}]
 			title: "A Floresta Encantada"
 			x: 0d
-			y: 3d
+			y: 3.5d
 		}
 		{
 			dependencies: ["2B00000000000016"]
@@ -129,8 +129,8 @@
 				type: "advancement"
 			}]
 			title: "A Serpente da Floresta"
-			x: 5.5d
-			y: 2.5d
+			x: 0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["2B0000000000002E"]
@@ -178,8 +178,8 @@
 				type: "advancement"
 			}]
 			title: "O Lich Eterno"
-			x: 7d
-			y: 6d
+			x: 0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["2B0000000000020B"]
@@ -220,8 +220,8 @@
 				type: "advancement"
 			}]
 			title: "A Rainha do Gelo"
-			x: 15d
-			y: -2d
+			x: 0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["2B00000000000207"]
@@ -269,8 +269,8 @@
 				type: "advancement"
 			}]
 			title: "O Urghast das Sombras"
-			x: 8d
-			y: 13d
+			x: 2d
+			y: -7d
 		}
 		{
 			dependencies: ["0667C531AA2E39A5"]
@@ -328,8 +328,8 @@
 				type: "advancement"
 			}]
 			title: "A Hidra das Chamas"
-			x: -4.5d
-			y: 14.5d
+			x: -2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["2B00000000000033"]
@@ -368,8 +368,8 @@
 				type: "advancement"
 			}]
 			title: "Cavaleiros Fantasmas"
-			x: 9d
-			y: 8d
+			x: -2d
+			y: -11d
 		}
 		{
 			dependencies: ["2B00000000000033"]
@@ -407,8 +407,8 @@
 				type: "advancement"
 			}]
 			title: "O Yeti das Geleiras"
-			x: 12d
-			y: -1.5d
+			x: 2.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["3052A536174029DE"]
@@ -464,8 +464,8 @@
 				type: "advancement"
 			}]
 			title: "O Gigante das Cavernas"
-			x: 11.5d
-			y: -10d
+			x: -1.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["2B00000000000201", "2B00000000000060"]
@@ -570,8 +570,8 @@
 				}
 			]
 			title: "§2Senhor da Floresta Crepuscular"
-			x: 0d
-			y: 18d
+			x: -5.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["7DD743A027A9EB06"]
@@ -699,8 +699,8 @@
 				}
 			]
 			title: "§2§lO Fim da Floresta"
-			x: 0d
-			y: 21d
+			x: -4.5d
+			y: -12.5d
 		}
 		{
 			dependencies: ["72F9FAFF45FF75AB"]
@@ -814,8 +814,8 @@
 				}
 			]
 			title: "§6§l✦ O Lendário ✦"
-			x: 0d
-			y: 24d
+			x: 1.5d
+			y: -14.5d
 		}
 		{
 			dependencies: ["2B00000000000016"]
@@ -854,8 +854,8 @@
 				type: "advancement"
 			}]
 			title: "O Mapa Mágico"
-			x: -5.5d
-			y: 2.5d
+			x: 5.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["2B00000000000033"]
@@ -898,8 +898,8 @@
 				type: "item"
 			}]
 			title: "O Labirinto e o Minoshroom"
-			x: -3.5d
-			y: 11.5d
+			x: 4.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["2B00000000000201"]
@@ -961,8 +961,8 @@
 				}
 			]
 			title: "Armadura Fiery"
-			x: -10d
-			y: 15.5d
+			x: -8d
+			y: -5.5d
 		}
 		{
 			dependencies: ["2B00000000000207"]
@@ -1031,8 +1031,8 @@
 				}
 			]
 			title: "Armas da Floresta"
-			x: 14d
-			y: 6.5d
+			x: -8.5d
+			y: -11d
 		}
 		{
 			dependencies: ["2B0000000000002E"]
@@ -1067,8 +1067,8 @@
 				type: "advancement"
 			}]
 			title: "Pé de Feijão Gigante"
-			x: 2.5d
-			y: -9d
+			x: 0.5d
+			y: -17d
 		}
 		{
 			dependencies: ["2B00000000000033", "1F4A28A2CA11A8AE"]
@@ -1108,8 +1108,8 @@
 				type: "advancement"
 			}]
 			title: "Terra dos Gigantes"
-			x: 9d
-			y: -8d
+			x: 6.5d
+			y: -15d
 		}
 		{
 			dependencies: ["2B00000000000016"]
@@ -1144,8 +1144,8 @@
 				type: "item"
 			}]
 			title: "Vilas do Crepúsculo"
-			x: -4.5d
-			y: -4d
+			x: 9d
+			y: -9.5d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1184,8 +1184,8 @@
 				type: "item"
 			}]
 			title: "O Mercador Itinerante"
-			x: -7d
-			y: -6d
+			x: 7.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1228,8 +1228,8 @@
 				type: "item"
 			}]
 			title: "Picareta de Musgo"
-			x: -2.5d
-			y: -9d
+			x: 2.5d
+			y: -1d
 		}
 		{
 			dependencies: ["4EBD3897AA9CC1B0"]
@@ -1262,7 +1262,7 @@
 				type: "item"
 			}]
 			title: "Guarda-chuva Fungoide"
-			x: -9d
+			x: -4d
 			y: -1.5d
 		}
 	]

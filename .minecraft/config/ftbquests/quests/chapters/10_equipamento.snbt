@@ -148,8 +148,8 @@
 				}
 			]
 			title: "Arsenal de Ferro"
-			x: 7.5d
-			y: -1.5d
+			x: 0d
+			y: 3d
 		}
 		{
 			dependencies: ["789229AADF1EDA66"]
@@ -220,8 +220,8 @@
 				type: "item"
 			}]
 			title: "Arsenal Expandido"
-			x: -10d
-			y: -2d
+			x: -8d
+			y: -3d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -304,7 +304,7 @@
 				}
 			]
 			title: "Mestre dos Combos"
-			x: -0.5d
+			x: -5.5d
 			y: -3d
 		}
 		{
@@ -387,8 +387,8 @@
 				type: "item"
 			}]
 			title: "Encantamentos Incomuns"
-			x: -15.5d
-			y: 5.5d
+			x: -3d
+			y: -3d
 		}
 		{
 			dependencies: ["68AE25A214613641", "6A0000000000003A"]
@@ -460,8 +460,8 @@
 				}
 			]
 			title: "Livros de Poder"
-			x: -12.5d
-			y: -10.5d
+			x: 3d
+			y: -3d
 		}
 		{
 			dependencies: ["6A00000000000002"]
@@ -534,8 +534,8 @@
 				}
 			]
 			title: "Arte da Defesa"
-			x: 10d
-			y: -2d
+			x: 5.5d
+			y: -3d
 		}
 		{
 			dependencies: ["282E02740D82A164"]
@@ -585,8 +585,8 @@
 				type: "item"
 			}]
 			title: "O Arqueiro"
-			x: 15.5d
-			y: 5.5d
+			x: 8d
+			y: -3d
 		}
 		{
 			dependencies: ["6A00000000000070"]
@@ -638,8 +638,8 @@
 				}
 			]
 			title: "Pólvora e Chumbo"
-			x: -16.5d
-			y: 0d
+			x: 0d
+			y: 6d
 		}
 		{
 			dependencies: ["68AE25A214613641", "6A0000000000003A"]
@@ -681,8 +681,8 @@
 				type: "item"
 			}]
 			title: "Sniper do Mundo"
-			x: -8d
-			y: -14d
+			x: -1.5d
+			y: -6d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -725,8 +725,8 @@
 				}
 			]
 			title: "Caçador de Criaturas"
-			x: -3d
-			y: 0d
+			x: 1.5d
+			y: -6d
 		}
 		{
 			dependencies: ["6A0000000000000A"]
@@ -784,8 +784,8 @@
 				type: "item"
 			}]
 			title: "Asas de Pano"
-			x: -8.5d
-			y: -10.5d
+			x: -1.5d
+			y: -9d
 		}
 		{
 			dependencies: ["282E02740D82A164"]
@@ -828,8 +828,8 @@
 				type: "item"
 			}]
 			title: "Mochila Suprema"
-			x: 12.5d
-			y: 10.5d
+			x: 1.5d
+			y: -9d
 		}
 		{
 			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
@@ -875,8 +875,8 @@
 				type: "item"
 			}]
 			title: "Cofre Portátil"
-			x: 8d
-			y: -14d
+			x: -1.5d
+			y: -12d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -922,8 +922,8 @@
 				type: "item"
 			}]
 			title: "Carregador de Mundos"
-			x: 3d
-			y: 0d
+			x: 1.5d
+			y: -12d
 		}
 		{
 			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
@@ -973,8 +973,8 @@
 				type: "item"
 			}]
 			title: "Especialização Máxima"
-			x: 3d
-			y: -16d
+			x: -1.5d
+			y: -15d
 		}
 		{
 			dependencies: ["51788C5C08849EF8", "6A0000000000003A"]
@@ -1032,8 +1032,8 @@
 				type: "item"
 			}]
 			title: "Um Golpe Decisivo"
-			x: 12.5d
-			y: -10.5d
+			x: 1.5d
+			y: -15d
 		}
 		{
 			dependencies: ["51788C5C08849EF8", "6A0000000000003A"]
@@ -1125,8 +1125,8 @@
 				}
 			]
 			title: "§6§lGuerreiro Lendário"
-			x: 15.5d
-			y: -5.5d
+			x: -1.5d
+			y: -18d
 		}
 		{
 			dependencies: ["6A0000000000000A"]
@@ -1216,8 +1216,8 @@
 				}
 			]
 			title: "Arsenal e Ferramentas Alternativas"
-			x: -12.5d
-			y: 4.5d
+			x: 1.5d
+			y: -18d
 		}
 		{
 			dependencies: ["6A00000000000022"]
@@ -1262,8 +1262,8 @@
 				type: "item"
 			}]
 			title: "Arsenal Fantástico"
-			x: 10.5d
-			y: -8.5d
+			x: -1.5d
+			y: -21d
 		}
 		{
 			dependencies: ["52F097C138970595"]
@@ -1321,8 +1321,8 @@
 				}
 			]
 			title: "Ferro e Katana"
-			x: -1.5d
-			y: 7.5d
+			x: 1.5d
+			y: -21d
 		}
 		{
 			dependencies: ["6A00000000000048"]
@@ -1386,8 +1386,8 @@
 				}
 			]
 			title: "Escudos de Verdade"
-			x: 1.5d
-			y: 7.5d
+			x: -1.5d
+			y: -24d
 		}
 		{
 			dependencies: ["6A00000000000036"]
@@ -1432,8 +1432,8 @@
 				type: "item"
 			}]
 			title: "Escavação em Massa"
-			x: -7.5d
-			y: -1.5d
+			x: 1.5d
+			y: -24d
 		}
 		{
 			dependencies: ["6A00000000000022"]
@@ -1478,8 +1478,8 @@
 				type: "item"
 			}]
 			title: "Escudo da Deusa"
-			x: 10.5d
-			y: 8.5d
+			x: -1.5d
+			y: -27d
 		}
 		{
 			dependencies: ["6A00000000000036"]
@@ -1519,8 +1519,8 @@
 				}
 			]
 			title: "Fábrica de Armas"
-			x: -3.5d
-			y: 6.5d
+			x: 1.5d
+			y: -27d
 		}
 		{
 			dependencies: ["6A0000000000000A"]
@@ -1560,8 +1560,8 @@
 				}
 			]
 			title: "Braços Mecânicos"
-			x: -12.5d
-			y: -4.5d
+			x: -1.5d
+			y: -30d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1596,8 +1596,8 @@
 				type: "item"
 			}]
 			title: "Acampamento Portátil"
-			x: -0.5d
-			y: 3d
+			x: 1.5d
+			y: -30d
 		}
 		{
 			dependencies: ["6A00000000000070"]
@@ -1660,8 +1660,8 @@
 				}
 			]
 			title: "Varas de Verdade"
-			x: -12.5d
-			y: 10.5d
+			x: -1.5d
+			y: -33d
 		}
 		{
 			dependencies: ["282E02740D82A164"]
@@ -1719,8 +1719,8 @@
 				}
 			]
 			title: "Arsenal Alternativo II"
-			x: 8d
-			y: 14d
+			x: 1.5d
+			y: -33d
 		}
 		{
 			dependencies: ["4E18DB1B01696FC9"]
@@ -1767,8 +1767,8 @@
 				type: "advancement"
 			}]
 			title: "Escudo em Camadas"
-			x: 2d
-			y: 10d
+			x: -1.5d
+			y: -36d
 		}
 		{
 			dependencies: ["68AE25A214613641"]
@@ -1815,8 +1815,8 @@
 				type: "advancement"
 			}]
 			title: "Escudo Lendário"
-			x: -15.5d
-			y: -5.5d
+			x: 1.5d
+			y: -36d
 		}
 		{
 			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
@@ -1869,8 +1869,8 @@
 				}
 			]
 			title: "Sophisticated Backpacks"
-			x: 16.5d
-			y: 0d
+			x: 0d
+			y: -39d
 		}
 	]
 	title: "§7Arsenal e Equipamento"

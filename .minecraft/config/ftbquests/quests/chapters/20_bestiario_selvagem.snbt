@@ -81,7 +81,7 @@
 				value: 20L
 			}]
 			title: "Primeiro Contato"
-			x: -6.5d
+			x: 3.5d
 			y: 1.5d
 		}
 		{
@@ -134,8 +134,8 @@
 				}
 			]
 			title: "Kit de Primeiros Socorros"
-			x: -3d
-			y: 0d
+			x: 1.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -229,8 +229,8 @@
 				}
 			]
 			title: "Arsenal Improvisado"
-			x: -2d
-			y: -2.5d
+			x: -1.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["594DB97731EE379D"]
@@ -307,8 +307,8 @@
 				}
 			]
 			title: "Poder de Fogo"
-			x: 0d
-			y: 6.5d
+			x: -3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -373,8 +373,8 @@
 				}
 			]
 			title: "Mobilidade Urbana"
-			x: -1d
-			y: 3d
+			x: -3.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3AE306B0F463F13C"]
@@ -456,8 +456,8 @@
 				}
 			]
 			title: "Traje de Contenção"
-			x: -6.5d
-			y: -1.5d
+			x: -1.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["141CD6AC162F5CF2"]
@@ -535,7 +535,7 @@
 			]
 			title: "Perigos Ocupacionais"
 			x: 1.5d
-			y: -6.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["594DB97731EE379D"]
@@ -611,8 +611,8 @@
 				}
 			]
 			title: "Fardas Contaminadas"
-			x: -3.5d
-			y: 5.5d
+			x: 3.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["225F4B4F7D9989C8"]
@@ -688,8 +688,8 @@
 				}
 			]
 			title: "Zumbis Elementais"
-			x: -2d
-			y: -9.5d
+			x: -6.5d
+			y: -3d
 		}
 		{
 			dependencies: ["225F4B4F7D9989C8"]
@@ -765,8 +765,8 @@
 				}
 			]
 			title: "Fauna Infectada"
-			x: -5.5d
-			y: -8d
+			x: -8.5d
+			y: -1d
 		}
 		{
 			dependencies: ["225F4B4F7D9989C8"]
@@ -827,8 +827,8 @@
 				}
 			]
 			title: "Antiguidade Amaldiçoada"
-			x: -8d
-			y: -5.5d
+			x: -11d
+			y: -1.5d
 		}
 		{
 			dependencies: ["31E1C6398CD242F3", "7D115F5331D1E94D"]
@@ -884,8 +884,8 @@
 				}
 			]
 			title: "§c§lQuarentena Completa"
-			x: 8.5d
-			y: 13d
+			x: -11d
+			y: -4.5d
 		}
 		{
 			dependencies: ["1CCAEF6FDB469434"]
@@ -936,8 +936,8 @@
 				}
 			]
 			title: "Fauna Perigosa"
-			x: 5.5d
-			y: -8d
+			x: -8.5d
+			y: -5d
 		}
 		{
 			dependencies: ["594DB97731EE379D"]
@@ -984,8 +984,8 @@
 				}
 			]
 			title: "Gigantes da Savana"
-			x: -5.5d
-			y: 3.5d
+			x: -1d
+			y: -9.5d
 		}
 		{
 			dependencies: ["552AD45E55FE74B6"]
@@ -1038,8 +1038,8 @@
 				}
 			]
 			title: "Ursos e Grandes Felinos"
-			x: 2d
-			y: 9.5d
+			x: -3d
+			y: -7.5d
 		}
 		{
 			dependencies: ["367A4D904A55C2A8"]
@@ -1088,8 +1088,8 @@
 				}
 			]
 			title: "A Arte da Falcoaria"
-			x: -3.5d
-			y: -5.5d
+			x: -5.5d
+			y: -8d
 		}
 		{
 			dependencies: ["6F48561E1C02E9B3"]
@@ -1140,8 +1140,8 @@
 				}
 			]
 			title: "Vida Marinha Amigável"
-			x: -8d
-			y: 5.5d
+			x: -5.5d
+			y: -11d
 		}
 		{
 			dependencies: ["1CCAEF6FDB469434"]
@@ -1197,8 +1197,8 @@
 				}
 			]
 			title: "Predadores das Profundezas"
-			x: 9.5d
-			y: -2d
+			x: -3d
+			y: -11.5d
 		}
 		{
 			dependencies: ["141CD6AC162F5CF2"]
@@ -1247,8 +1247,8 @@
 				}
 			]
 			title: "Criação Exótica"
-			x: 6.5d
-			y: 0d
+			x: 6d
+			y: -9.5d
 		}
 		{
 			dependencies: ["1CCAEF6FDB469434"]
@@ -1299,8 +1299,8 @@
 				}
 			]
 			title: "Companheiros Peculiares"
-			x: 5.5d
-			y: 8d
+			x: 4d
+			y: -7.5d
 		}
 		{
 			dependencies: ["619E2FBAEF9EA9EF"]
@@ -1367,8 +1367,8 @@
 				}
 			]
 			title: "Pragas e Estripulias"
-			x: 3d
-			y: -0.5d
+			x: 1.5d
+			y: -8d
 		}
 		{
 			dependencies: ["1CCAEF6FDB469434"]
@@ -1431,8 +1431,8 @@
 				}
 			]
 			title: "Selva Perigosa"
-			x: 8d
-			y: -5.5d
+			x: 1.5d
+			y: -11d
 		}
 		{
 			dependencies: ["544ACB211B22C300"]
@@ -1488,8 +1488,8 @@
 				}
 			]
 			title: "Fauna do Nether"
-			x: 7d
-			y: 10.5d
+			x: 4d
+			y: -11.5d
 		}
 		{
 			dependencies: ["54098D652C6B7FD8", "544ACB211B22C300"]
@@ -1542,8 +1542,8 @@
 				}
 			]
 			title: "Ameaças do Fim"
-			x: 10.5d
-			y: 7d
+			x: 11.5d
+			y: -3d
 		}
 		{
 			dependencies: ["552AD45E55FE74B6"]
@@ -1600,8 +1600,8 @@
 				}
 			]
 			title: "O Chamado da Caverna"
-			x: -2d
-			y: 9.5d
+			x: 9.5d
+			y: -1d
 		}
 		{
 			dependencies: ["1CCAEF6FDB469434"]
@@ -1664,8 +1664,8 @@
 				}
 			]
 			title: "Montaria Exótica"
-			x: 9d
-			y: 3.5d
+			x: 7d
+			y: -1.5d
 		}
 		{
 			dependencies: ["54098D652C6B7FD8", "544ACB211B22C300"]
@@ -1713,8 +1713,8 @@
 				}
 			]
 			title: "§6§lBênçãos Selvagens"
-			x: 12.5d
-			y: 2.5d
+			x: 7d
+			y: -4.5d
 		}
 		{
 			dependencies: ["55330B86880D0E01", "544ACB211B22C300"]
@@ -1759,8 +1759,8 @@
 				}
 			]
 			title: "§c§lLendas Selvagens"
-			x: -2.5d
-			y: 12.5d
+			x: 9.5d
+			y: -5d
 		}
 	]
 	title: "§2Bestiário Selvagem"

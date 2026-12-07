@@ -79,7 +79,7 @@
 			}]
 			title: "Aço para as Estrelas"
 			x: 3d
-			y: 0.5d
+			y: 0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -111,7 +111,7 @@
 			}]
 			title: "Fornalha Etriônica"
 			x: -3d
-			y: -0.5d
+			y: 0d
 		}
 		{
 			dependencies: ["0CE991C16070CA77"]
@@ -142,8 +142,8 @@
 				type: "item"
 			}]
 			title: "Compressor de Chapas"
-			x: 2d
-			y: 6d
+			x: 3.5d
+			y: 2d
 		}
 		{
 			dependencies: ["4A71978306440F67"]
@@ -170,8 +170,8 @@
 				type: "item"
 			}]
 			title: "Bancada de Engenharia Orbital"
-			x: -5.5d
-			y: 3d
+			x: -3.5d
+			y: -2d
 		}
 		{
 			dependencies: ["274F6D884DDF3334"]
@@ -251,7 +251,7 @@
 			]
 			title: "Traje Selado"
 			x: 3d
-			y: 8.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["5AC42265FBF79063"]
@@ -291,8 +291,8 @@
 				}
 			]
 			title: "Bolha de Ar Artificial"
-			x: -6d
-			y: -7d
+			x: -3d
+			y: -4.5d
 		}
 		{
 			dependencies: ["4A71978306440F67"]
@@ -315,8 +315,8 @@
 				type: "item"
 			}]
 			title: "Plataforma de Lançamento"
-			x: -4d
-			y: -4.5d
+			x: 0.5d
+			y: 6d
 		}
 		{
 			dependencies: ["794F7A1DA6250994"]
@@ -347,8 +347,8 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 1"
-			x: -9d
-			y: 1.5d
+			x: -0.5d
+			y: -6d
 		}
 		{
 			dependencies: ["00ED46DCE1E27B24"]
@@ -384,8 +384,8 @@
 				type: "item"
 			}]
 			title: "Poeira Cinzenta"
-			x: 3d
-			y: -8.5d
+			x: -3d
+			y: 6.5d
 		}
 		{
 			dependencies: ["00ED46DCE1E27B24"]
@@ -417,8 +417,8 @@
 				type: "item"
 			}]
 			title: "Minério de Desh"
-			x: 9d
-			y: -1.5d
+			x: 3d
+			y: -6.5d
 		}
 		{
 			dependencies: ["0CE991C16070CA77"]
@@ -443,8 +443,8 @@
 				type: "item"
 			}]
 			title: "Rover Lunar"
-			x: 5.5d
-			y: -3d
+			x: -6.5d
+			y: 5d
 		}
 		{
 			dependencies: ["794F7A1DA6250994"]
@@ -475,8 +475,8 @@
 				type: "item"
 			}]
 			title: "Refinaria de Combustível"
-			x: -6d
-			y: 7d
+			x: 6.5d
+			y: -5d
 		}
 		{
 			dependencies: ["4C6524A872D2BBE2"]
@@ -508,8 +508,8 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 2"
-			x: 12d
-			y: 2d
+			x: -9d
+			y: 1.5d
 		}
 		{
 			dependencies: ["042B969A5799F34C"]
@@ -550,8 +550,8 @@
 				}
 			]
 			title: "Areias Vermelhas de Marte"
-			x: -10.5d
-			y: -6d
+			x: 9d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2CAF894EE0B7F619"]
@@ -598,8 +598,8 @@
 				}
 			]
 			title: "Nuvens Ácidas de Vênus"
-			x: 8d
-			y: 9.5d
+			x: -9.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["625A0AA457D0B47B"]
@@ -630,8 +630,8 @@
 				type: "item"
 			}]
 			title: "Congelador Criogênico"
-			x: -12d
-			y: 2d
+			x: 9.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["178C34358A22E2AE", "2CAF894EE0B7F619"]
@@ -662,8 +662,8 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 3"
-			x: -8d
-			y: 9.5d
+			x: -7.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["4C6524A872D2BBE2", "10561B76335973C7"]
@@ -696,8 +696,8 @@
 				type: "item"
 			}]
 			title: "O Planeta de Ferro"
-			x: 10.5d
-			y: -6d
+			x: 7.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["2CAF894EE0B7F619"]
@@ -753,8 +753,8 @@
 				}
 			]
 			title: "Ferramentas de Calorite"
-			x: 0d
-			y: 12d
+			x: -2.5d
+			y: -12d
 		}
 		{
 			dependencies: ["042B969A5799F34C"]
@@ -791,8 +791,8 @@
 				type: "item"
 			}]
 			title: "Liga Deshtrum"
-			x: -4d
-			y: -11.5d
+			x: 2.5d
+			y: 12d
 		}
 		{
 			dependencies: ["10561B76335973C7"]
@@ -828,7 +828,7 @@
 			}]
 			title: "A Lâmina Fundida"
 			x: 4d
-			y: -11.5d
+			y: -13d
 		}
 		{
 			dependencies: ["71C335CD7CFF3625", "2A2EEA35C85BEC62"]
@@ -859,8 +859,8 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 4"
-			x: 0d
-			y: 15d
+			x: -4d
+			y: 13d
 		}
 		{
 			dependencies: ["1CD967359010EEDE", "1D2A4FCBED4DBC04"]
@@ -892,8 +892,8 @@
 				type: "item"
 			}]
 			title: "O Único Céu Respirável"
-			x: -5d
-			y: -14.5d
+			x: 10.5d
+			y: -10.5d
 		}
 		{
 			dependencies: ["0120E0BFF02575BC", "1CD967359010EEDE"]
@@ -937,8 +937,8 @@
 				type: "item"
 			}]
 			title: "Traje de Netherite Espacial"
-			x: -13d
-			y: -7.5d
+			x: -10.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["628EEFD645FECA45", "71C335CD7CFF3625"]
@@ -973,8 +973,8 @@
 				type: "item"
 			}]
 			title: "Rumo às Estrelas Desconhecidas"
-			x: 10d
-			y: 11.5d
+			x: 15d
+			y: -4.5d
 		}
 	]
 	title: "§9§lFronteira Estelar"

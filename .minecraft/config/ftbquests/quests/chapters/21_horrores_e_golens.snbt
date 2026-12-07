@@ -88,8 +88,8 @@
 				}
 			]
 			title: "Bem-vindo ao Caos"
-			x: -1d
-			y: 3d
+			x: 3.5d
+			y: 0d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -145,8 +145,8 @@
 				}
 			]
 			title: "Ferraria das Trevas"
-			x: 1.5d
-			y: 3d
+			x: 1d
+			y: 3.5d
 		}
 		{
 			dependencies: ["451F9E5C7985593B"]
@@ -203,8 +203,8 @@
 				}
 			]
 			title: "Arsenal e Armadura Completos"
-			x: -6.5d
-			y: 6.5d
+			x: -3d
+			y: 2d
 		}
 		{
 			dependencies: ["292650BE2C0081D7"]
@@ -275,8 +275,8 @@
 				}
 			]
 			title: "Alquimia Sombria"
-			x: -5.5d
-			y: 3d
+			x: -3d
+			y: -2d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -327,8 +327,8 @@
 				}
 			]
 			title: "Bombas e Explosivos"
-			x: -3d
-			y: -1d
+			x: 1d
+			y: -3.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -394,8 +394,8 @@
 				}
 			]
 			title: "Doces Amaldiçoados"
-			x: 3d
-			y: 1d
+			x: 6.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4778145E8EE0EC47"]
@@ -452,8 +452,8 @@
 				}
 			]
 			title: "Caçador de Ossos"
-			x: 4.5d
-			y: 4.5d
+			x: 3.5d
+			y: 6d
 		}
 		{
 			dependencies: ["4778145E8EE0EC47"]
@@ -504,8 +504,8 @@
 				}
 			]
 			title: "Aranhas e Armadilhas"
-			x: 1.5d
-			y: 6d
+			x: -1d
+			y: 7d
 		}
 		{
 			dependencies: ["292650BE2C0081D7"]
@@ -572,8 +572,8 @@
 				}
 			]
 			title: "Zumbis Peculiares"
-			x: -4.5d
-			y: -4.5d
+			x: -5.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["13B4FEB446A0BDDC"]
@@ -625,8 +625,8 @@
 				}
 			]
 			title: "Caçado pela Escuridão"
-			x: -4.5d
-			y: -8d
+			x: -7d
+			y: 0d
 		}
 		{
 			dependencies: ["4072AA9DC2D9C442"]
@@ -701,8 +701,8 @@
 				}
 			]
 			title: "A Passagem dos Mortos"
-			x: 2.5d
-			y: -9d
+			x: -5.5d
+			y: -4.5d
 		}
 		{
 			dependencies: ["13B4FEB446A0BDDC"]
@@ -759,8 +759,8 @@
 				}
 			]
 			title: "Abóboras Malignas"
-			x: -9d
-			y: -2.5d
+			x: -1d
+			y: -7d
 		}
 		{
 			dependencies: ["544AE388EDFB1A1E"]
@@ -851,8 +851,8 @@
 				}
 			]
 			title: "Chapéus e Curiosidades"
-			x: 6.5d
-			y: 6.5d
+			x: 3.5d
+			y: -6d
 		}
 		{
 			dependencies: ["5738D08AD773586A", "250A283D5D9B4DC9"]
@@ -898,8 +898,8 @@
 				}
 			]
 			title: "Krampus e o Natal Errado"
-			x: -3d
-			y: -12d
+			x: 6.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["5738D08AD773586A", "69416B4F2C606B84"]
@@ -966,8 +966,8 @@
 				}
 			]
 			title: "§c§lHorrores do Caos"
-			x: -8.5d
-			y: -8.5d
+			x: 10.5d
+			y: 0d
 		}
 		{
 			dependencies: ["1DEEC0F2966A28B9"]
@@ -1037,8 +1037,8 @@
 				}
 			]
 			title: "Desperte os Golens Adormecidos"
-			x: 5.5d
-			y: -3d
+			x: 9.5d
+			y: 5d
 		}
 		{
 			dependencies: ["79FC80815C522EEE"]
@@ -1101,7 +1101,7 @@
 			]
 			title: "Golens Especiais e o Gigante"
 			x: 6d
-			y: 1.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["451F9E5C7985593B"]
@@ -1152,8 +1152,8 @@
 				}
 			]
 			title: "Guardiões Perigosos"
-			x: -9d
-			y: 2.5d
+			x: 1.5d
+			y: 10.5d
 		}
 		{
 			dependencies: ["3EDBAEFA26F24379"]
@@ -1209,8 +1209,8 @@
 				}
 			]
 			title: "Golem Empilhado"
-			x: 2.5d
-			y: -2.5d
+			x: -3.5d
+			y: 10d
 		}
 		{
 			dependencies: ["1DEEC0F2966A28B9"]
@@ -1253,8 +1253,8 @@
 				}
 			]
 			title: "Arsenal do Dispenser"
-			x: 1.5d
-			y: -6d
+			x: -8d
+			y: 7d
 		}
 		{
 			dependencies: ["27A1D3CFCC2FB037"]
@@ -1317,8 +1317,8 @@
 				}
 			]
 			title: "Os Primeiros"
-			x: 2.5d
-			y: 9d
+			x: -10d
+			y: -2.5d
 		}
 		{
 			dependencies: ["215FFAAD46A8A008"]
@@ -1384,8 +1384,8 @@
 				}
 			]
 			title: "Golens de Concreto e Andesito"
-			x: 9d
-			y: 2.5d
+			x: -8d
+			y: -7d
 		}
 		{
 			dependencies: ["6317914B03557B91"]
@@ -1446,8 +1446,8 @@
 				}
 			]
 			title: "Golens de Material Nobre"
-			x: 6.5d
-			y: -6.5d
+			x: -3.5d
+			y: -10d
 		}
 		{
 			dependencies: ["6317914B03557B91"]
@@ -1500,8 +1500,8 @@
 				}
 			]
 			title: "Pequeno Exército de Ossos"
-			x: 9d
-			y: -2.5d
+			x: 1.5d
+			y: -10.5d
 		}
 	]
 	title: "§4§lHorrores e Golens"

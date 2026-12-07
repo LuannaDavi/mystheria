@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: -2d
+			y: 9d
 		}
 		{
 			dependencies: ["3D042849742B1820"]
@@ -76,8 +76,8 @@
 				type: "item"
 			}]
 			title: "O Prato Duvidoso"
-			x: 10d
-			y: -7d
+			x: 1.5d
+			y: 9d
 		}
 		{
 			dependencies: ["5BDFFFEB3C43FF34", "6F47A8A51B06C6F4"]
@@ -129,8 +129,8 @@
 				type: "item"
 			}]
 			title: "Receita Duvidosa"
-			x: 7d
-			y: 13.5d
+			x: 5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["1DD353BCE063F411"]
@@ -170,8 +170,8 @@
 				}
 			]
 			title: "Sabor Brasileiro"
-			x: -7.5d
-			y: -5d
+			x: 7d
+			y: 6d
 		}
 		{
 			dependencies: ["6FF849C911BA222A"]
@@ -211,8 +211,8 @@
 				}
 			]
 			title: "Charme da Fazenda"
-			x: 2.5d
-			y: 2d
+			x: 8d
+			y: 3.5d
 		}
 		{
 			dependencies: ["6FF849C911BA222A"]
@@ -252,8 +252,8 @@
 				}
 			]
 			title: "Padaria Completa"
-			x: -2.5d
-			y: -2d
+			x: 9d
+			y: 1.5d
 		}
 		{
 			dependencies: ["0BACF517075F9092"]
@@ -294,8 +294,8 @@
 				}
 			]
 			title: "Colmeia de Luxo"
-			x: 5d
-			y: 3.5d
+			x: 9d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3D042849742B1820"]
@@ -335,8 +335,8 @@
 				}
 			]
 			title: "Culinária do Fim"
-			x: 10d
-			y: 7d
+			x: 8d
+			y: -3.5d
 		}
 		{
 			dependencies: ["3CDB0B6FE7191DB9"]
@@ -388,8 +388,8 @@
 				}
 			]
 			title: "Doceria Create"
-			x: -5d
-			y: -3.5d
+			x: 7d
+			y: -6d
 		}
 		{
 			dependencies: ["5E20D2D8C4E1A5BF"]
@@ -429,8 +429,8 @@
 				}
 			]
 			title: "Boteco Mineiro"
-			x: 3d
-			y: -12d
+			x: 5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["60D786E34FFFA8C5"]
@@ -470,8 +470,8 @@
 				}
 			]
 			title: "Galinheiro de Respeito"
-			x: 2d
-			y: -9d
+			x: 2.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["60D786E34FFFA8C5"]
@@ -511,8 +511,8 @@
 				}
 			]
 			title: "Café da Padaria"
-			x: 6d
-			y: 7d
+			x: 0d
+			y: -9d
 		}
 		{
 			dependencies: ["3FBE9CC4C01BA614"]
@@ -569,8 +569,8 @@
 				}
 			]
 			title: "Banquete do Fazendeiro"
-			x: -3.5d
-			y: -15d
+			x: -2.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["5BDFFFEB3C43FF34"]
@@ -627,8 +627,8 @@
 				}
 			]
 			title: "Sopas e Guisados"
-			x: 12.5d
-			y: 8.5d
+			x: -5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["3FBE9CC4C01BA614"]
@@ -684,8 +684,8 @@
 				}
 			]
 			title: "Doces da Fazenda"
-			x: -10d
-			y: -11.5d
+			x: -7d
+			y: -6d
 		}
 		{
 			dependencies: ["4FD422DC83B80014"]
@@ -751,8 +751,8 @@
 				}
 			]
 			title: "Utensílios do Chef"
-			x: 3.5d
-			y: -15d
+			x: -8d
+			y: -3.5d
 		}
 		{
 			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
@@ -812,8 +812,8 @@
 				}
 			]
 			title: "§2§lComida di Boteco"
-			x: -7d
-			y: 13.5d
+			x: -9d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3FBE9CC4C01BA614", "603E157912D0953A"]
@@ -869,8 +869,8 @@
 				}
 			]
 			title: "Sabores do Interior"
-			x: -14d
-			y: -5.5d
+			x: -9d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
@@ -926,8 +926,8 @@
 				}
 			]
 			title: "Confeitaria Fina"
-			x: 0d
-			y: 15d
+			x: -8d
+			y: 4d
 		}
 		{
 			dependencies: ["603E157912D0953A", "6F47A8A51B06C6F4"]
@@ -984,8 +984,8 @@
 				}
 			]
 			title: "Banquete do Mar"
-			x: -15d
-			y: 2d
+			x: -7d
+			y: 6d
 		}
 		{
 			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
@@ -1047,8 +1047,8 @@
 				}
 			]
 			title: "§5Alta Gastronomia do Fim"
-			x: -12.5d
-			y: 8.5d
+			x: -4.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["1F733349850C37AD"]
@@ -1116,8 +1116,8 @@
 				}
 			]
 			title: "Chocolate em Três Sabores"
-			x: 14d
-			y: -5.5d
+			x: -9d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1F733349850C37AD"]
@@ -1169,8 +1169,8 @@
 				}
 			]
 			title: "Doces de Natal"
-			x: 10d
-			y: -11.5d
+			x: -11d
+			y: 6.5d
 		}
 		{
 			dependencies: ["236FEC6BEAF7367A"]
@@ -1203,8 +1203,8 @@
 				type: "item"
 			}]
 			title: "Marshmallow Glaceado"
-			x: -8d
-			y: -9d
+			x: -13d
+			y: 6.5d
 		}
 		{
 			dependencies: ["5BDFFFEB3C43FF34"]
@@ -1251,7 +1251,7 @@
 				}
 			]
 			title: "Garrafas de Captura"
-			x: 15d
+			x: -11d
 			y: 2d
 		}
 		{
@@ -1296,8 +1296,8 @@
 				}
 			]
 			title: "Tudo com Mel"
-			x: -5.5d
-			y: 11d
+			x: -11d
+			y: 4d
 		}
 		{
 			dependencies: ["236FEC6BEAF7367A"]
@@ -1329,8 +1329,8 @@
 				type: "item"
 			}]
 			title: "Mel Cristalizado"
-			x: -12d
-			y: 1.5d
+			x: -13d
+			y: 4d
 		}
 	]
 	title: "§6Culinária do Mundo"

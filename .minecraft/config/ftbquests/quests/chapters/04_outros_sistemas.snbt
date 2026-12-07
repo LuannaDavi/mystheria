@@ -76,8 +76,8 @@
 				type: "item"
 			}]
 			title: "Agricultura x Indústria"
-			x: -8.5d
-			y: -5d
+			x: 0d
+			y: -6d
 		}
 		{
 			dependencies: ["4634C6B854B72A95"]
@@ -124,8 +124,8 @@
 				}
 			]
 			title: "A Escada das Essências"
-			x: 8.5d
-			y: 5d
+			x: -1.5d
+			y: -2d
 		}
 		{
 			dependencies: ["5E797F18A14ABDC2", "1DDCE80D6AB96033"]
@@ -170,8 +170,8 @@
 				}
 			]
 			title: "Supremium — O Topo da Agricultura"
-			x: 15.5d
-			y: 2.5d
+			x: -5.5d
+			y: -2d
 		}
 		{
 			dependencies: ["41B03200423AF939"]
@@ -216,8 +216,8 @@
 				}
 			]
 			title: "Sementes de Mob Drops"
-			x: -6d
-			y: 7.5d
+			x: -2.5d
+			y: 1d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -264,8 +264,8 @@
 				}
 			]
 			title: "Sementes pra Tudo"
-			x: -2.5d
-			y: 3d
+			x: -3.5d
+			y: 5d
 		}
 		{
 			dependencies: ["2AE5D84DAD8BA4C9"]
@@ -317,8 +317,8 @@
 				}
 			]
 			title: "Ferramentas e Armas Vivas"
-			x: 6.5d
-			y: 1d
+			x: 0d
+			y: 2d
 		}
 		{
 			dependencies: ["5AE6FD0667DCE4FE"]
@@ -355,8 +355,8 @@
 				}
 			]
 			title: "Paxels da Colheita"
-			x: 2.5d
-			y: -6d
+			x: 3.5d
+			y: 5d
 		}
 		{
 			dependencies: ["4634C6B854B72A95"]
@@ -401,8 +401,8 @@
 				}
 			]
 			title: "A Estrela que Cresce"
-			x: 8.5d
-			y: -5d
+			x: 2.5d
+			y: 1d
 		}
 		{
 			dependencies: ["3C00000000000201", "70D02C36FA4BC804"]
@@ -442,8 +442,8 @@
 				}
 			]
 			title: "O Ovo que Brota"
-			x: 12.5d
-			y: 2d
+			x: 5.5d
+			y: -2d
 		}
 		{
 			dependencies: ["70D02C36FA4BC804", "3C00000000000201"]
@@ -496,8 +496,8 @@
 				}
 			]
 			title: "Culturas Impossíveis"
-			x: 11d
-			y: -6.5d
+			x: 1.5d
+			y: -2d
 		}
 		{
 			dependencies: ["767C90105FC324AA", "5E797F18A14ABDC2"]
@@ -537,8 +537,8 @@
 				}
 			]
 			title: "Insanium: Além do Supremium"
-			x: 10d
-			y: 12d
+			x: 0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -576,8 +576,8 @@
 				type: "item"
 			}]
 			title: "Primeira Colheita"
-			x: -3d
-			y: -2d
+			x: -5.5d
+			y: 5d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -609,8 +609,8 @@
 				type: "item"
 			}]
 			title: "O Reprocessador"
-			x: 0d
-			y: 3.5d
+			x: -7.5d
+			y: 5d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -652,8 +652,8 @@
 				}
 			]
 			title: "Solo Acelerado"
-			x: 3.5d
-			y: 0.5d
+			x: -3.5d
+			y: 3d
 		}
 		{
 			dependencies: ["0560B930A37735EC"]
@@ -710,8 +710,8 @@
 				}
 			]
 			title: "Arsenal Prudentium"
-			x: -5.5d
-			y: -3.5d
+			x: -6d
+			y: 2d
 		}
 		{
 			dependencies: ["0560B930A37735EC"]
@@ -768,8 +768,8 @@
 				}
 			]
 			title: "Conjunto Tertium"
-			x: -6.5d
-			y: 1d
+			x: -8d
+			y: 2d
 		}
 		{
 			dependencies: ["45E0E709825CF2FC"]
@@ -822,8 +822,8 @@
 				}
 			]
 			title: "Fazenda dos Minérios de Comércio"
-			x: 0d
-			y: 6.5d
+			x: -5d
+			y: 7d
 		}
 		{
 			dependencies: ["6177227AA9105943"]
@@ -873,8 +873,8 @@
 				}
 			]
 			title: "Sementes de Ferramentas Modulares"
-			x: -4d
-			y: 5d
+			x: -7d
+			y: 7d
 		}
 		{
 			dependencies: ["0560B930A37735EC"]
@@ -906,8 +906,8 @@
 				type: "item"
 			}]
 			title: "Altar de Infusão"
-			x: -2.5d
-			y: -6d
+			x: 3.5d
+			y: 3d
 		}
 		{
 			dependencies: ["3C00000000000201", "70D02C36FA4BC804"]
@@ -939,8 +939,8 @@
 				type: "item"
 			}]
 			title: "Altar do Despertar"
-			x: 8d
-			y: 9.5d
+			x: -3.5d
+			y: -5d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -984,8 +984,8 @@
 				type: "item"
 			}]
 			title: "Vara de Pescar Mística"
-			x: 1d
-			y: -3.5d
+			x: 0d
+			y: 4.5d
 		}
 	]
 	title: "§2A Colheita Impossível"

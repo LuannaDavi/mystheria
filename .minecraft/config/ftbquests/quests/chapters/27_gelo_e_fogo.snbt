@@ -89,8 +89,8 @@
 				}
 			]
 			title: "Cobre e Prata"
-			x: 1.5d
-			y: 3d
+			x: 0d
+			y: -3d
 		}
 		{
 			dependencies: ["19502E0497E47D51"]
@@ -130,7 +130,7 @@
 				}
 			]
 			title: "Joias da Terra"
-			x: 3d
+			x: 2.5d
 			y: -1.5d
 		}
 		{
@@ -162,8 +162,8 @@
 				}
 			]
 			title: "O Bestiário"
-			x: -3d
-			y: -0.5d
+			x: 2.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3D9D9E3251AC2CE1"]
@@ -199,8 +199,8 @@
 				type: "item"
 			}]
 			title: "Ovo de Dragão"
-			x: -6d
-			y: -0.5d
+			x: 0d
+			y: 3d
 		}
 		{
 			dependencies: ["1DDCBDDD6DAA9609"]
@@ -232,8 +232,8 @@
 				type: "item"
 			}]
 			title: "Chifre de Dragão"
-			x: -9d
-			y: -1d
+			x: -2.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["3D9D9E3251AC2CE1"]
@@ -273,8 +273,8 @@
 				}
 			]
 			title: "Coração de Fogo"
-			x: -6d
-			y: 2d
+			x: -2.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["3D9D9E3251AC2CE1"]
@@ -314,8 +314,8 @@
 				}
 			]
 			title: "Coração de Gelo"
-			x: -2.5d
-			y: 5.5d
+			x: 0d
+			y: -6d
 		}
 		{
 			dependencies: ["3D9D9E3251AC2CE1"]
@@ -355,8 +355,8 @@
 				}
 			]
 			title: "Coração do Raio"
-			x: -4.5d
-			y: 4d
+			x: 5d
+			y: -3d
 		}
 		{
 			dependencies: ["10F0657B21C1C3E4", "161E8E58D79FF5A4"]
@@ -413,8 +413,8 @@
 				}
 			]
 			title: "Ossos que Viram Aço"
-			x: -3.5d
-			y: 8.5d
+			x: 5d
+			y: 3d
 		}
 		{
 			dependencies: ["7DDE42CFFBD9E584", "6F70E338F12B9EE6"]
@@ -472,8 +472,8 @@
 				}
 			]
 			title: "Dragonsteel: As Três Fúrias"
-			x: -5d
-			y: 11d
+			x: 0d
+			y: 6d
 		}
 		{
 			dependencies: ["6F69FC90A2F3199E"]
@@ -504,8 +504,8 @@
 				type: "item"
 			}]
 			title: "Armadura de Dragão"
-			x: -6d
-			y: 14d
+			x: -5d
+			y: 3d
 		}
 		{
 			dependencies: ["3D9D9E3251AC2CE1"]
@@ -556,8 +556,8 @@
 				}
 			]
 			title: "O Olho do Ciclope"
-			x: -3.5d
-			y: -5d
+			x: -5d
+			y: -3d
 		}
 		{
 			dependencies: ["06B49DAF3860FEEA"]
@@ -598,8 +598,8 @@
 				}
 			]
 			title: "As Cabeças da Hidra"
-			x: -5.5d
-			y: -7.5d
+			x: -2d
+			y: -7d
 		}
 		{
 			dependencies: ["231517092658B4B8"]
@@ -642,8 +642,8 @@
 				type: "item"
 			}]
 			title: "O Olhar que Petrifica"
-			x: -7d
-			y: -10d
+			x: 2d
+			y: -7d
 		}
 		{
 			dependencies: ["06B49DAF3860FEEA"]
@@ -688,8 +688,8 @@
 				}
 			]
 			title: "Bico de Cockatrice"
-			x: -8d
-			y: -4.5d
+			x: 5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["12C82E97669FA863"]
@@ -727,8 +727,8 @@
 				}
 			]
 			title: "Ovo de Hipogrifo"
-			x: 2.5d
-			y: -5.5d
+			x: 7.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["12C82E97669FA863"]
@@ -775,8 +775,8 @@
 				}
 			]
 			title: "Nadadeira do Hipocampo"
-			x: 6d
-			y: -0.5d
+			x: 7.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5545766D7D28E838"]
@@ -816,8 +816,8 @@
 				}
 			]
 			title: "Escamas da Serpente Marinha"
-			x: 9d
-			y: -1d
+			x: 5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["068BECA928B5F3A8"]
@@ -867,8 +867,8 @@
 				}
 			]
 			title: "Lágrima da Sereia"
-			x: 12d
-			y: -1.5d
+			x: 2d
+			y: 7d
 		}
 		{
 			dependencies: ["44435B3BC1FC763F"]
@@ -914,8 +914,8 @@
 				}
 			]
 			title: "Penas do Pássaro de Estínfalo"
-			x: 2.5d
-			y: -12d
+			x: -2d
+			y: 7d
 		}
 		{
 			dependencies: ["219FF37C1D70C423"]
@@ -961,8 +961,8 @@
 				}
 			]
 			title: "Pena da Anfíptere"
-			x: 2d
-			y: -9d
+			x: -5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["06B49DAF3860FEEA"]
@@ -1010,8 +1010,8 @@
 				}
 			]
 			title: "Presas de Troll"
-			x: -2d
-			y: -9d
+			x: -7.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["60AD3F428C431226"]
@@ -1058,8 +1058,8 @@
 				}
 			]
 			title: "Língua do Verme da Morte"
-			x: 3.5d
-			y: 5d
+			x: -7.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["09C97C8789F41C14"]
@@ -1109,8 +1109,8 @@
 				}
 			]
 			title: "Colônia do Deserto"
-			x: 7d
-			y: 6d
+			x: -5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["09C97C8789F41C14"]
@@ -1157,8 +1157,8 @@
 				}
 			]
 			title: "Colônia da Selva"
-			x: 3.5d
-			y: 8.5d
+			x: 0d
+			y: -9d
 		}
 		{
 			dependencies: ["60AD3F428C431226"]
@@ -1191,8 +1191,8 @@
 				type: "item"
 			}]
 			title: "Ectoplasma"
-			x: 0d
-			y: 6d
+			x: 8d
+			y: -4.5d
 		}
 		{
 			dependencies: ["541EFDAB1E9D2070"]
@@ -1231,8 +1231,8 @@
 				type: "item"
 			}]
 			title: "Osso Amaldiçoado"
-			x: 0d
-			y: 9d
+			x: 8d
+			y: 4.5d
 		}
 		{
 			dependencies: ["219FF37C1D70C423"]
@@ -1273,8 +1273,8 @@
 				type: "item"
 			}]
 			title: "Pó de Fada"
-			x: 5.5d
-			y: -7.5d
+			x: 0d
+			y: 9d
 		}
 		{
 			dependencies: ["5545766D7D28E838"]
@@ -1317,8 +1317,8 @@
 				type: "item"
 			}]
 			title: "O Tridente das Marés"
-			x: 8d
-			y: -4.5d
+			x: -8d
+			y: 4.5d
 		}
 		{
 			dependencies: ["5545766D7D28E838"]
@@ -1361,8 +1361,8 @@
 				type: "item"
 			}]
 			title: "Lança de Pesca"
-			x: 8.5d
-			y: 3d
+			x: -8d
+			y: -4.5d
 		}
 		{
 			dependencies: ["33AB9EA0EBA7159F", "01242E07F981472D"]
@@ -1405,8 +1405,8 @@
 				}
 			]
 			title: "O Portal Sombrio"
-			x: -7.5d
-			y: 16.5d
+			x: -2d
+			y: -10d
 		}
 		{
 			dependencies: ["265DE87B1CFFE980"]
@@ -1451,8 +1451,8 @@
 				}
 			]
 			title: "Pedra do Reino Dread"
-			x: -8.5d
-			y: 19.5d
+			x: 2d
+			y: -10d
 		}
 		{
 			dependencies: ["2C959956BBEE38CF"]
@@ -1499,8 +1499,8 @@
 				type: "item"
 			}]
 			title: "A Rainha do Dread"
-			x: -10d
-			y: 22d
+			x: 8d
+			y: -7d
 		}
 	]
 	title: "§3Gelo e Fogo"

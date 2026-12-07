@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: -12d
+			y: 8d
 		}
 		{
 			dependencies: ["2B00000000000011"]
@@ -93,8 +93,8 @@
 				}
 			]
 			title: "Fortalezas de Bandidos"
-			x: -6d
-			y: 0d
+			x: -12d
+			y: 4d
 		}
 		{
 			dependencies: ["778FA8F17D9CD7B3", "2B00000000000029"]
@@ -162,8 +162,8 @@
 				}
 			]
 			title: "Domínio Illager"
-			x: -6d
-			y: -12d
+			x: -12d
+			y: 0d
 		}
 		{
 			dependencies: ["47B3C7BDD7C8AE96"]
@@ -225,8 +225,8 @@
 				}
 			]
 			title: "Reino dos Cogumelos"
-			x: 1.5d
-			y: 10.5d
+			x: -12d
+			y: -4d
 		}
 		{
 			dependencies: ["09A31D45D4BCA255", "02BF69709BCFF210"]
@@ -288,8 +288,8 @@
 				}
 			]
 			title: "§e§lTorres Celestiais"
-			x: 9.5d
-			y: -13.5d
+			x: -12d
+			y: -8d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -352,8 +352,8 @@
 				}
 			]
 			title: "Lendas do Mar"
-			x: 5d
-			y: -9d
+			x: -7d
+			y: 8d
 		}
 		{
 			dependencies: ["5F36BA517C606AEF", "778FA8F17D9CD7B3"]
@@ -415,8 +415,8 @@
 				}
 			]
 			title: "Ruínas Amaldiçoadas"
-			x: 5d
-			y: -12.5d
+			x: -7d
+			y: 6d
 		}
 		{
 			dependencies: ["0CA16B2552F16AE6", "02BF69709BCFF210"]
@@ -478,8 +478,8 @@
 				}
 			]
 			title: "Complexo Industrial Perdido"
-			x: -9.5d
-			y: 13.5d
+			x: -7d
+			y: 3.5d
 		}
 		{
 			dependencies: ["2B0000000000003D"]
@@ -542,8 +542,8 @@
 				}
 			]
 			title: "Vida no Interior"
-			x: 0.5d
-			y: 6d
+			x: -7d
+			y: 1.5d
 		}
 		{
 			dependencies: ["09A31D45D4BCA255", "2178A6CCBB8E31EA"]
@@ -622,8 +622,8 @@
 				}
 			]
 			title: "Mitologia Perdida"
-			x: 6d
-			y: -15.5d
+			x: -7d
+			y: -1d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -671,8 +671,8 @@
 				}
 			]
 			title: "Vilarejos Redescobertos"
-			x: -9d
-			y: 5d
+			x: -2.5d
+			y: 8d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -726,8 +726,8 @@
 				}
 			]
 			title: "Portais e Ruínas"
-			x: 8d
-			y: 7d
+			x: -2.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -769,8 +769,8 @@
 				}
 			]
 			title: "Tesouros Submersos"
-			x: 10d
-			y: -2.5d
+			x: -2.5d
+			y: 1d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -812,8 +812,8 @@
 				}
 			]
 			title: "Fortalezas do Fogo"
-			x: 3.5d
-			y: 9.5d
+			x: -2.5d
+			y: -2d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -856,8 +856,8 @@
 				}
 			]
 			title: "Câmaras Subterrâneas"
-			x: 9d
-			y: -5d
+			x: -2.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -900,8 +900,8 @@
 				}
 			]
 			title: "Templos e Pirâmides"
-			x: -1.5d
-			y: 10.5d
+			x: 2.5d
+			y: 9d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -960,8 +960,8 @@
 				}
 			]
 			title: "Refúgios Gelados e Sombrios"
-			x: -3.5d
-			y: 9.5d
+			x: 2.5d
+			y: 7d
 		}
 		{
 			dependencies: ["2B0000000000003D"]
@@ -1040,8 +1040,8 @@
 				}
 			]
 			title: "Refúgios dos Viajantes"
-			x: 6d
-			y: -0.5d
+			x: 2.5d
+			y: 5d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1103,8 +1103,8 @@
 				}
 			]
 			title: "Torres de Magia"
-			x: -8d
-			y: -7d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
@@ -1166,8 +1166,8 @@
 				}
 			]
 			title: "Covis das Trevas"
-			x: -16d
-			y: -4d
+			x: 2.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["40B570EC374DFBAB"]
@@ -1244,8 +1244,8 @@
 				}
 			]
 			title: "Tesouros Escondidos"
-			x: -7.5d
-			y: 11d
+			x: 7d
+			y: 8d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1301,8 +1301,8 @@
 				}
 			]
 			title: "Oficinas e Fortalezas"
-			x: -6d
-			y: 8.5d
+			x: 7d
+			y: 5d
 		}
 		{
 			dependencies: ["2178A6CCBB8E31EA", "09A31D45D4BCA255"]
@@ -1341,8 +1341,8 @@
 				type: "advancement"
 			}]
 			title: "§d§lThe Nexus"
-			x: -6d
-			y: -15.5d
+			x: 7d
+			y: 2.5d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -1422,8 +1422,8 @@
 				}
 			]
 			title: "A Frota dos Sete Mares"
-			x: 10d
-			y: 2.5d
+			x: 7d
+			y: -0.5d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -1505,8 +1505,8 @@
 				}
 			]
 			title: "Vilarejos ao Redor do Mundo"
-			x: 6d
-			y: 8.5d
+			x: 7d
+			y: -3d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -1576,8 +1576,8 @@
 				}
 			]
 			title: "Avante-Postos Renovados"
-			x: 9d
-			y: 5d
+			x: 12d
+			y: 0d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -1631,8 +1631,8 @@
 				type: "advancement"
 			}]
 			title: "Saquear as Profundezas"
-			x: 10.5d
-			y: 0d
+			x: -10d
+			y: 11d
 		}
 		{
 			dependencies: ["09A31D45D4BCA255", "2178A6CCBB8E31EA"]
@@ -1714,8 +1714,8 @@
 				type: "advancement"
 			}]
 			title: "Palácios e Arenas"
-			x: 2d
-			y: -16.5d
+			x: -7d
+			y: 11d
 		}
 		{
 			dependencies: ["57B16D1E22F8B706"]
@@ -1767,8 +1767,8 @@
 				}
 			]
 			title: "Sentinela das Fronteiras"
-			x: -3d
-			y: 0d
+			x: -4d
+			y: 11d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1829,8 +1829,8 @@
 				type: "structure"
 			}]
 			title: "Estruturas Redescobertas"
-			x: -10d
-			y: 2.5d
+			x: -1d
+			y: 11d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1875,8 +1875,8 @@
 				type: "item"
 			}]
 			title: "Caçador de Tesouros"
-			x: -10.5d
-			y: 0d
+			x: 2d
+			y: 11d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1919,8 +1919,8 @@
 				}
 			]
 			title: "Minas Abandonadas"
-			x: -8d
-			y: 7d
+			x: 5d
+			y: 11d
 		}
 		{
 			dependencies: ["57B16D1E22F8B706"]
@@ -1986,8 +1986,8 @@
 				type: "advancement"
 			}]
 			title: "Relíquias do Deserto"
-			x: 3d
-			y: 0d
+			x: 8d
+			y: 11d
 		}
 		{
 			dependencies: ["778FA8F17D9CD7B3"]
@@ -2039,8 +2039,8 @@
 				type: "item"
 			}]
 			title: "Entre os Mortos"
-			x: -12d
-			y: -6d
+			x: 11d
+			y: 11d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -2085,8 +2085,8 @@
 				value: 1L
 			}]
 			title: "O Lich do Cemitério"
-			x: -1.5d
-			y: -10.5d
+			x: -8.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["2178A6CCBB8E31EA", "09A31D45D4BCA255"]
@@ -2148,8 +2148,8 @@
 				}
 			]
 			title: "§5§lOs Cajados Amaldiçoados"
-			x: -9.5d
-			y: -13.5d
+			x: -5.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
@@ -2233,8 +2233,8 @@
 				}
 			]
 			title: "Cemitérios Crescentes"
-			x: -12.5d
-			y: -11d
+			x: -2.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["5F36BA517C606AEF"]
@@ -2312,8 +2312,8 @@
 				}
 			]
 			title: "Artefatos e Rituais Sombrios"
-			x: 10d
-			y: -9d
+			x: 0.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["02BF69709BCFF210", "09A31D45D4BCA255"]
@@ -2388,8 +2388,8 @@
 				}
 			]
 			title: "Ameaças do Cemitério"
-			x: 12.5d
-			y: -11d
+			x: 3.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
@@ -2440,8 +2440,8 @@
 				type: "advancement"
 			}]
 			title: "A Fera de Typhon"
-			x: -14.5d
-			y: -7.5d
+			x: 6.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["31A63BAFB274CA7C"]
@@ -2486,7 +2486,7 @@
 				type: "advancement"
 			}]
 			title: "O Coliseu Perdido"
-			x: 1.5d
+			x: 9.5d
 			y: 13.5d
 		}
 	]
