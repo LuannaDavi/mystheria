@@ -1,0 +1,56 @@
+{
+  "name": "Apotheosis — Afixos e gemas",
+  "category": "patchouli:encantamento",
+  "icon": "apotheosis:gem_cutting_table",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Equipamento com afixos$()$(br2)No módulo Aventura, armas e armaduras encontradas ou largadas por mobs podem vir com $(bold)afixos$(): bônus parecidos com encantamentos. A raridade do item define quantos e quais afixos ele tem."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Raridades$()$(br2)Comum: 1 bônus de atributo.$(br)Incomum: 2 bônus e talvez 1 encaixe de gema.$(br)Rara: 3 bônus + 1 efeito especial, durabilidade extra.$(br)Épica: 3 bônus + efeito, até 2 encaixes.$(br)Mítica: 4 bônus + 2 efeitos, até 3 encaixes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Gemas$()$(br2)Cristais que, encaixados em um item com encaixe, dão um bônus forte (que muda conforme o item). Aparecem em baús e, raramente, em mobs mortos por um $(bold)jogador de verdade$() (máquinas não contam); chefes soltam mais. Encaixe a gema junto do item na $(bold)mesa de ferraria$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:sigil_of_withdrawal",
+      "text": "Remove as gemas encaixadas (o item e as gemas voltam)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:gem_cutting_table",
+      "text": "A $(bold)Gem Cutting Table$() melhora gemas: custa Gem Dust, material da raridade e outra gema da mesma raridade. Gemas não passam de Ancient."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:gem_dust",
+      "title": "Gem Dust",
+      "text": "Toda gema pode virar pó esmagada por uma bigorna."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:salvaging_table",
+      "text": "A $(bold)Salvaging Table$() desmonta itens com afixos em materiais da raridade deles."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:simple_reforging_table",
+      "text": "A $(bold)Simple Reforging Table$() sorteia afixos novos até a raridade Rara. Custa experiência, materiais e Sigils of Rebirth."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:reforging_table",
+      "text": "A $(bold)Reforging Table$() reforja itens Épicos ou melhores."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:augmenting_table",
+      "text": "A $(bold)Augmenting Table$() é o fim de jogo: melhora (+25%, 2 sigils) ou troca (1 sigil) um afixo de cada vez. Use em itens Míticos ou Épicos."
+    }
+  ]
+}

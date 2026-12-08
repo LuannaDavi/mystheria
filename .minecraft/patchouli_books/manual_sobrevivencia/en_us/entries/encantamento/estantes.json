@@ -1,0 +1,86 @@
+{
+  "name": "Apotheosis — Estantes e níveis",
+  "category": "patchouli:encantamento",
+  "icon": "apotheosis:hellshelf",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Do nível 1 ao 30$()$(br2)Como sempre: quinze estantes ao redor da mesa. Velas, caveiras e aglomerados de ametista dão estatísticas extras."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "minecraft:bookshelf"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Nível 30 a 60$()$(br2)Estantes do Inferno ($(bold)Hellshelf$()) e do Mar ($(bold)Seashelf$()) levam até o nível 45. Infundi-las leva até 60."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:hellshelf",
+      "title": "Hellshelf",
+      "text": "Estante do Inferno. Misture com estantes comuns."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:seashelf",
+      "title": "Seashelf",
+      "text": "A alternativa para quem não quer ir ao Nether."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:infused_hellshelf",
+      "title": "Hellshelf Infundida",
+      "text": "Feita por infusão a partir da Hellshelf. Em nível 45 você precisa da infusão."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:infused_seashelf",
+      "title": "Seashelf Infundida",
+      "text": "O mesmo, para o caminho do mar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:sightshelf",
+      "text": "A $(bold)Hellshelf of Sight$() aumenta as Pistas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:rectifier",
+      "text": "O $(bold)Rectifier$() aumenta a Retificação (precisa de ametista)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Nível 60 a 80$()$(br2)A $(bold)Deepshelf$() leva ao nível 70 e exige uma mesa nível 60 e ardósia profunda. Para o 75 você melhora as Deepshelves com materiais da Deep Dark (fragmentos de eco, sculk com Toque Suave). Para o 80, é preciso derrotar o $(bold)Warden$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:dormant_deepshelf",
+      "text": "Ela precisa ser infundida para virar uma Deepshelf."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:echoing_deepshelf"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:echoing_sculkshelf",
+      "text": "A estante do nível 80."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Nível 80 a 100$()$(br2)O penúltimo degrau exige uma mesa nível 80 e $(bold)Sopro de Dragão Infundido$(). Para chegar ao 100 é preciso uma $(bold)cabeça de dragão$() do Fim externo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:endshelf"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:draconic_endshelf",
+      "title": "Draconic Endshelf",
+      "text": "Só ela leva a mesa do 90 ao 100. Não dá nenhuma outra estatística."
+    }
+  ]
+}

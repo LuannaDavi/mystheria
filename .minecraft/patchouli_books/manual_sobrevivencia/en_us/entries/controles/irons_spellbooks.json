@@ -1,0 +1,20 @@
+{
+  "name": "Iron's Spells 'n Spellbooks",
+  "category": "patchouli:controles",
+  "icon": "minecraft:enchanted_book",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teclas dos feitiços do Iron's Spells.$(br2)$(k:key.irons_spellbooks.spellbook_cast) — lançar o feitiço selecionado$(br)$(k:key.irons_spellbooks.spell_wheel) — roda de feitiços (segurar)$(br)$(k:key.irons_spellbooks.spell_wheel_toggle) — roda de feitiços (liga/desliga)$(br)$(k:key.irons_spellbooks.spell_bar_modifier) — modificador para rolar a barra de feitiços$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.irons_spellbooks.spell_quick_cast_1) — lançamento rápido do feitiço 1$(br)$(k:key.irons_spellbooks.spell_quick_cast_2) — lançamento rápido do feitiço 2$(br)$(k:key.irons_spellbooks.spell_quick_cast_3) — lançamento rápido do feitiço 3$(br)$(k:key.irons_spellbooks.spell_quick_cast_4) — lançamento rápido do feitiço 4$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Há lançamento rápido até o slot 15; defina as outras teclas em Opções > Controles."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Relíquias, acessórios e dimensões",
+  "category": "patchouli:controles",
+  "icon": "minecraft:totem_of_undying",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Acessórios e itens de dimensões com tecla própria.$(br2)$(k:key.relics.ability_list) — Relics: mostrar o HUD de habilidades ativas$(br)$(k:key.relics.research_relic) — Relics: pesquisar a relíquia sob o cursor$(br)$(k:key.curios.open.desc) — Curios: abrir ou fechar o inventário de Curios$(br)$(k:artifacts.key.helium_flamingo.activate) — Artifacts: ativar o Flamingo de Hélio$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:artifacts.key.night_vision_goggles.toggle) — Artifacts: óculos de visão noturna$(br)$(k:artifacts.key.universal_attractor.toggle) — Artifacts: atrator universal$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.aether.open_accessories.desc) — Aether: abrir ou fechar os acessórios$(br)$(k:key.aether.gravitite_jump_ability.desc) — Aether: pulo de gravitita$(br)$(k:key.aether.invisibility_toggle.desc) — Aether: alternar invisibilidade$(br)$(k:key.aether_redux.shoot_fireball.desc) — Aether Redux: lançar bola de fogo$(br)$(k:key.butchery.evokermaskpress) — Butchery: máscara de evocador$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.butchery.pillagernosepress) — Butchery: máscara de saqueador$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.butchery.vindicatornosepress) — Butchery: máscara de vingador$(br)$(k:key.plenty_of_golems.dartshootmask) — Plenty of Golems: atirar dardo$(br)$(k:key.block_factorys_bosses.dodge_roll) — Block Factory's Bosses: rolamento$(br)$(k:key.ad_astra.toggle_suit_flight) — Ad Astra: voo do traje$(br)$(k:key.ad_astra.open_radio) — Ad Astra: abrir o rádio$(br)"
+    }
+  ]
+}

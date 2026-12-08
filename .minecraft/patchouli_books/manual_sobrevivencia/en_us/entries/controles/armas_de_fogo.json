@@ -1,0 +1,20 @@
+{
+  "name": "Armas de fogo (TACZ e Point Blank)",
+  "category": "patchouli:controles",
+  "icon": "minecraft:crossbow",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)TACZ$()$(br2)$(k:key.tacz.shoot.desc) — atirar$(br)$(k:key.tacz.aim.desc) — mirar$(br)$(k:key.tacz.reload.desc) — recarregar$(br)$(k:key.tacz.fire_select.desc) — trocar o modo de tiro$(br)$(k:key.tacz.inspect.desc) — inspecionar a arma$(br)$(k:key.tacz.refit.desc) — tela de modificação (Refit)$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.tacz.interact.desc) — interagir com a arma$(br)$(k:key.tacz.zoom.desc) — zoom da mira$(br)$(k:key.tacz.melee.desc) — ataque corpo a corpo$(br)$(k:key.tacz.crawl.desc) — rastejar$(br)$(k:key.tacz.open_config.desc) — abrir as configurações do TAC$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Point Blank$()$(br2)$(k:key.pointblack.reload) — recarregar$(br)$(k:key.pointblack.firemode) — trocar o modo de tiro$(br)$(k:key.pointblack.inspect) — inspecionar a arma$(br)$(k:key.pointblack.attachments) — modo de acessórios$(br)$(k:key.pointblack.scope_switch) — trocar a mira$(br)$(k:key.pointblack.settings) — abrir as configurações$(br)"
+    }
+  ]
+}

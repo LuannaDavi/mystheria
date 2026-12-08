@@ -1,0 +1,28 @@
+{
+  "name": "Voo, aeronaves e embarcações",
+  "category": "patchouli:controles",
+  "icon": "minecraft:elytra",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Do a Barrel Roll$()$(br2)$(k:key.do_a_barrel_roll.toggle_enabled) — ligar ou desligar o mod$(br)$(k:key.do_a_barrel_roll.toggle_thrust) — alternar o impulso$(br)$(k:key.do_a_barrel_roll.pitch_up) — subir o nariz$(br)$(k:key.do_a_barrel_roll.pitch_down) — descer o nariz$(br)$(k:key.do_a_barrel_roll.yaw_left) — guinada: esquerda$(br)$(k:key.do_a_barrel_roll.yaw_right) — guinada: direita$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.do_a_barrel_roll.roll_left) — rolar para a esquerda$(br)$(k:key.do_a_barrel_roll.roll_right) — rolar para a direita$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Immersive Aircraft$()$(br2)$(k:key.immersive_aircraft.boost) — impulso de foguete$(br)$(k:key.immersive_aircraft.fallback_use) — usar arma ou montaria$(br)$(k:key.immersive_aircraft.dismount) — desmontar$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Swashbucklers (navios)$()$(br2)$(k:key.hpm.sailspeedup) — aumentar a velocidade da vela$(br)$(k:key.hpm.sailspeeddown) — diminuir a velocidade da vela$(br)$(k:key.hpm.rotateshipleft) — girar o navio à esquerda$(br)$(k:key.hpm.rotateshipright) — girar o navio à direita$(br)$(k:key.hpm.fire) — disparar o canhão principal$(br)$(k:key.hpm.cannon_left) — disparar o canhão esquerdo$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.hpm.cannon_right) — disparar o canhão direito$(br)$(k:key.hpm.fire_mortar_key) — disparar o morteiro$(br)"
+    }
+  ]
+}

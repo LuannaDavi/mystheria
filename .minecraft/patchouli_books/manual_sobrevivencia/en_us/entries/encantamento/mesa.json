@@ -1,0 +1,36 @@
+{
+  "name": "Apotheosis — A mesa de encantamento",
+  "category": "patchouli:encantamento",
+  "icon": "minecraft:enchanting_table",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Estatísticas da mesa$()$(br2)Com o Apotheosis o encantamento depende de mais que o nível. Os blocos ao redor da mesa dão cinco estatísticas, e a dica de cada bloco mostra quanto ele fornece."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Eterna$(): a principal. Cada ponto aumenta em 2 o nível máximo da mesa. Alguns blocos só dão Eterna até um limite.$(br2)$(bold)Quanta$(): controla a variação. Quanto mais Quanta, mais o poder do encantamento oscila (menos previsível)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Arcana$(): controla a raridade dos encantamentos. Com 25% você sempre recebe pelo menos dois encantamentos; com 75%, pelo menos três.$(br2)Pesos normais de raridade: Comum 10, Incomum 5, Raro 3, Muito Raro 1. A cada 10% de Arcana os pesos mudam, até se inverterem."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Retificação$(): sobe o piso do poder (sempre bom; pode ser negativa).$(br2)$(bold)Pistas$(): cada pista deixa você ver um encantamento a mais na prévia. Com zero pistas você não vê nada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Menu de informações$()$(br2)Coloque um item na mesa e clique no $(bold)?$() no canto superior direito. A tela mostra os encantamentos possíveis para aquele slot, o nível, a raridade e a chance de cada um, além de quais são exclusivos entre si. Há um controle para simular outro nível de poder."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Custo em experiência$()$(br2)Mesa e bigorna passam a cobrar a quantidade \"ótima\" de experiência, em vez de tirar níveis fixos. Na bigorna o cálculo parte do zero.$(br2)A encantabilidade do item agora soma 50% do valor dela na Eterna."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Infusão$()$(br2)Uma forma nova de criar itens na mesa: cada receita de infusão tem um item de entrada e três exigências de estatística (um mínimo e, às vezes, um máximo). Só o terceiro slot é usado. Se as estatísticas baterem, o slot acende; clique nele para realizar a infusão."
+    }
+  ]
+}

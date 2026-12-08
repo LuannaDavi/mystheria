@@ -1,0 +1,36 @@
+{
+  "name": "Apotheosis — Encantamentos novos",
+  "category": "patchouli:encantamento",
+  "icon": "minecraft:enchanted_book",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Categorias novas$()$(br2)Alguns nomes aparecem em cores diferentes:$(br)- $(bold)Masterwork$(): os mais fortes e raros; exigem pelo menos nível 55.$(br)- $(bold)Twisted$(): sempre um efeito bom e um ruim; nível 45 ou mais.$(br)- $(bold)Corrupted$(): custam vida; contam como maldição; nível 65 ou mais."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Espadas$()$(br2)$(bold)Knowledge of the Ages$() (Masterwork): os drops do mob viram experiência.$(br)$(bold)Scavenger$() (Masterwork): 2,5% por nível de rolar o loot duas vezes.$(br)$(bold)Capturing$(): chance de o mob soltar o ovo de spawn (0,4% por nível)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ferramentas$()$(br2)$(bold)Chainsaw$() (Masterwork, machados): derruba a árvore inteira.$(br)$(bold)Boon of the Earth$() (Masterwork, picaretas): pedra simples pode soltar minério.$(br)$(bold)Miner's Fervor$() (Twisted): minera muito rápido, mas nunca instantâneo; exclusivo com Eficiência.$(br)$(bold)Nature's Blessing$() (enxada): usa a enxada como farinha de osso."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Arcos e bestas$()$(br2)$(bold)Endless Quiver$() (Masterwork, arcos): nenhuma flecha é consumida, nem as de outros mods.$(br)$(bold)Crescendo of Bolts$() (Masterwork, bestas): um disparo extra por nível a cada recarga, sem custo de munição."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armaduras$()$(br2)$(bold)Berserker's Fury$() (Corrupted, peitoral): ao sofrer dano você leva mais dano, mas ganha Resistência, Velocidade e Força.$(br)$(bold)Icy Thorns$() (peitoral): lentidão em quem ataca; exclusivo com Thorns.$(br)$(bold)Rebounding$() (peitoral e calça): lança os atacantes para longe.$(br)$(bold)Stable Footing$() (botas): tira a penalidade de quebrar blocos no ar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Escudo, tridente e tesoura$()$(br2)$(bold)Reflective Defenses$() (escudo): devolve 15% do dano bloqueado como dano mágico.$(br)$(bold)Shield Bash$() (escudo): golpes com o escudo causam mais dano, mas gastam mais durabilidade.$(br)$(bold)Spearfishing$() (tridente): chance de soltar peixes.$(br)Tesouras: $(bold)Chromatic Aberration$(), $(bold)Growth Serum$() e $(bold)Worker Exploitation$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Outros$()$(br2)$(bold)Life Mending$() (Corrupted, qualquer item com durabilidade): converte cura recebida em durabilidade; também pode sair na mesa.$(br)$(bold)Tempting$() (enxada): animais seguem você como se segurasse o alimento deles.$(br2)Mudanças gerais: Proteção e Afiação deixam de ser exclusivas com os subtipos, e a tesoura aceita Inquebrável, Eficiência e Fortuna."
+    }
+  ]
+}

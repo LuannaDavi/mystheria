@@ -1,0 +1,20 @@
+{
+  "name": "Star Stable-style: SWEM (cavalos)",
+  "category": "patchouli:controles",
+  "icon": "minecraft:saddle",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teclas do SWEM para montarias.$(br2)$(k:key.swem.horse.bite) — morder$(br)$(k:key.swem.horse.kick) — coice$(br)$(k:key.swem.horse.stomp) — pisotear$(br)$(k:key.swem.horse.camera_lock) — travar a câmera$(br)$(k:key.swem.horse.increment) — aumentar a velocidade$(br)$(k:key.swem.horse.decrement) — diminuir a velocidade$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.swem.horse.toggle_flight) — ligar ou desligar o voo$(br)$(k:key.swem.horse.rise_flight) — subir em voo$(br)$(k:key.swem.horse.dive_flight) — mergulhar em voo$(br)$(k:key.swem.horse.toggle_wings) — abrir ou fechar as asas$(br)$(k:key.swem.horse.toggle_frost_walk) — ligar ou desligar o Frost Walk$(br)$(k:key.swem.horse.toggle_saddlebag_and_bedroll) — alternar alforje e saco de dormir$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.swem.horse.toggle_tank_controls) — alternar controles tipo tanque$(br)"
+    }
+  ]
+}

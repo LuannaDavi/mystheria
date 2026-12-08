@@ -1,0 +1,16 @@
+{
+  "name": "Mekanism",
+  "category": "patchouli:controles",
+  "icon": "mekanism:configurator",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teclas do Mekanism.$(br2)$(k:key.mekanism.mode) — trocar o modo do item$(br)$(k:key.mekanism.head_mode) — trocar modo: capacete$(br)$(k:key.mekanism.chest_mode) — trocar modo: peitoral$(br)$(k:key.mekanism.legs_mode) — trocar modo: calça$(br)$(k:key.mekanism.feet_mode) — trocar modo: botas$(br)$(k:key.mekanism.key_boost) — impulso$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.mekanism.key_hud) — mostrar o HUD$(br)$(k:key.mekanism.module_tweaker) — ajustar os módulos$(br)$(k:key.mekanism.details) — mostrar detalhes$(br)$(k:key.mekanism.description) — mostrar a descrição$(br)$(k:key.mekanismadditions.voice) — Mekanism Additions: voz$(br)"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Vínculo e apito de dragão",
+  "category": "patchouli:controles",
+  "icon": "bookofdragons:dragon_whistle",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teclas dos mods de convivência e do apito.$(br2)$(k:key.dragonbond.open_menu) — Dragon Bond: abrir o menu de vínculo$(br)$(k:key.dragonbond.read_dragon) — Dragon Bond: ler o dragão agora$(br)$(k:key.beyondthebond.alpha_call) — Beyond the Bond: chamado do alfa$(br)$(k:key.draggletailutils.use_dragon_whistle) — Draggletail Utils: usar o apito de dragão (precisa do Curios)$(br)"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Dragões (Book of Dragons e Ice and Fire)",
+  "category": "patchouli:controles",
+  "icon": "bookofdragons:rattlestaff",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Book of Dragons$()$(br2)$(k:key.bookofdragons.open_inventory) — abrir o inventário do dragão$(br)$(k:key.bookofdragons.primary_ability) — habilidade primária (sopro)$(br)$(k:key.bookofdragons.secondary_ability) — habilidade secundária$(br)$(k:key.bookofdragons.dragon_sprint) — corrida do dragão$(br)$(k:key.bookofdragons.free_camera) — câmera livre / fixar mira$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.bookofdragons.target_lock) — travar o alvo (liga/desliga)$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.bookofdragons.grab) — agarrar (segure para alcançar, aperte de novo para soltar)$(br)$(k:key.bookofdragons.dismount) — desmontar (aperte duas vezes)$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ice and Fire$()$(br2)$(k:key.dragon_strike) — ataque do dragão$(br)$(k:key.dragon_fireAttack) — sopro do dragão$(br)$(k:key.dragon_down) — descer$(br)$(k:key.dragon_change_view) — trocar a câmera de 3ª pessoa do dragão$(br)"
+    }
+  ]
+}

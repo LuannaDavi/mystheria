@@ -1,0 +1,44 @@
+{
+  "name": "Apotheosis — Biblioteca, tomos e bigorna",
+  "category": "patchouli:encantamento",
+  "icon": "apotheosis:library",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Biblioteca de Encantamentos$()$(br2)Guarda encantamentos: insira livros encantados e cada encantamento vira pontos. Clique em um encantamento para tirar um nível; Shift+clique tira o máximo possível. Coloque um livro no slot de saída para escrever nele. Ela só extrai até o maior nível que já recebeu."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:library",
+      "text": "A biblioteca comum guarda até o nível XVI. A $(bold)Library of Alexandria$() guarda até o XXXI e só se faz por infusão."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tomos$()$(br2)Um tomo é um livro que só aceita certos encantamentos (capacete, calça, arma, pesca e outros). Depois de encantado vira um livro encantado comum."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tomos de Desencantamento$()$(br2)$(bold)Scrapping$(): na bigorna, destrói o item e gera um livro com metade dos encantamentos (arredondado para cima), escolhidos pela semente.$(br)$(bold)Superior Scrapping$(): extrai todos.$(br)$(bold)Extraction$(): extrai todos sem destruir o item."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:cobweb",
+      "text": "Uma teia de aranha na bigorna, junto de um item, remove todos os encantamentos. A $(bold)Prismatic Cobweb$() remove só as maldições."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Bigorna: Splitting e Obliteration$()$(br2)Jogue um livro encantado no chão e deixe uma bigorna cair em cima.$(br)$(bold)Splitting$(): separa um livro com vários encantamentos em um livro para cada encantamento.$(br)$(bold)Obliteration$(): transforma um livro com um único encantamento em dois livros, cada um um nível abaixo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:filtering_shelf",
+      "text": "A $(bold)Seashelf of Aquatic Filtration$() guarda até seis livros de encantamento único; esses encantamentos deixam de aparecer na mesa. Funciona como uma estante entalhada."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:treasure_shelf",
+      "text": "A $(bold)Deepshelf of Arcane Treasures$() faz encantamentos de tesouro aparecerem na mesa. Quase todas as maldições são de tesouro."
+    }
+  ]
+}

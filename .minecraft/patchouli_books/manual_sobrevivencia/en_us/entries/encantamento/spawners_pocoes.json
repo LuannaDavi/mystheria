@@ -1,0 +1,33 @@
+{
+  "name": "Apotheosis — Spawners, poções e plantações",
+  "category": "patchouli:encantamento",
+  "icon": "minecraft:blaze_powder",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Spawners$()$(br2)Com Toque Suave você pode pegar um spawner (custa durabilidade extra). Cada spawner tem estatísticas (atraso mínimo e máximo, quantidade, máximo de entidades, alcance de ativação e de geração) e $(bold)modificadores$() mudam esses valores."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para aplicar um modificador, segure os itens e clique com o botão direito no spawner. O item principal sempre é consumido; o secundário nem sempre. Todos os modificadores aparecem no visualizador de receitas. Há também opções como ignorar jogadores, ignorar luz, controle por redstone, sem IA, silencioso e filhote."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Em fazendas grandes use a opção $(bold)Sem IA$(): gasta bem menos do servidor e os mobs ficam fáceis de controlar. A $(bold)Capturing$() (encantamento de espada) é a forma de conseguir ovos de spawn."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Poções novas$()$(br2)Haste (Poção Estranha + ensopado de cogumelos), Resistência (+ casca de shulker), Absorção (+ maçã dourada), Sorte (+ pé de coelho da sorte), Fraqueza... e Fadiga e Wither também ganham receita.$(br)Efeitos próprios: $(bold)Sundering$() (+20% de dano recebido por nível), $(bold)Grievous Wounds$() (cura reduzida), $(bold)Bursting Vitality$() (cura aumentada) e $(bold)Ancient Knowledge$() (experiência multiplicada)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:potion_charm",
+      "text": "O $(bold)Potion Charm$() faz a poção render mais: três poções iguais e pó de blaze. Ative com o botão direito (brilha quando ligado); no inventário aplica pouco a pouco e gasta durabilidade. Com Curios vai no slot de amuleto. Por infusão pode ficar inquebrável."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Flechas, jardim e vila$()$(br2)Fletching: $(bold)Obsidian$() (+20% de dano), $(bold)Broadhead$() (sangramento acumulável), $(bold)Explosive$(), $(bold)Iron Mining$() e $(bold)Diamond Mining$() (quebram blocos como picaretas).$(br)Bambu cresce até 32, cacto até 5 e cana até 255 (valores configuráveis). O Mercador Andarilho vende itens muito melhores e pode aparecer no subsolo."
+    }
+  ]
+}

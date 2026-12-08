@@ -1,0 +1,25 @@
+{
+  "name": "Apotheosis — Visão geral",
+  "category": "patchouli:encantamento",
+  "icon": "minecraft:enchanting_table",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Apotheosis$()$(br2)Reformula o encantamento e acrescenta aventura: uma mesa de encantamento com níveis até $(bold)100$(), dezenas de encantamentos novos, equipamentos com $(bold)afixos$() e $(bold)gemas$(), chefes, spawners melhorados, poções e flechas novas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "O mod é dividido em seis módulos: $(bold)Aventura$(), $(bold)Encantamento$(), $(bold)Jardim$(), $(bold)Poção$(), $(bold)Spawner$() e $(bold)Vila$(). O arquivo $(bold)apotheosis.cfg$() permite ligar ou desligar cada um."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nas próximas páginas deste capítulo:$(br)- a mesa de encantamento e suas estatísticas$(br)- as estantes e como chegar ao nível 100$(br)- os encantamentos novos$(br)- biblioteca, tomos e bigorna$(br)- afixos, gemas e atributos$(br)- chefes e spawners selvagens$(br)- spawners, poções, flechas e plantações"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:book",
+      "text": "O mod tem o seu próprio livro, o $(bold)Apotheosis Chronicle$(), com a explicação oficial (inclusive em português). Receita: um livro e um lingote de ouro."
+    }
+  ]
+}

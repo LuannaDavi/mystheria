@@ -1,0 +1,59 @@
+{
+  "name": "Expanded Enchantments",
+  "category": "patchouli:encantamento",
+  "icon": "expanded_enchantments:enchantment_extractor_block",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Expanded Enchantments$()$(br2)Acrescenta encantamentos novos, maldições, o $(bold)Extrator de Encantamentos$() e efeitos de combate. Segure $(bold)Shift$() sobre um item encantado para ler os detalhes de cada encantamento."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "expanded_enchantments:enchantment_extractor",
+      "text": "O $(bold)Extrator$() é a ferramenta do processo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "expanded_enchantments:enchantment_extractor_block",
+      "text": "A $(bold)Mesa de Extração$() tem três slots: item, livro e ferramenta. Ela tira um encantamento do item e o grava no livro. Encantamentos comuns precisam do Extrator."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "expanded_enchantments:curse_breaker",
+      "text": "O $(bold)Curse Breaker$() remove uma maldição de um item na Mesa de Extração, pagando níveis (a tela mostra o custo)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Bigorna$()$(br2)Por padrão o mod tira o aviso \"Muito Caro\" da bigorna e limita o custo a 30 níveis (os dois valores são configuráveis). O Apotheosis também mexe no limite de nível da bigorna; quando os dois tentam, o Expanded Enchantments vale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armaduras$()$(br2)$(bold)Tanker$(): vida máxima extra.$(br)$(bold)Stone Skin$(): proteção e armadura extra por peça.$(br)$(bold)Last Stand$(): Resistência quando a vida está baixa.$(br)$(bold)Guardian Angel$(): salva de um golpe fatal (espera de 45 minutos).$(br)$(bold)Deeply Rooted$(): menos recuo (botas).$(br)$(bold)Glowing$(): o capacete vira uma luz."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Movimento$()$(br2)$(bold)Sprinter$(): mais velocidade.$(br)$(bold)Agility$() e $(bold)Runner$(): mais velocidade (botas).$(br)$(bold)Jumper$(): pula mais alto.$(br)$(bold)Winging$(): abre o Elytra sozinho depois de uma queda.$(br)$(bold)Strong Wings$(): proteção no Elytra.$(br)$(bold)Updraft$(): foguetes duram mais ao planar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ataque$()$(br2)$(bold)Vampirism$(): chance de roubar vida.$(br)$(bold)Swift Strike$() e $(bold)Attacker$(): mais velocidade de ataque.$(br)$(bold)Night Hunter$(): mais dano em monstros à noite.$(br)$(bold)Execution$(): mais dano em alvos com menos de 30% de vida.$(br)$(bold)Reaper$(): chance de experiência extra ao matar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Machados e escudos$()$(br2)$(bold)Shocker$() e $(bold)Heavy Impact$(): chance de atordoar ou empurrar e deixar lento.$(br)$(bold)Stronger$(): chance de empurrar quem ataca de machado depois de um bloqueio.$(br)$(bold)Reflect$(): devolve flechas e tridentes bloqueados.$(br)$(bold)Skewer$() e $(bold)Poisoning$(): tridente deixa lento ou envenena."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mineração e plantio$()$(br2)$(bold)Vein Miner$(): minera o filão conectado (limite padrão: 64 blocos). Agache para quebrar um bloco só.$(br)$(bold)Forrester$(): derruba árvores naturais (limite padrão: 96 troncos).$(br)$(bold)Excavation$(): pá em área 3×3.$(br)$(bold)Harvest$(): colhe e replanta em área 3×3 ou 5×5.$(br)$(bold)Autosmelt$(): derrete drops compatíveis."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Utilidade e pesca$()$(br2)$(bold)Magnetic$(): atrai itens e experiência (3, 5 ou 7 blocos); liga e desliga com uma tecla.$(br)$(bold)Wisdom$(): mais experiência das esferas.$(br)$(bold)Arrow Storm$(): projéteis extras.$(br)Pesca: $(bold)Shoal$() (vários peixes), $(bold)Blessed Catch$() (encanta o que vem da água), $(bold)Harpoon$() (anzol que fere e puxa) e $(bold)Strong Fish$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Maldições$()$(br2)$(bold)Permeable$(): todo 4º golpe bloqueado atravessa o escudo.$(br)$(bold)Horde$(): monstros te detectam de mais longe (20 blocos).$(br)$(bold)Respawn$(): monstros mortos podem reaparecer.$(br)$(bold)Scream$() e $(bold)Sinking$(): sons assustadores e dificuldade para emergir.$(br)$(bold)Exhaustion$(), $(bold)Burning Arrow$(), $(bold)Fragility$() (desgasta 2×), $(bold)Butterfingers$() (5% de largar a arma), $(bold)Frayed Line$()."
+    }
+  ]
+}

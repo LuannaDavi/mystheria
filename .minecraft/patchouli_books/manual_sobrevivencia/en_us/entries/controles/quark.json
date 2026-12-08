@@ -1,0 +1,16 @@
+{
+  "name": "Quark",
+  "category": "patchouli:controles",
+  "icon": "minecraft:chest",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teclas do Quark.$(br2)$(k:quark.keybind.sort_player) — ordenar o seu inventário$(br)$(k:quark.keybind.sort_container) — ordenar o inventário do alvo$(br)$(k:quark.keybind.transfer_insert) — inserir itens$(br)$(k:quark.keybind.transfer_extract) — extrair itens$(br)$(k:quark.keybind.change_hotbar) — trocar a barra de atalho$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:quark.keybind.lock_rotation) — travar a rotação$(br)$(k:quark.keybind.autorun) — andar automaticamente$(br)$(k:quark.keybind.shift_lock) — travar o agachar$(br)$(k:quark.keybind.camera_mode) — modo de câmera$(br)$(k:quark.keybind.variant_selector) — seletor de variantes$(br)"
+    }
+  ]
+}

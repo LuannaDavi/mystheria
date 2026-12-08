@@ -1,0 +1,20 @@
+{
+  "name": "Ars Nouveau e Ars Elemental",
+  "category": "patchouli:controles",
+  "icon": "ars_nouveau:novice_spell_book",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teclas do Ars Nouveau.$(br2)$(k:key.ars_nouveau.open_book) — abrir o grimório$(br)$(k:key.ars_nouveau.next_slot) — próximo feitiço do grimório$(br)$(k:key.ars_nouveau.previous_slot) — feitiço anterior$(br)$(k:key.ars_nouveau.qc1) — lançamento rápido, slot 1$(br)$(k:key.ars_nouveau.qc2) — lançamento rápido, slot 2$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.ars_nouveau.qc3) — lançamento rápido, slot 3$(br)$(k:key.ars_nouveau.familiar_toggle) — invocar ou dispensar o familiar$(br)$(k:key.ars_nouveau.head_curio_hotkey) — menu do curio de cabeça$(br)$(k:key.ars_nouveau.selection_hud) — mostrar ou esconder o HUD de seleção$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Há lançamento rápido até o slot 10. $(bold)Ars Elemental$():$(br)$(k:key.ars_elemental.open_pouch) — abrir a bolsa de trinkets$(br)"
+    }
+  ]
+}

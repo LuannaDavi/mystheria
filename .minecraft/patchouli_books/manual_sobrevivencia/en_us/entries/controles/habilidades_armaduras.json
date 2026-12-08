@@ -1,0 +1,32 @@
+{
+  "name": "Armaduras e itens com habilidade",
+  "category": "patchouli:controles",
+  "icon": "minecraft:netherite_chestplate",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Itens que ativam uma habilidade por tecla.$(br2)$(k:key.cataclysm.ability) — Cataclysm: habilidade$(br)$(k:key.cataclysm.helmet_ability) — Cataclysm: capacete$(br)$(k:key.cataclysm.chestplate_ability) — Cataclysm: peitoral$(br)$(k:key.cataclysm.boots_ability) — Cataclysm: botas$(br)$(k:key.legendary_monsters.mossy_chestplate_ability) — Legendary Monsters: peitoral$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.legendary_monsters.fiery_boots_ability) — Legendary Monsters: botas$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.iceandfire_curios.phantasmal_boot_dash) — Ice and Fire Curios: investida das botas fantasmas$(br)$(k:key.iceandfire_curios.activate_warbanner) — Ice and Fire Curios: ativar o estandarte de guerra$(br)$(k:key.iceandfire_curios.elemental_boots_sprint) — Ice and Fire Curios: corrida das botas elementais$(br)$(k:key.traveloptics.ability1) — Travel Optics: habilidade 1$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.traveloptics.ability2) — Travel Optics: habilidade 2$(br)$(k:key.traveloptics.ability3) — Travel Optics: habilidade 3$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.traveloptics.ability4) — Travel Optics: habilidade 4$(br)$(k:key.goblins_tyranny.jump_boost) — Goblins Tyranny: impulso das asas$(br)$(k:key.infectious.jetpack_jump) — Infectious: habilidade do jetpack$(br)$(k:key.tmg.ancient_pick_ability) — The Merchants Guild: habilidade da picareta antiga$(br)$(k:key.special_ability) — Alex's Caves: habilidade especial$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.l2mods.dig) — L2 Complements: alternar a mineração em área$(br)"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Gancho de agarrar (Grappling Hook)",
+  "category": "patchouli:controles",
+  "icon": "minecraft:fishing_rod",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teclas do gancho.$(br2)$(k:key.boththrow.desc) — lançar o(s) gancho(s)$(br)$(k:key.leftthrow.desc) — lançar o gancho esquerdo$(br)$(k:key.rightthrow.desc) — lançar o gancho direito$(br)$(k:key.jumpanddetach.desc) — pular e soltar$(br)$(k:key.motoronoff.desc) — ligar ou desligar o motor$(br)$(k:key.climb.desc) — escalar$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.climbup.desc) — escalar para cima$(br)$(k:key.climbdown.desc) — escalar para baixo$(br)$(k:key.slow.desc) — desacelerar ou parar de balançar$(br)$(k:key.slide.desc) — deslizar$(br)$(k:key.rocket.desc) — foguete$(br)$(k:key.enderlaunch.desc) — lançamento do cajado de gancho do Ender$(br)"
+    }
+  ]
+}

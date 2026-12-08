@@ -1,0 +1,16 @@
+{
+  "name": "Como usar esta aba",
+  "category": "patchouli:controles",
+  "icon": "minecraft:lever",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Controles$()$(br2)Cada entrada desta aba lista as teclas de um mod, com o nome da ação. A tecla mostrada é a $(bold)que você tem configurada$(), então continua certa se você remapear."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Se aparecer $(bold)N/A$() ao lado de uma ação, ela não tem tecla. Em $(bold)Opções > Controles$() você define e vê conflitos (teclas iguais ficam em vermelho). Dica: use a busca da tela de controles pelo nome do mod."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Apotheosis — Atributos de combate",
+  "category": "patchouli:encantamento",
+  "icon": "minecraft:iron_sword",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armadura$()$(br2)O Apotheosis troca a fórmula de armadura. Para dano e armadura de vanilla, você leva um pouco menos dano; para valores altos, a armadura rende bem menos. O objetivo é evitar invulnerabilidade no fim de jogo e valorizar Proteção e Resistência."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Perfurar defesa$()$(br2)$(bold)Armor Pierce$(): ignora uma quantidade fixa da armadura do alvo.$(br)$(bold)Armor Shred$(): ignora uma porcentagem (aplicado antes).$(br)$(bold)Prot Pierce / Prot Shred$(): o mesmo para os pontos de proteção.$(br)$(bold)Armor Toughness$() agora reduz Pierce e Shred em 2% por ponto (máx. 60%)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Críticos$()$(br2)$(bold)Crit Chance$() acima de 100% permite multicríticos. $(bold)Crit Damage$() é o multiplicador; o crítico de pulo também usa esse valor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Dano extra$()$(br2)$(bold)Fire Damage$(): dano mágico que incendeia.$(br)$(bold)Cold Damage$(): dano mágico que deixa lento.$(br)$(bold)Current HP Damage$() e $(bold)Overheal$(): só em armas pesadas; o primeiro causa % da vida atual do alvo, o segundo vira escudo de absorção."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Recuperação e outros$()$(br2)$(bold)Life Steal$(): % do dano físico vira vida.$(br)$(bold)Draw Speed$(): velocidade de puxar arcos.$(br)$(bold)Attack Range / Reach Distance$(): alcance.$(br)$(bold)Step Height$() e $(bold)Swim Speed$(): só em botas.$(br)$(bold)Gravity$(): pode ser negativa e fazer você flutuar."
+    }
+  ]
+}

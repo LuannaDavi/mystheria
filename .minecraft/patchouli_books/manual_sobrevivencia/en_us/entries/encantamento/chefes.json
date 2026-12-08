@@ -1,0 +1,28 @@
+{
+  "name": "Apotheosis — Chefes e spawners selvagens",
+  "category": "patchouli:encantamento",
+  "icon": "minecraft:spawner",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Masmorras de chefes$()$(br2)No subsolo há estruturas com um spawner de chefe e alguns baús. O chefe aparece quando você chega perto do spawner."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Itens de chefe$()$(br2)Cada chefe carrega exatamente um item com afixos, garantido ao morrer, com mais chance de raridade alta. O nome do chefe vem na frente do nome do item."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Chefes invasores$()$(br2)Raramente um chefe aparece na superfície. A chegada é marcada por um som alto, uma mensagem e um feixe de luz que sobe do ponto de aparecimento."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Minichefes$()$(br2)Mobs com nome ou empoderados podem surgir no lugar do mob normal. Fique de olho."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Spawners selvagens$()$(br2)$(bold)Brutal$(): gera mobs mais fortes (mais vida, armadura e dano, resistentes a fogo), com um tempo longo entre reforços.$(br)$(bold)Swarm$(): gera muitos mobs rapidamente, em geral os mais fracos (muitas vezes aracnídeos)."
+    }
+  ]
+}
