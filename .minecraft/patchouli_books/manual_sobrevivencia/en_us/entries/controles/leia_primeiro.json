@@ -10,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Se aparecer $(bold)N/A$() ao lado de uma ação, ela não tem tecla. Em $(bold)Opções > Controles$() você define e vê conflitos (teclas iguais ficam em vermelho). Dica: use a busca da tela de controles pelo nome do mod."
+      "text": "Se aparecer $(bold)Indefinida$() ao lado de uma ação, ela não tem tecla. Em $(bold)Opções > Controles$() você define e vê conflitos (teclas iguais ficam em vermelho). Dica: use a busca da tela de controles pelo nome do mod."
     }
   ]
 }
