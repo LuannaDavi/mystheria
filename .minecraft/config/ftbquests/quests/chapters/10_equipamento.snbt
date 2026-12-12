@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6A00000000000048"]
@@ -148,8 +148,8 @@
 				}
 			]
 			title: "Arsenal de Ferro"
-			x: 0d
-			y: 3d
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["789229AADF1EDA66"]
@@ -220,8 +220,8 @@
 				type: "item"
 			}]
 			title: "Arsenal Expandido"
-			x: -8d
-			y: -3d
+			x: -8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -305,7 +305,7 @@
 			]
 			title: "Mestre dos Combos"
 			x: -5.5d
-			y: -3d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6A00000000000070"]
@@ -387,11 +387,14 @@
 				type: "item"
 			}]
 			title: "Encantamentos Incomuns"
-			x: -3d
-			y: -3d
+			x: -3.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["68AE25A214613641", "6A0000000000003A"]
+			dependencies: [
+				"68AE25A214613641"
+				"6A0000000000003A"
+			]
 			description: [
 				"§7Livros encantados valem ouro: a Bigorna junta dois livros iguais no nível seguinte."
 				""
@@ -448,20 +451,20 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "DE12566BE015680A"
+					id: "13E5C8F7BF3640FA"
 					item: "minecraft:anvil"
 					type: "item"
 				}
 				{
 					count: 2L
-					id: "EA95A265F9EAAAB8"
+					id: "0FC422C859E872F7"
 					item: "minecraft:enchanted_book"
 					type: "item"
 				}
 			]
 			title: "Livros de Poder"
-			x: 3d
-			y: -3d
+			x: 3.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6A00000000000002"]
@@ -535,7 +538,7 @@
 			]
 			title: "Arte da Defesa"
 			x: 5.5d
-			y: -3d
+			y: -3.0d
 		}
 		{
 			dependencies: ["282E02740D82A164"]
@@ -585,8 +588,8 @@
 				type: "item"
 			}]
 			title: "O Arqueiro"
-			x: 8d
-			y: -3d
+			x: 8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6A00000000000070"]
@@ -638,11 +641,14 @@
 				}
 			]
 			title: "Pólvora e Chumbo"
-			x: 0d
-			y: 6d
+			x: 0.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["68AE25A214613641", "6A0000000000003A"]
+			dependencies: [
+				"68AE25A214613641"
+				"6A0000000000003A"
+			]
 			description: [
 				"§7Existe outro arsenal de fogo por aí, com foco"
 				"§7em rifles de precisão e snipers."
@@ -682,7 +688,7 @@
 			}]
 			title: "Sniper do Mundo"
 			x: -1.5d
-			y: -6d
+			y: -6.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -726,7 +732,7 @@
 			]
 			title: "Caçador de Criaturas"
 			x: 1.5d
-			y: -6d
+			y: -6.0d
 		}
 		{
 			dependencies: ["6A0000000000000A"]
@@ -785,7 +791,7 @@
 			}]
 			title: "Asas de Pano"
 			x: -1.5d
-			y: -9d
+			y: -9.0d
 		}
 		{
 			dependencies: ["282E02740D82A164"]
@@ -829,10 +835,13 @@
 			}]
 			title: "Mochila Suprema"
 			x: 1.5d
-			y: -9d
+			y: -9.0d
 		}
 		{
-			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
+			dependencies: [
+				"6A0000000000003A"
+				"51788C5C08849EF8"
+			]
 			description: [
 				"§7O ferro aguenta o básico. O diamante aguenta o resto da sua vida."
 				"§7Mais espaço, mais automação, e um upgrade que some com o lixo sozinho."
@@ -876,7 +885,7 @@
 			}]
 			title: "Cofre Portátil"
 			x: -1.5d
-			y: -12d
+			y: -12.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -923,10 +932,13 @@
 			}]
 			title: "Carregador de Mundos"
 			x: 1.5d
-			y: -12d
+			y: -12.0d
 		}
 		{
-			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
+			dependencies: [
+				"6A0000000000003A"
+				"51788C5C08849EF8"
+			]
 			description: [
 				"§7Suas habilidades crescem com o uso, não só com equipamento."
 				"§7Quanto mais você usa um estilo de jogo,"
@@ -974,10 +986,13 @@
 			}]
 			title: "Especialização Máxima"
 			x: -1.5d
-			y: -15d
+			y: -15.0d
 		}
 		{
-			dependencies: ["51788C5C08849EF8", "6A0000000000003A"]
+			dependencies: [
+				"51788C5C08849EF8"
+				"6A0000000000003A"
+			]
 			description: [
 				"§7O sistema de dano por trás de tudo isso mudou bastante."
 				"§7Crits, mitigação, penetração de armadura e mais —"
@@ -1033,10 +1048,13 @@
 			}]
 			title: "Um Golpe Decisivo"
 			x: 1.5d
-			y: -15d
+			y: -15.0d
 		}
 		{
-			dependencies: ["51788C5C08849EF8", "6A0000000000003A"]
+			dependencies: [
+				"51788C5C08849EF8"
+				"6A0000000000003A"
+			]
 			description: [
 				"§7O guerreiro lendário possui o arsenal perfeito:"
 				"§7armadura máxima, arma dominante e skills desenvolvidas."
@@ -1126,7 +1144,7 @@
 			]
 			title: "§6§lGuerreiro Lendário"
 			x: -1.5d
-			y: -18d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6A0000000000000A"]
@@ -1181,7 +1199,13 @@
 				}
 				{
 					id: "6A00000000000075"
-					item: "farmersdelight:skillet"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -1217,7 +1241,7 @@
 			]
 			title: "Arsenal e Ferramentas Alternativas"
 			x: 1.5d
-			y: -18d
+			y: -18.0d
 		}
 		{
 			dependencies: ["6A00000000000022"]
@@ -1263,7 +1287,7 @@
 			}]
 			title: "Arsenal Fantástico"
 			x: -1.5d
-			y: -21d
+			y: -21.0d
 		}
 		{
 			dependencies: ["52F097C138970595"]
@@ -1322,7 +1346,7 @@
 			]
 			title: "Ferro e Katana"
 			x: 1.5d
-			y: -21d
+			y: -21.0d
 		}
 		{
 			dependencies: ["6A00000000000048"]
@@ -1387,7 +1411,7 @@
 			]
 			title: "Escudos de Verdade"
 			x: -1.5d
-			y: -24d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6A00000000000036"]
@@ -1433,7 +1457,7 @@
 			}]
 			title: "Escavação em Massa"
 			x: 1.5d
-			y: -24d
+			y: -24.0d
 		}
 		{
 			dependencies: ["6A00000000000022"]
@@ -1479,7 +1503,7 @@
 			}]
 			title: "Escudo da Deusa"
 			x: -1.5d
-			y: -27d
+			y: -27.0d
 		}
 		{
 			dependencies: ["6A00000000000036"]
@@ -1520,7 +1544,7 @@
 			]
 			title: "Fábrica de Armas"
 			x: 1.5d
-			y: -27d
+			y: -27.0d
 		}
 		{
 			dependencies: ["6A0000000000000A"]
@@ -1561,7 +1585,7 @@
 			]
 			title: "Braços Mecânicos"
 			x: -1.5d
-			y: -30d
+			y: -30.0d
 		}
 		{
 			dependencies: ["1C60DB2B8E20699D"]
@@ -1597,7 +1621,7 @@
 			}]
 			title: "Acampamento Portátil"
 			x: 1.5d
-			y: -30d
+			y: -30.0d
 		}
 		{
 			dependencies: ["6A00000000000070"]
@@ -1661,7 +1685,7 @@
 			]
 			title: "Varas de Verdade"
 			x: -1.5d
-			y: -33d
+			y: -33.0d
 		}
 		{
 			dependencies: ["282E02740D82A164"]
@@ -1720,7 +1744,7 @@
 			]
 			title: "Arsenal Alternativo II"
 			x: 1.5d
-			y: -33d
+			y: -33.0d
 		}
 		{
 			dependencies: ["4E18DB1B01696FC9"]
@@ -1768,7 +1792,7 @@
 			}]
 			title: "Escudo em Camadas"
 			x: -1.5d
-			y: -36d
+			y: -36.0d
 		}
 		{
 			dependencies: ["68AE25A214613641"]
@@ -1816,10 +1840,13 @@
 			}]
 			title: "Escudo Lendário"
 			x: 1.5d
-			y: -36d
+			y: -36.0d
 		}
 		{
-			dependencies: ["6A0000000000003A", "51788C5C08849EF8"]
+			dependencies: [
+				"6A0000000000003A"
+				"51788C5C08849EF8"
+			]
 			description: [
 				"§7Existe o sistema de mochila mais completo por aí."
 				"§7Mochilas com Upgrades de filtro, coleta automática, feeding"
@@ -1869,8 +1896,8 @@
 				}
 			]
 			title: "Sophisticated Backpacks"
-			x: 0d
-			y: -39d
+			x: 0.0d
+			y: -39.0d
 		}
 	]
 	title: "§7§lArsenal e Equipamento"

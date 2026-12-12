@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:crossbow",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "minecraft:multishot",
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

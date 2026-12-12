@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor_head",
+    "mna:bound_charm",
+    "$minecraft:universal_enchants_horse_armor"
+  ],
+  "incompatible": [
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "waveStrength": 0.85,
+  "waveSpeed": 0.75,
+  "reflectionStrength": 0.9,
+  "clarity": 0.8,
+  "reflectionSteps": 40,
+  "improvedRain": true,
+  "puddleStrength": 0.75,
+  "rainDensity": 0.6,
+  "rainOpacity": 0.32,
+  "rainLength": 0.55,
+  "depthAbsorption": 1.0,
+  "refractionStrength": 0.65,
+  "causticsStrength": 0.35,
+  "rainRipples": 0.65,
+  "interactionRipples": 0.7,
+  "weatherWaves": 0.7,
+  "reflectionDistance": 32.0
+}

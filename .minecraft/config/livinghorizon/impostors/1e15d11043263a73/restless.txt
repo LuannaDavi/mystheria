@@ -1,0 +1,12 @@
+quark:forgotten 27 ffffffffffffffff
+workers:fisherman 47 ffffffffffffffff
+quark:stoneling 26 ffffffffffffffff
+recruits:bowman 47 ffffffffffffffff
+alexsmobs:seagull 28 ffffffffffffffff
+alexsmobs:seal 32 1f
+alexsmobs:maned_wolf 28 ffffffffffffffff
+alexsmobs:maned_wolf 27 ffffffffffffffff
+alexsmobs:centipede_body 27 ffffffffffffffff
+alexsmobs:kangaroo 29 1
+alexsmobs:kangaroo 30 1
+workers:storekeeper 47 ffffffffffffffff

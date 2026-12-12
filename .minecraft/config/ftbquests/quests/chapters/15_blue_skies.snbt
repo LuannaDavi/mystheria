@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 7d
-			y: 6d
+			x: 7.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0A47C17861C87C05"]
@@ -79,8 +79,8 @@
 				type: "advancement"
 			}]
 			title: "Além das Nuvens"
-			x: 9d
-			y: 1d
+			x: 9.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["19773EED111748D3"]
@@ -133,11 +133,14 @@
 				}
 			]
 			title: "Duas Faces do Céu"
-			x: 8d
-			y: -4d
+			x: 8.0d
+			y: -4.0d
 		}
 		{
-			dependencies: ["5E01C350E7050FE2", "474BD769AB883020"]
+			dependencies: [
+				"5E01C350E7050FE2"
+				"474BD769AB883020"
+			]
 			description: [
 				"§7Existem bosses dimensionais próprios por aqui. O §eSummoner§7,"
 				"§7guardião do Everbright, invoca aliados e ataca à distância."
@@ -170,7 +173,7 @@
 				type: "advancement"
 			}]
 			title: "O Invocador do Everbright"
-			x: 5d
+			x: 5.0d
 			y: -7.5d
 		}
 		{
@@ -226,11 +229,14 @@
 				}
 			]
 			title: "Minérios das Alturas"
-			x: 0d
-			y: -9d
+			x: 0.0d
+			y: -9.0d
 		}
 		{
-			dependencies: ["474BD769AB883020", "5E01C350E7050FE2"]
+			dependencies: [
+				"474BD769AB883020"
+				"5E01C350E7050FE2"
+			]
 			description: [
 				"§7O §eStarlit Crusher §7é o boss do §eEverbright —"
 				"§7uma construção de pedra viva que guarda a Nature Dungeon."
@@ -267,11 +273,14 @@
 				type: "advancement"
 			}]
 			title: "Destruidor de Estrelas"
-			x: -5d
+			x: -5.0d
 			y: -7.5d
 		}
 		{
-			dependencies: ["474BD769AB883020", "5E01C350E7050FE2"]
+			dependencies: [
+				"474BD769AB883020"
+				"5E01C350E7050FE2"
+			]
 			description: [
 				"§7O §eAlchemist §7é o boss do §eEverdawn §7— um feiticeiro"
 				"§7que usa transmutação para criar itens mágicos."
@@ -306,8 +315,8 @@
 				type: "advancement"
 			}]
 			title: "O Alquimista do Crepúsculo"
-			x: -8d
-			y: -4d
+			x: -8.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["579018B31576D2D2"]
@@ -355,8 +364,8 @@
 				}
 			]
 			title: "Flora do Everbright"
-			x: -9d
-			y: 1d
+			x: -9.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["2AB773A920DD6229"]
@@ -396,8 +405,8 @@
 				type: "item"
 			}]
 			title: "Flora do Everdawn"
-			x: -7d
-			y: 6d
+			x: -7.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["483CD9B2575AA66C"]
@@ -435,8 +444,8 @@
 				type: "item"
 			}]
 			title: "Minerando Falsite"
-			x: 6d
-			y: 3d
+			x: 6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0A47C17861C87C05"]
@@ -498,11 +507,14 @@
 				}
 			]
 			title: "Armadura de Horizonite"
-			x: 7d
-			y: -1d
+			x: 7.0d
+			y: -1.0d
 		}
 		{
-			dependencies: ["5E01C350E7050FE2", "7D66ABD6AB7F09F1"]
+			dependencies: [
+				"5E01C350E7050FE2"
+				"7D66ABD6AB7F09F1"
+			]
 			description: [
 				"§7Existem dois arcos exclusivos de boss por aqui:"
 				"§7§eNature Arc §7— necessário para o §eStarlit Crusher§7."
@@ -612,7 +624,7 @@
 				}
 			]
 			title: "Gemas dos Dois Céus"
-			x: 0d
+			x: 0.0d
 			y: -4.5d
 		}
 		{
@@ -660,7 +672,7 @@
 			}]
 			title: "Golem Artificial"
 			x: -2.5d
-			y: -1d
+			y: -1.0d
 		}
 		{
 			dependencies: ["19773EED111748D3"]
@@ -700,7 +712,7 @@
 			}]
 			title: "Extermínio de Insetos"
 			x: -1.5d
-			y: 3d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7D66ABD6AB7F09F1"]
@@ -758,8 +770,8 @@
 				}
 			]
 			title: "Armadura de Horizonite Completa"
-			x: 9d
-			y: -1d
+			x: 9.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["579018B31576D2D2"]
@@ -817,7 +829,7 @@
 			]
 			title: "Ferramentas de Diopside"
 			x: 2.5d
-			y: -1d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0DFA071C8513FD4D"]
@@ -851,7 +863,7 @@
 			}]
 			title: "Torta de Bagas do Cometa"
 			x: 2.5d
-			y: 8d
+			y: 8.0d
 		}
 		{
 			dependencies: ["19773EED111748D3"]
@@ -882,8 +894,8 @@
 				type: "item"
 			}]
 			title: "Forja de Horizonite"
-			x: 5d
-			y: 5d
+			x: 5.0d
+			y: 5.0d
 		}
 	]
 	title: "§9§lAlém das Nuvens"

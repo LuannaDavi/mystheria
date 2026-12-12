@@ -1,0 +1,19 @@
+
+#General settings
+[general]
+	show_vignette = true
+	#Allowed Values: DISABLED, FULL_SIZED, SMALL, BOTH
+	icon_type = "BOTH"
+	#Allowed Values: UP_LEFT, UP_MID, UP_RIGHT, MID_LEFT, MID_MID, MID_RIGHT, DOWN_LEFT, DOWN_MID, DOWN_RIGHT
+	icon_full_orientation = "DOWN_RIGHT"
+	#Range: -10000 ~ 10000
+	icon_full_offset_x = 104
+	#Range: -10000 ~ 10000
+	icon_full_offset_y = 5
+	#Range: 0 ~ 100
+	icon_full_opacity = 100
+	#Range: 1 ~ 10
+	icon_full_size = 1
+	#Allowed Values: SIMPLE, PLAYER_MODEL
+	icon_full_type = "PLAYER_MODEL"
+

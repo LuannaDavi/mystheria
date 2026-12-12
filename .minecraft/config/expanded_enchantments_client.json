@@ -1,0 +1,20 @@
+// Expanded Enchantments - client config.
+// These settings only affect your own game and apply on every server you join.
+// Lines starting with // are explanations and are rewritten on every start.
+{
+  // Winging
+  "winging": {
+    // How many blocks you fall before Winging opens your Elytra (1 to 20). Default: 3.0
+    "fallDistanceBlocks": 3.0
+  },
+  // Tooltips
+  "tooltips": {
+    // true: enchantment descriptions only show while you hold Shift. Default: true
+    "requireShift": true
+  },
+  // Magnetic - also editable in game with the settings key (default K)
+  "magnetic": {
+    // Items Magnetic does not pull towards you, e.g. ["minecraft:cobblestone", "minecraft:dirt"]. At most 64.
+    "ignoredItems": []
+  }
+}

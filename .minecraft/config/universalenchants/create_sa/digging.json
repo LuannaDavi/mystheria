@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:digger",
+    "mna:bound_charm",
+    "twilightforest:block_and_chain",
+    "legendary_monsters:withered_scythe",
+    "legendary_monsters:anchor_handle"
+  ],
+  "incompatible": [
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

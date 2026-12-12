@@ -8,7 +8,33 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["27D6869413D8EC41" "0A88116A5831A8C4" "3C920300B6A9D28B" "2E21F047DE9F3D6C" "205C4837B58D3D64" "13D9802DC15EAA76" "23D93D55895F8A87" "0313EFE76C02B451" "22E867D162C7F5E3" "4FEDC1805FD7A4EC" "4D318280A5B02A56" "11CCA5F5CCD41117" "38705423082D2A12" "62510A2B1B14CD1C" "2F6EBF249ABC6480" "20ED11B102105931" "286CF65093240206" "017D17526152D145" "6A908B823E6BC4ED" "0D7F11468539B38A" "9F08617DB2FF6B91" "3F00000000000023" "39DF9D5A74251DAA" "3F00000000000025" "3E044BD1CD24C664" "3F00000000000027" "E1CE0B136FEEFC20"]
+			dependencies: [
+				"27D6869413D8EC41"
+				"0A88116A5831A8C4"
+				"3C920300B6A9D28B"
+				"2E21F047DE9F3D6C"
+				"205C4837B58D3D64"
+				"13D9802DC15EAA76"
+				"23D93D55895F8A87"
+				"0313EFE76C02B451"
+				"22E867D162C7F5E3"
+				"4FEDC1805FD7A4EC"
+				"4D318280A5B02A56"
+				"11CCA5F5CCD41117"
+				"38705423082D2A12"
+				"62510A2B1B14CD1C"
+				"2F6EBF249ABC6480"
+				"20ED11B102105931"
+				"286CF65093240206"
+				"017D17526152D145"
+				"6A908B823E6BC4ED"
+				"0D7F11468539B38A"
+				"3F00000000000023"
+				"39DF9D5A74251DAA"
+				"3F00000000000025"
+				"3E044BD1CD24C664"
+				"3F00000000000027"
+			]
 			description: [
 				"§7Você concluiu todos os outros capítulos."
 				"§7Aqui ficam os desafios mais difíceis do modpack: horas de preparo,"
@@ -36,18 +62,15 @@
 			]
 			shape: "diamond"
 			size: 2.5d
-			tasks: [
-				{
-					consume_items: true
-					count: 1L
-					id: "54194BC1D414EEEC"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				id: "54194BC1D414EEEC"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
 			title: "O Caminho do Lendário"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -57,59 +80,89 @@
 				"§eTenha o set completo Awakened Supremium (4 peças)."
 			]
 			hide_until_deps_complete: true
-			icon: "mysticalagriculture:awakened_supremium_chestplate"
+			icon: {
+				Count: 1
+				id: "mysticalagriculture:awakened_supremium_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "5010FC4E5854B6EF"
 			rewards: [
 				{
 					count: 16
-					id: "D4BC6E11AB354C35"
+					id: "1DE5CA7ADCA54F20"
 					item: "mysticalagriculture:supremium_essence"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "E1BB14A1DEAD377B"
+					id: "4A8C874278924D48"
 					item: "tconstruct:queens_slime_ingot"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "FAD0463AD73B101D"
+					id: "58B511A7E36568BA"
 					item: "mekanism:alloy_atomic"
 					type: "item"
 				}
 				{
-					id: "9C4C701A451CF2E2"
+					id: "07EB224B3CAD46DF"
 					type: "xp"
 					xp: 15000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "8CC40BED5F90A37D"
-					item: "mysticalagriculture:awakened_supremium_helmet"
+					id: "43134C518B8C4307"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "F4BB535421F77C7E"
-					item: "mysticalagriculture:awakened_supremium_chestplate"
+					id: "03108D28817D908B"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "C3F5D7A019EA5B47"
-					item: "mysticalagriculture:awakened_supremium_leggings"
+					id: "2A16186A2F93BC32"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "07F4E36E6AAA8195"
-					item: "mysticalagriculture:awakened_supremium_boots"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Desafio: O Armeiro Supremo"
 			x: 13.8d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -124,7 +177,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "A907696271766ED5"
+					id: "1365432BBC788AC6"
 					item: "irons_spellbooks:legendary_ink"
 					type: "item"
 				}
@@ -134,7 +187,7 @@
 					type: "item"
 				}
 				{
-					id: "8BE0D67F220ECDB3"
+					id: "3DA0AACADD9FAA32"
 					item: "irons_spellbooks:upgrade_orb"
 					type: "item"
 				}
@@ -144,16 +197,22 @@
 					xp: 18000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "834282CC0FF5FDCE"
+					id: "4E9D431C71F4402A"
 					item: "irons_spellbooks:netherite_spell_book"
 					type: "item"
 				}
 				{
-					id: "AB3BB659F15DE6DA"
-					item: "irons_spellbooks:netherite_mage_chestplate"
+					id: "01A0B5F0199F88E4"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:netherite_mage_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -164,7 +223,7 @@
 			]
 			title: "Desafio: O Arquimago Completo"
 			x: -16.2d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -188,21 +247,21 @@
 					type: "item"
 				}
 				{
-					id: "97FF2E29D72F6FE7"
+					id: "4DAACCF376D360E7"
 					item: "create:linked_controller"
 					type: "item"
 				}
 				{
-					id: "C73F96FDA98A21A0"
+					id: "71E6D26250469161"
 					type: "xp"
 					xp: 15000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					count: 3L
-					id: "D766515F937EEF30"
+					id: "6A7179AEB2C7B9EE"
 					item: "create:steam_engine"
 					type: "item"
 				}
@@ -213,14 +272,14 @@
 				}
 				{
 					count: 16L
-					id: "9F3E3F6D1F41678D"
+					id: "4551DCED2D3F4412"
 					item: "create:precision_mechanism"
 					type: "item"
 				}
 			]
 			title: "Desafio: O Engenheiro de Ferro"
-			x: -21d
-			y: -4d
+			x: -21.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -230,7 +289,13 @@
 				"§eTenha a Valkyrie Lance, o set Gravitite completo e o Phoenix Bow."
 			]
 			hide_until_deps_complete: true
-			icon: "aether:valkyrie_lance"
+			icon: {
+				Count: 1
+				id: "aether:valkyrie_lance"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "05DE9367682739A8"
 			rewards: [
 				{
@@ -249,47 +314,83 @@
 					type: "item"
 				}
 				{
-					id: "E579579171D14A22"
+					id: "7A4CDDC59DCB2140"
 					type: "xp"
 					xp: 20000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "ED265967CF7F8B7A"
-					item: "aether:valkyrie_lance"
+					id: "135FC6D68F3A5810"
+					item: {
+						Count: 1
+						id: "aether:valkyrie_lance"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "A699F476C27090A4"
-					item: "aether:gravitite_helmet"
+					id: "5539CB69DC763973"
+					item: {
+						Count: 1
+						id: "aether:gravitite_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "70ECC3E6CB0E932E"
-					item: "aether:gravitite_chestplate"
+					item: {
+						Count: 1
+						id: "aether:gravitite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "F6771442ED45608D"
-					item: "aether:gravitite_leggings"
+					id: "084368A252AA4768"
+					item: {
+						Count: 1
+						id: "aether:gravitite_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "41D2C8E92B8306A4"
-					item: "aether:gravitite_boots"
+					item: {
+						Count: 1
+						id: "aether:gravitite_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "84B0BEB5BA90FE92"
-					item: "aether:phoenix_bow"
+					id: "4C0D93849D44D32F"
+					item: {
+						Count: 1
+						id: "aether:phoenix_bow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Desafio: Conquistador dos Céus"
 			x: 4.2d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -299,7 +400,13 @@
 				"§eDerrote o Obliterator, o Annihilation Pursuer e o Fractured Apostle (Legendary Monsters), além de Umvuthi e Frostmaw (Mowzie's Mobs)."
 			]
 			hide_until_deps_complete: true
-			icon: "legendary_monsters:soul_great_sword"
+			icon: {
+				Count: 1
+				id: "legendary_monsters:soul_great_sword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "57FB4D6C1F18453E"
 			rewards: [
 				{
@@ -308,7 +415,7 @@
 					type: "item"
 				}
 				{
-					id: "A48DA9D00A76B9F6"
+					id: "1F6CF58C80B58BDE"
 					item: "relics:rage_glove"
 					type: "item"
 				}
@@ -318,12 +425,12 @@
 					xp: 25000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					advancement: "legendary_monsters:defeat_the_obliterator"
 					criterion: ""
-					id: "FD21028C5161B769"
+					id: "6619AD4BCC1CCE6A"
 					type: "advancement"
 				}
 				{
@@ -335,13 +442,13 @@
 				{
 					advancement: "legendary_monsters:defeat_fractured_apostle"
 					criterion: ""
-					id: "85BACA872E7CF9CF"
+					id: "25E73EFBDACDA969"
 					type: "advancement"
 				}
 			]
 			title: "Desafio: Caçador de Chefes"
 			x: -4.2d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -360,20 +467,20 @@
 					type: "item"
 				}
 				{
-					id: "F8FE2AA547E95CDB"
+					id: "02B4EDB0DCC25476"
 					item: "sophisticatedbackpacks:stack_upgrade_tier_4"
 					type: "item"
 				}
 				{
-					id: "AB11949A708820C1"
+					id: "316DA1C3DE349EFD"
 					type: "xp"
 					xp: 18000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "DD30912C0EB8F368"
+					id: "7919D931366B4E88"
 					item: "sophisticatedbackpacks:netherite_backpack"
 					type: "item"
 				}
@@ -390,7 +497,7 @@
 			]
 			title: "Desafio: Mochileiro do Infinito"
 			x: 16.2d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -400,12 +507,24 @@
 				"§eTenha o set Warlord completo (4 peças)."
 			]
 			hide_until_deps_complete: true
-			icon: "knightquest:warlord_chestplate"
+			icon: {
+				Count: 1
+				id: "knightquest:warlord_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "1314677B1371FE42"
 			rewards: [
 				{
 					id: "7329707A74B53F51"
-					item: "knightquest:uchigatana_katana"
+					item: {
+						Count: 1
+						id: "knightquest:uchigatana_katana"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -414,40 +533,68 @@
 					type: "item"
 				}
 				{
-					id: "86CEBAEC0777DAD8"
+					id: "0422F3401ACF7532"
 					type: "xp"
 					xp: 20000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "A92C058C912AB429"
-					item: "knightquest:warlord_helmet"
+					id: "10AB81A804DA62FB"
+					item: {
+						Count: 1
+						id: "knightquest:warlord_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "B32B29F37E900A10"
-					item: "knightquest:warlord_chestplate"
+					id: "456E0A6DAE7E48BF"
+					item: {
+						Count: 1
+						id: "knightquest:warlord_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "DD4F3C5AA1282AFD"
-					item: "knightquest:warlord_leggings"
+					id: "41ABD8664D792AF9"
+					item: {
+						Count: 1
+						id: "knightquest:warlord_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "DBDC6B7C2188C8AE"
-					item: "knightquest:warlord_boots"
+					id: "67D57BF46F93406F"
+					item: {
+						Count: 1
+						id: "knightquest:warlord_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Desafio: Arsenal da Ordem"
 			x: 19.8d
-			y: -4d
+			y: -4.0d
 		}
 		{
-			dependencies: ["5010FC4E5854B6EF" "05DE9367682739A8" "1314677B1371FE42"]
+			dependencies: [
+				"5010FC4E5854B6EF"
+				"05DE9367682739A8"
+				"1314677B1371FE42"
+			]
 			description: [
 				"§7Equipamento de topo de todos os lados."
 				""
@@ -459,42 +606,66 @@
 			rewards: [
 				{
 					id: "712F13214F0DA062"
-					item: "aether:valkyrie_axe"
+					item: {
+						Count: 1
+						id: "aether:valkyrie_axe"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					count: 4
-					id: "D58C7077F204E960"
+					id: "3D8E9771B8115071"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "F0C643750980851A"
+					id: "370E75D8FE240851"
 					type: "xp"
 					xp: 30000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "996D547D52D605B6"
-					item: "mysticalagriculture:awakened_supremium_chestplate"
+					id: "6C285565875DC0CD"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:awakened_supremium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "40AC86C6A2735332"
-					item: "aether:gravitite_chestplate"
+					item: {
+						Count: 1
+						id: "aether:gravitite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "095B88D0858A59A4"
-					item: "knightquest:warlord_chestplate"
+					item: {
+						Count: 1
+						id: "knightquest:warlord_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Desafio: O Guerreiro Absoluto"
-			x: 21d
-			y: -9d
+			x: 21.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -508,7 +679,7 @@
 			id: "69A1B87011C5899B"
 			rewards: [
 				{
-					id: "975D621F507851D8"
+					id: "63D4106DDC382BE3"
 					item: "mysticalagriculture:awakened_supremium_axe"
 					type: "item"
 				}
@@ -523,7 +694,7 @@
 					xp: 30000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					count: 64L
@@ -532,20 +703,20 @@
 					type: "item"
 				}
 				{
-					id: "FDEAB44CB04664EC"
+					id: "045A08FE203D8981"
 					item: "create:linked_controller"
 					type: "item"
 				}
 				{
 					count: 64L
-					id: "8BA9B20056184856"
+					id: "19EF8F13080F0224"
 					item: "ars_nouveau:source_gem_block"
 					type: "item"
 				}
 			]
 			title: "Desafio: A Grande Fábrica Arcana"
 			x: -13.8d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -560,21 +731,27 @@
 			rewards: [
 				{
 					count: 2
-					id: "D99FF401645D3942"
+					id: "5904D2382B0D49AE"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
 				{
-					id: "86AE4EA7419E727C"
+					id: "188EEDFC1E05AD47"
 					type: "xp"
 					xp: 16000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "8523E38284985BD2"
-					item: "aether:valkyrie_lance"
+					id: "46CB441BDFF60854"
+					item: {
+						Count: 1
+						id: "aether:valkyrie_lance"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -589,13 +766,19 @@
 				}
 				{
 					id: "27022EC2D0786806"
-					item: "minecraft:elytra"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Desafio: Coleção de Troféus"
-			x: 9d
-			y: -4d
+			x: 9.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -610,32 +793,32 @@
 			rewards: [
 				{
 					count: 4
-					id: "DBADD9069FC99068"
+					id: "7AC4D2D8766787B2"
 					item: "iceandfire:dragonsteel_ice_ingot"
 					type: "item"
 				}
 				{
-					id: "C2E25B4FC9AAAD36"
+					id: "784932BC449B2243"
 					item: "draggletailutils:dragon_heart"
 					type: "item"
 				}
 				{
-					id: "C20953076C4BA4E8"
+					id: "531F9B87C2628FA5"
 					item: "irons_spellbooks:fire_upgrade_orb"
 					type: "item"
 				}
 				{
-					id: "B3C37E6122FD27D5"
+					id: "29A957EAA4132495"
 					type: "xp"
 					xp: 22000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					advancement: "iceandfire:iceandfire/kill_if_dragon"
 					criterion: ""
-					id: "D83C0B3CB4883680"
+					id: "48A34D1D5D974AA6"
 					type: "advancement"
 				}
 				{
@@ -647,13 +830,13 @@
 				{
 					advancement: "iceandfire:iceandfire/kill_sea_serpent"
 					criterion: ""
-					id: "AC62FC99ED6B3494"
+					id: "7D86F80E52F0612A"
 					type: "advancement"
 				}
 			]
 			title: "Desafio: Senhor dos Dragões"
-			x: -9d
-			y: -4d
+			x: -9.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -674,13 +857,13 @@
 				}
 				{
 					count: 4
-					id: "A6E836E9886B437D"
+					id: "562A1BB2E0D71325"
 					item: "twilightforest:knightmetal_ingot"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "86943A8572DFBE38"
+					id: "569BE27E99675337"
 					item: "create:precision_mechanism"
 					type: "item"
 				}
@@ -690,18 +873,16 @@
 					xp: 18000
 				}
 			]
-			size: 2d
-			tasks: [
-				{
-					advancement: "twilightforest:progression_end"
-					criterion: ""
-					id: "78D95B271EDD7B19"
-					type: "advancement"
-				}
-			]
+			size: 2.0d
+			tasks: [{
+				advancement: "twilightforest:progression_end"
+				criterion: ""
+				id: "78D95B271EDD7B19"
+				type: "advancement"
+			}]
 			title: "Desafio: Além da Floresta"
 			x: 1.8d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -733,17 +914,17 @@
 					type: "item"
 				}
 				{
-					id: "94A7C1C1AA74D4E8"
+					id: "3D12E3F7F21721D1"
 					type: "xp"
 					xp: 20000
 				}
 			]
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					advancement: "mekanism:plutonium"
 					criterion: ""
-					id: "ACFE5672BDB31B99"
+					id: "79458CE25426371A"
 					type: "advancement"
 				}
 				{
@@ -755,13 +936,13 @@
 				{
 					advancement: "mekanism:nucleosynthesizer"
 					criterion: ""
-					id: "ECFC15DFC6466F63"
+					id: "1B6E7D4211C8F158"
 					type: "advancement"
 				}
 			]
 			title: "Desafio: Era Atômica"
 			x: -23.5d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -776,13 +957,19 @@
 			rewards: [
 				{
 					count: 4
-					id: "9D27ED9B981C503B"
+					id: "105351561256AEF4"
 					item: "ad_astra:calorite_ingot"
 					type: "item"
 				}
 				{
-					id: "9B966D4C293CD902"
-					item: "create:netherite_diving_helmet"
+					id: "03690EB8A6B37A18"
+					item: {
+						Count: 1
+						id: "create:netherite_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -797,18 +984,16 @@
 					xp: 20000
 				}
 			]
-			size: 2d
-			tasks: [
-				{
-					advancement: "ad_astra:interstellar"
-					criterion: ""
-					id: "9BBD7889F547F6C3"
-					type: "advancement"
-				}
-			]
+			size: 2.0d
+			tasks: [{
+				advancement: "ad_astra:interstellar"
+				criterion: ""
+				id: "7E8690B311E35D32"
+				type: "advancement"
+			}]
 			title: "Desafio: Fronteira Final"
 			x: -18.5d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -823,7 +1008,7 @@
 			rewards: [
 				{
 					count: 8
-					id: "C803B32C6ADE9BC5"
+					id: "392B26AFA946F62A"
 					item: "minecraft:emerald_block"
 					type: "item"
 				}
@@ -833,18 +1018,16 @@
 					xp: 18000
 				}
 			]
-			size: 2d
-			tasks: [
-				{
-					advancement: "minecolonies:minecolonies/colony_population_75"
-					criterion: ""
-					id: "0E68B3931885E117"
-					type: "advancement"
-				}
-			]
+			size: 2.0d
+			tasks: [{
+				advancement: "minecolonies:minecolonies/colony_population_75"
+				criterion: ""
+				id: "0E68B3931885E117"
+				type: "advancement"
+			}]
 			title: "Desafio: Metrópole"
 			x: 22.2d
-			y: -4d
+			y: -4.0d
 		}
 		{
 			dependencies: ["459BE27BE8C6B6F9"]
@@ -855,7 +1038,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:skeleton_skull"
-			id: "A311C18B7494AFE2"
+			id: "2B7CE38D128072BA"
 			rewards: [
 				{
 					id: "71A471FB06CAE9BF"
@@ -868,31 +1051,33 @@
 					type: "item"
 				}
 				{
-					id: "ACBE71DAFFA0B36B"
+					id: "14504151D3AEEF73"
 					item: "alexsmobs:soul_heart"
 					type: "item"
 				}
 				{
-					id: "B4F357FF26368AF4"
+					id: "204ADEBFFD1B87DB"
 					type: "xp"
 					xp: 15000
 				}
 			]
-			size: 2d
-			tasks: [
-				{
-					advancement: "minecraft:adventure/kill_all_mobs"
-					criterion: ""
-					id: "342875BAE3B9F185"
-					type: "advancement"
-				}
-			]
+			size: 2.0d
+			tasks: [{
+				advancement: "minecraft:adventure/kill_all_mobs"
+				criterion: ""
+				id: "342875BAE3B9F185"
+				type: "advancement"
+			}]
 			title: "Desafio: Predador Supremo"
 			x: -1.8d
-			y: -4d
+			y: -4.0d
 		}
 		{
-			dependencies: ["1251403D9A0E6F60" "72B166828B115448" "4E1845DA23122B8E"]
+			dependencies: [
+				"1251403D9A0E6F60"
+				"72B166828B115448"
+				"4E1845DA23122B8E"
+			]
 			description: [
 				"§7Etapa final do capítulo — escolha a ordem."
 				"§7Mekanism, Create e Ad Astra no auge: a armadura MekaSuit, um reator de fusão,"
@@ -911,29 +1096,49 @@
 						Count: 1
 						id: "minecraft:netherite_pickaxe"
 						tag: {
-							display:{Name:"{\"text\":\"Picareta do Criador\",\"italic\":false,\"color\":\"gold\"}" Lore:["{\"text\":\"Escava o que o mundo esconde.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:efficiency" lvl:10} {id:"minecraft:fortune" lvl:5} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-					}
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:efficiency"
+									lvl: 10
+								}
+								{
+									id: "minecraft:fortune"
+									lvl: 5
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Escava o que o mundo esconde.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Picareta do Criador\",\"italic\":false,\"color\":\"gold\"}"
+							}
+						}
 					}
 					type: "item"
 				}
 				{
-					id: "BDA58A02C5B53040"
+					id: "2B90B8E0284577FE"
 					type: "xp"
 					xp: 15000
 				}
 			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "836CCDAE8017A371"
+					id: "3AE93DBDC9D9B730"
 					item: "mekanism:mekasuit_bodyarmor"
 					type: "item"
 				}
 				{
-					id: "CBF042416153B2AF"
+					id: "5E1B577E773E69BA"
 					item: "mekanismgenerators:fusion_reactor_controller"
 					type: "item"
 				}
@@ -943,17 +1148,20 @@
 					type: "item"
 				}
 				{
-					id: "8700F3D6FE4A6D21"
+					id: "3466E7CC5B84A22D"
 					item: "create_sa:netherite_jetpack_chestplate"
 					type: "item"
 				}
 			]
 			title: "Prova da Tecnologia"
-			x: -21d
-			y: -14d
+			x: -21.0d
+			y: -14.0d
 		}
 		{
-			dependencies: ["4C930C37813660A7" "69A1B87011C5899B"]
+			dependencies: [
+				"4C930C37813660A7"
+				"69A1B87011C5899B"
+			]
 			description: [
 				"§7Etapa final do capítulo — escolha a ordem."
 				"§7Ars Nouveau, Iron's Spells e Ars Elemental: o grimório de Arquimago,"
@@ -972,22 +1180,99 @@
 						Count: 1
 						id: "minecraft:netherite_helmet"
 						tag: {
-							display:{Name:"{\"text\":\"Coroa dos Mundos\",\"italic\":false,\"color\":\"light_purple\"}" Lore:["{\"text\":\"Quem a usa respira em qualquer reino.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:protection" lvl:8} {id:"minecraft:respiration" lvl:5} {id:"minecraft:aqua_affinity" lvl:1} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-							AttributeModifiers:[{AttributeName:"generic.armor" Name:"mysthria_0B1342_0" Amount:4 Operation:0 UUID:[I; 2709 26669 23403 -29028] Slot:"head"} {AttributeName:"generic.armor_toughness" Name:"mysthria_0B1342_1" Amount:4 Operation:0 UUID:[I; 7299 30105 6769 27057] Slot:"head"} {AttributeName:"generic.knockback_resistance" Name:"mysthria_0B1342_2" Amount:0.1 Operation:0 UUID:[I; -7671 -4587 15680 15690] Slot:"head"} {AttributeName:"generic.max_health" Name:"mysthria_0B1342_3" Amount:6 Operation:0 UUID:[I; -9625 -10068 -9699 -16832] Slot:"head"}]
-					}
+							AttributeModifiers: [
+								{
+									Amount: 4
+									AttributeName: "generic.armor"
+									Name: "mysthria_0B1342_0"
+									Operation: 0
+									Slot: "head"
+									UUID: [I;
+										2709
+										26669
+										23403
+										-29028
+									]
+								}
+								{
+									Amount: 4
+									AttributeName: "generic.armor_toughness"
+									Name: "mysthria_0B1342_1"
+									Operation: 0
+									Slot: "head"
+									UUID: [I;
+										7299
+										30105
+										6769
+										27057
+									]
+								}
+								{
+									Amount: 0.1d
+									AttributeName: "generic.knockback_resistance"
+									Name: "mysthria_0B1342_2"
+									Operation: 0
+									Slot: "head"
+									UUID: [I;
+										-7671
+										-4587
+										15680
+										15690
+									]
+								}
+								{
+									Amount: 6
+									AttributeName: "generic.max_health"
+									Name: "mysthria_0B1342_3"
+									Operation: 0
+									Slot: "head"
+									UUID: [I;
+										-9625
+										-10068
+										-9699
+										-16832
+									]
+								}
+							]
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:protection"
+									lvl: 8
+								}
+								{
+									id: "minecraft:respiration"
+									lvl: 5
+								}
+								{
+									id: "minecraft:aqua_affinity"
+									lvl: 1
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Quem a usa respira em qualquer reino.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Coroa dos Mundos\",\"italic\":false,\"color\":\"light_purple\"}"
+							}
+						}
 					}
 					type: "item"
 				}
 				{
-					id: "DB4516A5C85DC251"
+					id: "636E0732481DDB3C"
 					type: "xp"
 					xp: 15000
 				}
 			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					id: "0774B2FFAB09E146"
@@ -1005,14 +1290,14 @@
 					type: "item"
 				}
 				{
-					id: "B44FCF0A70BC03CB"
+					id: "1E0FF810E11A9DF0"
 					item: "ars_elemental:anima_essence"
 					type: "item"
 				}
 			]
 			title: "Prova Arcana"
-			x: -15d
-			y: -14d
+			x: -15.0d
+			y: -14.0d
 		}
 		{
 			dependencies: ["75E068CC6616D328"]
@@ -1026,19 +1311,96 @@
 			]
 			hide_until_deps_complete: true
 			icon: "iceandfire:dragonsteel_lightning_ingot"
-			id: "8AB01C26A4C9E063"
+			id: "082DDBD07E44F77B"
 			rewards: [
 				{
-					id: "C9497F549D287479"
+					id: "4AF36DEF8ED33014"
 					item: {
 						Count: 1
 						id: "minecraft:netherite_chestplate"
 						tag: {
-							display:{Name:"{\"text\":\"Égide de Escamas Eternas\",\"italic\":false,\"color\":\"red\"}" Lore:["{\"text\":\"Forjada com o fôlego de três dragões.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:protection" lvl:10} {id:"minecraft:blast_protection" lvl:6} {id:"minecraft:thorns" lvl:3} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-							AttributeModifiers:[{AttributeName:"generic.armor" Name:"mysthria_8AB01C_0" Amount:10 Operation:0 UUID:[I; -18189 -878 18296 3462] Slot:"chest"} {AttributeName:"generic.armor_toughness" Name:"mysthria_8AB01C_1" Amount:5 Operation:0 UUID:[I; -8278 23047 25023 -14458] Slot:"chest"} {AttributeName:"generic.knockback_resistance" Name:"mysthria_8AB01C_2" Amount:0.15 Operation:0 UUID:[I; -17872 16900 -533 -19721] Slot:"chest"} {AttributeName:"generic.max_health" Name:"mysthria_8AB01C_3" Amount:8 Operation:0 UUID:[I; 12653 -27091 -7261 -675] Slot:"chest"}]
-					}
+							AttributeModifiers: [
+								{
+									Amount: 10
+									AttributeName: "generic.armor"
+									Name: "mysthria_8AB01C_0"
+									Operation: 0
+									Slot: "chest"
+									UUID: [I;
+										-18189
+										-878
+										18296
+										3462
+									]
+								}
+								{
+									Amount: 5
+									AttributeName: "generic.armor_toughness"
+									Name: "mysthria_8AB01C_1"
+									Operation: 0
+									Slot: "chest"
+									UUID: [I;
+										-8278
+										23047
+										25023
+										-14458
+									]
+								}
+								{
+									Amount: 0.15d
+									AttributeName: "generic.knockback_resistance"
+									Name: "mysthria_8AB01C_2"
+									Operation: 0
+									Slot: "chest"
+									UUID: [I;
+										-17872
+										16900
+										-533
+										-19721
+									]
+								}
+								{
+									Amount: 8
+									AttributeName: "generic.max_health"
+									Name: "mysthria_8AB01C_3"
+									Operation: 0
+									Slot: "chest"
+									UUID: [I;
+										12653
+										-27091
+										-7261
+										-675
+									]
+								}
+							]
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:protection"
+									lvl: 10
+								}
+								{
+									id: "minecraft:blast_protection"
+									lvl: 6
+								}
+								{
+									id: "minecraft:thorns"
+									lvl: 3
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Forjada com o fôlego de três dragões.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Égide de Escamas Eternas\",\"italic\":false,\"color\":\"red\"}"
+							}
+						}
 					}
 					type: "item"
 				}
@@ -1049,15 +1411,15 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "AC728E152D743137"
+					id: "6F5265A58C08F5A5"
 					item: "iceandfire:dragonsteel_lightning_ingot"
 					type: "item"
 				}
 				{
-					id: "B2B4B914DB7C902C"
+					id: "4AC744AC70B11C9E"
 					item: "iceandfire:dragonarmor_dragonsteel_ice_body"
 					type: "item"
 				}
@@ -1068,16 +1430,22 @@
 				}
 				{
 					id: "25E0726746AA16DC"
-					item: "block_factorys_bosses:dragon_bones_chestplate"
+					item: {
+						Count: 1
+						id: "block_factorys_bosses:dragon_bones_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Prova dos Dragões"
-			x: -9d
-			y: -14d
+			x: -9.0d
+			y: -14.0d
 		}
 		{
-			dependencies: ["57FB4D6C1F18453E" "A311C18B7494AFE2"]
+			dependencies: ["57FB4D6C1F18453E"]
 			description: [
 				"§7Etapa final do capítulo — escolha a ordem."
 				"§7Cataclysm e Alex's Caves: a Incineradora, um lingote de Cursium,"
@@ -1091,27 +1459,104 @@
 			id: "027C2D6E76F9C668"
 			rewards: [
 				{
-					id: "CDABBD7075C6EF06"
+					id: "0403E75C355923F3"
 					item: {
 						Count: 1
 						id: "minecraft:netherite_leggings"
 						tag: {
-							display:{Name:"{\"text\":\"Grevas do Cataclismo\",\"italic\":false,\"color\":\"dark_red\"}" Lore:["{\"text\":\"Nada que queima ou explode as detém.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:protection" lvl:9} {id:"minecraft:blast_protection" lvl:8} {id:"minecraft:swift_sneak" lvl:3} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-							AttributeModifiers:[{AttributeName:"generic.armor" Name:"mysthria_027C2D_0" Amount:8 Operation:0 UUID:[I; -24215 -7487 -24591 13223] Slot:"legs"} {AttributeName:"generic.armor_toughness" Name:"mysthria_027C2D_1" Amount:4 Operation:0 UUID:[I; 4658 10167 19890 6986] Slot:"legs"} {AttributeName:"generic.knockback_resistance" Name:"mysthria_027C2D_2" Amount:0.15 Operation:0 UUID:[I; 1431 -12723 25211 -30997] Slot:"legs"} {AttributeName:"generic.max_health" Name:"mysthria_027C2D_3" Amount:6 Operation:0 UUID:[I; 29371 -12395 31969 -19631] Slot:"legs"}]
-					}
+							AttributeModifiers: [
+								{
+									Amount: 8
+									AttributeName: "generic.armor"
+									Name: "mysthria_027C2D_0"
+									Operation: 0
+									Slot: "legs"
+									UUID: [I;
+										-24215
+										-7487
+										-24591
+										13223
+									]
+								}
+								{
+									Amount: 4
+									AttributeName: "generic.armor_toughness"
+									Name: "mysthria_027C2D_1"
+									Operation: 0
+									Slot: "legs"
+									UUID: [I;
+										4658
+										10167
+										19890
+										6986
+									]
+								}
+								{
+									Amount: 0.15d
+									AttributeName: "generic.knockback_resistance"
+									Name: "mysthria_027C2D_2"
+									Operation: 0
+									Slot: "legs"
+									UUID: [I;
+										1431
+										-12723
+										25211
+										-30997
+									]
+								}
+								{
+									Amount: 6
+									AttributeName: "generic.max_health"
+									Name: "mysthria_027C2D_3"
+									Operation: 0
+									Slot: "legs"
+									UUID: [I;
+										29371
+										-12395
+										31969
+										-19631
+									]
+								}
+							]
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:protection"
+									lvl: 9
+								}
+								{
+									id: "minecraft:blast_protection"
+									lvl: 8
+								}
+								{
+									id: "minecraft:swift_sneak"
+									lvl: 3
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Nada que queima ou explode as detém.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Grevas do Cataclismo\",\"italic\":false,\"color\":\"dark_red\"}"
+							}
+						}
 					}
 					type: "item"
 				}
 				{
-					id: "9C96512852574381"
+					id: "011B81ED20D140EA"
 					type: "xp"
 					xp: 15000
 				}
 			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					id: "6835C9BA01200415"
@@ -1119,7 +1564,7 @@
 					type: "item"
 				}
 				{
-					id: "FBD997169035677C"
+					id: "7D6987778EA52834"
 					item: "cataclysm:cursium_ingot"
 					type: "item"
 				}
@@ -1135,11 +1580,14 @@
 				}
 			]
 			title: "Prova dos Cataclismos"
-			x: -3d
-			y: -14d
+			x: -3.0d
+			y: -14.0d
 		}
 		{
-			dependencies: ["3932066F2D4A9106" "05DE9367682739A8"]
+			dependencies: [
+				"3932066F2D4A9106"
+				"05DE9367682739A8"
+			]
 			description: [
 				"§7Etapa final do capítulo — escolha a ordem."
 				"§7Twilight Forest, Blue Skies e Aether Redux: os troféus da Hidra, da Rainha da Neve"
@@ -1153,16 +1601,97 @@
 			id: "7C4C87A2050D079B"
 			rewards: [
 				{
-					id: "E0925682E8CC6068"
+					id: "19643D726A521507"
 					item: {
 						Count: 1
 						id: "minecraft:netherite_boots"
 						tag: {
-							display:{Name:"{\"text\":\"Botas do Andarilho dos Reinos\",\"italic\":false,\"color\":\"aqua\"}" Lore:["{\"text\":\"Cada passo cruza um mundo.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:protection" lvl:8} {id:"minecraft:feather_falling" lvl:10} {id:"minecraft:depth_strider" lvl:3} {id:"minecraft:soul_speed" lvl:5} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-							AttributeModifiers:[{AttributeName:"generic.armor" Name:"mysthria_7C4C87_0" Amount:4 Operation:0 UUID:[I; 14916 -17021 -30212 -4120] Slot:"feet"} {AttributeName:"generic.armor_toughness" Name:"mysthria_7C4C87_1" Amount:4 Operation:0 UUID:[I; -19381 11304 9126 4083] Slot:"feet"} {AttributeName:"generic.knockback_resistance" Name:"mysthria_7C4C87_2" Amount:0.1 Operation:0 UUID:[I; -12807 23341 29921 7850] Slot:"feet"} {AttributeName:"generic.movement_speed" Name:"mysthria_7C4C87_3" Amount:0.15 Operation:1 UUID:[I; -28547 -14997 -21230 5044] Slot:"feet"}]
-					}
+							AttributeModifiers: [
+								{
+									Amount: 4
+									AttributeName: "generic.armor"
+									Name: "mysthria_7C4C87_0"
+									Operation: 0
+									Slot: "feet"
+									UUID: [I;
+										14916
+										-17021
+										-30212
+										-4120
+									]
+								}
+								{
+									Amount: 4
+									AttributeName: "generic.armor_toughness"
+									Name: "mysthria_7C4C87_1"
+									Operation: 0
+									Slot: "feet"
+									UUID: [I;
+										-19381
+										11304
+										9126
+										4083
+									]
+								}
+								{
+									Amount: 0.1d
+									AttributeName: "generic.knockback_resistance"
+									Name: "mysthria_7C4C87_2"
+									Operation: 0
+									Slot: "feet"
+									UUID: [I;
+										-12807
+										23341
+										29921
+										7850
+									]
+								}
+								{
+									Amount: 0.15d
+									AttributeName: "generic.movement_speed"
+									Name: "mysthria_7C4C87_3"
+									Operation: 1
+									Slot: "feet"
+									UUID: [I;
+										-28547
+										-14997
+										-21230
+										5044
+									]
+								}
+							]
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:protection"
+									lvl: 8
+								}
+								{
+									id: "minecraft:feather_falling"
+									lvl: 10
+								}
+								{
+									id: "minecraft:depth_strider"
+									lvl: 3
+								}
+								{
+									id: "minecraft:soul_speed"
+									lvl: 5
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Cada passo cruza um mundo.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Botas do Andarilho dos Reinos\",\"italic\":false,\"color\":\"aqua\"}"
+							}
+						}
 					}
 					type: "item"
 				}
@@ -1173,15 +1702,15 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "9E35DCAE077299C2"
+					id: "601F99D452665676"
 					item: "twilightforest:hydra_trophy"
 					type: "item"
 				}
 				{
-					id: "F201A29671AE3402"
+					id: "357CC8D8AE92B743"
 					item: "twilightforest:snow_queen_trophy"
 					type: "item"
 				}
@@ -1191,14 +1720,20 @@
 					type: "item"
 				}
 				{
-					id: "9AA836FAAF532DA2"
-					item: "aether_redux:infused_veridium_sword"
+					id: "4E1E0B6CBA62293A"
+					item: {
+						Count: 1
+						id: "aether_redux:infused_veridium_sword"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Prova dos Reinos"
-			x: 3d
-			y: -14d
+			x: 3.0d
+			y: -14.0d
 		}
 		{
 			dependencies: ["4492816632AF40BC"]
@@ -1212,7 +1747,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "mowziesmobs:sol_visage"
-			id: "BAE010208FF514D2"
+			id: "02C4A6F7C8A8A390"
 			rewards: [
 				{
 					id: "52CA084F22F59A7E"
@@ -1220,10 +1755,26 @@
 						Count: 1
 						id: "minecraft:elytra"
 						tag: {
-							display:{Name:"{\"text\":\"Asas do Titã\",\"italic\":false,\"color\":\"yellow\"}" Lore:["{\"text\":\"Leves como a queda de um colosso.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:unbreaking" lvl:10} {id:"minecraft:mending" lvl:1}]
-							Unbreakable:1b
-					}
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+								{
+									id: "minecraft:mending"
+									lvl: 1
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Leves como a queda de um colosso.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Asas do Titã\",\"italic\":false,\"color\":\"yellow\"}"
+							}
+						}
 					}
 					type: "item"
 				}
@@ -1234,7 +1785,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					id: "16D831A4429FEEA3"
@@ -1254,11 +1805,14 @@
 				}
 			]
 			title: "Prova dos Titãs"
-			x: 9d
-			y: -14d
+			x: 9.0d
+			y: -14.0d
 		}
 		{
-			dependencies: ["5010FC4E5854B6EF" "06C9265A4A347B71"]
+			dependencies: [
+				"5010FC4E5854B6EF"
+				"06C9265A4A347B71"
+			]
 			description: [
 				"§7Etapa final do capítulo — escolha a ordem."
 				"§7Mystical Agradditions, Tinkers' Construct e Celestisynth: um lingote de Insanium,"
@@ -1272,15 +1826,39 @@
 			id: "7A6D3ABE7596D204"
 			rewards: [
 				{
-					id: "D3059A195DE45D89"
+					id: "54C92D24323B2FA3"
 					item: {
 						Count: 1
 						id: "minecraft:netherite_axe"
 						tag: {
-							display:{Name:"{\"text\":\"Machado do Mestre Artesão\",\"italic\":false,\"color\":\"green\"}" Lore:["{\"text\":\"Corta tudo que o ofício já moldou.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:sharpness" lvl:8} {id:"minecraft:efficiency" lvl:10} {id:"minecraft:fortune" lvl:5} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-					}
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:sharpness"
+									lvl: 8
+								}
+								{
+									id: "minecraft:efficiency"
+									lvl: 10
+								}
+								{
+									id: "minecraft:fortune"
+									lvl: 5
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Corta tudo que o ofício já moldou.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Machado do Mestre Artesão\",\"italic\":false,\"color\":\"green\"}"
+							}
+						}
 					}
 					type: "item"
 				}
@@ -1291,10 +1869,10 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
-					id: "C82662DD8CC912F6"
+					id: "4C519AA8DAFA7EAA"
 					item: "mysticalagradditions:insanium_ingot"
 					type: "item"
 				}
@@ -1310,11 +1888,15 @@
 				}
 			]
 			title: "Prova do Mestre Artesão"
-			x: 15d
-			y: -14d
+			x: 15.0d
+			y: -14.0d
 		}
 		{
-			dependencies: ["1314677B1371FE42" "0EE3CF886DD39C10" "27E659694D4437E8"]
+			dependencies: [
+				"1314677B1371FE42"
+				"0EE3CF886DD39C10"
+				"27E659694D4437E8"
+			]
 			description: [
 				"§7Etapa final do capítulo — escolha a ordem."
 				"§7Relics, Artifacts e Epic Fight: a Lâmina das Sombras, o Coração de Cristal"
@@ -1328,26 +1910,42 @@
 			id: "73B4DA43591B77B2"
 			rewards: [
 				{
-					id: "A2BB5101E7DAAAC7"
+					id: "7711F4E9C454278B"
 					item: {
 						Count: 1
 						id: "minecraft:shield"
 						tag: {
-							display:{Name:"{\"text\":\"Muralha das Relíquias\",\"italic\":false,\"color\":\"white\"}" Lore:["{\"text\":\"Detém o que ninguém deteve.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:unbreaking" lvl:10} {id:"minecraft:mending" lvl:1}]
-							Unbreakable:1b
-					}
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+								{
+									id: "minecraft:mending"
+									lvl: 1
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Detém o que ninguém deteve.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Muralha das Relíquias\",\"italic\":false,\"color\":\"white\"}"
+							}
+						}
 					}
 					type: "item"
 				}
 				{
-					id: "CEA867F5CB94DD36"
+					id: "2325C430D277477E"
 					type: "xp"
 					xp: 15000
 				}
 			]
 			shape: "hexagon"
-			size: 2d
+			size: 2.0d
 			tasks: [
 				{
 					id: "51FA76D01D59F710"
@@ -1361,16 +1959,29 @@
 				}
 				{
 					id: "1BAA087F7DC37FAE"
-					item: "epicfight:netherite_greatsword"
+					item: {
+						Count: 1
+						id: "epicfight:netherite_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Prova das Relíquias"
-			x: 21d
-			y: -14d
+			x: 21.0d
+			y: -14.0d
 		}
 		{
-			dependencies: ["248F87C1445A7824" "0B1342DF5BD250FE" "8AB01C26A4C9E063" "027C2D6E76F9C668" "7C4C87A2050D079B" "BAE010208FF514D2" "7A6D3ABE7596D204" "73B4DA43591B77B2"]
+			dependencies: [
+				"248F87C1445A7824"
+				"0B1342DF5BD250FE"
+				"027C2D6E76F9C668"
+				"7C4C87A2050D079B"
+				"7A6D3ABE7596D204"
+				"73B4DA43591B77B2"
+			]
 			description: [
 				"§7Você concluiu as oito Provas. Agora o selo final: nove obras que só existem"
 				"§7quando um mod usa o outro — nenhum desses itens sai de um mod sozinho."
@@ -1390,29 +2001,112 @@
 			id: "5E5079937F0799D4"
 			rewards: [
 				{
-					id: "8A544E4FE3E5B983"
+					id: "429C4EE593E28585"
 					item: {
 						Count: 1
 						id: "minecraft:netherite_sword"
 						tag: {
-							display:{Name:"{\"text\":\"Lâmina do Fim dos Tempos\",\"italic\":false,\"color\":\"gold\"}" Lore:["{\"text\":\"Ela não corta carne, corta destinos.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:sharpness" lvl:10} {id:"minecraft:looting" lvl:5} {id:"minecraft:sweeping_edge" lvl:5} {id:"minecraft:fire_aspect" lvl:3} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-							AttributeModifiers:[{AttributeName:"generic.attack_damage" Name:"mysthria_5E5079_0" Amount:11 Operation:0 UUID:[I; 23999 -17184 -16815 -25527] Slot:"mainhand"} {AttributeName:"generic.attack_speed" Name:"mysthria_5E5079_1" Amount:-2.2 Operation:0 UUID:[I; -10671 -25577 12901 -15493] Slot:"mainhand"}]
-					}
+							AttributeModifiers: [
+								{
+									Amount: 11
+									AttributeName: "generic.attack_damage"
+									Name: "mysthria_5E5079_0"
+									Operation: 0
+									Slot: "mainhand"
+									UUID: [I;
+										23999
+										-17184
+										-16815
+										-25527
+									]
+								}
+								{
+									Amount: -2.2d
+									AttributeName: "generic.attack_speed"
+									Name: "mysthria_5E5079_1"
+									Operation: 0
+									Slot: "mainhand"
+									UUID: [I;
+										-10671
+										-25577
+										12901
+										-15493
+									]
+								}
+							]
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:sharpness"
+									lvl: 10
+								}
+								{
+									id: "minecraft:looting"
+									lvl: 5
+								}
+								{
+									id: "minecraft:sweeping_edge"
+									lvl: 5
+								}
+								{
+									id: "minecraft:fire_aspect"
+									lvl: 3
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Ela não corta carne, corta destinos.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Lâmina do Fim dos Tempos\",\"italic\":false,\"color\":\"gold\"}"
+							}
+						}
 					}
 					type: "item"
 				}
 				{
-					id: "8ABFAA29710E85CB"
+					id: "6E29E620AE71D05F"
 					item: {
 						Count: 1
 						id: "minecraft:bow"
 						tag: {
-							display:{Name:"{\"text\":\"Arco do Último Horizonte\",\"italic\":false,\"color\":\"aqua\"}" Lore:["{\"text\":\"A flecha chega antes do disparo.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:power" lvl:10} {id:"minecraft:infinity" lvl:1} {id:"minecraft:flame" lvl:1} {id:"minecraft:punch" lvl:3} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-					}
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:power"
+									lvl: 10
+								}
+								{
+									id: "minecraft:infinity"
+									lvl: 1
+								}
+								{
+									id: "minecraft:flame"
+									lvl: 1
+								}
+								{
+									id: "minecraft:punch"
+									lvl: 3
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"A flecha chega antes do disparo.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Arco do Último Horizonte\",\"italic\":false,\"color\":\"aqua\"}"
+							}
+						}
 					}
 					type: "item"
 				}
@@ -1422,10 +2116,34 @@
 						Count: 1
 						id: "minecraft:trident"
 						tag: {
-							display:{Name:"{\"text\":\"Tridente do Abismo Final\",\"italic\":false,\"color\":\"dark_aqua\"}" Lore:["{\"text\":\"Ele sempre volta para a sua mão.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							Enchantments:[{id:"minecraft:impaling" lvl:10} {id:"minecraft:loyalty" lvl:5} {id:"minecraft:channeling" lvl:1} {id:"minecraft:unbreaking" lvl:10}]
-							Unbreakable:1b
-					}
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:impaling"
+									lvl: 10
+								}
+								{
+									id: "minecraft:loyalty"
+									lvl: 5
+								}
+								{
+									id: "minecraft:channeling"
+									lvl: 1
+								}
+								{
+									id: "minecraft:unbreaking"
+									lvl: 10
+								}
+							]
+							Unbreakable: 1b
+							display: {
+								Lore: [
+									"{\"text\":\"Ele sempre volta para a sua mão.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Tridente do Abismo Final\",\"italic\":false,\"color\":\"dark_aqua\"}"
+							}
+						}
 					}
 					type: "item"
 				}
@@ -1435,8 +2153,132 @@
 						Count: 1
 						id: "minecraft:yellow_shulker_box"
 						tag: {
-							display:{Name:"{\"text\":\"Baú do Panteão: O Engenheiro\",\"italic\":false,\"color\":\"yellow\"}" Lore:["{\"text\":\"Create, Mekanism, Ad Astra, Tinkers e mochilas.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							BlockEntityTag:{Items:[{Slot:0b id:"create:precision_mechanism" Count:8b} {Slot:1b id:"create:shadow_steel" Count:4b} {Slot:2b id:"create:refined_radiance" Count:4b} {Slot:3b id:"create:netherite_backtank" Count:1b} {Slot:4b id:"mekanism:alloy_atomic" Count:16b} {Slot:5b id:"mekanism:ultimate_control_circuit" Count:8b} {Slot:6b id:"mekanism:ultimate_energy_cube" Count:1b} {Slot:7b id:"mekanism:ultimate_induction_cell" Count:2b} {Slot:8b id:"ad_astra:desh_ingot" Count:16b} {Slot:9b id:"ad_astra:ostrum_ingot" Count:16b} {Slot:10b id:"ad_astra:calorite_ingot" Count:16b} {Slot:11b id:"ad_astra:etrionic_core" Count:4b} {Slot:12b id:"tconstruct:manyullyn_ingot" Count:16b} {Slot:13b id:"tconstruct:hepatizon_ingot" Count:16b} {Slot:14b id:"tconstruct:queens_slime_ingot" Count:16b} {Slot:15b id:"tconstruct:cobalt_ingot" Count:16b} {Slot:16b id:"ironfurnaces:netherite_furnace" Count:1b} {Slot:17b id:"sophisticatedbackpacks:advanced_magnet_upgrade" Count:1b} {Slot:18b id:"sophisticatedbackpacks:advanced_feeding_upgrade" Count:1b} {Slot:19b id:"sophisticatedbackpacks:advanced_restock_upgrade" Count:1b} {Slot:20b id:"sophisticatedbackpacks:advanced_void_upgrade" Count:1b} {Slot:21b id:"sophisticatedbackpacks:xp_pump_upgrade" Count:1b} {Slot:22b id:"sophisticatedbackpacks:stack_upgrade_tier_4" Count:2b}]}
+							BlockEntityTag: {
+								Items: [
+									{
+										Count: 8b
+										Slot: 0b
+										id: "create:precision_mechanism"
+									}
+									{
+										Count: 4b
+										Slot: 1b
+										id: "create:shadow_steel"
+									}
+									{
+										Count: 4b
+										Slot: 2b
+										id: "create:refined_radiance"
+									}
+									{
+										Count: 1b
+										Slot: 3b
+										id: "create:netherite_backtank"
+									}
+									{
+										Count: 16b
+										Slot: 4b
+										id: "mekanism:alloy_atomic"
+									}
+									{
+										Count: 8b
+										Slot: 5b
+										id: "mekanism:ultimate_control_circuit"
+									}
+									{
+										Count: 1b
+										Slot: 6b
+										id: "mekanism:ultimate_energy_cube"
+									}
+									{
+										Count: 2b
+										Slot: 7b
+										id: "mekanism:ultimate_induction_cell"
+									}
+									{
+										Count: 16b
+										Slot: 8b
+										id: "ad_astra:desh_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 9b
+										id: "ad_astra:ostrum_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 10b
+										id: "ad_astra:calorite_ingot"
+									}
+									{
+										Count: 4b
+										Slot: 11b
+										id: "ad_astra:etrionic_core"
+									}
+									{
+										Count: 16b
+										Slot: 12b
+										id: "tconstruct:manyullyn_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 13b
+										id: "tconstruct:hepatizon_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 14b
+										id: "tconstruct:queens_slime_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 15b
+										id: "tconstruct:cobalt_ingot"
+									}
+									{
+										Count: 1b
+										Slot: 16b
+										id: "ironfurnaces:netherite_furnace"
+									}
+									{
+										Count: 1b
+										Slot: 17b
+										id: "sophisticatedbackpacks:advanced_magnet_upgrade"
+									}
+									{
+										Count: 1b
+										Slot: 18b
+										id: "sophisticatedbackpacks:advanced_feeding_upgrade"
+									}
+									{
+										Count: 1b
+										Slot: 19b
+										id: "sophisticatedbackpacks:advanced_restock_upgrade"
+									}
+									{
+										Count: 1b
+										Slot: 20b
+										id: "sophisticatedbackpacks:advanced_void_upgrade"
+									}
+									{
+										Count: 1b
+										Slot: 21b
+										id: "sophisticatedbackpacks:xp_pump_upgrade"
+									}
+									{
+										Count: 2b
+										Slot: 22b
+										id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+									}
+								]
+							}
+							display: {
+								Lore: [
+									"{\"text\":\"Create, Mekanism, Ad Astra, Tinkers e mochilas.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Baú do Panteão: O Engenheiro\",\"italic\":false,\"color\":\"yellow\"}"
+							}
 						}
 					}
 					type: "item"
@@ -1447,8 +2289,127 @@
 						Count: 1
 						id: "minecraft:purple_shulker_box"
 						tag: {
-							display:{Name:"{\"text\":\"Baú do Panteão: O Arquimago\",\"italic\":false,\"color\":\"light_purple\"}" Lore:["{\"text\":\"Ars, Iron's Spells e Mystical Agriculture.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							BlockEntityTag:{Items:[{Slot:0b id:"ars_nouveau:abjuration_essence" Count:16b} {Slot:1b id:"ars_nouveau:conjuration_essence" Count:16b} {Slot:2b id:"ars_nouveau:manipulation_essence" Count:16b} {Slot:3b id:"ars_nouveau:air_essence" Count:16b} {Slot:4b id:"ars_nouveau:earth_essence" Count:16b} {Slot:5b id:"ars_nouveau:fire_essence" Count:16b} {Slot:6b id:"ars_nouveau:water_essence" Count:16b} {Slot:7b id:"ars_nouveau:source_gem_block" Count:32b} {Slot:8b id:"irons_spellbooks:arcane_essence" Count:16b} {Slot:9b id:"irons_spellbooks:legendary_ink" Count:4b} {Slot:10b id:"irons_spellbooks:upgrade_orb" Count:4b} {Slot:11b id:"irons_spellbooks:mana_upgrade_orb" Count:2b} {Slot:12b id:"irons_spellbooks:divine_pearl" Count:4b} {Slot:13b id:"irons_spellbooks:mithril_ingot" Count:16b} {Slot:14b id:"irons_spellbooks:cinder_essence" Count:16b} {Slot:15b id:"mysticalagriculture:supremium_essence" Count:32b} {Slot:16b id:"mysticalagradditions:insanium_essence" Count:16b} {Slot:17b id:"mysticalagradditions:insanium_ingot" Count:8b} {Slot:18b id:"mysticalagradditions:insanium_gemstone" Count:8b} {Slot:19b id:"mysticalagriculture:master_infusion_crystal" Count:4b} {Slot:20b id:"mysticalagradditions:insanium_apple" Count:4b} {Slot:21b id:"mysticalagradditions:supremium_apple" Count:8b}]}
+							BlockEntityTag: {
+								Items: [
+									{
+										Count: 16b
+										Slot: 0b
+										id: "ars_nouveau:abjuration_essence"
+									}
+									{
+										Count: 16b
+										Slot: 1b
+										id: "ars_nouveau:conjuration_essence"
+									}
+									{
+										Count: 16b
+										Slot: 2b
+										id: "ars_nouveau:manipulation_essence"
+									}
+									{
+										Count: 16b
+										Slot: 3b
+										id: "ars_nouveau:air_essence"
+									}
+									{
+										Count: 16b
+										Slot: 4b
+										id: "ars_nouveau:earth_essence"
+									}
+									{
+										Count: 16b
+										Slot: 5b
+										id: "ars_nouveau:fire_essence"
+									}
+									{
+										Count: 16b
+										Slot: 6b
+										id: "ars_nouveau:water_essence"
+									}
+									{
+										Count: 32b
+										Slot: 7b
+										id: "ars_nouveau:source_gem_block"
+									}
+									{
+										Count: 16b
+										Slot: 8b
+										id: "irons_spellbooks:arcane_essence"
+									}
+									{
+										Count: 4b
+										Slot: 9b
+										id: "irons_spellbooks:legendary_ink"
+									}
+									{
+										Count: 4b
+										Slot: 10b
+										id: "irons_spellbooks:upgrade_orb"
+									}
+									{
+										Count: 2b
+										Slot: 11b
+										id: "irons_spellbooks:mana_upgrade_orb"
+									}
+									{
+										Count: 4b
+										Slot: 12b
+										id: "irons_spellbooks:divine_pearl"
+									}
+									{
+										Count: 16b
+										Slot: 13b
+										id: "irons_spellbooks:mithril_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 14b
+										id: "irons_spellbooks:cinder_essence"
+									}
+									{
+										Count: 32b
+										Slot: 15b
+										id: "mysticalagriculture:supremium_essence"
+									}
+									{
+										Count: 16b
+										Slot: 16b
+										id: "mysticalagradditions:insanium_essence"
+									}
+									{
+										Count: 8b
+										Slot: 17b
+										id: "mysticalagradditions:insanium_ingot"
+									}
+									{
+										Count: 8b
+										Slot: 18b
+										id: "mysticalagradditions:insanium_gemstone"
+									}
+									{
+										Count: 4b
+										Slot: 19b
+										id: "mysticalagriculture:master_infusion_crystal"
+									}
+									{
+										Count: 4b
+										Slot: 20b
+										id: "mysticalagradditions:insanium_apple"
+									}
+									{
+										Count: 8b
+										Slot: 21b
+										id: "mysticalagradditions:supremium_apple"
+									}
+								]
+							}
+							display: {
+								Lore: [
+									"{\"text\":\"Ars, Iron's Spells e Mystical Agriculture.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Baú do Panteão: O Arquimago\",\"italic\":false,\"color\":\"light_purple\"}"
+							}
 						}
 					}
 					type: "item"
@@ -1459,8 +2420,142 @@
 						Count: 1
 						id: "minecraft:red_shulker_box"
 						tag: {
-							display:{Name:"{\"text\":\"Baú do Panteão: O Caçador\",\"italic\":false,\"color\":\"red\"}" Lore:["{\"text\":\"Dragões, Cataclysm, Alex's Caves e os reinos.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							BlockEntityTag:{Items:[{Slot:0b id:"iceandfire:dragonsteel_fire_ingot" Count:8b} {Slot:1b id:"iceandfire:dragonsteel_ice_ingot" Count:8b} {Slot:2b id:"iceandfire:dragonbone" Count:32b} {Slot:3b id:"iceandfire:dragonscales_red" Count:8b} {Slot:4b id:"iceandfire:dragonscales_blue" Count:8b} {Slot:5b id:"iceandfire:dragonscales_bronze" Count:8b} {Slot:6b id:"cataclysm:ignitium_ingot" Count:8b} {Slot:7b id:"cataclysm:cursium_ingot" Count:8b} {Slot:8b id:"cataclysm:witherite_ingot" Count:8b} {Slot:9b id:"cataclysm:ancient_metal_ingot" Count:8b} {Slot:10b id:"cataclysm:essence_of_the_storm" Count:4b} {Slot:11b id:"alexscaves:heart_of_iron" Count:4b} {Slot:12b id:"alexscaves:radiant_essence" Count:8b} {Slot:13b id:"alexscaves:azure_neodymium_ingot" Count:8b} {Slot:14b id:"alexscaves:scarlet_neodymium_ingot" Count:8b} {Slot:15b id:"twilightforest:fiery_ingot" Count:16b} {Slot:16b id:"twilightforest:knightmetal_ingot" Count:16b} {Slot:17b id:"blue_skies:horizonite_ingot" Count:16b} {Slot:18b id:"blue_skies:falsite_ingot" Count:16b} {Slot:19b id:"blue_skies:ventium_ingot" Count:16b} {Slot:20b id:"aether_redux:veridium_ingot" Count:16b} {Slot:21b id:"aether_redux:gravitite_ingot" Count:16b} {Slot:22b id:"aether:zanite_gemstone" Count:16b} {Slot:23b id:"celestisynth:celestial_core" Count:2b} {Slot:24b id:"celestisynth:celestial_netherite_ingot" Count:4b}]}
+							BlockEntityTag: {
+								Items: [
+									{
+										Count: 8b
+										Slot: 0b
+										id: "iceandfire:dragonsteel_fire_ingot"
+									}
+									{
+										Count: 8b
+										Slot: 1b
+										id: "iceandfire:dragonsteel_ice_ingot"
+									}
+									{
+										Count: 32b
+										Slot: 2b
+										id: "iceandfire:dragonbone"
+									}
+									{
+										Count: 8b
+										Slot: 3b
+										id: "iceandfire:dragonscales_red"
+									}
+									{
+										Count: 8b
+										Slot: 4b
+										id: "iceandfire:dragonscales_blue"
+									}
+									{
+										Count: 8b
+										Slot: 5b
+										id: "iceandfire:dragonscales_bronze"
+									}
+									{
+										Count: 8b
+										Slot: 6b
+										id: "cataclysm:ignitium_ingot"
+									}
+									{
+										Count: 8b
+										Slot: 7b
+										id: "cataclysm:cursium_ingot"
+									}
+									{
+										Count: 8b
+										Slot: 8b
+										id: "cataclysm:witherite_ingot"
+									}
+									{
+										Count: 8b
+										Slot: 9b
+										id: "cataclysm:ancient_metal_ingot"
+									}
+									{
+										Count: 4b
+										Slot: 10b
+										id: "cataclysm:essence_of_the_storm"
+									}
+									{
+										Count: 4b
+										Slot: 11b
+										id: "alexscaves:heart_of_iron"
+									}
+									{
+										Count: 8b
+										Slot: 12b
+										id: "alexscaves:radiant_essence"
+									}
+									{
+										Count: 8b
+										Slot: 13b
+										id: "alexscaves:azure_neodymium_ingot"
+									}
+									{
+										Count: 8b
+										Slot: 14b
+										id: "alexscaves:scarlet_neodymium_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 15b
+										id: "twilightforest:fiery_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 16b
+										id: "twilightforest:knightmetal_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 17b
+										id: "blue_skies:horizonite_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 18b
+										id: "blue_skies:falsite_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 19b
+										id: "blue_skies:ventium_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 20b
+										id: "aether_redux:veridium_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 21b
+										id: "aether_redux:gravitite_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 22b
+										id: "aether:zanite_gemstone"
+									}
+									{
+										Count: 2b
+										Slot: 23b
+										id: "celestisynth:celestial_core"
+									}
+									{
+										Count: 4b
+										Slot: 24b
+										id: "celestisynth:celestial_netherite_ingot"
+									}
+								]
+							}
+							display: {
+								Lore: [
+									"{\"text\":\"Dragões, Cataclysm, Alex's Caves e os reinos.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Baú do Panteão: O Caçador\",\"italic\":false,\"color\":\"red\"}"
+							}
 						}
 					}
 					type: "item"
@@ -1471,8 +2566,117 @@
 						Count: 1
 						id: "minecraft:blue_shulker_box"
 						tag: {
-							display:{Name:"{\"text\":\"Baú do Panteão: O Tesouro\",\"italic\":false,\"color\":\"aqua\"}" Lore:["{\"text\":\"Netherite, XP, comida e relíquias de viagem.\",\"italic\":true,\"color\":\"gray\"}" "{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"]}
-							BlockEntityTag:{Items:[{Slot:0b id:"minecraft:netherite_ingot" Count:32b} {Slot:1b id:"minecraft:diamond_block" Count:16b} {Slot:2b id:"minecraft:emerald_block" Count:16b} {Slot:3b id:"minecraft:nether_star" Count:4b} {Slot:4b id:"minecraft:enchanted_golden_apple" Count:8b} {Slot:5b id:"minecraft:shulker_shell" Count:16b} {Slot:6b id:"minecraft:experience_bottle" Count:64b} {Slot:7b id:"minecraft:firework_rocket" Count:64b} {Slot:8b id:"minecraft:golden_carrot" Count:64b} {Slot:9b id:"minecraft:ancient_debris" Count:16b} {Slot:10b id:"minecraft:netherite_upgrade_smithing_template" Count:8b} {Slot:11b id:"minecraft:heart_of_the_sea" Count:2b} {Slot:12b id:"waystones:warp_stone" Count:4b} {Slot:13b id:"waystones:warp_plate" Count:4b} {Slot:14b id:"minecolonies:ancienttome" Count:2b} {Slot:15b id:"create_enchantment_industry:hyper_experience_bottle" Count:4b} {Slot:16b id:"quark:ancient_tome" Count:2b} {Slot:17b id:"sophisticatedbackpacks:netherite_backpack" Count:1b} {Slot:18b id:"sophisticatedbackpacks:inception_upgrade" Count:1b} {Slot:19b id:"swem:coin_netherite" Count:1b}]}
+							BlockEntityTag: {
+								Items: [
+									{
+										Count: 32b
+										Slot: 0b
+										id: "minecraft:netherite_ingot"
+									}
+									{
+										Count: 16b
+										Slot: 1b
+										id: "minecraft:diamond_block"
+									}
+									{
+										Count: 16b
+										Slot: 2b
+										id: "minecraft:emerald_block"
+									}
+									{
+										Count: 4b
+										Slot: 3b
+										id: "minecraft:nether_star"
+									}
+									{
+										Count: 8b
+										Slot: 4b
+										id: "minecraft:enchanted_golden_apple"
+									}
+									{
+										Count: 16b
+										Slot: 5b
+										id: "minecraft:shulker_shell"
+									}
+									{
+										Count: 64b
+										Slot: 6b
+										id: "minecraft:experience_bottle"
+									}
+									{
+										Count: 64b
+										Slot: 7b
+										id: "minecraft:firework_rocket"
+									}
+									{
+										Count: 64b
+										Slot: 8b
+										id: "minecraft:golden_carrot"
+									}
+									{
+										Count: 16b
+										Slot: 9b
+										id: "minecraft:ancient_debris"
+									}
+									{
+										Count: 8b
+										Slot: 10b
+										id: "minecraft:netherite_upgrade_smithing_template"
+									}
+									{
+										Count: 2b
+										Slot: 11b
+										id: "minecraft:heart_of_the_sea"
+									}
+									{
+										Count: 4b
+										Slot: 12b
+										id: "waystones:warp_stone"
+									}
+									{
+										Count: 4b
+										Slot: 13b
+										id: "waystones:warp_plate"
+									}
+									{
+										Count: 2b
+										Slot: 14b
+										id: "minecolonies:ancienttome"
+									}
+									{
+										Count: 4b
+										Slot: 15b
+										id: "create_enchantment_industry:hyper_experience_bottle"
+									}
+									{
+										Count: 2b
+										Slot: 16b
+										id: "quark:ancient_tome"
+									}
+									{
+										Count: 1b
+										Slot: 17b
+										id: "sophisticatedbackpacks:netherite_backpack"
+									}
+									{
+										Count: 1b
+										Slot: 18b
+										id: "sophisticatedbackpacks:inception_upgrade"
+									}
+									{
+										Count: 1b
+										Slot: 19b
+										id: "swem:coin_netherite"
+									}
+								]
+							}
+							display: {
+								Lore: [
+									"{\"text\":\"Netherite, XP, comida e relíquias de viagem.\",\"italic\":true,\"color\":\"gray\"}"
+									"{\"text\":\"Exclusivo de Mysthéria\",\"italic\":true,\"color\":\"gray\"}"
+								]
+								Name: "{\"text\":\"Baú do Panteão: O Tesouro\",\"italic\":false,\"color\":\"aqua\"}"
+							}
 						}
 					}
 					type: "item"
@@ -1484,32 +2688,38 @@
 					type: "item"
 				}
 				{
-					id: "99B815329F0B1491"
+					id: "20898E179C15BBE0"
 					type: "xp"
 					xp: 300000
 				}
 			]
 			shape: "diamond"
-			size: 3d
+			size: 3.0d
 			tasks: [
 				{
-					id: "C1E72203B4A61E4B"
+					id: "611A8E28EBC6B435"
 					item: "create_jetpack:netherite_jetpack"
 					type: "item"
 				}
 				{
-					id: "AB4808255D59D986"
+					id: "054C19CE0E54BC5F"
 					item: "create_enchantment_industry:hyper_experience_bottle"
 					type: "item"
 				}
 				{
-					id: "BE3C868695A76F92"
+					id: "57ED9EF0B5526438"
 					item: "mysticalagradditions:awakened_supremium_paxel"
 					type: "item"
 				}
 				{
 					id: "60899C75ABDEE415"
-					item: "ice_and_fire_spellbooks:lightning_dragon_priest_chestplate"
+					item: {
+						Count: 1
+						id: "ice_and_fire_spellbooks:lightning_dragon_priest_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -1518,17 +2728,23 @@
 					type: "item"
 				}
 				{
-					id: "E942F0C9EBC29625"
-					item: "ad_astra_tools:desherite_chestplate"
+					id: "0C9909EEA7BE9390"
+					item: {
+						Count: 1
+						id: "ad_astra_tools:desherite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "F2952F9E7CE0CB64"
+					id: "07AF42922D526E0C"
 					item: "traveloptics:celestial_spellweave_ingot"
 					type: "item"
 				}
 				{
-					id: "D10C876464C55E8C"
+					id: "1D0DDDA313EF9259"
 					item: "wind_spellbooks:wind_spell_book"
 					type: "item"
 				}
@@ -1539,8 +2755,8 @@
 				}
 			]
 			title: "O Fim de Tudo"
-			x: 0d
-			y: -21d
+			x: 0.0d
+			y: -21.0d
 		}
 	]
 	title: "§c§lO Caminho do Lendário"

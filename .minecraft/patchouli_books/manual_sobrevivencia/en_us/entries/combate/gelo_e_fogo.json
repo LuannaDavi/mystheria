@@ -28,21 +28,21 @@
       "type": "patchouli:entity",
       "entity": "iceandfire:fire_dragon",
       "name": "Dragão de Fogo",
-      "scale": 0.2,
+      "scale": 0.8,
       "offset": 0.0
     },
     {
       "type": "patchouli:entity",
       "entity": "iceandfire:ice_dragon",
       "name": "Dragão de Gelo",
-      "scale": 0.2,
+      "scale": 0.8,
       "offset": 0.0
     },
     {
       "type": "patchouli:entity",
       "entity": "iceandfire:lightning_dragon",
       "name": "Dragão de Raio",
-      "scale": 0.2,
+      "scale": 0.8,
       "offset": 0.0
     },
     {

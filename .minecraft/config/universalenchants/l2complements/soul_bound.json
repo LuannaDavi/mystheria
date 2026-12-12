@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:all",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "minecraft:vanishing_curse",
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

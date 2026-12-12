@@ -3,7 +3,7 @@
 	default_quest_shape: "circle"
 	filename: "22_ferreiro_modular"
 	group: "69F31F625754AE1E"
-	id: "9F08617DB2FF6B91"
+	id: "526F97B3BFD5D9E1"
 	order_index: 6
 	quest_links: [ ]
 	quests: [
@@ -19,31 +19,26 @@
 				"§6Dica: §7Padrão = tábuas e gravetos em X, na mesa de trabalho."
 			]
 			icon: "tconstruct:pattern"
-			id: "811C8E414BA8B2A0"
-			rewards: [
-				{
-					id: "0280355A7EBD1607"
-					type: "xp"
-					xp: 50
-				}
-			]
+			id: "6EAFCCE1C650077B"
+			rewards: [{
+				id: "0280355A7EBD1607"
+				type: "xp"
+				xp: 50
+			}]
 			shape: "diamond"
-			size: 2d
-			tasks: [
-				{
-					consume_items: true
-					count: 4L
-					id: "841F0F5DB9869E7B"
-					item: "tconstruct:pattern"
-					type: "item"
-				}
-			]
+			size: 2.0d
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "7E70E27C79BDB25C"
+				item: "tconstruct:pattern"
+				type: "item"
+			}]
 			title: "Abrir Capitulo"
-			x: -13d
-			y: -5d
+			x: -13.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
 				"§7O Tinkers' Construct tem livro pra tudo, e vale ler antes de"
 				"§7derreter qualquer coisa."
@@ -55,7 +50,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "tconstruct:materials_and_you"
-			id: "A755A257730D143C"
+			id: "6F9699AE2923D8C6"
 			rewards: [
 				{
 					count: 8
@@ -64,7 +59,7 @@
 					type: "item"
 				}
 				{
-					id: "81E30626A5EDD0F2"
+					id: "49CCC9F0FE745E1D"
 					type: "xp"
 					xp: 100
 				}
@@ -72,7 +67,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "BB5652C19F8F2A32"
+					id: "04C17373F5A281D8"
 					item: "tconstruct:materials_and_you"
 					type: "item"
 				}
@@ -83,11 +78,10 @@
 				}
 			]
 			title: "Manual do Ferreiro"
-			x: -10d
-			y: -5d
+			x: -10.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
 				"§7Ferramenta modular nasce em duas etapas: a Bancada de Peças"
 				"§7(Part Builder) faz as peças, a Estação do Ferreiro (Tinker Station)"
@@ -100,12 +94,12 @@
 			id: "38190B8DDE013516"
 			rewards: [
 				{
-					id: "951DA25055F9FC5F"
+					id: "3932D47979AB9F01"
 					item: "tconstruct:part_chest"
 					type: "item"
 				}
 				{
-					id: "DD130F796CC2F1B4"
+					id: "3921EEFD204A7771"
 					type: "xp"
 					xp: 200
 				}
@@ -126,8 +120,8 @@
 				}
 			]
 			title: "Bancada e Estação"
-			x: -7d
-			y: -5d
+			x: -7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["38190B8DDE013516"]
@@ -142,17 +136,24 @@
 				"§7nasce sabendo escolher cabeça de picareta."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:pickaxe"
+			icon: {
+				Count: 1
+				id: "tconstruct:pickaxe"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
 			id: "6F1E3EAEFF99FD52"
 			rewards: [
 				{
 					count: 4
-					id: "A65CB28669335AFC"
+					id: "458C8E09796D6048"
 					item: "tconstruct:iron_reinforcement"
 					type: "item"
 				}
 				{
-					id: "96A63302186B4439"
+					id: "671C5B7A74AE4E43"
 					type: "xp"
 					xp: 250
 				}
@@ -168,13 +169,13 @@
 				{
 					advancement: "tconstruct:tools/tinker_tool"
 					criterion: ""
-					id: "FD0C355E71F7D52D"
+					id: "6D3455068F807D2F"
 					type: "advancement"
 				}
 			]
 			title: "Primeira Ferramenta"
-			x: -4d
-			y: -5d
+			x: -4.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -186,8 +187,15 @@
 				"§eSword (todas modulares)."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:kama"
-			id: "B9A791E2882CD64D"
+			icon: {
+				Count: 1
+				id: "tconstruct:kama"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "3B168C7FB085B08B"
 			rewards: [
 				{
 					count: 8
@@ -201,23 +209,21 @@
 					type: "item"
 				}
 				{
-					id: "91B77043C9D005C3"
+					id: "11A267E1456753C8"
 					type: "xp"
 					xp: 500
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:tools/tool_smith"
-					criterion: ""
-					id: "38D4731626CCA132"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:tools/tool_smith"
+				criterion: ""
+				id: "38D4731626CCA132"
+				type: "advancement"
+			}]
 			title: "Ferramentas de Ofício"
-			x: -1d
-			y: -5d
+			x: -1.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -230,11 +236,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "tconstruct:modifier_worktable"
-			id: "93F912C5BC0958F3"
+			id: "53B862BC40B21B57"
 			rewards: [
 				{
 					count: 2
-					id: "C8BC1C28177B0FD8"
+					id: "72D335ED37FDC6AF"
 					item: "tconstruct:obsidian_reinforcement"
 					type: "item"
 				}
@@ -245,17 +251,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:tools/modified"
-					criterion: ""
-					id: "F36023919BDA6F80"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:tools/modified"
+				criterion: ""
+				id: "7ABD1C00A86A9099"
+				type: "advancement"
+			}]
 			title: "Upgrade de Respeito"
-			x: 2d
-			y: -5d
+			x: 2.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -267,12 +271,19 @@
 				"§ede Viajante (Traveler's)."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:travelers_chestplate"
+			icon: {
+				Count: 1
+				id: "tconstruct:travelers_chestplate"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
 			id: "59B32D1C3C5D01A7"
 			rewards: [
 				{
 					count: 8
-					id: "A6AE297D18F44582"
+					id: "295E205054E610D3"
 					item: "tconstruct:pattern"
 					type: "item"
 				}
@@ -288,20 +299,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:tools/travelers_gear"
-					criterion: ""
-					id: "80D45E2412B982A7"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:tools/travelers_gear"
+				criterion: ""
+				id: "069F732D2B892CB8"
+				type: "advancement"
+			}]
 			title: "Roupa de Viajante"
-			x: 5d
-			y: -5d
+			x: 5.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
 				"§7Uma estrutura oca de tijolos de Seared com um controlador,"
 				"§7dreno e torneira. Derreta minério aqui e o metal líquido sai"
@@ -319,7 +327,7 @@
 			rewards: [
 				{
 					count: 16
-					id: "90AE68A96BC6545A"
+					id: "5124D78E5567EA64"
 					item: "tconstruct:seared_bricks"
 					type: "item"
 				}
@@ -336,17 +344,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:smeltery/structure"
-					criterion: ""
-					id: "DD2FD43BBEBCBC8A"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:smeltery/structure"
+				criterion: ""
+				id: "7D42978212A99100"
+				type: "advancement"
+			}]
 			title: "A Fundição"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["159162E3F87BE648"]
@@ -363,7 +369,7 @@
 			rewards: [
 				{
 					count: 8
-					id: "D4CE8D9813E63C22"
+					id: "461D80066A8BC196"
 					item: "tconstruct:blank_sand_cast"
 					type: "item"
 				}
@@ -374,7 +380,7 @@
 					type: "item"
 				}
 				{
-					id: "CC8D52A690D7793E"
+					id: "5D1C061030A90B48"
 					type: "xp"
 					xp: 300
 				}
@@ -384,19 +390,19 @@
 				{
 					advancement: "tconstruct:smeltery/sand_casting"
 					criterion: ""
-					id: "FFD61F7C82442427"
+					id: "5FF80BE9CBFC1466"
 					type: "advancement"
 				}
 				{
 					advancement: "tconstruct:smeltery/gold_casting"
 					criterion: ""
-					id: "FA74616E74168B0D"
+					id: "40666589474CBCCE"
 					type: "advancement"
 				}
 			]
 			title: "Moldes de Areia e Ouro"
-			x: 8d
-			y: -5d
+			x: 8.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["159162E3F87BE648"]
@@ -409,7 +415,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "tconstruct:tinkers_anvil"
-			id: "A42050090ABD1CF3"
+			id: "12116430D2950491"
 			rewards: [
 				{
 					id: "3624EEC18C8C3F8C"
@@ -417,26 +423,23 @@
 					type: "item"
 				}
 				{
-					id: "C0A9DF98C44EE0E6"
+					id: "63C99B5A515E4D4F"
 					type: "xp"
 					xp: 350
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:smeltery/tinkers_anvil"
-					criterion: ""
-					id: "F8FB424B7DBF8851"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:smeltery/tinkers_anvil"
+				criterion: ""
+				id: "45A49186393D5BAE"
+				type: "advancement"
+			}]
 			title: "Bigorna do Ferreiro"
-			x: 11d
-			y: -5d
+			x: 11.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["A42050090ABD1CF3"]
 			description: [
 				"§7Ferramentas grandes não cabem na Estação: só a Forja de"
 				"§7Ferramentas (Tool Forge) aguenta o peso delas."
@@ -448,12 +451,19 @@
 				"§7combinam melhor com peças leves."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:sledge_hammer"
-			id: "BA4BE9C634AA6334"
+			icon: {
+				Count: 1
+				id: "tconstruct:sledge_hammer"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "4F6C8BDB62731813"
 			rewards: [
 				{
 					count: 4
-					id: "AE613B54D617FF3D"
+					id: "18D4B50424317B2A"
 					item: "tconstruct:cobalt_ingot"
 					type: "item"
 				}
@@ -474,17 +484,15 @@
 					xp: 1200
 				}
 			]
-			size: 2d
-			tasks: [
-				{
-					advancement: "tconstruct:smeltery/tool_forge"
-					criterion: ""
-					id: "B890C85197946977"
-					type: "advancement"
-				}
-			]
+			size: 2.0d
+			tasks: [{
+				advancement: "tconstruct:smeltery/tool_forge"
+				criterion: ""
+				id: "26AF5B63B426A90B"
+				type: "advancement"
+			}]
 			title: "Forja Pesada"
-			x: 13d
+			x: 13.0d
 			y: -4.5d
 		}
 		{
@@ -501,11 +509,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "tconstruct:pick_head_cast"
-			id: "EE9074B3544B40D6"
+			id: "028D20EFEA45A4DD"
 			rewards: [
 				{
 					count: 8
-					id: "F8F4419E6177F12C"
+					id: "05A58E14382F2993"
 					item: "tconstruct:blank_red_sand_cast"
 					type: "item"
 				}
@@ -515,22 +523,20 @@
 					type: "item"
 				}
 				{
-					id: "B11699BA76FDFCB7"
+					id: "7DB134D4FA8FA38B"
 					type: "xp"
 					xp: 1200
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:smeltery/cast_collector"
-					criterion: ""
-					id: "17C0BB6792B67AAB"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:smeltery/cast_collector"
+				criterion: ""
+				id: "17C0BB6792B67AAB"
+				type: "advancement"
+			}]
 			title: "Coleção de Moldes"
-			x: 13d
+			x: 13.0d
 			y: -1.5d
 		}
 		{
@@ -549,7 +555,7 @@
 			rewards: [
 				{
 					count: 4
-					id: "990E6CF64B3229FC"
+					id: "0AAC37F80FED15DB"
 					item: "tconstruct:raw_cobalt"
 					type: "item"
 				}
@@ -563,7 +569,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "B76CB4FC16FC2C97"
+					id: "37974305ADABCBF3"
 					item: "tconstruct:pig_iron_ingot"
 					type: "item"
 				}
@@ -575,14 +581,14 @@
 				}
 				{
 					count: 4L
-					id: "F66A7B5FE9EE39BF"
+					id: "0D4E2B8894917AAA"
 					item: "tconstruct:amethyst_bronze_ingot"
 					type: "item"
 				}
 			]
 			title: "Ligas do Ferreiro"
-			x: 10d
-			y: 0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["159162E3F87BE648"]
@@ -598,11 +604,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "mekanism:ingot_refined_obsidian"
-			id: "863FD245D2EE0DD0"
+			id: "7723C3C033DEA045"
 			rewards: [
 				{
 					count: 4
-					id: "93FA35C0AAF22D00"
+					id: "34BC2FAA3448116F"
 					item: "mekanism:ingot_osmium"
 					type: "item"
 				}
@@ -614,7 +620,7 @@
 				}
 				{
 					count: 2
-					id: "9CE2CCE0D83C4290"
+					id: "3AE6784222752D0E"
 					item: "twilightforest:knightmetal_ingot"
 					type: "item"
 				}
@@ -628,7 +634,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "EEDA91AC70320787"
+					id: "2731897C5E794A0E"
 					item: "create:brass_ingot"
 					type: "item"
 				}
@@ -641,10 +647,9 @@
 			]
 			title: "Metais de Outros Mundos"
 			x: 7.5d
-			y: 1d
+			y: 1.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
 				"§7Metal azul-escuro, vem das profundezas do Nether. A porta"
 				"§7pra quase todo material de ponta do Tinkers."
@@ -662,26 +667,27 @@
 					type: "item"
 				}
 				{
-					id: "E7C3447B4C346DF1"
+					id: "27B84AC5AC88E2B1"
 					type: "xp"
 					xp: 600
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					count: 8L
-					id: "C2285F5261BBFE7D"
-					item: "tconstruct:cobalt_ingot"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "60AFF0686647D680"
+				item: "tconstruct:cobalt_ingot"
+				type: "item"
+			}]
 			title: "Cobalto"
 			x: 5.5d
-			y: 3d
+			y: 3.0d
 		}
 		{
-			dependencies: ["159162E3F87BE648" "5BCBF4CE9CDF4825"]
+			dependencies: [
+				"159162E3F87BE648"
+				"5BCBF4CE9CDF4825"
+			]
 			description: [
 				"§7Cobre, cobalto e quartzo líquidos, fundidos juntos."
 				"§7Resistente, caro e com cara de metal de tesouro."
@@ -694,7 +700,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "E4A5D1F65E6CCC13"
+					id: "17066B0A171BB19A"
 					item: "tconstruct:cobalt_reinforcement"
 					type: "item"
 				}
@@ -705,20 +711,21 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					count: 4L
-					id: "EA0C32A87825E9F3"
-					item: "tconstruct:hepatizon_ingot"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "05ACC3AA010F1AB3"
+				item: "tconstruct:hepatizon_ingot"
+				type: "item"
+			}]
 			title: "Hepatizon"
-			x: 4d
+			x: 4.0d
 			y: 5.5d
 		}
 		{
-			dependencies: ["159162E3F87BE648" "5BCBF4CE9CDF4825"]
+			dependencies: [
+				"159162E3F87BE648"
+				"5BCBF4CE9CDF4825"
+			]
 			description: [
 				"§7Cobalto com detritos antigos derretidos: a liga mais"
 				"§7cobiçada da forja modular. Roxa, quase preta, e muito"
@@ -734,37 +741,38 @@
 			rewards: [
 				{
 					count: 2
-					id: "878BD2A95162B7D5"
+					id: "3E8A330004C2B423"
 					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "88615DADBD0AC5BE"
+					id: "5264F8137B1BA618"
 					item: "minecraft:ancient_debris"
 					type: "item"
 				}
 				{
-					id: "8201286DE51C4D29"
+					id: "055063860A490668"
 					type: "xp"
 					xp: 900
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					count: 4L
-					id: "AE51D13AE70EC58C"
-					item: "tconstruct:manyullyn_ingot"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "500E411CF95BB9CC"
+				item: "tconstruct:manyullyn_ingot"
+				type: "item"
+			}]
 			title: "Manyullyn — O Ápice"
 			x: 6.5d
 			y: 7.5d
 		}
 		{
-			dependencies: ["159162E3F87BE648" "5BCBF4CE9CDF4825"]
+			dependencies: [
+				"159162E3F87BE648"
+				"5BCBF4CE9CDF4825"
+			]
 			description: [
 				"§7Slimesteel: ferro + gosma do céu + pedra Seared."
 				"§7Queen's Slime: cobalto + ouro + magma."
@@ -773,7 +781,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "tconstruct:queens_slime_ingot"
-			id: "8C3D3CA69001A771"
+			id: "6027A30DFD8872FD"
 			rewards: [
 				{
 					count: 4
@@ -782,12 +790,12 @@
 					type: "item"
 				}
 				{
-					id: "E0157889C6B45C2B"
+					id: "48E1F735F68E0335"
 					item: "aether:enchanted_gravitite"
 					type: "item"
 				}
 				{
-					id: "FF047F2890275127"
+					id: "222D61C964F1DE32"
 					type: "xp"
 					xp: 900
 				}
@@ -808,8 +816,8 @@
 				}
 			]
 			title: "Gosma Metálica"
-			x: 7d
-			y: 9d
+			x: 7.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -821,7 +829,14 @@
 				"§emineração Netherite."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:pickaxe"
+			icon: {
+				Count: 1
+				id: "tconstruct:pickaxe"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
 			id: "19234173F54ECB6F"
 			rewards: [
 				{
@@ -831,23 +846,21 @@
 					type: "item"
 				}
 				{
-					id: "D9E15DE4F506015A"
+					id: "03BB0A394680C01C"
 					type: "xp"
 					xp: 1200
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:tools/netherite_tier"
-					criterion: ""
-					id: "09CF68472CAD4AD3"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:tools/netherite_tier"
+				criterion: ""
+				id: "09CF68472CAD4AD3"
+				type: "advancement"
+			}]
 			title: "Nível Netherite"
-			x: 4d
-			y: 9d
+			x: 4.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["19234173F54ECB6F"]
@@ -862,8 +875,15 @@
 				"§7de dano resolvem."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:cleaver"
-			id: "C2B0B470B5AE3A4B"
+			icon: {
+				Count: 1
+				id: "tconstruct:cleaver"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
+			id: "52D9BA4269732082"
 			rewards: [
 				{
 					id: "2A8E64AF565AED6D"
@@ -877,26 +897,23 @@
 					type: "item"
 				}
 				{
-					id: "A03DECD641A2BB9C"
+					id: "70162A401EBE7617"
 					type: "xp"
 					xp: 1500
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:tools/one_shot"
-					criterion: ""
-					id: "9F539363892D54A8"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:tools/one_shot"
+				criterion: ""
+				id: "5C750B602D0001BB"
+				type: "advancement"
+			}]
 			title: "Um Golpe Só"
-			x: 1d
-			y: 9d
+			x: 1.0d
+			y: 9.0d
 		}
 		{
-			dependencies: ["811C8E414BA8B2A0"]
 			description: [
 				"§7O Overworld esconde ilhas de gosma: terra, céu e argila."
 				"§7Cada uma com bichos e materiais próprios."
@@ -908,11 +925,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "tconstruct:sky_slime_sapling"
-			id: "CCFD9EB6ED78A9DD"
+			id: "3E811F038DA60122"
 			rewards: [
 				{
 					count: 8
-					id: "B6DDCDE3FF9F5F9F"
+					id: "5255C0588B4414EB"
 					item: "tconstruct:earth_congealed_slime"
 					type: "item"
 				}
@@ -923,7 +940,7 @@
 					type: "item"
 				}
 				{
-					id: "EDFC2873C61F8EB8"
+					id: "13D7F7DAC65496EC"
 					type: "xp"
 					xp: 700
 				}
@@ -933,13 +950,13 @@
 				{
 					advancement: "tconstruct:world/earth_island"
 					criterion: ""
-					id: "C57EEF7DFBB75F5B"
+					id: "422C751B33F6570A"
 					type: "advancement"
 				}
 				{
 					advancement: "tconstruct:world/sky_island"
 					criterion: ""
-					id: "DDC62BAE9F675170"
+					id: "533D199E33AF4842"
 					type: "advancement"
 				}
 				{
@@ -950,11 +967,10 @@
 				}
 			]
 			title: "Ilhas de Gosma"
-			x: -2d
-			y: 9d
+			x: -2.0d
+			y: 9.0d
 		}
 		{
-			dependencies: ["CCFD9EB6ED78A9DD"]
 			description: [
 				"§7Duas ilhas fora do Overworld: a de sangue, no Nether, e a"
 				"§7de ender, nas ilhas do Fim."
@@ -967,7 +983,7 @@
 			rewards: [
 				{
 					count: 8
-					id: "B6BC466296DE484F"
+					id: "1BA64ECBC18E038D"
 					item: "tconstruct:ichor_congealed_slime"
 					type: "item"
 				}
@@ -988,22 +1004,21 @@
 				{
 					advancement: "tconstruct:world/blood_island"
 					criterion: ""
-					id: "CD7180D7F249E5C8"
+					id: "0C7E6F1580AF759A"
 					type: "advancement"
 				}
 				{
 					advancement: "tconstruct:world/ender_island"
 					criterion: ""
-					id: "D4D96EA781E5EA4A"
+					id: "42C9622A6FC27B89"
 					type: "advancement"
 				}
 			]
 			title: "Ilhas Raras"
-			x: -5d
-			y: 9d
+			x: -5.0d
+			y: 9.0d
 		}
 		{
-			dependencies: ["CCFD9EB6ED78A9DD"]
 			description: [
 				"§7Cinco gosmas diferentes: terra, céu, ichor, ender e magma."
 				""
@@ -1016,13 +1031,13 @@
 			rewards: [
 				{
 					count: 4
-					id: "EA6A5191E9189086"
+					id: "2373C1B5489D0E35"
 					item: "tconstruct:ichor_congealed_slime"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "F3AA2DB8F80E5198"
+					id: "07B62FCD5FA3ABC8"
 					item: "mekanism:alloy_reinforced"
 					type: "item"
 				}
@@ -1033,17 +1048,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:world/slime_collector"
-					criterion: ""
-					id: "1A33E14D804650F3"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:world/slime_collector"
+				criterion: ""
+				id: "1A33E14D804650F3"
+				type: "advancement"
+			}]
 			title: "Coletor de Gosma"
 			x: -7.5d
-			y: 9d
+			y: 9.0d
 		}
 		{
 			dependencies: ["6F1E3EAEFF99FD52"]
@@ -1069,17 +1082,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:world/piggybackpack"
-					criterion: ""
-					id: "02A1FDF43BD0792E"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:world/piggybackpack"
+				criterion: ""
+				id: "02A1FDF43BD0792E"
+				type: "advancement"
+			}]
 			title: "Porquinho de Carga"
 			x: -5.5d
-			y: 7d
+			y: 7.0d
 		}
 		{
 			dependencies: ["1D6DC590059EE52E"]
@@ -1090,7 +1101,14 @@
 				"§epeitoral é a Slimelytra, uma elytra de gosma."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:slime_chestplate"
+			icon: {
+				Count: 1
+				id: "tconstruct:slime_chestplate"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
 			id: "2E2A9D51B2914725"
 			rewards: [
 				{
@@ -1101,31 +1119,32 @@
 				}
 				{
 					count: 4
-					id: "AE0578DCAF452E42"
+					id: "643DBCDEF8AAF5BB"
 					item: "create:brass_casing"
 					type: "item"
 				}
 				{
-					id: "CD76E90AED4896B9"
+					id: "6A73F9796E1F7671"
 					type: "xp"
 					xp: 800
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:world/slimesuit"
-					criterion: ""
-					id: "6499DE7C0FE68902"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:world/slimesuit"
+				criterion: ""
+				id: "6499DE7C0FE68902"
+				type: "advancement"
+			}]
 			title: "Armadura de Gosma"
 			x: -4.5d
 			y: 4.5d
 		}
 		{
-			dependencies: ["159162E3F87BE648" "5BCBF4CE9CDF4825"]
+			dependencies: [
+				"159162E3F87BE648"
+				"5BCBF4CE9CDF4825"
+			]
 			description: [
 				"§7A Fundição de Cobre fica pequena rápido. A Fantastic Foundry"
 				"§7(tijolos escaldados) aguenta fluxo constante e metais do Nether."
@@ -1151,17 +1170,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:foundry/structure"
-					criterion: ""
-					id: "1B97876517223540"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:foundry/structure"
+				criterion: ""
+				id: "1B97876517223540"
+				type: "advancement"
+			}]
 			title: "A Fantastic Foundry"
-			x: -6d
-			y: 2d
+			x: -6.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["093511B0D7573DB5"]
@@ -1185,7 +1202,7 @@
 				}
 				{
 					count: 16
-					id: "E59C4DD4C7559F96"
+					id: "0F193D2BAB6026F6"
 					item: "tconstruct:nether_grout"
 					type: "item"
 				}
@@ -1196,32 +1213,40 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:foundry/blaze"
-					criterion: ""
-					id: "1752EF8A354BB593"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:foundry/blaze"
+				criterion: ""
+				id: "1752EF8A354BB593"
+				type: "advancement"
+			}]
 			title: "Combustível de Sangue"
 			x: -8.5d
 			y: 0.5d
 		}
 		{
-			dependencies: ["093511B0D7573DB5" "23F0B44394B130CB"]
+			dependencies: [
+				"093511B0D7573DB5"
+				"23F0B44394B130CB"
+			]
 			description: [
 				"§7Pesada, lenta e quase impossível de furar."
 				""
 				"§eFaça as 4 peças de Armadura de Placa (Plate Armor)."
 			]
 			hide_until_deps_complete: true
-			icon: "tconstruct:plate_chestplate"
+			icon: {
+				Count: 1
+				id: "tconstruct:plate_chestplate"
+				tag: {
+					Damage: 0
+					tic_broken: 0b
+				}
+			}
 			id: "4C9207C48234576B"
 			rewards: [
 				{
 					count: 2
-					id: "A2F5BE4573E0DF52"
+					id: "61648F526B3A7814"
 					item: "tconstruct:manyullyn_ingot"
 					type: "item"
 				}
@@ -1238,20 +1263,21 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "tconstruct:foundry/plate_armor"
-					criterion: ""
-					id: "AA83B8F5C3161948"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "tconstruct:foundry/plate_armor"
+				criterion: ""
+				id: "7B70ADABA5280359"
+				type: "advancement"
+			}]
 			title: "Armadura de Placa"
-			x: -11d
+			x: -11.0d
 			y: -0.5d
 		}
 		{
-			dependencies: ["093511B0D7573DB5" "23F0B44394B130CB"]
+			dependencies: [
+				"093511B0D7573DB5"
+				"23F0B44394B130CB"
+			]
 			description: [
 				"§7A decoração mais cara do pack: 64 lanternas, cada uma"
 				"§7com 50 mB de Manyullyn líquido dentro."
@@ -1267,7 +1293,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "E2740CB732BD1EF0"
+					id: "5172CF2589D19C8D"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
@@ -1278,23 +1304,21 @@
 					type: "item"
 				}
 				{
-					id: "EA0ACA8C8335161C"
+					id: "087F1030C52F39B4"
 					type: "xp"
 					xp: 2500
 				}
 			]
-			size: 2d
-			tasks: [
-				{
-					advancement: "tconstruct:foundry/manyullyn_lanterns"
-					criterion: ""
-					id: "D908AA3D5B4376C9"
-					type: "advancement"
-				}
-			]
+			size: 2.0d
+			tasks: [{
+				advancement: "tconstruct:foundry/manyullyn_lanterns"
+				criterion: ""
+				id: "7B52E0759A90E5AF"
+				type: "advancement"
+			}]
 			title: "Lanternas de Manyullyn"
-			x: -13d
-			y: -2d
+			x: -13.0d
+			y: -2.0d
 		}
 	]
 	title: "§6§lFerreiro Modular"

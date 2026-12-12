@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["51BA47FB361AD997"]
@@ -76,8 +76,8 @@
 				type: "advancement"
 			}]
 			title: "Porta para o Fim"
-			x: 0d
-			y: -11d
+			x: 0.0d
+			y: -11.0d
 		}
 		{
 			dependencies: ["55FEE6A7AB6003C3"]
@@ -120,16 +120,20 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "B56CF7634BFC7873"
-					item: "outer_end:cobalt_crystal_chestplate"
-					type: "item"
+			tasks: [{
+				id: "7823E071280C06C3"
+				item: {
+					Count: 1
+					id: "outer_end:cobalt_crystal_chestplate"
+					tag: {
+						Damage: 0
+					}
 				}
-			]
+				type: "item"
+			}]
 			title: "O Fim Expandido"
-			x: 2d
-			y: -6d
+			x: 2.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["100DB72AEB2814D0"]
@@ -167,15 +171,19 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "B0280E8030B81380"
-					item: "outer_end:mint_crystal_chestplate"
-					type: "item"
+			tasks: [{
+				id: "3BE1EC2DAA3E4CDB"
+				item: {
+					Count: 1
+					id: "outer_end:mint_crystal_chestplate"
+					tag: {
+						Damage: 0
+					}
 				}
-			]
+				type: "item"
+			}]
 			title: "Cristais do Fim"
-			x: 7d
+			x: 7.0d
 			y: -8.5d
 		}
 		{
@@ -222,7 +230,7 @@
 			}]
 			title: "Ruínas do Fim"
 			x: 5.5d
-			y: -3d
+			y: -3.0d
 		}
 		{
 			dependencies: ["55FEE6A7AB6003C3"]
@@ -289,8 +297,8 @@
 				type: "item"
 			}]
 			title: "A Ilha Renovada"
-			x: 11d
-			y: -2d
+			x: 11.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["0C092C2801D0D459"]
@@ -334,7 +342,7 @@
 			}]
 			title: "O Dragão do Fim"
 			x: 6.5d
-			y: 1d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -372,7 +380,13 @@
 				}
 				{
 					id: "1BA63C34A297A04C"
-					item: "create:netherite_diving_helmet"
+					item: {
+						Count: 1
+						id: "create:netherite_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -442,8 +456,8 @@
 				}
 			]
 			title: "Shulkers e Caixas"
-			x: 4d
-			y: 5d
+			x: 4.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -481,8 +495,8 @@
 				type: "advancement"
 			}]
 			title: "Respirar o Dragão de Novo"
-			x: 0d
-			y: -3d
+			x: 0.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -528,28 +542,52 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "9CD9E49F69573882"
-					item: "outer_end:cobalt_crystal_helmet"
+					id: "547C155801A7F248"
+					item: {
+						Count: 1
+						id: "outer_end:cobalt_crystal_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "21A814B1D6C6AC9C"
-					item: "outer_end:cobalt_crystal_chestplate"
+					item: {
+						Count: 1
+						id: "outer_end:cobalt_crystal_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "63F153641D263FA8"
-					item: "outer_end:cobalt_crystal_leggings"
+					item: {
+						Count: 1
+						id: "outer_end:cobalt_crystal_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "E3667733DC722827"
-					item: "outer_end:cobalt_crystal_boots"
+					id: "0FECE679E3D78564"
+					item: {
+						Count: 1
+						id: "outer_end:cobalt_crystal_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "O Cristal Cobalto — Outer End"
-			x: 4d
+			x: 4.0d
 			y: 10.5d
 		}
 		{
@@ -592,7 +630,7 @@
 				type: "advancement"
 			}]
 			title: "Além das Estrelas"
-			x: 0d
+			x: 0.0d
 			y: 6.5d
 		}
 		{
@@ -627,7 +665,7 @@
 				type: "advancement"
 			}]
 			title: "O Protetor do Fim"
-			x: -4d
+			x: -4.0d
 			y: 10.5d
 		}
 		{
@@ -689,8 +727,8 @@
 				}
 			]
 			title: "Conjunto Completo: Rosa"
-			x: -4d
-			y: 5d
+			x: -4.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["100DB72AEB2814D0"]
@@ -781,7 +819,7 @@
 				}
 				{
 					count: 8
-					id: "EB177959F61E61CF"
+					id: "16FEC317122ACB31"
 					item: "outer_end:rose_crystal_shard"
 					type: "item"
 				}
@@ -815,7 +853,7 @@
 			]
 			title: "Fauna do Fim Distante"
 			x: -6.5d
-			y: 1d
+			y: 1.0d
 		}
 		{
 			dependencies: ["11DDBC23897B6A43"]
@@ -847,8 +885,8 @@
 				value: 1L
 			}]
 			title: "O Guardião de Púrpura"
-			x: -11d
-			y: -2d
+			x: -11.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6D8D23FCEACD9E34"]
@@ -882,7 +920,7 @@
 			}]
 			title: "Lampiões de Cristal"
 			x: -5.5d
-			y: -3d
+			y: -3.0d
 		}
 		{
 			dependencies: ["6D8D23FCEACD9E34"]
@@ -915,7 +953,7 @@
 				type: "item"
 			}]
 			title: "Bagas Cristalinas"
-			x: -7d
+			x: -7.0d
 			y: -8.5d
 		}
 		{
@@ -949,8 +987,8 @@
 				type: "item"
 			}]
 			title: "Vidro do Fim"
-			x: -2d
-			y: -6d
+			x: -2.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -983,8 +1021,8 @@
 				type: "structure"
 			}]
 			title: "Cidade Antiga Entre as Estrelas"
-			x: -8d
-			y: -13d
+			x: -8.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -1016,8 +1054,8 @@
 				type: "structure"
 			}]
 			title: "Naufrágio Flutuante no Vazio"
-			x: -5d
-			y: -13d
+			x: -5.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -1047,8 +1085,8 @@
 				type: "structure"
 			}]
 			title: "Posto Avançado das Estrelas"
-			x: -2d
-			y: -13d
+			x: -2.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -1080,8 +1118,8 @@
 				type: "structure"
 			}]
 			title: "Pirâmide Suspensa"
-			x: 1d
-			y: -13d
+			x: 1.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -1113,8 +1151,8 @@
 				type: "structure"
 			}]
 			title: "Portal Quebrado do Fim"
-			x: 4d
-			y: -13d
+			x: 4.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["6701564232D0A003"]
@@ -1146,8 +1184,8 @@
 				type: "structure"
 			}]
 			title: "Fortaleza Cristalina"
-			x: 7d
-			y: -13d
+			x: 7.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["40FD166EC60389ED"]
@@ -1180,7 +1218,7 @@
 			}]
 			title: "Minas do Fim"
 			x: -3.5d
-			y: -15d
+			y: -15.0d
 		}
 	]
 	title: "§7§lO Fim e Além"

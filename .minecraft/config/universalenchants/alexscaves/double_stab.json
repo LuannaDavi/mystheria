@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:desolate_dagger",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "alexscaves:impending_stab",
+    "swem:galaxy_coat"
+  ]
+}

@@ -55,7 +55,7 @@
       "type": "patchouli:entity",
       "entity": "cataclysm:the_leviathan",
       "name": "The Leviathan",
-      "scale": 0.2,
+      "scale": 0.5,
       "offset": 0.0
     },
     {

@@ -1,0 +1,271 @@
+{
+    "_comment": "Dragon spawn configuration per roost archetype. Changes apply on world load. Format: {dragon, weight}",
+    "cliff": [
+        {
+            "dragon": "nightfury",
+            "weight": 10
+        },
+        {
+            "dragon": "skrill",
+            "weight": 90
+        }
+    ],
+    "cave": [
+        {
+            "dragon": "gronckle",
+            "weight": 50
+        },
+        {
+            "dragon": "whispering_death",
+            "weight": 50
+        }
+    ],
+    "glade": [
+        {
+            "dragon": "deadly_nadder",
+            "weight": 60
+        },
+        {
+            "dragon": "hideous_zippleback",
+            "weight": 40
+        }
+    ],
+    "wetland": [
+        {
+            "dragon": "hideous_zippleback",
+            "weight": 100
+        }
+    ],
+    "barrens": [
+        {
+            "dragon": "monstrous_nightmare",
+            "weight": 50
+        },
+        {
+            "dragon": "gronckle",
+            "weight": 50
+        }
+    ],
+	
+	"small_hunter_ship": [
+	
+		{
+            "dragon": "deadly_nadder",
+            "weight": 35,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        },
+        {
+            "dragon": "gronckle",
+            "weight": 30,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        },
+		{
+            "dragon": "hideous_zippleback",
+            "weight": 25,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        },
+		{
+            "dragon": "monstrous_nightmare",
+            "weight": 25,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        }
+	
+	],
+	
+	"medium_hunter_ship": [
+	
+        {
+            "dragon": "monstrous_nightmare",
+            "weight": 25,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        },
+		{
+            "dragon": "skrill",
+            "weight": 15,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        },
+		{
+            "dragon": "whispering_death",
+            "weight": 20,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        },
+		{
+            "dragon": "hideous_zippleback",
+            "weight": 25,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        }
+	
+	],
+	
+	"dragon_lair_volcano": [
+	
+		{
+            "dragon": "deadly_nadder",
+            "weight": 15        
+		},
+        {
+            "dragon": "gronckle",
+            "weight": 20
+        },
+		{
+            "dragon": "gronckle",
+            "weight": 5,
+			"nbt": "{GrowthStage:3}"
+        },
+		{
+            "dragon": "monstrous_nightmare",
+            "weight": 15,
+			"nbt": "{IsFriendly:1b}" 
+        },
+		{
+            "dragon": "hideous_zippleback",
+            "weight": 10,
+			"nbt": "{IsFriendly:1b}" 
+        }
+	
+	],
+	
+	"dragon_lair_oasis": [
+	
+		{
+            "dragon": "deadly_nadder",
+            "weight": 15        
+		},
+        {
+            "dragon": "gronckle",
+            "weight": 15
+        },
+		{
+            "dragon": "monstrous_nightmare",
+            "weight": 10,
+			"nbt": "{IsFriendly:1b}" 
+        },
+		{
+            "dragon": "hideous_zippleback",
+            "weight": 15,
+			"nbt": "{IsFriendly:1b}" 
+        }
+	
+	],
+	
+	"dragon_lair_rookery": [
+
+		{
+            "dragon": "deadly_nadder",
+            "weight": 10,
+			"nbt": "{GrowthStage:1}"    
+		},
+        {
+            "dragon": "gronckle",
+            "weight": 15,
+			"nbt": "{GrowthStage:1}" 
+        },
+		{
+            "dragon": "monstrous_nightmare",
+            "weight": 10,
+			"nbt": "{GrowthStage:1, IsFriendly:1b}" 
+        },
+		{
+            "dragon": "hideous_zippleback",
+            "weight": 15,
+			"nbt": "{GrowthStage:1, IsFriendly:1b}" 
+        },
+		{
+            "dragon": "whispering_death",
+            "weight": 10,
+			"nbt": "{GrowthStage:1, IsFriendly:1b}" 
+        },
+		
+		{
+            "dragon": "deadly_nadder",
+            "weight": 10,
+			"nbt": "{GrowthStage:0}"    
+		},
+        {
+            "dragon": "gronckle",
+            "weight": 15,
+			"nbt": "{GrowthStage:0}" 
+        },
+		{
+            "dragon": "monstrous_nightmare",
+            "weight": 10,
+			"nbt": "{GrowthStage:0, IsFriendly:1b}" 
+        },
+		{
+            "dragon": "hideous_zippleback",
+            "weight": 15,
+			"nbt": "{GrowthStage:0, IsFriendly:1b}" 
+        },
+		{
+            "dragon": "whispering_death",
+            "weight": 10,
+			"nbt": "{GrowthStage:0, IsFriendly:1b}" 
+        }
+	
+	],
+	
+	
+	"hunter_outpost": [
+
+		{
+            "dragon": "deadly_nadder",
+            "weight": 10,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"    
+		},
+        {
+            "dragon": "gronckle",
+            "weight": 5,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b, GrowthStage: 3}"  
+        },
+		{
+            "dragon": "monstrous_nightmare",
+            "weight": 10,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        },
+		{
+            "dragon": "hideous_zippleback",
+            "weight": 15,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"  
+        },
+		{
+            "dragon": "whispering_death",
+            "weight": 10,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"  
+        },
+		{
+            "dragon": "nightfury",
+            "weight": 4,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"  
+        },
+		{
+            "dragon": "skrill",
+            "weight": 10,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"  
+        }
+	],
+	
+	
+	"hunter_camp": [
+
+		{
+            "dragon": "deadly_nadder",
+            "weight": 10,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"    
+		},
+		{
+            "dragon": "monstrous_nightmare",
+            "weight": 10,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"
+        },
+		{
+            "dragon": "hideous_zippleback",
+            "weight": 15,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"  
+        },
+		{
+            "dragon": "whispering_death",
+            "weight": 10,
+			"nbt": "{IsCaughtByNet:1b, IsFriendly:1b}"  
+        }
+	]
+}

@@ -20,27 +20,23 @@
 			]
 			icon: "apotheosis:library"
 			id: "71AECE755B5C71A8"
-			rewards: [
-				{
-					id: "B248A529C0C651D8"
-					type: "xp"
-					xp: 50
-				}
-			]
+			rewards: [{
+				id: "468164680E2FB661"
+				type: "xp"
+				xp: 50
+			}]
 			shape: "diamond"
-			size: 2d
-			tasks: [
-				{
-					consume_items: true
-					count: 16L
-					id: "41C17AA238317D85"
-					item: "minecraft:lapis_lazuli"
-					type: "item"
-				}
-			]
+			size: 2.0d
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "41C17AA238317D85"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["71AECE755B5C71A8"]
@@ -60,18 +56,18 @@
 			rewards: [
 				{
 					count: 16
-					id: "8DC5938EB426CC17"
+					id: "35D282B59294C99F"
 					item: "minecraft:lapis_lazuli"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "90692EAEBE2CDA98"
+					id: "6C70A2EF5EBB440F"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "B289F7AAA31B7B32"
+					id: "469BD8B684E039A9"
 					type: "xp"
 					xp: 250
 				}
@@ -81,7 +77,7 @@
 				{
 					advancement: "apotheosis:enchanting/hellshelf"
 					criterion: ""
-					id: "EB0672736EF0E3A9"
+					id: "66BFC1F7283FF50C"
 					type: "advancement"
 				}
 				{
@@ -92,8 +88,8 @@
 				}
 			]
 			title: "Estantes com Personalidade"
-			x: -4d
-			y: -3d
+			x: -4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["63019879D54E8BED"]
@@ -108,7 +104,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:enchanting_table"
-			id: "F98DDFFAAF8B4743"
+			id: "306AF0CE92F518B3"
 			rewards: [
 				{
 					count: 4
@@ -118,31 +114,28 @@
 				}
 				{
 					count: 6
-					id: "BECE07D21E7A67EE"
+					id: "462EAEE3510B54FF"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "D3E809688F013BC5"
+					id: "66881821686B3714"
 					type: "xp"
 					xp: 300
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:enchanting/enchanting_stats"
-					criterion: ""
-					id: "53C092700CBFF790"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:enchanting/enchanting_stats"
+				criterion: ""
+				id: "53C092700CBFF790"
+				type: "advancement"
+			}]
 			title: "Eterna, Quanta, Arcana"
-			x: -8d
-			y: -3d
+			x: -8.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["F98DDFFAAF8B4743"]
 			description: [
 				"§7Nível 60 pede estantes melhoradas em volta da mesa: Hellshelf e"
 				"§7Seashelf infundidas rendem bem mais Eterna que as comuns."
@@ -151,17 +144,17 @@
 			]
 			hide_until_deps_complete: true
 			icon: "apotheosis:infused_hellshelf"
-			id: "FB7320E55862E7D7"
+			id: "45D85A5AEA76E540"
 			rewards: [
 				{
 					count: 8
-					id: "FFA16FE36BD49538"
+					id: "611A679CE2CCB8F9"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
 					count: 6
-					id: "ECBEDF8FA511A123"
+					id: "7F1F64E31D43B516"
 					item: "minecraft:emerald"
 					type: "item"
 				}
@@ -172,20 +165,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:enchanting/60ench"
-					criterion: ""
-					id: "4DD0E5622C341BAA"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:enchanting/60ench"
+				criterion: ""
+				id: "4DD0E5622C341BAA"
+				type: "advancement"
+			}]
 			title: "Inferno e Mar"
-			x: -8d
-			y: -6d
+			x: -8.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["F98DDFFAAF8B4743"]
 			description: [
 				"§7Quanta alta é aposta; Arcana alta é qualidade. Vale testar os dois"
 				"§7extremos pra entender como a mesa responde."
@@ -196,7 +186,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "apotheosis:seashelf"
-			id: "A3172405006998D6"
+			id: "747C8839D457D2A4"
 			rewards: [
 				{
 					count: 8
@@ -221,22 +211,21 @@
 				{
 					advancement: "apotheosis:enchanting/quanta50"
 					criterion: ""
-					id: "EAA859D78021328A"
+					id: "42F041E17ADED8DE"
 					type: "advancement"
 				}
 				{
 					advancement: "apotheosis:enchanting/arcana50"
 					criterion: ""
-					id: "D1651A0A2E3A9EE8"
+					id: "19FD307065C17D79"
 					type: "advancement"
 				}
 			]
 			title: "Equilíbrio de Energias"
-			x: -12d
-			y: -3d
+			x: -12.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["FB7320E55862E7D7"]
 			description: [
 				"§7A Deepshelf nasce adormecida: você a desperta com um encantamento na"
 				"§7mesa. Depois vem a Sculkshelf, feita com um Tendril de Warden."
@@ -247,11 +236,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "apotheosis:echoing_sculkshelf"
-			id: "EEE9BE3C6D8C3D0A"
+			id: "757CABB0F1129258"
 			rewards: [
 				{
 					count: 3
-					id: "9AC8EAB5FA98DB5D"
+					id: "70259A8469698185"
 					item: "minecraft:diamond"
 					type: "item"
 				}
@@ -262,7 +251,7 @@
 					type: "item"
 				}
 				{
-					id: "A9B0F7EBF4901061"
+					id: "0102E52133012F44"
 					type: "xp"
 					xp: 700
 				}
@@ -272,7 +261,7 @@
 				{
 					advancement: "apotheosis:enchanting/deepshelf"
 					criterion: ""
-					id: "D906804EA966DF03"
+					id: "67E48CDD244B1882"
 					type: "advancement"
 				}
 				{
@@ -283,11 +272,10 @@
 				}
 			]
 			title: "Mergulhando no Escuro"
-			x: -12d
-			y: -6d
+			x: -12.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["EEE9BE3C6D8C3D0A"]
 			description: [
 				"§7A Enchantment Library guarda livros encantados num só bloco: você"
 				"§7deposita o livro e depois extrai os níveis que quiser. Ela é craftada com"
@@ -301,7 +289,7 @@
 			rewards: [
 				{
 					count: 16
-					id: "CC230EE16474C7C0"
+					id: "0164A95FB9E8EBDE"
 					item: "minecraft:book"
 					type: "item"
 				}
@@ -312,22 +300,20 @@
 					type: "item"
 				}
 				{
-					id: "89F92F84BA58BE96"
+					id: "377D3E2FB585E760"
 					type: "xp"
 					xp: 800
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "BDD74DA1B6B04F63"
-					item: "apotheosis:library"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "6F82EDE3C67EAD59"
+				item: "apotheosis:library"
+				type: "item"
+			}]
 			title: "Biblioteca Arcana"
-			x: -16d
-			y: -6d
+			x: -16.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["38F68CDD45A80E5B"]
@@ -341,12 +327,12 @@
 			]
 			hide_until_deps_complete: true
 			icon: "apotheosis:ender_library"
-			id: "ADC46BEBD32A617A"
+			id: "5A02DEBDFBE5AFD4"
 			optional: true
 			rewards: [
 				{
 					count: 4
-					id: "8F11EBDE09A0E11D"
+					id: "56F3A866EA441265"
 					item: "minecraft:netherite_scrap"
 					type: "item"
 				}
@@ -363,19 +349,16 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "F085A6D0A97B8E2D"
-					item: "apotheosis:ender_library"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "75AFE81D1892E1AD"
+				item: "apotheosis:ender_library"
+				type: "item"
+			}]
 			title: "Biblioteca de Alexandria"
-			x: -16d
-			y: -9d
+			x: -16.0d
+			y: -9.0d
 		}
 		{
-			dependencies: ["EEE9BE3C6D8C3D0A"]
 			description: [
 				"§7A Endshelf usa tijolos de end stone, um Dragon's Breath infundido,"
 				"§7uma Ender Pearl e uma estante comum. Depois ela sobe de nível até"
@@ -398,7 +381,7 @@
 				}
 				{
 					count: 16
-					id: "85FDCD1125FBDBE3"
+					id: "50F0B389340C8EE4"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
@@ -413,7 +396,7 @@
 				{
 					advancement: "apotheosis:enchanting/endshelf"
 					criterion: ""
-					id: "EFC10F34F9C0F93E"
+					id: "5A67914B39D840D3"
 					type: "advancement"
 				}
 				{
@@ -424,8 +407,8 @@
 				}
 			]
 			title: "Estantes do Fim"
-			x: -8d
-			y: -9d
+			x: -8.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["6A13231093C116C4"]
@@ -437,11 +420,11 @@
 			]
 			hide_until_deps_complete: true
 			icon: "apotheosis:endshelf"
-			id: "CFABB540151BDF73"
+			id: "237714807C634B84"
 			rewards: [
 				{
 					count: 32
-					id: "B75C33AB287C49B7"
+					id: "3869E3185D0CF3A8"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
@@ -457,20 +440,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:enchanting/100ench"
-					criterion: ""
-					id: "770FE69E4BDFD1C5"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:enchanting/100ench"
+				criterion: ""
+				id: "770FE69E4BDFD1C5"
+				type: "advancement"
+			}]
 			title: "Encantamento Dracônico"
-			x: -4d
-			y: -9d
+			x: -4.0d
+			y: -9.0d
 		}
 		{
-			dependencies: ["CFABB540151BDF73"]
 			description: [
 				"§7O fim do caminho: Eterna, Quanta e Arcana todos no limite."
 				""
@@ -486,12 +466,12 @@
 			rewards: [
 				{
 					count: 2
-					id: "E8CA7E37D1E2472F"
+					id: "1B50AB41877455F8"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
-					id: "D6EA2178611A11EC"
+					id: "2B0A86B1C4C3D261"
 					item: "minecraft:enchanted_golden_apple"
 					type: "item"
 				}
@@ -502,17 +482,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:enchanting/max_stats"
-					criterion: ""
-					id: "D3006CA866AAD360"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:enchanting/max_stats"
+				criterion: ""
+				id: "0941FA062FF35C3C"
+				type: "advancement"
+			}]
 			title: "Força Máxima"
-			x: -4d
-			y: -12d
+			x: -4.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["71AECE755B5C71A8"]
@@ -526,23 +504,29 @@
 				"§7mouse no item pra ver a raridade e os bônus."
 			]
 			hide_until_deps_complete: true
-			icon: "minecraft:diamond_sword"
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "65E1BD56DA8E9483"
 			rewards: [
 				{
 					count: 8
-					id: "F428D72B91500905"
+					id: "037A36FCB2EACB73"
 					item: "apotheosis:gem_dust"
 					type: "item"
 				}
 				{
 					count: 6
-					id: "B4AC98312E6B7A6A"
+					id: "4C8A0D5E0FC28A1E"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "9EA1D8CE771C9889"
+					id: "5E64441349280460"
 					type: "xp"
 					xp: 350
 				}
@@ -558,13 +542,13 @@
 				{
 					advancement: "apotheosis:affix/rare"
 					criterion: ""
-					id: "96B848AC98B4D8E6"
+					id: "02D464AB33581E81"
 					type: "advancement"
 				}
 			]
 			title: "Equipamento com Alma"
-			x: 0d
-			y: -4d
+			x: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["65E1BD56DA8E9483"]
@@ -579,7 +563,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "apotheosis:gem_cutting_table"
-			id: "B6FC0C2F182AF3F6"
+			id: "4C565226E9C0E152"
 			rewards: [
 				{
 					count: 8
@@ -589,7 +573,7 @@
 				}
 				{
 					count: 4
-					id: "A561FD1C27E74D24"
+					id: "70FC411DD4749BC1"
 					item: "apotheosis:common_material"
 					type: "item"
 				}
@@ -608,17 +592,16 @@
 					type: "advancement"
 				}
 				{
-					id: "843B762EADD0C21D"
+					id: "303D244AEB6CA473"
 					item: "apotheosis:gem_cutting_table"
 					type: "item"
 				}
 			]
 			title: "Não É um Diamante"
-			x: 0d
-			y: -8d
+			x: 0.0d
+			y: -8.0d
 		}
 		{
-			dependencies: ["B6FC0C2F182AF3F6"]
 			description: [
 				"§7Cada corte melhora uma gema, de rachada até perfeita."
 				"§7Pra subir de raridade a mesa pede Gem Dust e o material da raridade."
@@ -627,22 +610,22 @@
 			]
 			hide_until_deps_complete: true
 			icon: "apotheosis:gem_dust"
-			id: "E2A61CD385A3578D"
+			id: "4C7D2B615821E72D"
 			rewards: [
 				{
 					count: 4
-					id: "9AAF089FE6BAEF94"
+					id: "03E09ECBA0A41706"
 					item: "apotheosis:uncommon_material"
 					type: "item"
 				}
 				{
 					count: 8
-					id: "968B34EF29A779CC"
+					id: "3A46F1FD63C75E51"
 					item: "apotheosis:gem_dust"
 					type: "item"
 				}
 				{
-					id: "CD012FF5AFBF219F"
+					id: "057C8DDB50AD225A"
 					type: "xp"
 					xp: 700
 				}
@@ -652,22 +635,21 @@
 				{
 					advancement: "apotheosis:affix/gem_cut"
 					criterion: ""
-					id: "DD838B5D47D88AC6"
+					id: "0CF1DB96C39155BF"
 					type: "advancement"
 				}
 				{
 					advancement: "apotheosis:affix/rare_gem"
 					criterion: ""
-					id: "9223DFFAC9EDE128"
+					id: "73E079AF42359CD6"
 					type: "advancement"
 				}
 			]
 			title: "O Lapidário"
-			x: 3d
-			y: -12d
+			x: 3.0d
+			y: -12.0d
 		}
 		{
-			dependencies: ["B6FC0C2F182AF3F6"]
 			description: [
 				"§7Gema não gruda sozinha: você precisa de um item com engaste e usa"
 				"§7a Smithing Table pra encaixar. Sigils de Socketing adicionam um"
@@ -681,7 +663,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "CB90982C53B60481"
+					id: "5FED064DF5647FB1"
 					item: "apotheosis:sigil_of_socketing"
 					type: "item"
 				}
@@ -698,17 +680,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:affix/socket"
-					criterion: ""
-					id: "188D787BC0B49B65"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:affix/socket"
+				criterion: ""
+				id: "188D787BC0B49B65"
+				type: "advancement"
+			}]
 			title: "O Joalheiro"
-			x: 4d
-			y: -9d
+			x: 4.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["65E1BD56DA8E9483"]
@@ -732,7 +712,7 @@
 				}
 				{
 					count: 8
-					id: "C0D70C3A6F6F791F"
+					id: "53A08B6ED8361AA6"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
@@ -745,7 +725,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "E7F32694F2D12D10"
+					id: "6F7EB5BA1815643A"
 					item: "apotheosis:salvaging_table"
 					type: "item"
 				}
@@ -756,11 +736,10 @@
 				}
 			]
 			title: "Oficina de Afixos"
-			x: 4d
-			y: -6d
+			x: 4.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["B6FC0C2F182AF3F6"]
 			description: [
 				"§7Equipamento épico ou melhor já muda o jeito de jogar: afixos mais fortes"
 				"§7e mais engastes."
@@ -770,8 +749,14 @@
 				"§6Dica: §7mobs mais fortes e baús de estruturas dão itens melhores."
 			]
 			hide_until_deps_complete: true
-			icon: "minecraft:diamond_chestplate"
-			id: "F7A219097FF28C3B"
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "69CC3514ECF7975C"
 			rewards: [
 				{
 					count: 2
@@ -792,20 +777,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:affix/epic"
-					criterion: ""
-					id: "28F865C24C82CF42"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:affix/epic"
+				criterion: ""
+				id: "28F865C24C82CF42"
+				type: "advancement"
+			}]
 			title: "Épico!"
-			x: 0d
-			y: -12d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
-			dependencies: ["F7A219097FF28C3B"]
 			description: [
 				"§7Itens míticos têm afixos de nível mais alto ainda. É coisa de boss,"
 				"§7de estrutura rara ou de muita lapidação."
@@ -813,11 +795,17 @@
 				"§eEncontre um item mítico."
 			]
 			hide_until_deps_complete: true
-			icon: "minecraft:netherite_sword"
-			id: "ED25FF8D66078EDF"
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "31FD0CA542263CEE"
 			rewards: [
 				{
-					id: "96831ED08204133C"
+					id: "0D52FDC43FF691A6"
 					item: "apotheosis:mythic_material"
 					type: "item"
 				}
@@ -828,26 +816,23 @@
 					type: "item"
 				}
 				{
-					id: "B3B7DFB6E4A4C813"
+					id: "39CA49E00E3870DC"
 					type: "xp"
 					xp: 1600
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:affix/mythic"
-					criterion: ""
-					id: "691C3B07D999EA6D"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:affix/mythic"
+				criterion: ""
+				id: "691C3B07D999EA6D"
+				type: "advancement"
+			}]
 			title: "Forjado por Titãs"
-			x: 0d
-			y: -16d
+			x: 0.0d
+			y: -16.0d
 		}
 		{
-			dependencies: ["F7A219097FF28C3B"]
 			description: [
 				"§7O Apotheosis tem chefes próprios, com afixos exclusivos."
 				"§7Eles surgem em Boss Spawners ou com o Apothic Boss Summoner."
@@ -862,37 +847,34 @@
 			rewards: [
 				{
 					count: 3
-					id: "99AF10B071398F02"
+					id: "6602D780A801B305"
 					item: "apotheosis:epic_material"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "95772ADD38351933"
+					id: "4A87F5D4CC003A67"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "B537F28238FB2F51"
+					id: "4CF271618BC18008"
 					type: "xp"
 					xp: 1800
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:affix/boss"
-					criterion: ""
-					id: "C61ADB2A12851E61"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:affix/boss"
+				criterion: ""
+				id: "6FAF7CED0D271B29"
+				type: "advancement"
+			}]
 			title: "Ele Não Era Tão Forte"
-			x: 6d
-			y: -12d
+			x: 6.0d
+			y: -12.0d
 		}
 		{
-			dependencies: ["ED25FF8D66078EDF"]
 			description: [
 				"§7Ancestral é a raridade máxima. E a gema perfeita, a Infinity Stone,"
 				"§7só sai de muito corte e muita sorte."
@@ -903,12 +885,12 @@
 			]
 			hide_until_deps_complete: true
 			icon: "apotheosis:mythic_material"
-			id: "EFDCFDEFE0C98497"
+			id: "5620C007150FBA36"
 			optional: true
 			rewards: [
 				{
 					count: 2
-					id: "84FC2E759CA225C9"
+					id: "241F769AFD556E22"
 					item: "apotheosis:sigil_of_enhancement"
 					type: "item"
 				}
@@ -929,7 +911,7 @@
 				{
 					advancement: "apotheosis:affix/ancient"
 					criterion: ""
-					id: "EECF498F5A0113AB"
+					id: "07CA592E772FC8DB"
 					type: "advancement"
 				}
 				{
@@ -940,8 +922,8 @@
 				}
 			]
 			title: "Tesouros dos Deuses"
-			x: 0d
-			y: -20d
+			x: 0.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["71AECE755B5C71A8"]
@@ -955,41 +937,38 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:spawner"
-			id: "F6C1B4914EE35C96"
+			id: "787A0A9AA5E5A7D0"
 			rewards: [
 				{
 					count: 2
-					id: "CF52D8A8D8553E81"
+					id: "360086C70CF9D2EF"
 					item: "minecraft:diamond"
 					type: "item"
 				}
 				{
 					count: 8
-					id: "927E73FE571F868E"
+					id: "083284C04F46CEDB"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "F9FB1CE33599DF16"
+					id: "037D51B5C681AABD"
 					type: "xp"
 					xp: 500
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:spawner/root"
-					criterion: ""
-					id: "05EC9AF02DBF79F8"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:spawner/root"
+				criterion: ""
+				id: "05EC9AF02DBF79F8"
+				type: "advancement"
+			}]
 			title: "Spawner na Mão"
-			x: 0d
-			y: 4d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["F6C1B4914EE35C96"]
 			description: [
 				"§7Itens comuns viram modificadores de spawner. Açúcar diminui o atraso"
 				"§7mínimo, fruta do coro desliga a IA dos mobs e comparador liga controle"
@@ -1011,13 +990,13 @@
 				}
 				{
 					count: 8
-					id: "CB2ADDB00394C4BC"
+					id: "18DA8EEF37884F90"
 					item: "minecraft:chorus_fruit"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "9117657E62175542"
+					id: "77C60F54CEC43842"
 					item: "minecraft:comparator"
 					type: "item"
 				}
@@ -1028,20 +1007,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:spawner/modifier"
-					criterion: ""
-					id: "00B332E464133D86"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:spawner/modifier"
+				criterion: ""
+				id: "00B332E464133D86"
+				type: "advancement"
+			}]
 			title: "Uns Ajustes..."
-			x: -4d
-			y: 7d
+			x: -4.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["F6C1B4914EE35C96"]
 			description: [
 				"§7O encantamento Capturing, numa arma, faz o mob que você mata dropar"
 				"§7um ovo dele. Combine com spawners e você nunca fica sem mobs."
@@ -1050,7 +1026,7 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:egg"
-			id: "C6D00D8EA1DDA705"
+			id: "437912DA9719D4B5"
 			rewards: [
 				{
 					count: 2
@@ -1065,26 +1041,24 @@
 					type: "item"
 				}
 				{
-					id: "DA2BAB935A2AB7EB"
+					id: "76C799BEB7788169"
 					type: "xp"
 					xp: 900
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:spawner/capturing"
-					criterion: ""
-					id: "407066346E6F2453"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:spawner/capturing"
+				criterion: ""
+				id: "407066346E6F2453"
+				type: "advancement"
+			}]
 			title: "Capturado!"
-			x: 4d
-			y: 7d
+			x: 4.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["2E7FC5F285218870" "C6D00D8EA1DDA705"]
+			dependencies: ["2E7FC5F285218870"]
 			description: [
 				"§7Atraso mínimo e máximo no mínimo, controle por redstone, sem IA,"
 				"§7sem condições de spawn e sem precisar de jogador por perto."
@@ -1100,34 +1074,32 @@
 			rewards: [
 				{
 					count: 2
-					id: "FD430F63BCA58443"
+					id: "3E5E483C5D8BAD4E"
 					item: "minecraft:netherite_ingot"
 					type: "item"
 				}
 				{
 					count: 32
-					id: "A6D3A39973A6F180"
+					id: "78ECFBBC270356F0"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 				{
-					id: "832D31CAF2FB6AE9"
+					id: "57F745CF4C903423"
 					type: "xp"
 					xp: 3000
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "apotheosis:spawner/ultimate_spawner"
-					criterion: ""
-					id: "BE7DDC74BF7D0563"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "apotheosis:spawner/ultimate_spawner"
+				criterion: ""
+				id: "15BC92AD8F7003C9"
+				type: "advancement"
+			}]
 			title: "O Spawner Definitivo"
-			x: 0d
-			y: 11d
+			x: 0.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["71AECE755B5C71A8"]
@@ -1142,22 +1114,25 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:enchanted_book"
-			id: "8DD18F4E07264A8B"
+			id: "0DDC68A30C83B71B"
 			rewards: [
 				{
-					id: "C61C58623A2F459B"
+					id: "410185A4D53DDB01"
 					item: {
 						Count: 1
 						id: "minecraft:enchanted_book"
 						tag: {
-							StoredEnchantments: [{ id: "expanded_enchantments:magnetic", lvl: 1s }]
+							StoredEnchantments: [{
+								id: "expanded_enchantments:magnetic"
+								lvl: 1s
+							}]
 						}
 					}
 					type: "item"
 				}
 				{
 					count: 4
-					id: "FEEA4C8A047214FF"
+					id: "4D09C4F808228335"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
@@ -1168,20 +1143,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "expanded_enchantments:root"
-					criterion: ""
-					id: "81BD269FBD2DA1DE"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "expanded_enchantments:root"
+				criterion: ""
+				id: "3EDAD82AF17A64D3"
+				type: "advancement"
+			}]
 			title: "Encantamentos Inéditos"
-			x: 4d
-			y: -3d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["8DD18F4E07264A8B"]
 			description: [
 				"§7O Enchantment Extractor tira um encantamento de um item e o põe num"
 				"§7livro, sem perder o item. A mesa dele tem Item, Livro e a ferramenta"
@@ -1202,14 +1174,17 @@
 						Count: 1
 						id: "minecraft:enchanted_book"
 						tag: {
-							StoredEnchantments: [{ id: "expanded_enchantments:wisdom", lvl: 2s }]
+							StoredEnchantments: [{
+								id: "expanded_enchantments:wisdom"
+								lvl: 2s
+							}]
 						}
 					}
 					type: "item"
 				}
 				{
 					count: 16
-					id: "8E30230DC4148746"
+					id: "7EDC51EAFA63EE25"
 					item: "minecraft:lapis_lazuli"
 					type: "item"
 				}
@@ -1229,13 +1204,13 @@
 				{
 					advancement: "expanded_enchantments:extractor"
 					criterion: ""
-					id: "EBB1011FA143F94F"
+					id: "6437CA9C9FF33B9F"
 					type: "advancement"
 				}
 			]
 			title: "Mesa de Extração"
-			x: 8d
-			y: -3d
+			x: 8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["363BA3ED6B5902C8"]
@@ -1270,17 +1245,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "expanded_enchantments:curse_breaker"
-					criterion: ""
-					id: "575FEF50FF87D2EC"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "expanded_enchantments:curse_breaker"
+				criterion: ""
+				id: "575FEF50FF87D2EC"
+				type: "advancement"
+			}]
 			title: "Quebrador de Maldições"
-			x: 12d
-			y: -3d
+			x: 12.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["363BA3ED6B5902C8"]
@@ -1294,16 +1267,25 @@
 				"§7Você pode usar um livro de cada num item diferente."
 			]
 			hide_until_deps_complete: true
-			icon: "minecraft:diamond_pickaxe"
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "171D4ACBA6DB1C19"
 			rewards: [
 				{
-					id: "80AE52A74F610649"
+					id: "274B8A39EC6BA986"
 					item: {
 						Count: 1
 						id: "minecraft:enchanted_book"
 						tag: {
-							StoredEnchantments: [{ id: "expanded_enchantments:vein_miner", lvl: 1s }]
+							StoredEnchantments: [{
+								id: "expanded_enchantments:vein_miner"
+								lvl: 1s
+							}]
 						}
 					}
 					type: "item"
@@ -1325,19 +1307,19 @@
 				{
 					advancement: "expanded_enchantments:vein_miner"
 					criterion: ""
-					id: "DAD0D16CE7919F95"
+					id: "734C5164E54D7281"
 					type: "advancement"
 				}
 				{
 					advancement: "expanded_enchantments:harvest"
 					criterion: ""
-					id: "EBFE8B1F8C718D50"
+					id: "157E7E382C96554C"
 					type: "advancement"
 				}
 			]
 			title: "Veia Rica e Campos Inteiros"
-			x: 8d
-			y: 0d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["537C6BE30FABC2DE"]
@@ -1351,18 +1333,24 @@
 				"§6Dica: §7missão opcional. Cuidado: o segundo é arriscado de testar."
 			]
 			hide_until_deps_complete: true
-			icon: "minecraft:shield"
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "0FFB814A8598DBA6"
 			optional: true
 			rewards: [
 				{
-					id: "D0FF1267D0CD6EEE"
+					id: "792355CADFEF9002"
 					item: "minecraft:totem_of_undying"
 					type: "item"
 				}
 				{
 					count: 16
-					id: "DB73F4BAA170561C"
+					id: "126A3F8F7EE87C27"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
@@ -1377,19 +1365,19 @@
 				{
 					advancement: "expanded_enchantments:reflect"
 					criterion: ""
-					id: "C91F352A603176D1"
+					id: "1E88BDA039A75AB3"
 					type: "advancement"
 				}
 				{
 					advancement: "expanded_enchantments:guardian_angel"
 					criterion: ""
-					id: "FF166D656DD9F409"
+					id: "5492A5E326A35B05"
 					type: "advancement"
 				}
 			]
 			title: "Defesa Arcana"
-			x: 12d
-			y: 0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["171D4ACBA6DB1C19"]
@@ -1402,12 +1390,18 @@
 				"§6Dica: §7missão opcional e perigosa. Leve leite e armadura pro Mining Fatigue."
 			]
 			hide_until_deps_complete: true
-			icon: "minecraft:fishing_rod"
+			icon: {
+				Count: 1
+				id: "minecraft:fishing_rod"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "61EC6448E3401063"
 			optional: true
 			rewards: [
 				{
-					id: "99F6AF864AA9BE74"
+					id: "4B468D137EE76CCA"
 					item: "minecraft:heart_of_the_sea"
 					type: "item"
 				}
@@ -1424,17 +1418,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "expanded_enchantments:elder_catch"
-					criterion: ""
-					id: "F053CED47C9ED8E6"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "expanded_enchantments:elder_catch"
+				criterion: ""
+				id: "6E54695B0A17776A"
+				type: "advancement"
+			}]
 			title: "O Grande"
-			x: 8d
-			y: 3d
+			x: 8.0d
+			y: 3.0d
 		}
 	]
 	title: "§d§lApoteose Arcana"

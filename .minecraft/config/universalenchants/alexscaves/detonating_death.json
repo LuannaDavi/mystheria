@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:totem_of_possession",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "alexscaves:astral_transferring",
+    "swem:galaxy_coat"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "minecraft:thorns",
+    "twilightforest:fire_react",
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

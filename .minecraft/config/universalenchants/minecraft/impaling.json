@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:trident",
+    "mna:hellfire_trident",
+    "mna:bound_charm",
+    "$minecraft:weapon",
+    "$minecraft:universal_enchants_axe"
+  ],
+  "incompatible": [
+    "mna:bludgeoning",
+    "minecraft:bane_of_arthropods",
+    "minecraft:smite",
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

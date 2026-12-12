@@ -1,0 +1,174 @@
+{
+  "_instructions": [
+    "--- DRAGON EXPORT CONFIGURATION ---",
+    "defaultRewardPool: A global list of items ANY faction can offer. Checked dynamically.",
+    "rewardPool: A specific list of items this faction can offer.",
+    "Missing mods/items are safely ignored. Amount \u003d [Dragon Value] * multiplier * random(0.8 to 1.2).",
+    "flavorTexts: The lore text shown in the UI. One text will be chosen randomly per offer.",
+    "To apply changes, just save this file and restart the game/server."
+  ],
+  "defaultRewardPool": [
+    {
+      "item": "minecraft:emerald",
+      "multiplier": 1.0
+    },
+    {
+      "item": "minecraft:diamond",
+      "multiplier": 0.3
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "multiplier": 1.5
+    },
+    {
+      "item": "somemod:missing_currency_example",
+      "multiplier": 5.0
+    }
+  ],
+  "factions": {
+    "amazon": {
+      "id": "amazon",
+      "name": "Amazons",
+      "iconPath": "minecolonies:textures/entity_icon/raiders/amazon.png",
+      "rewardPool": [
+        {
+          "item": "minecraft:jungle_log",
+          "multiplier": 8.0
+        },
+        {
+          "item": "minecraft:melon",
+          "multiplier": 12.0
+        },
+        {
+          "item": "minecraft:cocoa_beans",
+          "multiplier": 6.0
+        }
+      ],
+      "flavorTexts": [
+        "We can put such a mighty beast to good use in the deep jungle. Here is our tribute.",
+        "The jungle calls for a new apex predator. We accept this trade.",
+        "A fine specimen. It will serve the Amazons well."
+      ]
+    },
+    "pirates": {
+      "id": "pirates",
+      "name": "Pirates",
+      "iconPath": "minecolonies:textures/entity_icon/raiders/pirate1.png",
+      "rewardPool": [
+        {
+          "item": "minecraft:gunpowder",
+          "multiplier": 4.0
+        },
+        {
+          "item": "minecraft:tnt",
+          "multiplier": 0.5
+        },
+        {
+          "item": "minecraft:nautilus_shell",
+          "multiplier": 0.2
+        }
+      ],
+      "flavorTexts": [
+        "Yarrr! This beast will protect our fleet. Here is your share of the loot.",
+        "A flying cannon! Exactly what the captain ordered.",
+        "We plundered this treasure just for you. Hand over the lizard!"
+      ]
+    },
+    "norsemen": {
+      "id": "norsemen",
+      "name": "Norsemen",
+      "iconPath": "minecolonies:textures/entity_icon/raiders/norsemen_chief.png",
+      "rewardPool": [
+        {
+          "item": "minecraft:iron_block",
+          "multiplier": 0.2
+        },
+        {
+          "item": "minecraft:leather",
+          "multiplier": 4.0
+        },
+        {
+          "item": "minecraft:spruce_log",
+          "multiplier": 8.0
+        }
+      ],
+      "flavorTexts": [
+        "Cold iron for a fiery heart. A fair agreement between realms.",
+        "The frozen fjords will temper this beast. By Odin, we take it!",
+        "Our longships await. Bring the dragon aboard."
+      ]
+    },
+    "barbarian": {
+      "id": "barbarian",
+      "name": "Barbarians",
+      "iconPath": "minecolonies:textures/entity_icon/raiders/barbarianchief1.png",
+      "rewardPool": [
+        {
+          "item": "minecraft:iron_ingot",
+          "multiplier": 2.0
+        },
+        {
+          "item": "minecraft:cooked_beef",
+          "multiplier": 5.0
+        },
+        {
+          "item": "minecraft:coal",
+          "multiplier": 4.0
+        }
+      ],
+      "flavorTexts": [
+        "A strong dragon for strong warriors! Take this in return, leader.",
+        "Our clan needs fire and fury. This beast will do.",
+        "Hah! The weak fear them, but the Barbarians ride them!"
+      ]
+    },
+    "mummy": {
+      "id": "mummy",
+      "name": "Pharaoh",
+      "iconPath": "minecolonies:textures/entity_icon/raiders/pharao.png",
+      "rewardPool": [
+        {
+          "item": "minecraft:sand",
+          "multiplier": 16.0
+        },
+        {
+          "item": "minecraft:lapis_lazuli",
+          "multiplier": 1.5
+        },
+        {
+          "item": "minecraft:quartz",
+          "multiplier": 2.0
+        }
+      ],
+      "flavorTexts": [
+        "The eternal desert will devour this creature... or it shall rule over it.",
+        "A worthy guardian for the ancient tombs. We offer these treasures.",
+        "By the old gods, this dragon shall be painted in gold."
+      ]
+    },
+    "drowned": {
+      "id": "drowned",
+      "name": "Drowned",
+      "iconPath": "minecolonies:textures/entity_icon/raiders/drowned_pirate1.png",
+      "rewardPool": [
+        {
+          "item": "minecraft:copper_ingot",
+          "multiplier": 3.0
+        },
+        {
+          "item": "minecraft:prismarine_crystals",
+          "multiplier": 2.0
+        },
+        {
+          "item": "minecraft:kelp",
+          "multiplier": 10.0
+        }
+      ],
+      "flavorTexts": [
+        "From the unfathomable depths we bring these treasures... hand over the beast.",
+        "It will learn to hunt where the light does not reach.",
+        "Gurgle... the tide claims everything... even dragons."
+      ]
+    }
+  }
+}

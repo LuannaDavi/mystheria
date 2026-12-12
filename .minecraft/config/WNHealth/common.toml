@@ -1,0 +1,75 @@
+
+#General settings
+[general]
+	#Allowed Values: ALWAYS, NEVER, CLIENT
+	vignette_visibility = "CLIENT"
+	#Is pain feature enabled
+	pain_system = true
+
+#Bleeding settings
+[bleeding]
+	#Is bleeding feature enabled
+	is_enabled = true
+	#Defines bleeding speed. Don't affect blood amount or bleeding amount from certain wound but time for wound to stop bleeding.
+	#Range: 0.0 ~ 10.0
+	bleeding_speed = 1.0
+	#Modifier of blood amount
+	#Range: 0.1 ~ 10.0
+	blood_amount = 1.0
+	#Passive blood regeneration(in percents) per non-bleeding second
+	#Range: 0.0 ~ 100.0
+	passive_healing_normal = 0.25
+	#Passive blood regeneration(in percents) per bleeding second
+	#Range: 0.0 ~ 100.0
+	passive_healing_bleeding = 0.05
+	#Blood regeneration in cost of hunger(vanilla-like healing for blood) modifier
+	#Range: 0.0 ~ 10.0
+	hunger_healing_bleeding_modifier = 1.0
+
+#Healing settings
+[healing]
+	#Allowed Values: DISABLED, FROM_HUNGER, PASSIVE, BOTH
+	healing_type = "FROM_HUNGER"
+	#Range: 0.0 ~ 100.0
+	active_healing_modifier = 1.0
+	#Range: 0.0 ~ 100.0
+	passive_healing_amount = 1.0
+
+#Body parts settings
+[body_parts]
+	#Defines body parts max health
+	#Range: 1 ~ 20
+	head_health = 8
+	#Range: 1 ~ 20
+	torso_health = 10
+	#Range: 1 ~ 20
+	arm_health = 4
+	#Range: 1 ~ 20
+	leg_health = 6
+	#On which mark should player get negative effects from torso damage
+	#Range: -1.0 ~ 100.0
+	torso_effect_percentage = 50.0
+	#On which mark should player get negative effects from main hand damage
+	#Range: -1.0 ~ 100.0
+	main_hand_effect_percentage = 50.0
+	#On which mark should player get negative effects from off hand damage
+	#Range: -1.0 ~ 100.0
+	off_hand_effect_percentage = 0.0
+	#On which mark should player get negative effects from off legs damage
+	#Range: -1.0 ~ 100.0
+	legs_effect_percentage = 75.0
+	#On which mark should player lost ability to jump due to legs damage
+	#Range: -1.0 ~ 100.0
+	legs_jump_ability_percentage = 0.0
+	#On which mark should be forced to crawl due to legs damage
+	#Range: -1.0 ~ 100.0
+	legs_crawl_percentage = 0.0
+
+#Parts destruction settings
+[destruction]
+	#Is destruction feature enabled
+	destruction_enabled = false
+	#Part destruction chance
+	#Range: 0 ~ 100
+	destruction_chance = 25
+

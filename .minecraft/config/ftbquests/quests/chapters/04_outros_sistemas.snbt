@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["462C6BB28D44DB1D"]
@@ -76,8 +76,8 @@
 				type: "item"
 			}]
 			title: "Agricultura x Indústria"
-			x: 0d
-			y: -6d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["4634C6B854B72A95"]
@@ -125,10 +125,13 @@
 			]
 			title: "A Escada das Essências"
 			x: -1.5d
-			y: -2d
+			y: -2.0d
 		}
 		{
-			dependencies: ["5E797F18A14ABDC2", "1DDCE80D6AB96033"]
+			dependencies: [
+				"5E797F18A14ABDC2"
+				"1DDCE80D6AB96033"
+			]
 			description: [
 				"§7O §eSupremium §7é o tier máximo da progressão."
 				"§7§eAwakened Supremium §7é a versão encantada ainda mais forte."
@@ -171,7 +174,7 @@
 			]
 			title: "Supremium — O Topo da Agricultura"
 			x: -5.5d
-			y: -2d
+			y: -2.0d
 		}
 		{
 			dependencies: ["41B03200423AF939"]
@@ -217,7 +220,7 @@
 			]
 			title: "Sementes de Mob Drops"
 			x: -2.5d
-			y: 1d
+			y: 1.0d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -265,7 +268,7 @@
 			]
 			title: "Sementes pra Tudo"
 			x: -3.5d
-			y: 5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["2AE5D84DAD8BA4C9"]
@@ -317,8 +320,8 @@
 				}
 			]
 			title: "Ferramentas e Armas Vivas"
-			x: 0d
-			y: 2d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5AE6FD0667DCE4FE"]
@@ -356,7 +359,7 @@
 			]
 			title: "Paxels da Colheita"
 			x: 3.5d
-			y: 5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["4634C6B854B72A95"]
@@ -402,10 +405,13 @@
 			]
 			title: "A Estrela que Cresce"
 			x: 2.5d
-			y: 1d
+			y: 1.0d
 		}
 		{
-			dependencies: ["3C00000000000201", "70D02C36FA4BC804"]
+			dependencies: [
+				"3C00000000000201"
+				"70D02C36FA4BC804"
+			]
 			description: [
 				"§7O Dragon Egg sempre foi único — um por mundo, impossível de"
 				"§7duplicar. Isso deixou de ser verdade no exato momento em que"
@@ -443,10 +449,13 @@
 			]
 			title: "O Ovo que Brota"
 			x: 5.5d
-			y: -2d
+			y: -2.0d
 		}
 		{
-			dependencies: ["70D02C36FA4BC804", "3C00000000000201"]
+			dependencies: [
+				"70D02C36FA4BC804"
+				"3C00000000000201"
+			]
 			description: [
 				"§7Nêutrons, cristais instáveis, draconium desperto e o espírito"
 				"§7de algo que provavelmente não deveria ter sido colhido — as"
@@ -497,10 +506,13 @@
 			]
 			title: "Culturas Impossíveis"
 			x: 1.5d
-			y: -2d
+			y: -2.0d
 		}
 		{
-			dependencies: ["767C90105FC324AA", "5E797F18A14ABDC2"]
+			dependencies: [
+				"767C90105FC324AA"
+				"5E797F18A14ABDC2"
+			]
 			description: [
 				"§7Quando Supremium deixa de ser suficiente, alguém decide que"
 				"§7precisa existir um tier acima — e chama de Insanium sem"
@@ -537,7 +549,7 @@
 				}
 			]
 			title: "Insanium: Além do Supremium"
-			x: 0d
+			x: 0.0d
 			y: -3.5d
 		}
 		{
@@ -577,7 +589,7 @@
 			}]
 			title: "Primeira Colheita"
 			x: -5.5d
-			y: 5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -610,7 +622,7 @@
 			}]
 			title: "O Reprocessador"
 			x: -7.5d
-			y: 5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -653,7 +665,7 @@
 			]
 			title: "Solo Acelerado"
 			x: -3.5d
-			y: 3d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0560B930A37735EC"]
@@ -710,8 +722,8 @@
 				}
 			]
 			title: "Arsenal Prudentium"
-			x: -6d
-			y: 2d
+			x: -6.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["0560B930A37735EC"]
@@ -768,8 +780,8 @@
 				}
 			]
 			title: "Conjunto Tertium"
-			x: -8d
-			y: 2d
+			x: -8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["45E0E709825CF2FC"]
@@ -822,8 +834,8 @@
 				}
 			]
 			title: "Fazenda dos Minérios de Comércio"
-			x: -5d
-			y: 7d
+			x: -5.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["6177227AA9105943"]
@@ -873,8 +885,8 @@
 				}
 			]
 			title: "Sementes de Ferramentas Modulares"
-			x: -7d
-			y: 7d
+			x: -7.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["0560B930A37735EC"]
@@ -907,10 +919,13 @@
 			}]
 			title: "Altar de Infusão"
 			x: 3.5d
-			y: 3d
+			y: 3.0d
 		}
 		{
-			dependencies: ["3C00000000000201", "70D02C36FA4BC804"]
+			dependencies: [
+				"3C00000000000201"
+				"70D02C36FA4BC804"
+			]
 			description: [
 				"§7O Altar do Despertar é o último passo antes do Awakened"
 				"§7Supremium — o mod inteiro converge pra essa estrutura."
@@ -940,7 +955,7 @@
 			}]
 			title: "Altar do Despertar"
 			x: -3.5d
-			y: -5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["49DA8823123BE733"]
@@ -984,7 +999,7 @@
 				type: "item"
 			}]
 			title: "Vara de Pescar Mística"
-			x: 0d
+			x: 0.0d
 			y: 4.5d
 		}
 	]

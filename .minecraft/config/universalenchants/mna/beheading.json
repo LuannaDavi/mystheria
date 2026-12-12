@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:stafforweapon",
+    "mna:astro_blade",
+    "mna:hellfire_trident",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

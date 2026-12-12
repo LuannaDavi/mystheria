@@ -1,0 +1,28 @@
+{
+  "name": "Receitas: JEI e JER",
+  "category": "patchouli:fundamentos",
+  "icon": "minecraft:knowledge_book",
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Onde ver receitas$()$(br2)O visualizador de receitas do pack é o $(bold)JEI$(). Passe o mouse sobre um item da lista e use as teclas abaixo: ele mostra como fazer o item e onde ele é usado, e guarda favoritos (bookmarks)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Just Enough Resources (JER)$()$(br2)É um complemento do JEI que acrescenta informações sobre $(bold)mobs$(), $(bold)geração de mundo$(), $(bold)aldeões$() e mais. Use-o para descobrir de onde algo cai e onde encontrar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Efeitos de poção$()$(br2)O $(bold)JEED$() (Just Enough Effect Descriptions) acrescenta a descrição dos efeitos de poção ao JEI."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Teclas do JEI (mostram a que você configurou).$(br2)$(k:key.jei.showRecipe) — ver como fazer o item sob o mouse$(br)$(k:key.jei.showUses) — ver onde o item é usado$(br)$(k:key.jei.bookmark) — adicionar ou tirar dos favoritos$(br)$(k:key.jei.focusSearch) — ir para a busca$(br)$(k:key.jei.toggleOverlay) — mostrar ou esconder a lista de itens$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.jei.recipeBack) — voltar para a receita anterior$(br)$(k:key.jei.recipeForward) — ir para a próxima receita$(br)$(k:key.jei.transferRecipeGui) — fabricar a receita sob o mouse (uma vez)$(br)$(k:key.jei.maxTransferRecipeGui) — fabricar a receita sob o mouse (o máximo possível)$(br)"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+#Whether to make backups of tamed dragons every time their owner interacts with them after DragonBackupTicks cooldown:
+#All dragon backups are saved as .nbt file inside saves/[your world]/draggletail_dragon_backups
+#restore backup with /draggletail restoreDragon [name_of_file]. Requires OP
+makeDragonBackups = true
+#cooldown in ticks to commit tamed dragon's backup whenever owner interacts it: 
+#Range: > 200
+DragonBackupTicks = 24000
+#Radius in which Roaring Horn works on wild friendly dragons: 
+#Range: 0 ~ 256
+DragonCallHornRadius = 64
+#Radius in which spyglass will show dragon icons: 
+#Range: 16 ~ 1024
+SpyglassRenderRadius = 256
+#How far would dragon hunters and net throwers render (in blocks): 
+#Range: 64 ~ 256
+HunterRenderDistance = 128
+#duration in ticks after which dragon under strong dragon root effect will fall (1 second = 20 ticks): 
+#Range: 0 ~ 2000
+rootTickFall = 140
+#Whether to keep collection items on death when equipped in curios slot:
+keepCollectionsOnDeath = false
+#Whether to keep dragon whistle on death when equipped in curios slot:
+keepDragonWhistleOnDeath = true
+

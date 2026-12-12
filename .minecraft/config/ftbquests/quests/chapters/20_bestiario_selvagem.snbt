@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3AE306B0F463F13C"]
@@ -639,7 +639,7 @@
 					xp: 1300
 				}
 				{
-					id: "D552E969A78E7D9A"
+					id: "642FA5B545DBA4C3"
 					item: {
 						Count: 1
 						id: "minecraft:enchanted_book"
@@ -689,7 +689,7 @@
 			]
 			title: "Zumbis Elementais"
 			x: -6.5d
-			y: -3d
+			y: -3.0d
 		}
 		{
 			dependencies: ["225F4B4F7D9989C8"]
@@ -766,7 +766,7 @@
 			]
 			title: "Fauna Infectada"
 			x: -8.5d
-			y: -1d
+			y: -1.0d
 		}
 		{
 			dependencies: ["225F4B4F7D9989C8"]
@@ -799,7 +799,7 @@
 				}
 				{
 					count: 8
-					id: "8DDDD606CBA48D3C"
+					id: "58F07595C87F2068"
 					item: "minecraft:fire_charge"
 					type: "item"
 				}
@@ -827,11 +827,14 @@
 				}
 			]
 			title: "Antiguidade Amaldiçoada"
-			x: -11d
+			x: -11.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["31E1C6398CD242F3", "7D115F5331D1E94D"]
+			dependencies: [
+				"31E1C6398CD242F3"
+				"7D115F5331D1E94D"
+			]
 			description: [
 				"§7No fim, tem um zumbi que é diferente de todos os outros —"
 				"§7o paciente zero, aquele que começou tudo. Matá-lo não"
@@ -884,7 +887,7 @@
 				}
 			]
 			title: "§c§lQuarentena Completa"
-			x: -11d
+			x: -11.0d
 			y: -4.5d
 		}
 		{
@@ -937,7 +940,7 @@
 			]
 			title: "Fauna Perigosa"
 			x: -8.5d
-			y: -5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["594DB97731EE379D"]
@@ -984,7 +987,7 @@
 				}
 			]
 			title: "Gigantes da Savana"
-			x: -1d
+			x: -1.0d
 			y: -9.5d
 		}
 		{
@@ -1010,7 +1013,7 @@
 					xp: 850
 				}
 				{
-					id: "C83B8F9E229A07C8"
+					id: "5F03AD9720D72D34"
 					item: "minecraft:music_disc_5"
 					type: "item"
 				}
@@ -1038,7 +1041,7 @@
 				}
 			]
 			title: "Ursos e Grandes Felinos"
-			x: -3d
+			x: -3.0d
 			y: -7.5d
 		}
 		{
@@ -1089,7 +1092,7 @@
 			]
 			title: "A Arte da Falcoaria"
 			x: -5.5d
-			y: -8d
+			y: -8.0d
 		}
 		{
 			dependencies: ["6F48561E1C02E9B3"]
@@ -1141,7 +1144,7 @@
 			]
 			title: "Vida Marinha Amigável"
 			x: -5.5d
-			y: -11d
+			y: -11.0d
 		}
 		{
 			dependencies: ["1CCAEF6FDB469434"]
@@ -1169,7 +1172,7 @@
 				}
 				{
 					count: 8
-					id: "D903789EF3A66A79"
+					id: "6CD2B6EF51138D5B"
 					item: "minecraft:copper_block"
 					type: "item"
 				}
@@ -1197,7 +1200,7 @@
 				}
 			]
 			title: "Predadores das Profundezas"
-			x: -3d
+			x: -3.0d
 			y: -11.5d
 		}
 		{
@@ -1247,7 +1250,7 @@
 				}
 			]
 			title: "Criação Exótica"
-			x: 6d
+			x: 6.0d
 			y: -9.5d
 		}
 		{
@@ -1299,7 +1302,7 @@
 				}
 			]
 			title: "Companheiros Peculiares"
-			x: 4d
+			x: 4.0d
 			y: -7.5d
 		}
 		{
@@ -1333,7 +1336,7 @@
 				}
 				{
 					count: 8
-					id: "F0A603B18C92E305"
+					id: "1E26FB9F4E87D52D"
 					item: "minecraft:copper_block"
 					type: "item"
 				}
@@ -1368,7 +1371,7 @@
 			]
 			title: "Pragas e Estripulias"
 			x: 1.5d
-			y: -8d
+			y: -8.0d
 		}
 		{
 			dependencies: ["1CCAEF6FDB469434"]
@@ -1432,7 +1435,7 @@
 			]
 			title: "Selva Perigosa"
 			x: 1.5d
-			y: -11d
+			y: -11.0d
 		}
 		{
 			dependencies: ["544ACB211B22C300"]
@@ -1488,11 +1491,14 @@
 				}
 			]
 			title: "Fauna do Nether"
-			x: 4d
+			x: 4.0d
 			y: -11.5d
 		}
 		{
-			dependencies: ["54098D652C6B7FD8", "544ACB211B22C300"]
+			dependencies: [
+				"54098D652C6B7FD8"
+				"544ACB211B22C300"
+			]
 			description: [
 				"§7O End é hostil de um jeito diferente por aqui:"
 				"§7vermes que se multiplicam quando cortados, moscos"
@@ -1543,7 +1549,7 @@
 			]
 			title: "Ameaças do Fim"
 			x: 11.5d
-			y: -3d
+			y: -3.0d
 		}
 		{
 			dependencies: ["552AD45E55FE74B6"]
@@ -1572,7 +1578,7 @@
 				}
 				{
 					count: 8
-					id: "C4F9D0410B50806D"
+					id: "127E4235D94778E8"
 					item: "minecraft:fire_charge"
 					type: "item"
 				}
@@ -1601,7 +1607,7 @@
 			]
 			title: "O Chamado da Caverna"
 			x: 9.5d
-			y: -1d
+			y: -1.0d
 		}
 		{
 			dependencies: ["1CCAEF6FDB469434"]
@@ -1664,11 +1670,14 @@
 				}
 			]
 			title: "Montaria Exótica"
-			x: 7d
+			x: 7.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["54098D652C6B7FD8", "544ACB211B22C300"]
+			dependencies: [
+				"54098D652C6B7FD8"
+				"544ACB211B22C300"
+			]
 			description: [
 				"§7Algumas criaturas raras por aí concedem bênçãos"
 				"§7de verdade a quem consegue chegar perto delas sem ser morto"
@@ -1713,11 +1722,14 @@
 				}
 			]
 			title: "§6§lBênçãos Selvagens"
-			x: 7d
+			x: 7.0d
 			y: -4.5d
 		}
 		{
-			dependencies: ["55330B86880D0E01", "544ACB211B22C300"]
+			dependencies: [
+				"55330B86880D0E01"
+				"544ACB211B22C300"
+			]
 			description: [
 				"§7No fundo do mar e nas profundezas mais sombrias existem"
 				"§7lendas locais: um navio fantasma tripulado por um esqueleto"
@@ -1760,7 +1772,7 @@
 			]
 			title: "§c§lLendas Selvagens"
 			x: 9.5d
-			y: -5d
+			y: -5.0d
 		}
 	]
 	title: "§2§lBestiário Selvagem"

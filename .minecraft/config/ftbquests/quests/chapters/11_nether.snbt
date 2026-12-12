@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -82,8 +82,8 @@
 				type: "advancement"
 			}]
 			title: "Entre Mundos"
-			x: -8d
-			y: -13d
+			x: -8.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["2B700D5045AE1FE4"]
@@ -127,11 +127,14 @@
 				type: "advancement"
 			}]
 			title: "As Profundezas Flamejantes"
-			x: -5d
-			y: -13d
+			x: -5.0d
+			y: -13.0d
 		}
 		{
-			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
+			dependencies: [
+				"642555BCF7005DD0"
+				"78D3361C39EA6A95"
+			]
 			description: [
 				"§7O Nether foi reconstruído por inteiro, com biomas próprios:"
 				"§7Ash Barrens, Infernal Dunes, Quartz Flats e mais."
@@ -185,8 +188,8 @@
 				type: "advancement"
 			}]
 			title: "O Conquistador do Castelo"
-			x: -2d
-			y: -13d
+			x: -2.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["2274CAC82D4AFD1D"]
@@ -222,20 +225,21 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "incendium:infernal_dunes/pipeline/root"
-					criterion: ""
-					id: "373C7B44E3E10725"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "incendium:infernal_dunes/pipeline/root"
+				criterion: ""
+				id: "373C7B44E3E10725"
+				type: "advancement"
+			}]
 			title: "Dunas do Inferno"
-			x: 1d
-			y: -13d
+			x: 1.0d
+			y: -13.0d
 		}
 		{
-			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
+			dependencies: [
+				"642555BCF7005DD0"
+				"78D3361C39EA6A95"
+			]
 			description: [
 				"§7O Nether foi reimaginado com §e8 biomas únicos§7:"
 				"§7Infernal Dunes, Quartz Flats, Toxic Heap,"
@@ -282,8 +286,8 @@
 				type: "advancement"
 			}]
 			title: "Explorador do Nether"
-			x: 4d
-			y: -13d
+			x: 4.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["4BFC08B7435FE016"]
@@ -334,8 +338,8 @@
 				}
 			]
 			title: "A Fortaleza do Nether"
-			x: 7d
-			y: -13d
+			x: 7.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["5CACDAEC4BC31CFC"]
@@ -391,8 +395,8 @@
 				}
 			]
 			title: "Bastião dos Piglins"
-			x: 8d
-			y: -11d
+			x: 8.0d
+			y: -11.0d
 		}
 		{
 			dependencies: ["71DAC18FECC1211E"]
@@ -429,20 +433,21 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					entity: "minecraft:wither"
-					id: "6652E5C4D5057F89"
-					type: "kill"
-					value: 1L
-				}
-			]
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "6652E5C4D5057F89"
+				type: "kill"
+				value: 1L
+			}]
 			title: "Wither — O Chefe do Nether"
-			x: 8d
-			y: -8d
+			x: 8.0d
+			y: -8.0d
 		}
 		{
-			dependencies: ["78D3361C39EA6A95", "642555BCF7005DD0"]
+			dependencies: [
+				"78D3361C39EA6A95"
+				"642555BCF7005DD0"
+			]
 			description: [
 				"§7O §eNetherite §7é obtido fundindo §eAncient Debris §7no Nether."
 				"§7Ancient Debris aparece nas §ecamadas Y=8 a Y=22§7."
@@ -494,8 +499,8 @@
 				}
 			]
 			title: "Netherite — O Material Supremo"
-			x: 8d
-			y: -5d
+			x: 8.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3199159549C5704C"]
@@ -537,8 +542,8 @@
 				type: "advancement"
 			}]
 			title: "Templos das Quartz Flats"
-			x: 8d
-			y: -2d
+			x: 8.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["514AC446E1FEB418"]
@@ -590,11 +595,14 @@
 				}
 			]
 			title: "A Floresta Murcha"
-			x: 8d
-			y: 1d
+			x: 8.0d
+			y: 1.0d
 		}
 		{
-			dependencies: ["642555BCF7005DD0", "78D3361C39EA6A95"]
+			dependencies: [
+				"642555BCF7005DD0"
+				"78D3361C39EA6A95"
+			]
 			description: [
 				"§7O Nether ganhou biomas próprios além dos comuns — as"
 				"§7Infernal Dunes escondem o §eInferno§7, o desafio mais brutal"
@@ -635,11 +643,14 @@
 				type: "advancement"
 			}]
 			title: "O Inferno das Dunas Ardentes"
-			x: 8d
-			y: 4d
+			x: 8.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["78D3361C39EA6A95", "642555BCF7005DD0"]
+			dependencies: [
+				"78D3361C39EA6A95"
+				"642555BCF7005DD0"
+			]
 			description: [
 				"§7Um §eBeacon §7alimentado por uma §eNether Star §7e coberto"
 				"§7por um §epirâmide de mineral §7concede §ebuffs permanentes§7:"
@@ -674,8 +685,8 @@
 				type: "advancement"
 			}]
 			title: "Beacon — A Torre de Luz"
-			x: 8d
-			y: 7d
+			x: 8.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -722,8 +733,8 @@
 				type: "item"
 			}]
 			title: "Netherite Dourada"
-			x: 8d
-			y: 10d
+			x: 8.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["08D0000000000401"]
@@ -793,8 +804,8 @@
 				}
 			]
 			title: "Ruínas do Nether Antigo"
-			x: 8d
-			y: 13d
+			x: 8.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["07764185FA405C10"]
@@ -832,7 +843,7 @@
 					xp: 1100
 				}
 				{
-					id: "CFBE62695D814A5F"
+					id: "14E00CF6D33A1400"
 					item: {
 						Count: 1
 						id: "minecraft:enchanted_book"
@@ -875,8 +886,8 @@
 				}
 			]
 			title: "Curiosidades do Nether Antigo"
-			x: 5d
-			y: 13d
+			x: 5.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["71DAC18FECC1211E"]
@@ -910,8 +921,8 @@
 				type: "advancement"
 			}]
 			title: "Aparições da Floresta Murcha"
-			x: 2d
-			y: 13d
+			x: 2.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["2B700D5045AE1FE4"]
@@ -946,8 +957,8 @@
 				type: "advancement"
 			}]
 			title: "Caçador de Cofres"
-			x: -1d
-			y: 13d
+			x: -1.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -982,8 +993,8 @@
 				type: "advancement"
 			}]
 			title: "Estourador de Ghasts"
-			x: -4d
-			y: 13d
+			x: -4.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["78D3361C39EA6A95"]
@@ -1020,8 +1031,8 @@
 				type: "advancement"
 			}]
 			title: "Não é Bem um Blaze"
-			x: -7d
-			y: 13d
+			x: -7.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["5CACDAEC4BC31CFC"]
@@ -1069,8 +1080,8 @@
 				}
 			]
 			title: "Vilas Ardentes"
-			x: -8d
-			y: 11d
+			x: -8.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["5CACDAEC4BC31CFC"]
@@ -1113,8 +1124,8 @@
 				}
 			]
 			title: "Cidade e Metrópole em Chamas"
-			x: -8d
-			y: 8d
+			x: -8.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["5CACDAEC4BC31CFC"]
@@ -1140,7 +1151,7 @@
 					xp: 1100
 				}
 				{
-					id: "92461FDBF2A4AE1C"
+					id: "2AD57CA4339C2283"
 					item: {
 						Count: 1
 						id: "minecraft:enchanted_book"
@@ -1183,8 +1194,8 @@
 				}
 			]
 			title: "Templos do Fogo Eterno"
-			x: -8d
-			y: 5d
+			x: -8.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1239,8 +1250,8 @@
 				}
 			]
 			title: "Ruínas e Naufrágios na Lava"
-			x: -8d
-			y: 2d
+			x: -8.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1265,7 +1276,7 @@
 				}
 				{
 					count: 8
-					id: "90E8F0C3D6066D84"
+					id: "74A05F5C5BDB0407"
 					item: "minecraft:fire_charge"
 					type: "item"
 				}
@@ -1289,8 +1300,8 @@
 				}
 			]
 			title: "Postos Avançados Vermelhos"
-			x: -8d
-			y: -1d
+			x: -8.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["041D84286D528FFC"]
@@ -1323,8 +1334,8 @@
 				type: "structure"
 			}]
 			title: "Monumento Afogado em Magma"
-			x: -8d
-			y: -4d
+			x: -8.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["3199159549C5704C"]
@@ -1355,8 +1366,8 @@
 				type: "structure"
 			}]
 			title: "Fortaleza Enterrada em Brasa"
-			x: -8d
-			y: -7d
+			x: -8.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3199159549C5704C"]
@@ -1406,8 +1417,8 @@
 				}
 			]
 			title: "Minas nas Profundezas Vermelhas"
-			x: -8d
-			y: -10d
+			x: -8.0d
+			y: -10.0d
 		}
 	]
 	title: "§c§lO Nether e Suas Profundezas"

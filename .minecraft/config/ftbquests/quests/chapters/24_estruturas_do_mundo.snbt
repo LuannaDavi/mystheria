@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: -12d
-			y: 8d
+			x: -12.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["2B00000000000011"]
@@ -93,11 +93,14 @@
 				}
 			]
 			title: "Fortalezas de Bandidos"
-			x: -12d
-			y: 4d
+			x: -12.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["778FA8F17D9CD7B3", "2B00000000000029"]
+			dependencies: [
+				"778FA8F17D9CD7B3"
+				"2B00000000000029"
+			]
 			description: [
 				"§7Os Illagers não vivem só em Woodland Mansions — eles têm"
 				"§7acampamentos, fortes, moinhos e até navios corsários"
@@ -162,8 +165,8 @@
 				}
 			]
 			title: "Domínio Illager"
-			x: -12d
-			y: 0d
+			x: -12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["47B3C7BDD7C8AE96"]
@@ -191,7 +194,7 @@
 				}
 				{
 					count: 2
-					id: "BD0B8E1EF254DC95"
+					id: "3D7D7B2799C1EBA0"
 					item: "minecraft:cake"
 					type: "item"
 				}
@@ -225,11 +228,14 @@
 				}
 			]
 			title: "Reino dos Cogumelos"
-			x: -12d
-			y: -4d
+			x: -12.0d
+			y: -4.0d
 		}
 		{
-			dependencies: ["09A31D45D4BCA255", "02BF69709BCFF210"]
+			dependencies: [
+				"09A31D45D4BCA255"
+				"02BF69709BCFF210"
+			]
 			description: [
 				"§7No céu, três torres guardam desafios progressivamente"
 				"§7mais difíceis. Chegar ao topo de todas prova que você"
@@ -288,8 +294,8 @@
 				}
 			]
 			title: "§e§lTorres Celestiais"
-			x: -12d
-			y: -8d
+			x: -12.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -318,7 +324,7 @@
 				}
 				{
 					count: 8
-					id: "E5D56C022152FC71"
+					id: "61CF5D7A7A678080"
 					item: "minecraft:tinted_glass"
 					type: "item"
 				}
@@ -352,11 +358,14 @@
 				}
 			]
 			title: "Lendas do Mar"
-			x: -7d
-			y: 8d
+			x: -7.0d
+			y: 8.0d
 		}
 		{
-			dependencies: ["5F36BA517C606AEF", "778FA8F17D9CD7B3"]
+			dependencies: [
+				"5F36BA517C606AEF"
+				"778FA8F17D9CD7B3"
+			]
 			description: [
 				"§7Templos abandonados, um manicômio esquecido e ruínas"
 				"§7infestadas por algo que definitivamente não deveria estar"
@@ -381,7 +390,7 @@
 				}
 				{
 					count: 8
-					id: "BD7D8952A9DC87AD"
+					id: "5EF2A891D36D090B"
 					item: "minecraft:pumpkin_pie"
 					type: "item"
 				}
@@ -415,11 +424,14 @@
 				}
 			]
 			title: "Ruínas Amaldiçoadas"
-			x: -7d
-			y: 6d
+			x: -7.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["0CA16B2552F16AE6", "02BF69709BCFF210"]
+			dependencies: [
+				"0CA16B2552F16AE6"
+				"02BF69709BCFF210"
+			]
 			description: [
 				"§7Antes da era da tecnologia moderna já existia gente"
 				"§7construindo fundições, minas e ninhos mecânicos gigantes"
@@ -444,7 +456,7 @@
 				}
 				{
 					count: 16
-					id: "A7844D74DEFC7B45"
+					id: "4D6F04B3C3038D95"
 					item: "minecraft:sweet_berries"
 					type: "item"
 				}
@@ -478,7 +490,7 @@
 				}
 			]
 			title: "Complexo Industrial Perdido"
-			x: -7d
+			x: -7.0d
 			y: 3.5d
 		}
 		{
@@ -542,11 +554,14 @@
 				}
 			]
 			title: "Vida no Interior"
-			x: -7d
+			x: -7.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["09A31D45D4BCA255", "2178A6CCBB8E31EA"]
+			dependencies: [
+				"09A31D45D4BCA255"
+				"2178A6CCBB8E31EA"
+			]
 			description: [
 				"§7Uma corça dourada digna dos trabalhos de Hércules, um"
 				"§7forte guardado por Kayra, torres cobertas de espinhos e"
@@ -622,8 +637,8 @@
 				}
 			]
 			title: "Mitologia Perdida"
-			x: -7d
-			y: -1d
+			x: -7.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -672,7 +687,7 @@
 			]
 			title: "Vilarejos Redescobertos"
 			x: -2.5d
-			y: 8d
+			y: 8.0d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -770,7 +785,7 @@
 			]
 			title: "Tesouros Submersos"
 			x: -2.5d
-			y: 1d
+			y: 1.0d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -813,7 +828,7 @@
 			]
 			title: "Fortalezas do Fogo"
 			x: -2.5d
-			y: -2d
+			y: -2.0d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -901,7 +916,7 @@
 			]
 			title: "Templos e Pirâmides"
 			x: 2.5d
-			y: 9d
+			y: 9.0d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -961,7 +976,7 @@
 			]
 			title: "Refúgios Gelados e Sombrios"
 			x: 2.5d
-			y: 7d
+			y: 7.0d
 		}
 		{
 			dependencies: ["2B0000000000003D"]
@@ -1000,7 +1015,7 @@
 				}
 				{
 					count: 4
-					id: "F7D3C65C995E4FCB"
+					id: "454647FA00F6E446"
 					item: "minecraft:phantom_membrane"
 					type: "item"
 				}
@@ -1041,7 +1056,7 @@
 			]
 			title: "Refúgios dos Viajantes"
 			x: 2.5d
-			y: 5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1069,7 +1084,7 @@
 					xp: 1000
 				}
 				{
-					id: "B30F0A7B3A482BFE"
+					id: "4E6BE01A43AD4416"
 					item: "minecraft:ender_chest"
 					type: "item"
 				}
@@ -1107,7 +1122,10 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
+			dependencies: [
+				"2B0000000000004C"
+				"2178A6CCBB8E31EA"
+			]
 			description: [
 				"§7Nem todo lugar por aí é acolhedor. A Dread Citadel, a"
 				"§7torre do necromante e o toco amaldiçoado da bruxa esperam"
@@ -1132,7 +1150,7 @@
 				}
 				{
 					count: 16
-					id: "A149DEF0BF76BCEA"
+					id: "423DE08F6A90AE91"
 					item: "minecraft:sweet_berries"
 					type: "item"
 				}
@@ -1195,7 +1213,7 @@
 					xp: 1050
 				}
 				{
-					id: "A19815684C8CF34A"
+					id: "408BB5AEDC953682"
 					item: {
 						Count: 1
 						id: "minecraft:enchanted_book"
@@ -1244,8 +1262,8 @@
 				}
 			]
 			title: "Tesouros Escondidos"
-			x: 7d
-			y: 8d
+			x: 7.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1273,7 +1291,7 @@
 				}
 				{
 					count: 8
-					id: "E14371F1B857E5BC"
+					id: "488327966176EF49"
 					item: "minecraft:fire_charge"
 					type: "item"
 				}
@@ -1301,11 +1319,14 @@
 				}
 			]
 			title: "Oficinas e Fortalezas"
-			x: 7d
-			y: 5d
+			x: 7.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["2178A6CCBB8E31EA", "09A31D45D4BCA255"]
+			dependencies: [
+				"2178A6CCBB8E31EA"
+				"09A31D45D4BCA255"
+			]
 			description: [
 				"§7No coração dessas terras existe uma estrutura diferente de"
 				"§7todas as outras — um portão que, segundo o próprio mod,"
@@ -1341,7 +1362,7 @@
 				type: "advancement"
 			}]
 			title: "§d§lThe Nexus"
-			x: 7d
+			x: 7.0d
 			y: 2.5d
 		}
 		{
@@ -1387,7 +1408,7 @@
 				}
 				{
 					count: 16
-					id: "A279324752A9D4A7"
+					id: "5FA2522D32A2B5C3"
 					item: "minecraft:cooked_porkchop"
 					type: "item"
 				}
@@ -1422,7 +1443,7 @@
 				}
 			]
 			title: "A Frota dos Sete Mares"
-			x: 7d
+			x: 7.0d
 			y: -0.5d
 		}
 		{
@@ -1505,8 +1526,8 @@
 				}
 			]
 			title: "Vilarejos ao Redor do Mundo"
-			x: 7d
-			y: -3d
+			x: 7.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -1576,8 +1597,8 @@
 				}
 			]
 			title: "Avante-Postos Renovados"
-			x: 12d
-			y: 0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3E6F1302084F3BF8"]
@@ -1631,11 +1652,14 @@
 				type: "advancement"
 			}]
 			title: "Saquear as Profundezas"
-			x: -10d
-			y: 11d
+			x: -10.0d
+			y: 11.0d
 		}
 		{
-			dependencies: ["09A31D45D4BCA255", "2178A6CCBB8E31EA"]
+			dependencies: [
+				"09A31D45D4BCA255"
+				"2178A6CCBB8E31EA"
+			]
 			description: [
 				"§7Existem dezenas de estruturas únicas geradas pelo mundo —"
 				"§7do §eShinobi Thieves §7escondido em bambuzal até o"
@@ -1714,8 +1738,8 @@
 				type: "advancement"
 			}]
 			title: "Palácios e Arenas"
-			x: -7d
-			y: 11d
+			x: -7.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["57B16D1E22F8B706"]
@@ -1758,17 +1782,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "minecraft:adventure/voluntary_exile"
-					criterion: ""
-					id: "061AD2948EC7F9BA"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "minecraft:adventure/voluntary_exile"
+				criterion: ""
+				id: "061AD2948EC7F9BA"
+				type: "advancement"
+			}]
 			title: "Sentinela das Fronteiras"
-			x: -4d
-			y: 11d
+			x: -4.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1829,8 +1851,8 @@
 				type: "structure"
 			}]
 			title: "Estruturas Redescobertas"
-			x: -1d
-			y: 11d
+			x: -1.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1875,8 +1897,8 @@
 				type: "item"
 			}]
 			title: "Caçador de Tesouros"
-			x: 2d
-			y: 11d
+			x: 2.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -1901,7 +1923,13 @@
 				}
 				{
 					id: "2B0000000000003A"
-					item: "farmersdelight:skillet"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -1911,16 +1939,14 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "EB8050273BD682F7"
-					structure: "minecraft:mineshaft"
-					type: "structure"
-				}
-			]
+			tasks: [{
+				id: "7996CAC94E4D8902"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
 			title: "Minas Abandonadas"
-			x: 5d
-			y: 11d
+			x: 5.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["57B16D1E22F8B706"]
@@ -1986,8 +2012,8 @@
 				type: "advancement"
 			}]
 			title: "Relíquias do Deserto"
-			x: 8d
-			y: 11d
+			x: 8.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["778FA8F17D9CD7B3"]
@@ -2039,8 +2065,8 @@
 				type: "item"
 			}]
 			title: "Entre os Mortos"
-			x: 11d
-			y: 11d
+			x: 11.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["47806421735DEE16"]
@@ -2089,7 +2115,10 @@
 			y: 13.5d
 		}
 		{
-			dependencies: ["2178A6CCBB8E31EA", "09A31D45D4BCA255"]
+			dependencies: [
+				"2178A6CCBB8E31EA"
+				"09A31D45D4BCA255"
+			]
 			description: [
 				"§7Cinco cajados de osso, cada um com nome e maldição"
 				"§7próprios: Zatraq'gul, Nortoq'gul, Mynakta'gul, Xaphnok'gul"
@@ -2152,7 +2181,10 @@
 			y: 13.5d
 		}
 		{
-			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
+			dependencies: [
+				"2B0000000000004C"
+				"2178A6CCBB8E31EA"
+			]
 			description: [
 				"§7Nem todo cemitério por aqui é igual. Existem versões"
 				"§7médias, grandes, adaptadas pro deserto, e até uma casa"
@@ -2316,7 +2348,10 @@
 			y: 13.5d
 		}
 		{
-			dependencies: ["02BF69709BCFF210", "09A31D45D4BCA255"]
+			dependencies: [
+				"02BF69709BCFF210"
+				"09A31D45D4BCA255"
+			]
 			description: [
 				"§7Wraiths cegam você antes de atacar, acólitos lutam com"
 				"§7adagas de osso, e uma horda inteira pode aparecer se você"
@@ -2354,7 +2389,7 @@
 				}
 				{
 					count: 32
-					id: "E51F9D2CE99F1F03"
+					id: "35AA3D5191D52EF2"
 					item: "minecraft:string"
 					type: "item"
 				}
@@ -2392,7 +2427,10 @@
 			y: 13.5d
 		}
 		{
-			dependencies: ["2B0000000000004C", "2178A6CCBB8E31EA"]
+			dependencies: [
+				"2B0000000000004C"
+				"2178A6CCBB8E31EA"
+			]
 			description: [
 				"§7Alguém escondeu uma referência a Typhon por aí,"
 				"§7o titã mais mortal da mitologia grega, numa estrutura"

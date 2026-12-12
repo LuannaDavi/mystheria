@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -80,8 +80,8 @@
 				type: "item"
 			}]
 			title: "Despertar Arcano"
-			x: 0d
-			y: -10d
+			x: 0.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -186,7 +186,7 @@
 			]
 			title: "Primeiros Feitiços"
 			x: -9.5d
-			y: -3d
+			y: -3.0d
 		}
 		{
 			dependencies: ["06E050829D76E12B"]
@@ -230,8 +230,8 @@
 				type: "item"
 			}]
 			title: "Reservatório de Mana"
-			x: -4d
-			y: 1d
+			x: -4.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["2C5D3B67C1EFF1FB"]
@@ -272,8 +272,8 @@
 				type: "item"
 			}]
 			title: "Aprendiz de Feiticeiro"
-			x: -6d
-			y: 8d
+			x: -6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0A49AADF0B80B170"]
@@ -322,8 +322,8 @@
 				}
 			]
 			title: "Familiar Mágico"
-			x: 0d
-			y: 4d
+			x: 0.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["06E92F7AB5A9DA98"]
@@ -378,8 +378,8 @@
 				type: "item"
 			}]
 			title: "Mago Blindado"
-			x: 6d
-			y: 8d
+			x: 6.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["630407020DA1BA41"]
@@ -420,8 +420,8 @@
 				type: "item"
 			}]
 			title: "Arquimago"
-			x: 4d
-			y: 1d
+			x: 4.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["5F7BF09CC2D06605"]
@@ -473,7 +473,7 @@
 			]
 			title: "Torre do Arquimago"
 			x: 9.5d
-			y: -3d
+			y: -3.0d
 		}
 		{
 			dependencies: ["4D00000000000025"]
@@ -527,7 +527,10 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["4D00000000000020", "4D00000000000029"]
+			dependencies: [
+				"4D00000000000020"
+				"4D00000000000029"
+			]
 			description: [
 				"§7O Arquimago Supremo usa magia pra tudo: combate, exploração,"
 				"§7automação e defesa."
@@ -542,13 +545,13 @@
 			id: "4D0000000000005B"
 			rewards: [
 				{
-					id: "E8FFB6A8E03DDC89"
+					id: "3E518F5111B70EEE"
 					item: "relics:magic_mirror"
 					type: "item"
 				}
 				{
 					count: 5
-					id: "F0E82A17623BC797"
+					id: "04AD29888EFD0CC1"
 					item: "ars_nouveau:sourcestone"
 					type: "item"
 				}
@@ -566,28 +569,52 @@
 					type: "item"
 				}
 				{
-					id: "8BC6EA39B7430CFC"
-					item: "ars_nouveau:battlemage_hood"
+					id: "3E08B8A8274DC0C4"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_hood"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "2459CFED2C021073"
-					item: "ars_nouveau:battlemage_robes"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_robes"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "65947AFDEDFC4807"
-					item: "ars_nouveau:battlemage_leggings"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "0DE5C205942BB3DA"
-					item: "ars_nouveau:battlemage_boots"
+					item: {
+						Count: 1
+						id: "ars_nouveau:battlemage_boots"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "§dO Arquimago Supremo"
-			x: 0d
+			x: 0.0d
 			y: -5.5d
 		}
 		{
@@ -640,7 +667,7 @@
 				}
 			]
 			title: "Ritual e Enfeitiçamento"
-			x: -1d
+			x: -1.0d
 			y: -1.5d
 		}
 		{
@@ -702,7 +729,7 @@
 				}
 			]
 			title: "Vestes do Fogo"
-			x: -5d
+			x: -5.0d
 			y: -1.5d
 		}
 		{
@@ -763,7 +790,7 @@
 				}
 			]
 			title: "Vestes da Água"
-			x: -3d
+			x: -3.0d
 			y: 4.5d
 		}
 		{
@@ -825,8 +852,8 @@
 				}
 			]
 			title: "Vestes da Terra"
-			x: 0d
-			y: 2d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["4D00000000000006"]
@@ -887,7 +914,7 @@
 				}
 			]
 			title: "Vestes do Ar"
-			x: 3d
+			x: 3.0d
 			y: 4.5d
 		}
 		{
@@ -931,7 +958,7 @@
 				}
 			]
 			title: "Torres Elementais"
-			x: 5d
+			x: 5.0d
 			y: -1.5d
 		}
 		{
@@ -956,7 +983,7 @@
 				type: "item"
 			}]
 			title: "A Roda do Starbuncle"
-			x: 1d
+			x: 1.0d
 			y: -1.5d
 		}
 	]

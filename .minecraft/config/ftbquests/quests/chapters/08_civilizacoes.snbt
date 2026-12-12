@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 14d
+			x: 0.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["68B8AFCF615C3DAC"]
@@ -134,8 +134,8 @@
 				}
 			]
 			title: "O Primeiro Construtor"
-			x: 7d
-			y: 12d
+			x: 7.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["25873E8214A5575E"]
@@ -190,8 +190,8 @@
 				}
 			]
 			title: "Sustento da Colônia"
-			x: 10d
-			y: 10d
+			x: 10.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["7B0000000000000C"]
@@ -245,8 +245,8 @@
 				}
 			]
 			title: "Guarnição Defensiva"
-			x: 12d
-			y: 7d
+			x: 12.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["7B0000000000000C"]
@@ -340,11 +340,14 @@
 				type: "item"
 			}]
 			title: "Os Anões Trabalham"
-			x: 14d
-			y: 0d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["37231F0634C38A58", "7B00000000000016"]
+			dependencies: [
+				"37231F0634C38A58"
+				"7B00000000000016"
+			]
 			description: [
 				"§7Existe uma guilda de mercadores com sistema de comércio"
 				"§7e progressão de NPCs mercadores espalhados pelo mundo."
@@ -454,8 +457,8 @@
 				type: "advancement"
 			}]
 			title: "Mestre do Comércio"
-			x: 12d
-			y: -7d
+			x: 12.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["435860E18C91530A"]
@@ -500,8 +503,8 @@
 				}
 			]
 			title: "Diplomacia com Aldeões"
-			x: 10d
-			y: -10d
+			x: 10.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["7B00000000000075"]
@@ -565,8 +568,8 @@
 				}
 			]
 			title: "Novas Profissões"
-			x: 7d
-			y: -12d
+			x: 7.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["7B00000000000011"]
@@ -621,7 +624,10 @@
 			y: -13.5d
 		}
 		{
-			dependencies: ["7B00000000000070", "2A2CF950F397906A"]
+			dependencies: [
+				"7B00000000000070"
+				"2A2CF950F397906A"
+			]
 			description: [
 				"§7Uma capital precisa de um Town Hall de nível alto."
 				"§7Quanto mais alto o nível, mais cidadãos sua colônia suporta."
@@ -658,11 +664,14 @@
 				type: "item"
 			}]
 			title: "Capital em Crescimento"
-			x: 0d
-			y: -14d
+			x: 0.0d
+			y: -14.0d
 		}
 		{
-			dependencies: ["33894055DC598AD4", "7B00000000000032"]
+			dependencies: [
+				"33894055DC598AD4"
+				"7B00000000000032"
+			]
 			description: [
 				"§7Dá pra construir estruturas enormes"
 				"§7rapidamente com ferramentas de construção avançadas."
@@ -708,7 +717,10 @@
 			y: -13.5d
 		}
 		{
-			dependencies: ["7B00000000000032", "7B00000000000070"]
+			dependencies: [
+				"7B00000000000032"
+				"7B00000000000070"
+			]
 			description: [
 				"§7Existe um sistema de pesquisa avançado pra colônia."
 				"§7Pesquise tecnologias pra melhorar sua colônia."
@@ -754,11 +766,14 @@
 				}
 			]
 			title: "Pesquisa e Desenvolvimento"
-			x: -7d
-			y: -12d
+			x: -7.0d
+			y: -12.0d
 		}
 		{
-			dependencies: ["7B00000000000016", "7B00000000000011"]
+			dependencies: [
+				"7B00000000000016"
+				"7B00000000000011"
+			]
 			description: [
 				"§7Conecte sua colônia com outras aldeias pela rede de Waystones."
 				"§7O nome de cada região é anunciado ao entrar nela."
@@ -799,8 +814,8 @@
 				type: "item"
 			}]
 			title: "Rede de Rotas"
-			x: -10d
-			y: -10d
+			x: -10.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["3BBB4B9BE11C62D1"]
@@ -846,11 +861,14 @@
 				type: "item"
 			}]
 			title: "Arquitetura da Civilização"
-			x: -12d
-			y: -7d
+			x: -12.0d
+			y: -7.0d
 		}
 		{
-			dependencies: ["7B00000000000070", "7B00000000000032"]
+			dependencies: [
+				"7B00000000000070"
+				"7B00000000000032"
+			]
 			description: [
 				"§7Demorou. Custou recursos. Exigiu planejamento."
 				"§7Mas aqui está — uma civilização funcionando."
@@ -925,7 +943,10 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["7B00000000000032", "2A2CF950F397906A"]
+			dependencies: [
+				"7B00000000000032"
+				"2A2CF950F397906A"
+			]
 			description: [
 				"§7Existem linhas inteiras de móveis que trazem"
 				"§7centenas de móveis para decorar sua colônia e base."
@@ -976,8 +997,8 @@
 				}
 			]
 			title: "Lar com Estilo"
-			x: -14d
-			y: 0d
+			x: -14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7B00000000000075"]
@@ -1085,8 +1106,8 @@
 				}
 			]
 			title: "Guardiões Improvisados"
-			x: -12d
-			y: 7d
+			x: -12.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["7CD61DC3D552B572"]
@@ -1133,8 +1154,8 @@
 				type: "item"
 			}]
 			title: "Aço Anão"
-			x: -10d
-			y: 10d
+			x: -10.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["68B8AFCF615C3DAC"]
@@ -1176,8 +1197,8 @@
 				}
 			]
 			title: "Ferramentas do Arquiteto"
-			x: -7d
-			y: 12d
+			x: -7.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["216CD5E130CD7416"]
@@ -1274,10 +1295,13 @@
 			]
 			title: "Educação e Cura"
 			x: -1.5d
-			y: 7d
+			y: 7.0d
 		}
 		{
-			dependencies: ["7B00000000000032", "2A2CF950F397906A"]
+			dependencies: [
+				"7B00000000000032"
+				"2A2CF950F397906A"
+			]
 			description: [
 				"§7Uma Guard Tower sozinha não seguraria um ataque sério."
 				"§7Quartéis, uma academia de combate, arqueiros e um portão"
@@ -1334,7 +1358,7 @@
 			]
 			title: "Defesa Avançada"
 			x: 1.5d
-			y: 7d
+			y: 7.0d
 		}
 		{
 			dependencies: ["37231F0634C38A58"]
@@ -1392,8 +1416,8 @@
 				}
 			]
 			title: "Produção de Materiais"
-			x: 4d
-			y: 6d
+			x: 4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["33894055DC598AD4"]
@@ -1451,8 +1475,8 @@
 				}
 			]
 			title: "Vida na Colônia"
-			x: 6d
-			y: 4d
+			x: 6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["3BBB4B9BE11C62D1"]
@@ -1510,7 +1534,7 @@
 				}
 			]
 			title: "Artesãos Especializados"
-			x: 7d
+			x: 7.0d
 			y: 1.5d
 		}
 		{
@@ -1561,11 +1585,14 @@
 				}
 			]
 			title: "Fé e Mistério"
-			x: 7d
+			x: 7.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["7B00000000000011", "7B00000000000016"]
+			dependencies: [
+				"7B00000000000011"
+				"7B00000000000016"
+			]
 			description: [
 				"§7Sua colônia pode se estender além do Overworld. Uma mina"
 				"§7no Nether e plantações extras garantem recursos que o"
@@ -1615,8 +1642,8 @@
 				}
 			]
 			title: "Fronteiras Distantes"
-			x: 6d
-			y: -4d
+			x: 6.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["7B00000000000011"]
@@ -1674,8 +1701,8 @@
 				}
 			]
 			title: "Fazenda Animal"
-			x: 4d
-			y: -6d
+			x: 4.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["7B00000000000007"]
@@ -1726,7 +1753,7 @@
 			]
 			title: "Cuidados com o Cavalo"
 			x: 1.5d
-			y: -7d
+			y: -7.0d
 		}
 		{
 			dependencies: ["216CD5E130CD7416"]
@@ -1761,7 +1788,7 @@
 			}]
 			title: "Potrinhos a Caminho"
 			x: -1.5d
-			y: -7d
+			y: -7.0d
 		}
 		{
 			dependencies: ["216CD5E130CD7416"]
@@ -1840,11 +1867,14 @@
 				}
 			]
 			title: "Novas Profissões da Vila"
-			x: -4d
-			y: -6d
+			x: -4.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["7B00000000000016", "2A2CF950F397906A"]
+			dependencies: [
+				"7B00000000000016"
+				"2A2CF950F397906A"
+			]
 			description: [
 				"§7Comerciar com um aldeão é fácil. Comerciar com todas as"
 				"§7profissões novas do mod, incluindo as que vivem no Nether"
@@ -1873,7 +1903,7 @@
 					xp: 750
 				}
 				{
-					id: "A8695C5D50DA249C"
+					id: "4D0C4DA9C13EF4F5"
 					item: "minecraft:clock"
 					type: "item"
 				}
@@ -1913,8 +1943,8 @@
 				}
 			]
 			title: "Mestre do Comércio Global"
-			x: -6d
-			y: -4d
+			x: -6.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["33894055DC598AD4"]
@@ -1977,7 +2007,7 @@
 				}
 			]
 			title: "Mapas e Novos Vilarejos"
-			x: -7d
+			x: -7.0d
 			y: -1.5d
 		}
 		{
@@ -2030,11 +2060,14 @@
 				type: "item"
 			}]
 			title: "Primeiro Recruta"
-			x: -7d
+			x: -7.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["7B00000000000070", "2A2CF950F397906A"]
+			dependencies: [
+				"7B00000000000070"
+				"2A2CF950F397906A"
+			]
 			description: [
 				"§7Um recruta sozinho é guarda-costas. Um exército de"
 				"§7especialistas — arqueiros, cavalaria, escudeiros — é"
@@ -2099,8 +2132,8 @@
 				}
 			]
 			title: "Um Exército Sob seu Comando"
-			x: -6d
-			y: 4d
+			x: -6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["68B8AFCF615C3DAC"]
@@ -2114,10 +2147,10 @@
 				""
 				"§eEncontre os Goblin Traders. A missão só confere se você derrotar um de cada, mas são comerciantes: é opcional."
 			]
-			optional: true
 			hide_until_deps_complete: true
 			icon: "goblintraders:goblin_trader_spawn_egg"
 			id: "127234B0A6D01EE7"
+			optional: true
 			rewards: [
 				{
 					id: "4F0DF857D8EB7E12"
@@ -2166,8 +2199,8 @@
 				}
 			]
 			title: "Pequenos Mercadores Selvagens"
-			x: -4d
-			y: 6d
+			x: -4.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["19A061C5AD23E95D"]
@@ -2200,7 +2233,7 @@
 				type: "item"
 			}]
 			title: "Ferramenta de Zoneamento"
-			x: -5d
+			x: -5.0d
 			y: 7.5d
 		}
 		{
@@ -2264,8 +2297,8 @@
 				type: "item"
 			}]
 			title: "Arsenal do Colono"
-			x: -6d
-			y: 9d
+			x: -6.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["7B0000000000002E"]
@@ -2309,8 +2342,8 @@
 				}
 			]
 			title: "Variantes Regionais de Waystone"
-			x: -9d
-			y: -12d
+			x: -9.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["7B00000000000075"]
@@ -2345,8 +2378,8 @@
 				type: "item"
 			}]
 			title: "Sharestone — A Waystone do Time"
-			x: -11d
-			y: -12d
+			x: -11.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["7B00000000000007"]
@@ -2397,8 +2430,8 @@
 				}
 			]
 			title: "Pedra e Placa de Deformação"
-			x: -9d
-			y: -14d
+			x: -9.0d
+			y: -14.0d
 		}
 		{
 			dependencies: ["3021A9BC86562D48"]
@@ -2430,8 +2463,8 @@
 				type: "item"
 			}]
 			title: "Pergaminhos de Retorno"
-			x: -11d
-			y: -14d
+			x: -11.0d
+			y: -14.0d
 		}
 		{
 			dependencies: ["770260BF83C45A27"]
@@ -2473,8 +2506,8 @@
 				}
 			]
 			title: "Rede de Armazenamento"
-			x: -13d
-			y: -12d
+			x: -13.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["461CD41AA65C9793"]
@@ -2506,11 +2539,14 @@
 				type: "item"
 			}]
 			title: "Terminal de Crafting"
-			x: -13d
-			y: -14d
+			x: -13.0d
+			y: -14.0d
 		}
 		{
-			dependencies: ["7B00000000000016", "7B00000000000011"]
+			dependencies: [
+				"7B00000000000016"
+				"7B00000000000011"
+			]
 			description: [
 				"§7Terminal sem fio: acesso à rede inteira de armazenamento"
 				"§7de qualquer lugar do mapa, sem precisar estar perto de"
@@ -2539,8 +2575,8 @@
 				type: "item"
 			}]
 			title: "Terminal Sem Fio"
-			x: -15d
-			y: -13d
+			x: -15.0d
+			y: -13.0d
 		}
 	]
 	title: "§e§lCivilizações"

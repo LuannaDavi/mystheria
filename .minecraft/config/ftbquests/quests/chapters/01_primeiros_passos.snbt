@@ -25,39 +25,37 @@
 			id: "1A00000000000032"
 			rewards: [
 				{
-					id: "B28B75E5C0156694"
+					id: "542BAC35FD66D82C"
 					item: "travelersbackpack:pickup_upgrade"
 					type: "item"
 				}
 				{
-					id: "C8A8172B7DB787A0"
+					id: "5C24228A3F84C5BD"
 					item: "travelersbackpack:tanks_upgrade"
 					type: "item"
 				}
 				{
 					count: 8
-					id: "E84B2F6FA57443C6"
+					id: "0755285F636BF191"
 					item: "minecraft:bread"
 					type: "item"
 				}
 				{
-					id: "D0DFEBD13254D3E3"
+					id: "19D4CB882B2AAB75"
 					type: "xp"
 					xp: 40
 				}
 			]
 			shape: "diamond"
 			size: 2.5d
-			tasks: [
-				{
-					id: "686AFAFF7FA4D220"
-					item: "travelersbackpack:standard"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "686AFAFF7FA4D220"
+				item: "travelersbackpack:standard"
+				type: "item"
+			}]
 			title: "Bem-vindo ao Mundo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -77,12 +75,12 @@
 				}
 				{
 					count: 8
-					id: "D7E9747CBA52A292"
+					id: "2DC00C3D4DD19A85"
 					item: "comforts:rope_and_nail"
 					type: "item"
 				}
 				{
-					id: "DF1E7064B6FF15B0"
+					id: "026146C87711C0F6"
 					type: "xp"
 					xp: 30
 				}
@@ -90,7 +88,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "B77DC7F61E6D414C"
+					id: "32A9028D47B91697"
 					item: "comforts:sleeping_bag_white"
 					type: "item"
 				}
@@ -101,8 +99,8 @@
 				}
 			]
 			title: "Dormir em Qualquer Lugar"
-			x: 0d
-			y: -5d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			description: [
@@ -118,17 +116,23 @@
 			rewards: [
 				{
 					count: 8
-					id: "EBE0D5393C394CAD"
+					id: "668AB4F4180B5341"
 					item: "camping:marshmallow"
 					type: "item"
 				}
 				{
 					id: "1AC393A3AA63C3F5"
-					item: "camping:multitool"
+					item: {
+						Count: 1
+						id: "camping:multitool"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "8F28C9ED1CECB742"
+					id: "062170F8F6D0F29D"
 					type: "xp"
 					xp: 60
 				}
@@ -136,7 +140,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "E4B1895F9AD61FDA"
+					id: "6F0483512D5169BF"
 					item: "camping:tent_gray"
 					type: "item"
 				}
@@ -147,7 +151,7 @@
 				}
 			]
 			title: "Casa Dobrável"
-			x: 2d
+			x: 2.0d
 			y: -2.5d
 		}
 		{
@@ -165,7 +169,13 @@
 			rewards: [
 				{
 					id: "2ECD87772622FBA3"
-					item: "farmersdelight:skillet"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -175,7 +185,7 @@
 				}
 				{
 					count: 4
-					id: "BF37F93B92403139"
+					id: "471910EBF26DCFA6"
 					item: "farmersdelight:beef_stew"
 					type: "item"
 				}
@@ -188,7 +198,7 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "F0EDBB53A3D1D127"
+					id: "71997203D6D962AD"
 					item: "farmersdelight:cooking_pot"
 					type: "item"
 				}
@@ -264,7 +274,7 @@
 				}
 				{
 					count: 8L
-					id: "BF5B8E31F41E10C7"
+					id: "51C7E4DCD61A584B"
 					item: "farmersdelight:tomato"
 					type: "item"
 				}
@@ -277,7 +287,7 @@
 			]
 			title: "Fazenda de Estação"
 			x: 5.5d
-			y: 3d
+			y: 3.0d
 		}
 		{
 			description: [
@@ -291,7 +301,7 @@
 			rewards: [
 				{
 					count: 2
-					id: "A1C61D29ACF0E903"
+					id: "724E3B993AA0812E"
 					item: "sereneseasons:season_sensor"
 					type: "item"
 				}
@@ -306,7 +316,7 @@
 					type: "item"
 				}
 				{
-					id: "CB0121ADC8811CBD"
+					id: "2C19289D22219F91"
 					type: "xp"
 					xp: 40
 				}
@@ -314,18 +324,18 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "A69E27B2400765D7"
+					id: "38F94FC753778563"
 					item: "sereneseasons:calendar"
 					type: "item"
 				}
 				{
-					id: "AD34734979A724A0"
+					id: "7F2155EC085B27BB"
 					item: "sereneseasons:season_sensor"
 					type: "item"
 				}
 			]
 			title: "As Quatro Estações"
-			x: 3d
+			x: 3.0d
 			y: 3.5d
 		}
 		{
@@ -338,17 +348,35 @@
 				""
 				"§6Dica: §7cada arma tem estilo próprio. Teste todas antes de escolher a favorita."
 			]
-			icon: "epicfight:iron_longsword"
+			icon: {
+				Count: 1
+				id: "epicfight:iron_longsword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "1A0000000000000E"
 			rewards: [
 				{
 					id: "00709590BB72D19F"
-					item: "epicfight:glove"
+					item: {
+						Count: 1
+						id: "epicfight:glove"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "35F05CF3E0F07B5B"
-					item: "epicfight:golden_dagger"
+					item: {
+						Count: 1
+						id: "epicfight:golden_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -361,22 +389,40 @@
 			tasks: [
 				{
 					id: "4FCDC1C98395968E"
-					item: "epicfight:iron_longsword"
+					item: {
+						Count: 1
+						id: "epicfight:iron_longsword"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "A52A1D3FE23F1CBC"
-					item: "epicfight:iron_tachi"
+					id: "53E72F22FB85034B"
+					item: {
+						Count: 1
+						id: "epicfight:iron_tachi"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
 					id: "7880E82AD423861A"
-					item: "simple_weapons:iron_katana"
+					item: {
+						Count: 1
+						id: "simple_weapons:iron_katana"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
 			title: "Estilo de Luta"
-			x: 1d
+			x: 1.0d
 			y: 1.5d
 		}
 		{
@@ -411,19 +457,19 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "A0D79112520F7044"
+					id: "635AF81D719A432B"
 					item: "minecraft:enchanting_table"
 					type: "item"
 				}
 				{
 					advancement: "minecraft:story/enchant_item"
 					criterion: ""
-					id: "9B21219180E9F1E4"
+					id: "5005417C0DEBAD55"
 					type: "advancement"
 				}
 			]
 			title: "Palavras de Poder"
-			x: -1d
+			x: -1.0d
 			y: 1.5d
 		}
 		{
@@ -440,32 +486,30 @@
 			rewards: [
 				{
 					count: 4
-					id: "B01CD530E4F42015"
+					id: "27DAE23E933C4496"
 					item: "irons_spellbooks:arcane_essence"
 					type: "item"
 				}
 				{
 					count: 4
-					id: "991713B41E2F5542"
+					id: "6C547655F0F100DC"
 					item: "irons_spellbooks:common_ink"
 					type: "item"
 				}
 				{
-					id: "E5664449E67BD833"
+					id: "03CBF8484AFE5628"
 					type: "xp"
 					xp: 40
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					id: "7B80F779DFD06160"
-					item: "irons_spellbooks:scroll"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7B80F779DFD06160"
+				item: "irons_spellbooks:scroll"
+				type: "item"
+			}]
 			title: "Primeiras Palavras Arcanas"
-			x: -3d
+			x: -3.0d
 			y: 3.5d
 		}
 		{
@@ -482,13 +526,13 @@
 			rewards: [
 				{
 					count: 8
-					id: "D5F79ECFB644709B"
+					id: "76EB6A290FD50FED"
 					item: "mysticalagriculture:prudentium_essence"
 					type: "item"
 				}
 				{
 					count: 16
-					id: "CC3871A505DB90C7"
+					id: "620EE251EB666407"
 					item: "mysticalagriculture:inferium_essence"
 					type: "item"
 				}
@@ -499,17 +543,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					count: 32L
-					id: "2EDC8FE9D8F67378"
-					item: "mysticalagriculture:inferium_essence"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 32L
+				id: "2EDC8FE9D8F67378"
+				item: "mysticalagriculture:inferium_essence"
+				type: "item"
+			}]
 			title: "Agricultura Mística"
 			x: -5.5d
-			y: 3d
+			y: 3.0d
 		}
 		{
 			description: [
@@ -527,7 +569,7 @@
 			rewards: [
 				{
 					count: 16
-					id: "C7959ECC22A34A3B"
+					id: "0C568F21FB85C091"
 					item: "minecraft:emerald"
 					type: "item"
 				}
@@ -543,14 +585,12 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "minecraft:adventure/trade"
-					criterion: ""
-					id: "CB61A79E808B793D"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "minecraft:adventure/trade"
+				criterion: ""
+				id: "5F45D9C7C0BAB2C2"
+				type: "advancement"
+			}]
 			title: "Aldeões com Nome"
 			x: -3.5d
 			y: 0.5d
@@ -574,18 +614,24 @@
 			id: "1A00000000000060"
 			rewards: [
 				{
-					id: "EE36B398AD6DAAEE"
+					id: "3C6E55CFB95520E2"
 					item: "waystones:waystone"
 					type: "item"
 				}
 				{
 					count: 4
 					id: "2606310AC5104E4E"
-					item: "waystones:warp_stone"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "A45B29EF133042C6"
+					id: "398ACEBE3DB0CE89"
 					item: "artifacts:running_shoes"
 					type: "item"
 				}
@@ -596,17 +642,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					consume_items: true
-					count: 3L
-					id: "F69A433D58E582C3"
-					item: "minecraft:bread"
-					type: "item"
-				}
-			]
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "290FE320374E44D9"
+				item: "minecraft:bread"
+				type: "item"
+			}]
 			title: "O Mundo é Seu"
-			x: -2d
+			x: -2.0d
 			y: -2.5d
 		}
 	]

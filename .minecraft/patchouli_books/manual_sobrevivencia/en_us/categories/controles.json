@@ -1,6 +1,0 @@
-{
-  "name": "Controles",
-  "description": "Teclas de cada mod, na ordem em que aparecem no jogo. Mostram a tecla que você configurou.",
-  "icon": "minecraft:lever",
-  "sortnum": 8
-}

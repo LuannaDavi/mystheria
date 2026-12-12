@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2CD27B3D08B629F3"]
@@ -73,8 +73,8 @@
 				type: "item"
 			}]
 			title: "Hora do Descanso"
-			x: 0d
-			y: -14d
+			x: 0.0d
+			y: -14.0d
 		}
 		{
 			dependencies: ["7EBCBF9DA1AEDAE1"]
@@ -161,8 +161,8 @@
 				}
 			]
 			title: "DJ da Base"
-			x: -12d
-			y: -7d
+			x: -12.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["7EEB8A1EC9332A30"]
@@ -210,8 +210,8 @@
 				type: "item"
 			}]
 			title: "Ahoy, Pirata!"
-			x: -14d
-			y: 0d
+			x: -14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7EBCBF9DA1AEDAE1"]
@@ -287,8 +287,8 @@
 				type: "item"
 			}]
 			title: "Visitante Inesperado"
-			x: -12d
-			y: 7d
+			x: -12.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["29E2D72F3BAE639C"]
@@ -365,8 +365,8 @@
 				value: 1L
 			}]
 			title: "Jardineiro e seus Amigos"
-			x: -7d
-			y: 12d
+			x: -7.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["136FD511E7699429"]
@@ -446,11 +446,14 @@
 				type: "item"
 			}]
 			title: "A Mala Fiel"
-			x: 0d
-			y: 14d
+			x: 0.0d
+			y: 14.0d
 		}
 		{
-			dependencies: ["67B25AFA29F5AF94", "473CEB784BA320A4"]
+			dependencies: [
+				"67B25AFA29F5AF94"
+				"473CEB784BA320A4"
+			]
 			description: [
 				"§7Os efeitos de poção ficaram bem mais visuais —"
 				"§7partículas, brilhos e detalhes que tornam a alquimia viva."
@@ -556,7 +559,13 @@
 				{
 					count: 2
 					id: "0BF5C141B676E215"
-					item: "waystones:warp_stone"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -582,8 +591,8 @@
 				type: "item"
 			}]
 			title: "Vida no Campo"
-			x: 7d
-			y: 12d
+			x: 7.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["79BD7C0D69F74793"]
@@ -645,7 +654,10 @@
 			y: 6.5d
 		}
 		{
-			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
+			dependencies: [
+				"31137341E70CD260"
+				"3A6D68B9DF6D4FC8"
+			]
 			description: [
 				"§8§o..."
 				""
@@ -693,11 +705,14 @@
 				type: "item"
 			}]
 			title: "§8§o???"
-			x: 12d
-			y: 7d
+			x: 12.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["730F3AE8E817FAF2", "13C33B7E6B04043A"]
+			dependencies: [
+				"730F3AE8E817FAF2"
+				"13C33B7E6B04043A"
+			]
 			description: [
 				"§7Todo grande capitão começou pequeno. Do Raft improvisado"
 				"§7até o War Cutter, um navio de guerra de verdade, cada"
@@ -754,7 +769,10 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
+			dependencies: [
+				"3A6D68B9DF6D4FC8"
+				"31137341E70CD260"
+			]
 			description: [
 				"§7Comandar seu próprio navio é uma coisa. Virar pirata de"
 				"§7verdade, tomar um navio de guerra alheio, manter tudo"
@@ -789,7 +807,7 @@
 					xp: 1100
 				}
 				{
-					id: "C1A65DD42158FCC0"
+					id: "62D770ED972A8126"
 					item: {
 						Count: 1
 						id: "minecraft:enchanted_book"
@@ -844,8 +862,8 @@
 				}
 			]
 			title: "Vida de Pirata"
-			x: 14d
-			y: 0d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["29E2D72F3BAE639C"]
@@ -930,8 +948,8 @@
 				type: "advancement"
 			}]
 			title: "Presente pro Pântano"
-			x: 12d
-			y: -7d
+			x: 12.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["08BE5A6574363E3A"]
@@ -1032,8 +1050,8 @@
 				}
 			]
 			title: "Flora Nova do Pântano"
-			x: 7d
-			y: -12d
+			x: 7.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["7EBCBF9DA1AEDAE1"]
@@ -1124,7 +1142,7 @@
 				type: "item"
 			}]
 			title: "Visitante Indesejado"
-			x: 0d
+			x: 0.0d
 			y: -7.5d
 		}
 		{
@@ -1171,11 +1189,14 @@
 				type: "structure"
 			}]
 			title: "O Natal Perdido"
-			x: -4d
+			x: -4.0d
 			y: -6.5d
 		}
 		{
-			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
+			dependencies: [
+				"3A6D68B9DF6D4FC8"
+				"31137341E70CD260"
+			]
 			description: [
 				"§7Dá pra acelerar o tempo dentro de uma área específica."
 				"§7Com ele, suas fazendas crescem muito mais rápido —"
@@ -1226,7 +1247,10 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
+			dependencies: [
+				"31137341E70CD260"
+				"3A6D68B9DF6D4FC8"
+			]
 			description: [
 				"§7Sua fábrica é incrível — mas para de funcionar quando"
 				"§7você se afasta e os chunks descarregam."
@@ -1268,7 +1292,7 @@
 				type: "item"
 			}]
 			title: "A Fábrica que Nunca Dorme"
-			x: -5d
+			x: -5.0d
 			y: -1.5d
 		}
 		{
@@ -1355,7 +1379,7 @@
 				}
 			]
 			title: "Quark: Ferramentas Sensatas"
-			x: -4d
+			x: -4.0d
 			y: 6.5d
 		}
 		{
@@ -1443,11 +1467,14 @@
 				}
 			]
 			title: "Aço Buddysteel"
-			x: 5d
+			x: 5.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["26F2182093830004", "343C1D58BA4D3C2D"]
+			dependencies: [
+				"26F2182093830004"
+				"343C1D58BA4D3C2D"
+			]
 			description: [
 				"§7O Power Meter transforma buddysteel comum em algo mais forte,"
 				"§7consumindo luminis e zylex no processo. É upgrade de verdade,"
@@ -1476,11 +1503,14 @@
 				type: "item"
 			}]
 			title: "Carregando o Poder"
-			x: 5d
+			x: 5.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["31137341E70CD260", "3A6D68B9DF6D4FC8"]
+			dependencies: [
+				"31137341E70CD260"
+				"3A6D68B9DF6D4FC8"
+			]
 			description: [
 				"§7Crimson luminis e void zylex são versões raras dos minérios"
 				"§7comuns — e são o preço pra alcançar o topo absoluto da"
@@ -1553,14 +1583,12 @@
 				}
 			]
 			title: "Guardando a Coleção"
-			x: 4d
+			x: 4.0d
 			y: -6.5d
 		}
 		{
 			dependencies: ["5C7E0264DEE2D9F2"]
-			description: [
-				"Crie uma Fornalha de Cobre, uma de Prata e uma de Ouro. Cada tier funde mais rápido e economiza combustível; as de Diamante e Esmeralda ficam na missão seguinte."
-			]
+			description: ["Crie uma Fornalha de Cobre, uma de Prata e uma de Ouro. Cada tier funde mais rápido e economiza combustível; as de Diamante e Esmeralda ficam na missão seguinte."]
 			hide_until_deps_complete: true
 			icon: "ironfurnaces:copper_furnace"
 			id: "67B25AFA29F5AF94"
@@ -1596,8 +1624,8 @@
 				}
 			]
 			title: "Fornalhas de Metal Precioso"
-			x: -3d
-			y: 12d
+			x: -3.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["3A6D68B9DF6D4FC8"]
@@ -1635,11 +1663,14 @@
 				}
 			]
 			title: "Fornalhas de Gema"
-			x: -1d
-			y: 12d
+			x: -1.0d
+			y: 12.0d
 		}
 		{
-			dependencies: ["3A6D68B9DF6D4FC8", "51120A04316AA54A"]
+			dependencies: [
+				"3A6D68B9DF6D4FC8"
+				"51120A04316AA54A"
+			]
 			description: [
 				"§7Obsidiana resiste ao calor absurdo. Cristal focaliza o"
 				"§7calor num ponto só. Juntas, praticamente derretem"
@@ -1675,11 +1706,14 @@
 				}
 			]
 			title: "Fornalhas de Obsidiana e Cristal"
-			x: 1d
-			y: 12d
+			x: 1.0d
+			y: 12.0d
 		}
 		{
-			dependencies: ["3A6D68B9DF6D4FC8", "31137341E70CD260"]
+			dependencies: [
+				"3A6D68B9DF6D4FC8"
+				"31137341E70CD260"
+			]
 			description: [
 				"§7O topo absoluto da linha. Nada funde mais rápido, nada"
 				"§7economiza mais combustível — só falta ela cozinhar sozinha."
@@ -1713,8 +1747,8 @@
 				type: "item"
 			}]
 			title: "A Fornalha Suprema"
-			x: 3d
-			y: 12d
+			x: 3.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["398B19298CE0792E"]
@@ -1761,8 +1795,8 @@
 				}
 			]
 			title: "Augments de Fornalha"
-			x: -2d
-			y: 14d
+			x: -2.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["144A5332E5639DAC"]
@@ -1794,8 +1828,8 @@
 				type: "item"
 			}]
 			title: "Aquecedor Portátil"
-			x: 2d
-			y: 14d
+			x: 2.0d
+			y: 14.0d
 		}
 	]
 	title: "§6§lExtras"

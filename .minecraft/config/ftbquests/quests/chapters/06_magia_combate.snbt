@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -70,8 +70,8 @@
 				type: "item"
 			}]
 			title: "Arquétipo Mágico"
-			x: 2d
-			y: 0d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -124,7 +124,7 @@
 			]
 			title: "Segundo Grau"
 			x: 4.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["25044E0CCB54F0B9"]
@@ -176,7 +176,7 @@
 			]
 			title: "Mestre de Múltiplas Escolas"
 			x: 6.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7AF8D83397895DEA"]
@@ -230,7 +230,7 @@
 			]
 			title: "Magia Celestial"
 			x: 8.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["51914A33EF674D78"]
@@ -265,8 +265,8 @@
 				type: "item"
 			}]
 			title: "Maestria nas Artes"
-			x: 11d
-			y: 0d
+			x: 11.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["30AD12B86D097D1F"]
@@ -313,8 +313,8 @@
 				}
 			]
 			title: "Caçador de Relíquias"
-			x: 13d
-			y: 0d
+			x: 13.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0F661DE87FAB8E45"]
@@ -334,18 +334,18 @@
 			rewards: [
 				{
 					count: 3
-					id: "DEF87B257CAEEF89"
+					id: "6803B2E086E78352"
 					item: "mekanism:alloy_infused"
 					type: "item"
 				}
 				{
 					count: 2
-					id: "F77F235A66082B2B"
+					id: "6135CDF23FEC2C33"
 					item: "minecraft:golden_apple"
 					type: "item"
 				}
 				{
-					id: "D683623AEE68D67E"
+					id: "02ECAF647E9603F2"
 					type: "xp"
 					xp: 500
 				}
@@ -355,22 +355,25 @@
 				{
 					advancement: "artifacts:amateur_archaeologist"
 					criterion: ""
-					id: "D8A77F005D2DA270"
+					id: "5404E4329F228C5D"
 					type: "advancement"
 				}
 				{
 					advancement: "artifacts:chest_slayer"
 					criterion: ""
-					id: "B787CF76B217894E"
+					id: "113BCA1E44FA9C1A"
 					type: "advancement"
 				}
 			]
 			title: "Arqueólogo Amador"
-			x: -2d
-			y: 0d
+			x: -2.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["4D00000000000049", "5090DF98972CA3FF"]
+			dependencies: [
+				"4D00000000000049"
+				"5090DF98972CA3FF"
+			]
 			description: [
 				"§7As luas viraram eventos de verdade no céu."
 				"§7Durante a §cLua de Sangue§7, os mobs ficam mais fortes,"
@@ -415,10 +418,13 @@
 			}]
 			title: "Lua de Sangue"
 			x: -4.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["4D0000000000003F", "5090DF98972CA3FF"]
+			dependencies: [
+				"4D0000000000003F"
+				"5090DF98972CA3FF"
+			]
 			description: [
 				"§7A fusão entre magia e tecnologia é rara, mas poderosa."
 				"§7O §ePlenty of Golems §7deixa você criar golems temáticos"
@@ -458,7 +464,7 @@
 			}]
 			title: "Criador de Golems"
 			x: -6.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4D00000000000017"]
@@ -510,7 +516,7 @@
 			}]
 			title: "Armadura Celestial"
 			x: -8.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4D00000000000090"]
@@ -562,8 +568,8 @@
 				type: "advancement"
 			}]
 			title: "Frostbound"
-			x: -11d
-			y: 0d
+			x: -11.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4D0000000000003B"]
@@ -610,8 +616,8 @@
 				type: "advancement"
 			}]
 			title: "Solaris"
-			x: -13d
-			y: 0d
+			x: -13.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4D0000000000001B"]
@@ -661,7 +667,7 @@
 				type: "advancement"
 			}]
 			title: "Aquaflora"
-			x: 0d
+			x: 0.0d
 			y: 2.5d
 		}
 		{
@@ -709,8 +715,8 @@
 				type: "advancement"
 			}]
 			title: "Breezebreaker"
-			x: 0d
-			y: 5d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["32B776698697A5FD"]
@@ -757,11 +763,14 @@
 				type: "advancement"
 			}]
 			title: "Crescentia"
-			x: 0d
-			y: 8d
+			x: 0.0d
+			y: 8.0d
 		}
 		{
-			dependencies: ["4D0000000000003F", "5090DF98972CA3FF"]
+			dependencies: [
+				"4D0000000000003F"
+				"5090DF98972CA3FF"
+			]
 			description: [
 				"§7§eKeres §7é a lâmina mais sombria dessa coleção — ela se"
 				"§7alimenta de sangue. Suas habilidades ignoram armadura"
@@ -810,7 +819,7 @@
 				type: "advancement"
 			}]
 			title: "§4§lKeres"
-			x: 0d
+			x: 0.0d
 			y: 10.5d
 		}
 		{
@@ -859,11 +868,14 @@
 				type: "advancement"
 			}]
 			title: "Poltergeist"
-			x: 0d
-			y: 13d
+			x: 0.0d
+			y: 13.0d
 		}
 		{
-			dependencies: ["4D00000000000049", "5090DF98972CA3FF"]
+			dependencies: [
+				"4D00000000000049"
+				"5090DF98972CA3FF"
+			]
 			description: [
 				"§7§eRainfall Serenity §7não é uma espada — é um arco. Ao"
 				"§7soltar totalmente carregado, dispara um laser que atravessa"
@@ -908,11 +920,14 @@
 				type: "advancement"
 			}]
 			title: "§b§lRainfall Serenity"
-			x: 0d
+			x: 0.0d
 			y: -2.5d
 		}
 		{
-			dependencies: ["5090DF98972CA3FF", "4D0000000000003F"]
+			dependencies: [
+				"5090DF98972CA3FF"
+				"4D0000000000003F"
+			]
 			description: [
 				"§7Acima do Celestial existe o §eSupernal §7— fusão de Celestial"
 				"§7Netherite com os núcleos mais raros do mod. É o material"
@@ -948,8 +963,8 @@
 				type: "advancement"
 			}]
 			title: "O Poder Supernal"
-			x: 0d
-			y: -5d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0138F0FE80024B05"]
@@ -994,7 +1009,7 @@
 				}
 			]
 			title: "Feitiçaria a Serviço da Colônia"
-			x: 0d
+			x: 0.0d
 			y: -10.5d
 		}
 		{
@@ -1070,17 +1085,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					count: 15L
-					id: "01B45F244B538F33"
-					item: "minecraft:bookshelf"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 15L
+				id: "01B45F244B538F33"
+				item: "minecraft:bookshelf"
+				type: "item"
+			}]
 			title: "Biblioteca Viva"
-			x: 0d
-			y: -13d
+			x: 0.0d
+			y: -13.0d
 		}
 	]
 	title: "§c§lMagia de Batalha"

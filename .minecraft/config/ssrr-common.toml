@@ -1,0 +1,4 @@
+#How far would ssrr entities render? (server-side)
+#Range: 64 ~ 4096
+ringRenderDistance = 256
+

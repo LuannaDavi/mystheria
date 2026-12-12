@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:pet",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "domesticationinnovation:fireproof",
+    "swem:galaxy_coat",
+    "endlessbiomes:vwooping"
+  ]
+}

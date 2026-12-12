@@ -1,0 +1,31 @@
+
+#Dragon growth settings.
+#드래곤 성장 관련 설정
+[growth]
+	#Growth progress required for stage 0 -> 1.
+	#스테이지 0->1 성장에 필요한 진행치
+	#Range: > 1
+	stage1Threshold = 3600
+	#Growth progress required for stage 1 -> 2.
+	#스테이지 1->2 성장에 필요한 진행치
+	#Range: > 1
+	stage2Threshold = 6000
+	#Growth progress required for stage 2 -> 3.
+	#스테이지 2->3 성장에 필요한 진행치
+	#Range: > 1
+	stage3Threshold = 12000
+
+#Stage 3 (Titan Wing) riding buff.
+#스테이지 3(Titan Wing) 드래곤 탑승 버프
+[stage3buff]
+	#Whether to grant a buff while riding a stage 3 dragon.
+	#스테이지 3 드래곤 탑승 중 버프 지급 여부
+	enableStage3Buff = true
+	#Registry name of the potion effect to grant (e.g. minecraft:resistance).
+	#지급할 물약 효과의 레지스트리 이름 (예: minecraft:resistance)
+	stage3BuffEffect = "minecraft:resistance"
+	#Effect amplifier level (0 = level 1, 1 = level 2, ...).
+	#물약 효과 증폭 레벨 (0 = 1레벨, 1 = 2레벨 ...)
+	#Range: 0 ~ 4
+	stage3BuffAmplifier = 0
+

@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: -2d
-			y: 9d
+			x: -2.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3D042849742B1820"]
@@ -77,10 +77,13 @@
 			}]
 			title: "O Prato Duvidoso"
 			x: 1.5d
-			y: 9d
+			y: 9.0d
 		}
 		{
-			dependencies: ["5BDFFFEB3C43FF34", "6F47A8A51B06C6F4"]
+			dependencies: [
+				"5BDFFFEB3C43FF34"
+				"6F47A8A51B06C6F4"
+			]
 			description: [
 				"§7Cinco mods de comida coexistem neste modpack."
 				"§7Isso é, objetivamente, demais. E está ótimo assim."
@@ -129,7 +132,7 @@
 				type: "item"
 			}]
 			title: "Receita Duvidosa"
-			x: 5d
+			x: 5.0d
 			y: 7.5d
 		}
 		{
@@ -170,8 +173,8 @@
 				}
 			]
 			title: "Sabor Brasileiro"
-			x: 7d
-			y: 6d
+			x: 7.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["6FF849C911BA222A"]
@@ -211,7 +214,7 @@
 				}
 			]
 			title: "Charme da Fazenda"
-			x: 8d
+			x: 8.0d
 			y: 3.5d
 		}
 		{
@@ -252,7 +255,7 @@
 				}
 			]
 			title: "Padaria Completa"
-			x: 9d
+			x: 9.0d
 			y: 1.5d
 		}
 		{
@@ -294,7 +297,7 @@
 				}
 			]
 			title: "Colmeia de Luxo"
-			x: 9d
+			x: 9.0d
 			y: -1.5d
 		}
 		{
@@ -335,7 +338,7 @@
 				}
 			]
 			title: "Culinária do Fim"
-			x: 8d
+			x: 8.0d
 			y: -3.5d
 		}
 		{
@@ -388,8 +391,8 @@
 				}
 			]
 			title: "Doceria Create"
-			x: 7d
-			y: -6d
+			x: 7.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["5E20D2D8C4E1A5BF"]
@@ -429,7 +432,7 @@
 				}
 			]
 			title: "Boteco Mineiro"
-			x: 5d
+			x: 5.0d
 			y: -7.5d
 		}
 		{
@@ -511,8 +514,8 @@
 				}
 			]
 			title: "Café da Padaria"
-			x: 0d
-			y: -9d
+			x: 0.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["3FBE9CC4C01BA614"]
@@ -627,7 +630,7 @@
 				}
 			]
 			title: "Sopas e Guisados"
-			x: -5d
+			x: -5.0d
 			y: -7.5d
 		}
 		{
@@ -684,8 +687,8 @@
 				}
 			]
 			title: "Doces da Fazenda"
-			x: -7d
-			y: -6d
+			x: -7.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["4FD422DC83B80014"]
@@ -751,11 +754,14 @@
 				}
 			]
 			title: "Utensílios do Chef"
-			x: -8d
+			x: -8.0d
 			y: -3.5d
 		}
 		{
-			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
+			dependencies: [
+				"6F47A8A51B06C6F4"
+				"603E157912D0953A"
+			]
 			description: [
 				"§7Feijoada, moqueca, coxinha e pão de queijo — os pratos"
 				"§7mais icônicos da culinária brasileira, todos num prato só."
@@ -812,11 +818,14 @@
 				}
 			]
 			title: "§2§lComida di Boteco"
-			x: -9d
+			x: -9.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["3FBE9CC4C01BA614", "603E157912D0953A"]
+			dependencies: [
+				"3FBE9CC4C01BA614"
+				"603E157912D0953A"
+			]
 			description: [
 				"§7Nem só de prato principal vive o Brasil — tem angu,"
 				"§7couscous, salpicão e broa completando a mesa."
@@ -869,11 +878,14 @@
 				}
 			]
 			title: "Sabores do Interior"
-			x: -9d
+			x: -9.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
+			dependencies: [
+				"6F47A8A51B06C6F4"
+				"603E157912D0953A"
+			]
 			description: [
 				"§7A padaria tem muito mais que pão — pudim, quiche, torta"
 				"§7linzer e um bolo de chocolate à altura de qualquer confeiteiro."
@@ -926,11 +938,14 @@
 				}
 			]
 			title: "Confeitaria Fina"
-			x: -8d
-			y: 4d
+			x: -8.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["603E157912D0953A", "6F47A8A51B06C6F4"]
+			dependencies: [
+				"603E157912D0953A"
+				"6F47A8A51B06C6F4"
+			]
 			description: [
 				"§7Isso prova que peixe pode ser alta"
 				"§7gastronomia: da chorba húngara ao clássico fish and chips."
@@ -984,11 +999,14 @@
 				}
 			]
 			title: "Banquete do Mar"
-			x: -7d
-			y: 6d
+			x: -7.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["6F47A8A51B06C6F4", "603E157912D0953A"]
+			dependencies: [
+				"6F47A8A51B06C6F4"
+				"603E157912D0953A"
+			]
 			description: [
 				"§7O End também tem sua própria culinária estranhamente"
 				"§7sofisticada — paella de ender, filé de shulker e um curry"
@@ -1116,7 +1134,7 @@
 				}
 			]
 			title: "Chocolate em Três Sabores"
-			x: -9d
+			x: -9.0d
 			y: 6.5d
 		}
 		{
@@ -1169,7 +1187,7 @@
 				}
 			]
 			title: "Doces de Natal"
-			x: -11d
+			x: -11.0d
 			y: 6.5d
 		}
 		{
@@ -1203,7 +1221,7 @@
 				type: "item"
 			}]
 			title: "Marshmallow Glaceado"
-			x: -13d
+			x: -13.0d
 			y: 6.5d
 		}
 		{
@@ -1251,8 +1269,8 @@
 				}
 			]
 			title: "Garrafas de Captura"
-			x: -11d
-			y: 2d
+			x: -11.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3D042849742B1820"]
@@ -1296,8 +1314,8 @@
 				}
 			]
 			title: "Tudo com Mel"
-			x: -11d
-			y: 4d
+			x: -11.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["236FEC6BEAF7367A"]
@@ -1329,8 +1347,8 @@
 				type: "item"
 			}]
 			title: "Mel Cristalizado"
-			x: -13d
-			y: 4d
+			x: -13.0d
+			y: 4.0d
 		}
 	]
 	title: "§6§lCulinária do Mundo"

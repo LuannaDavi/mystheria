@@ -1,0 +1,138 @@
+// Expanded Enchantments - server config.
+// Changes take effect after a restart. In singleplayer this file is used by the built-in server.
+// Lines starting with // are explanations and are rewritten on every start.
+{
+  // Curse of Respawn
+  "curseOfRespawn": {
+    // true: name-tagged monsters can also be brought back by Curse of Respawn. Default: false
+    "allowNamedMobRespawn": false
+  },
+  // Vein Miner
+  "veinMiner": {
+    // How far (in blocks) from the mined ore the vein may reach. Default: 6
+    "radius": 6,
+    // Most ore blocks mined at once - a safety limit against lag. Default: 64
+    "maxBlocks": 64
+  },
+  // Forrester
+  "forrester": {
+    // How far (in blocks) from the chopped log the tree may reach. Default: 10
+    "radius": 10,
+    // Most logs felled at once - a safety limit against lag. Default: 96
+    "maxBlocks": 96,
+    // Leaves that must be nearby before logs count as a natural tree. Protects old log builds. Default: 5
+    "requiredNearbyLeaves": 5
+  },
+  // Anvil
+  "anvil": {
+    // true: the anvil never shows "Too Expensive!". false: vanilla behavior. Default: true
+    "removeTooExpensive": true,
+    // Highest level cost of an anvil action while removeTooExpensive is true. Default: 30
+    "maxLevelCost": 30
+  },
+  // Loot
+  "loot": {
+    // true: structure chests can hold an extra book that fits them (Elytra books in End Cities,
+    // fishing books in shipwrecks, mining books in mineshafts, curses in dungeons ...). Default: true
+    "themedChestBooks": true
+  },
+  // Switch each enchantment and curse on (true) or off (false).
+  // Switched off, it has no effect and no longer appears at the enchanting table or in loot.
+  // Items that already carry it keep it and work again once it is switched back on.
+  "enchantments": {
+    // Vampirism: chance to heal yourself when hitting an enemy. Default: true
+    "vampirismus": true,
+    // Tanker: extra maximum health from armor. Default: true
+    "tanker": true,
+    // Stronger: shield can knock back axe attackers. Default: true
+    "stronger": true,
+    // Sprinter: more movement speed from boots. Default: true
+    "sprinter": true,
+    // Jumper: higher jumps from boots. Default: true
+    "jumper": true,
+    // Autosmelt: mined raw ores drop as ingots. Default: true
+    "autosmelt": true,
+    // Wisdom: more XP from experience orbs. Default: true
+    "wisdom": true,
+    // Winging: opens the Elytra automatically while falling. Default: true
+    "winging": true,
+    // Strong Wings: protection for the Elytra. Default: true
+    "strongWings": true,
+    // Deeply Rooted: less knockback. Default: true
+    "deeplyRooted": true,
+    // Shocker: mace hits can stun nearby players and monsters. Default: true
+    "shocker": true,
+    // Poisoning: spear hits can poison the target. Default: true
+    "poisoning": true,
+    // Curse of Permeability: every fourth blocked hit passes through the shield. Default: true
+    "permeable": true,
+    // Curse of the Horde: monsters notice and target you from farther away. Default: true
+    "horde": true,
+    // Curse of Respawn: killed monsters can come back. Default: true
+    "respawn": true,
+    // Curse of Scream: random scary sounds. Default: true
+    "scream": true,
+    // Curse of Sinking: you can hardly swim up. Default: true
+    "sinking": true,
+    // Glowing: the helmet lights up your surroundings. Default: true
+    "glowing": true,
+    // Vein Miner: mines a whole ore vein. Default: true
+    "veinMiner": true,
+    // Curse of Burning Arrow: burning arrows set wood on fire. Default: true
+    "burningArrow": true,
+    // Forrester: fells whole natural trees. Default: true
+    "forrester": true,
+    // Stone Skin: extra protection value and armor points. Default: true
+    "stoneSkin": true,
+    // Heavy Impact: axe and mace hits can knock back and slow. Default: true
+    "heavyImpact": true,
+    // Magnetic: pulls nearby items and XP orbs to you (players toggle it with a key). Default: true
+    "magnetic": true,
+    // Curse of Exhaustion: moving makes you hungry. Default: true
+    "exhaustion": true,
+    // Reaper: bonus XP from killed monsters. Default: true
+    "reaper": true,
+    // Last Stand: Resistance when your health gets low. Default: true
+    "lastStand": true,
+    // Agility: more movement speed from boots. Optional enchantment: off by default because it duplicates another one. While off, it does not appear at the enchanting table or in loot. Same effect as Sprinter. Default: false
+    "agility": false,
+    // Swift Strike: faster attack recharge. Default: true
+    "swiftStrike": true,
+    // Attacker: faster attack recharge. Optional enchantment: off by default because it duplicates another one. While off, it does not appear at the enchanting table or in loot. Same effect as Swift Strike. Default: false
+    "attacker": false,
+    // Runner: more movement speed from boots. Optional enchantment: off by default because it duplicates another one. While off, it does not appear at the enchanting table or in loot. Same effect as Sprinter. Default: false
+    "runner": false,
+    // Arrow Storm: bows and crossbows can fire extra arrows. Default: true
+    "arrowStorm": true,
+    // Guardian Angel: saves you from death once every 45 minutes. Default: true
+    "guardianAngel": true,
+    // Night Hunter: more damage against monsters at night. Default: true
+    "nightHunter": true,
+    // Strong Fish: fishing can pull up hostile water creatures that carry a double catch. Default: true
+    "strongFish": true,
+    // Shoal: extra fish per catch. Default: true
+    "shoal": true,
+    // Blessed Catch: fished-up gear comes out enchanted. Default: true
+    "blessedCatch": true,
+    // Harpoon: the hook hurts and pulls harder. Default: true
+    "harpoon": true,
+    // Curse of the Frayed Line: catches can tear loose, the rod wears out faster. Default: true
+    "frayedLine": true,
+    // Harvest: the hoe reaps and replants ripe crops around you. Default: true
+    "harvest": true,
+    // Excavation: the shovel digs a 3x3 area. Default: true
+    "excavation": true,
+    // Execution: more damage against targets below 30% health. Default: true
+    "execution": true,
+    // Skewer: a spear charge pins the target in place. Default: true
+    "skewer": true,
+    // Reflect: the shield can send blocked arrows and tridents back. Default: true
+    "reflect": true,
+    // Updraft: rockets last longer while gliding. Default: true
+    "updraft": true,
+    // Curse of Fragility: the item wears out twice as fast. Default: true
+    "fragility": true,
+    // Curse of Butterfingers: you may drop your weapon when an enemy hits you. Default: true
+    "butterfingers": true
+  }
+}

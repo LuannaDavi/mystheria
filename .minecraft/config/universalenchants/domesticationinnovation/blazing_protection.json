@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:pet",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "domesticationinnovation:frost_fang",
+    "domesticationinnovation:disc_jockey",
+    "domesticationinnovation:deflection",
+    "swem:galaxy_coat",
+    "endlessbiomes:vwooping",
+    "domesticationinnovation:shadow_hands",
+    "domesticationinnovation:amphibious",
+    "domesticationinnovation:immunity_frame"
+  ]
+}

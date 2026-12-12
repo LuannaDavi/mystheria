@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:vanishable",
+    "mna:bound_charm",
+    "supplementaries:key",
+    "$minecraft:universal_enchants_horse_armor"
+  ],
+  "incompatible": [
+    "l2complements:soul_bound",
+    "swem:galaxy_coat"
+  ]
+}

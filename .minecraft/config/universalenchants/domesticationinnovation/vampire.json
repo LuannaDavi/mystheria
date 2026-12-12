@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:pet",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "domesticationinnovation:magnetic",
+    "domesticationinnovation:gluttonous",
+    "domesticationinnovation:healing_aura",
+    "swem:galaxy_coat",
+    "endlessbiomes:vwooping",
+    "domesticationinnovation:health_siphon"
+  ]
+}

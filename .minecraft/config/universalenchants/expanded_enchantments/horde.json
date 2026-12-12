@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor",
+    "lost_aether_content:swetty_mask",
+    "apotheosis:boots_tome",
+    "apotheosis:chestplate_tome",
+    "apotheosis:helmet_tome",
+    "apotheosis:leggings_tome"
+  ],
+  "incompatible": [
+    "swem:galaxy_coat"
+  ]
+}

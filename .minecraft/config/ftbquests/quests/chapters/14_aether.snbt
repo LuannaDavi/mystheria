@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 12d
+			x: 0.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["0F937D7B23367E19"]
@@ -82,8 +82,8 @@
 				type: "advancement"
 			}]
 			title: "Paraíso Celestial"
-			x: 0d
-			y: -7d
+			x: 0.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["09C6F96B9AAC8117"]
@@ -139,11 +139,14 @@
 				type: "advancement"
 			}]
 			title: "O Espírito do Sol"
-			x: 6d
-			y: 3d
+			x: 6.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["08D0000000000301", "0000AE0000000003"]
+			dependencies: [
+				"08D0000000000301"
+				"0000AE0000000003"
+			]
 			description: [
 				"§7No topo das dungeons douradas do Aether"
 				"§7existe uma sala que poucos chegam a ver."
@@ -199,8 +202,8 @@
 				type: "advancement"
 			}]
 			title: "A Rainha das Valquírias"
-			x: -2d
-			y: -4d
+			x: -2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["527E5085D4D9ED18"]
@@ -248,8 +251,8 @@
 				type: "advancement"
 			}]
 			title: "A Masmorra de Bronze"
-			x: -4d
-			y: 9d
+			x: -4.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0000AE0000000003"]
@@ -296,8 +299,8 @@
 				type: "advancement"
 			}]
 			title: "O Minério que Voa"
-			x: 0d
-			y: 9d
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["325567EB0E986326"]
@@ -350,8 +353,8 @@
 				}
 			]
 			title: "Recursos do Aether"
-			x: -12d
-			y: 9d
+			x: -12.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["325567EB0E986326"]
@@ -388,8 +391,8 @@
 				type: "advancement"
 			}]
 			title: "Criaturas do Paraíso"
-			x: -8d
-			y: 9d
+			x: -8.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0AE0000000000001"]
@@ -473,8 +476,8 @@
 				}
 			]
 			title: "Armadura de Zanite"
-			x: 4d
-			y: 9d
+			x: 4.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["0AE0000000000001"]
@@ -512,8 +515,8 @@
 				type: "item"
 			}]
 			title: "O Encantador do Aether"
-			x: -6d
-			y: 6d
+			x: -6.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0000AE0000000004"]
@@ -578,8 +581,8 @@
 				}
 			]
 			title: "Ferramentas e Armas Únicas"
-			x: -10d
-			y: 6d
+			x: -10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0000AE0000000002"]
@@ -619,8 +622,8 @@
 				value: 1L
 			}]
 			title: "Cuidado com o Olhar"
-			x: -2d
-			y: 6d
+			x: -2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["09C6F96B9AAC8117"]
@@ -676,8 +679,8 @@
 				type: "item"
 			}]
 			title: "A Lança da Valquíria"
-			x: 4d
-			y: -1d
+			x: 4.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["325567EB0E986326"]
@@ -711,8 +714,8 @@
 				type: "advancement"
 			}]
 			title: "A Masmorra de Bronze: Slider"
-			x: 8d
-			y: 9d
+			x: 8.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["785C682DBA102E7F"]
@@ -805,8 +808,8 @@
 				}
 			]
 			title: "Armadura Fênix"
-			x: 2d
-			y: 3d
+			x: 2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["35740D78B0D23F9A"]
@@ -863,8 +866,8 @@
 				}
 			]
 			title: "Ferramentas Fênix"
-			x: 1d
-			y: 1d
+			x: 1.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["35740D78B0D23F9A"]
@@ -910,8 +913,8 @@
 				type: "item"
 			}]
 			title: "Capa da Fênix"
-			x: 3d
-			y: 1d
+			x: 3.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["0000AE0000000002"]
@@ -958,8 +961,8 @@
 				value: 1L
 			}]
 			title: "O Rei das Baleias-Aéreas"
-			x: 2d
-			y: -4d
+			x: 2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["527E5085D4D9ED18"]
@@ -1003,8 +1006,8 @@
 				type: "item"
 			}]
 			title: "Luvas de Força"
-			x: 2d
-			y: 6d
+			x: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["527E5085D4D9ED18"]
@@ -1047,8 +1050,8 @@
 				type: "item"
 			}]
 			title: "Escudo Sentinela"
-			x: 6d
-			y: 6d
+			x: 6.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["08D0000000000301"]
@@ -1079,8 +1082,8 @@
 				type: "item"
 			}]
 			title: "Chave de Platina"
-			x: 12d
-			y: 9d
+			x: 12.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["08D0000000000305"]
@@ -1122,8 +1125,8 @@
 				}
 			]
 			title: "Reforja de Netuno"
-			x: -2d
-			y: 3d
+			x: -2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["35740D78B0D23F9A"]
@@ -1162,8 +1165,8 @@
 				}
 			]
 			title: "Reforja Fênix"
-			x: -4d
-			y: -1d
+			x: -4.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0000AE0000000007"]
@@ -1202,8 +1205,8 @@
 				}
 			]
 			title: "Reforja da Valquíria"
-			x: 0d
-			y: -1d
+			x: 0.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["0000AE0000000002"]
@@ -1233,8 +1236,8 @@
 				type: "item"
 			}]
 			title: "Armadura do Moa"
-			x: -6d
-			y: 3d
+			x: -6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["325567EB0E986326"]
@@ -1272,8 +1275,8 @@
 				type: "item"
 			}]
 			title: "A Máscara Suada"
-			x: 10d
-			y: 6d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["527E5085D4D9ED18"]
@@ -1289,8 +1292,14 @@
 			rewards: [
 				{
 					count: 2
-					id: "EAF21B4736F9E05F"
-					item: "aether:golden_parachute"
+					id: "61706D16583EE2C9"
+					item: {
+						Count: 1
+						id: "aether:golden_parachute"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -1300,17 +1309,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "aether_redux:double_jump"
-					criterion: ""
-					id: "9AC21DADFE249306"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether_redux:double_jump"
+				criterion: ""
+				id: "7C19A3353B627F93"
+				type: "advancement"
+			}]
 			title: "Física? Nunca Ouvi Falar"
-			x: -9d
-			y: 14d
+			x: -9.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["785C682DBA102E7F"]
@@ -1322,11 +1329,17 @@
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:fire_charge"
-			id: "87CD1F2A78B3FFD5"
+			id: "484759689B08EE34"
 			rewards: [
 				{
-					id: "F948233D85E54971"
-					item: "aether:ice_ring"
+					id: "30D7264F315DD5E9"
+					item: {
+						Count: 1
+						id: "aether:ice_ring"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -1341,17 +1354,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "aether_redux:kill_sheepuff_with_fireball"
-					criterion: ""
-					id: "31CD20BC2967071D"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether_redux:kill_sheepuff_with_fireball"
+				criterion: ""
+				id: "31CD20BC2967071D"
+				type: "advancement"
+			}]
 			title: "Piromaníaco"
-			x: -3d
-			y: 14d
+			x: -3.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["09C6F96B9AAC8117"]
@@ -1363,10 +1374,10 @@
 			]
 			hide_until_deps_complete: true
 			icon: "aether_redux:grand_victory_medal"
-			id: "9C5161B4F7736A68"
+			id: "0AF3B5AEA5FFF54F"
 			rewards: [
 				{
-					id: "A7A30E69A7567EF6"
+					id: "11C16CF6883B64A6"
 					item: "aether:golden_ring"
 					type: "item"
 				}
@@ -1382,17 +1393,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "aether_redux:obtain_grand_medal"
-					criterion: ""
-					id: "EA198FDBFE70501B"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether_redux:obtain_grand_medal"
+				criterion: ""
+				id: "1B91D527937F37F8"
+				type: "advancement"
+			}]
 			title: "Campeã das Valquírias"
-			x: 3d
-			y: 14d
+			x: 3.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["0000AE0000000004"]
@@ -1403,12 +1412,18 @@
 				"§eInfunda uma arma ou ferramenta de Veridium clicando nela com um Ambrosium Shard."
 			]
 			hide_until_deps_complete: true
-			icon: "aether_redux:infused_veridium_sword"
+			icon: {
+				Count: 1
+				id: "aether_redux:infused_veridium_sword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "456320AABABCFAD2"
 			rewards: [
 				{
 					count: 8
-					id: "843F454BBAA1CAC8"
+					id: "2881B5C771D7991B"
 					item: "aether:ambrosium_shard"
 					type: "item"
 				}
@@ -1431,17 +1446,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "aether_redux:infuse_veridium"
-					criterion: ""
-					id: "50C0FE479FA77539"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether_redux:infuse_veridium"
+				criterion: ""
+				id: "50C0FE479FA77539"
+				type: "advancement"
+			}]
 			title: "Veridium, Nível Seguinte"
-			x: 9d
-			y: 14d
+			x: 9.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["456320AABABCFAD2"]
@@ -1452,12 +1465,18 @@
 				"§eConsiga a Feather of Warding."
 			]
 			hide_until_deps_complete: true
-			icon: "aether_redux:infused_veridium_sword"
-			id: "9FAC8634942E1B9D"
+			icon: {
+				Count: 1
+				id: "aether_redux:infused_veridium_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "22A0B9BE55E4896B"
 			rewards: [
 				{
 					count: 8
-					id: "829B592B5918F80B"
+					id: "40BE74CCB70FDE89"
 					item: "aether:golden_amber"
 					type: "item"
 				}
@@ -1468,7 +1487,7 @@
 					type: "item"
 				}
 				{
-					id: "DB254EC5C446C5BF"
+					id: "09FCA89E58395127"
 					item: "sophisticatedbackpacks:magnet_upgrade"
 					type: "item"
 				}
@@ -1479,20 +1498,17 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "aether_redux:obtain_feather_of_warding"
-					criterion: ""
-					id: "B02F64AE2CE2AC4C"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether_redux:obtain_feather_of_warding"
+				criterion: ""
+				id: "01034C4538CC861F"
+				type: "advancement"
+			}]
 			title: "Terror do Blight"
-			x: 9d
-			y: 17d
+			x: 9.0d
+			y: 17.0d
 		}
 		{
-			dependencies: ["87CD1F2A78B3FFD5"]
 			description: [
 				"§7Todo mundo conhece essa história. Quase todo mundo acaba mal."
 				""
@@ -1502,11 +1518,17 @@
 			]
 			hide_until_deps_complete: true
 			icon: "aether:golden_ring"
-			id: "9BFE6EF522E81698"
+			id: "1A5E02F2E43E3653"
 			rewards: [
 				{
-					id: "A8761F3407869120"
-					item: "aether:ice_pendant"
+					id: "6F55BEE500C0B56C"
+					item: {
+						Count: 1
+						id: "aether:ice_pendant"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -1521,17 +1543,15 @@
 				}
 			]
 			size: 1.5d
-			tasks: [
-				{
-					advancement: "aether_redux:throw_ring_in_lava"
-					criterion: ""
-					id: "F9B47CC7266F96FC"
-					type: "advancement"
-				}
-			]
+			tasks: [{
+				advancement: "aether_redux:throw_ring_in_lava"
+				criterion: ""
+				id: "01529A394599FCA0"
+				type: "advancement"
+			}]
 			title: "Jogue no Fogo!"
-			x: -6d
-			y: 17d
+			x: -6.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0000AE0000000002"]
@@ -1558,12 +1578,12 @@
 				}
 				{
 					count: 4
-					id: "A5AF0E15321013C1"
+					id: "29DA294B4A971AAB"
 					item: "create:honeyed_apple"
 					type: "item"
 				}
 				{
-					id: "C81DD9C109F9E6FD"
+					id: "57F6BA2B8C016E2D"
 					type: "xp"
 					xp: 350
 				}
@@ -1581,7 +1601,7 @@
 					type: "item"
 				}
 				{
-					id: "9B51F62035B7F4AE"
+					id: "6ACFFC5B7BA86929"
 					item: "aetherdelight:sweet_and_sour_soup"
 					type: "item"
 				}
@@ -1592,8 +1612,8 @@
 				}
 			]
 			title: "Cozinha das Nuvens"
-			x: 0d
-			y: 17d
+			x: 0.0d
+			y: 17.0d
 		}
 	]
 	title: "§f§lO Paraíso Celestial"

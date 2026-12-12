@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "l2complements:projectile_reject",
+    "l2complements:environment_reject",
+    "l2complements:fire_reject",
+    "l2complements:explosion_reject",
+    "l2complements:invincible",
+    "l2complements:owner_protection",
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

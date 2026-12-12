@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:soulbounding",
+    "mna:bound_charm",
+    "twilightforest:block_and_chain"
+  ],
+  "incompatible": [
+    "swem:galaxy_coat"
+  ]
+}

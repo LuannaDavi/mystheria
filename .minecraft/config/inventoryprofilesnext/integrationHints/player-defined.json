@@ -1,0 +1,187 @@
+{
+    "net.minecraft.client.gui.screens.inventory.InventoryScreen": {
+        "buttonHints": {
+            "PROFILE_SELECTOR": {
+                "horizontalOffset": -147,
+                "bottom": 4
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 9,
+                "top": 198
+            },
+            "SETTINGS": {
+                "horizontalOffset": -5,
+                "top": 183
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 5,
+                "top": 160
+            },
+            "SETTINGS": {
+                "horizontalOffset": -8,
+                "top": 145
+            }
+        }
+    },
+    "dev.xkmc.l2tabs.compat.CuriosListScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 6,
+                "top": 200
+            },
+            "SETTINGS": {
+                "horizontalOffset": -5,
+                "top": 185
+            }
+        }
+    },
+    "net.mehvahdjukaar.supplementaries.client.screens.VariableSizeContainerScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 13,
+                "top": 193
+            },
+            "SETTINGS": {
+                "top": 178
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.ContainerScreen": {
+        "buttonHints": {
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 26
+            },
+            "SORT": {
+                "horizontalOffset": 23
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 13
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 36
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 7,
+                "top": 142
+            },
+            "SETTINGS": {
+                "horizontalOffset": -5,
+                "top": 127
+            }
+        }
+    },
+    "com.tiviacz.travelersbackpack.client.screens.BackpackScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 71
+            },
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 5
+            },
+            "SORT": {
+                "horizontalOffset": 46
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 82
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 82
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 4,
+                "top": 90
+            },
+            "SETTINGS": {
+                "horizontalOffset": -8,
+                "top": 75
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.MerchantScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 5,
+                "top": 55
+            },
+            "SETTINGS": {
+                "horizontalOffset": -7,
+                "top": 40
+            },
+            "VILLAGER_DO_GLOBAL_TRADES": {
+                "horizontalOffset": -2,
+                "top": 30
+            },
+            "VILLAGER_DO_LOCAL_TRADES": {
+                "horizontalOffset": -2,
+                "top": 3
+            }
+        }
+    },
+    "com.blockfactory.blockpack.client.WorkbenchScreen": {
+        "buttonHints": {
+            "MOVE_TO_PLAYER": {
+                "top": 11
+            },
+            "SORT": {
+                "top": 11
+            },
+            "SORT_COLUMNS": {
+                "top": 11
+            },
+            "SORT_ROWS": {
+                "top": 11
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 7,
+                "top": 41
+            },
+            "SETTINGS": {
+                "horizontalOffset": -6,
+                "top": 26
+            }
+        }
+    },
+    "com.simibubi.create.content.equipment.toolbox.ToolboxScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 2,
+                "bottom": -11
+            },
+            "MOVE_TO_PLAYER": {
+                "top": 11
+            },
+            "SORT": {
+                "top": 11
+            },
+            "SORT_COLUMNS": {
+                "top": 11
+            },
+            "SORT_ROWS": {
+                "top": 11
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 9,
+                "top": 81
+            },
+            "SETTINGS": {
+                "horizontalOffset": -7,
+                "top": 66
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.FurnaceScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": 12,
+                "top": 55
+            },
+            "SETTINGS": {
+                "top": 40
+            }
+        }
+    }
+}

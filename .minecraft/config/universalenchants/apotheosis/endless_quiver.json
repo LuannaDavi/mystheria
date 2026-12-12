@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:bow",
+    "cataclysm:cursed_bow",
+    "cataclysm:wrath_of_the_desert",
+    "apotheosis:bow_tome"
+  ],
+  "incompatible": [
+    "swem:galaxy_coat",
+    "minecraft:infinity"
+  ]
+}

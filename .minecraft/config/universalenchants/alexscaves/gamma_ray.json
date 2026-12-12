@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:raygun",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "alexscaves:x_ray",
+    "swem:galaxy_coat"
+  ]
+}

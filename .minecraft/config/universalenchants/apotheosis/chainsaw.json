@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:axe",
+    "twilightforest:block_and_chain",
+    "apotheosis:other_tome"
+  ],
+  "incompatible": [
+    "swem:galaxy_coat"
+  ]
+}

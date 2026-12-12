@@ -1,0 +1,119 @@
+
+[berkbrain]
+
+	[berkbrain.general]
+		#Max distance (blocks) to start a conversation with a dragon.
+		#Range: 1 ~ 128
+		interactionRange = 12
+		#The dragon hears the player only inside this radius. Outside it, chat is ignored.
+		#Range: 1 ~ 256
+		hearingRange = 16
+		#Radius used to describe nearby mobs, other dragons and structures to the AI.
+		#Range: 4 ~ 256
+		contextScanRange = 48
+		#A conversation ends automatically after this many seconds of inactivity.
+		#Range: 10 ~ 3600
+		conversationTimeoutSeconds = 120
+		#If true you may also talk to untamed dragons.
+		allowWildDragons = false
+		#Show a short status line (name/species/mood) when a conversation starts. Traits are never shown.
+		showStatusOnTalk = false
+		#Play the species' own FAUNA voice key together with the impression.
+		playVoices = true
+		#Legacy option kept for existing configs. Conversations now start only from chat; clicking the Rune toggles real words.
+		requireRune = false
+		#How many recent exchanges and learned facts are remembered per dragon.
+		#Range: 0 ~ 100
+		memoryLength = 16
+
+	[berkbrain.ai]
+		#AI backend: offline, ollama, player2, openai, gemini or custom. Player2 is the default.
+		provider = "player2"
+		#Language of the AI prompt, gestures, Rune words, guide book and every BerkBrain message: english (default) or italian. Casual phrases such as 'how's it going?' are always conversation, never commands.
+		language = "english"
+		#Endpoint URL. Ollama default: http://localhost:11434/api/chat. Player2 local app: http://localhost:4315/v1/chat/completions. Gemini default: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions.
+		baseUrl = ""
+		#Model name, e.g. llama3.2 (Ollama), gpt-4o-mini (OpenAI) or gemini-2.5-flash (Gemini).
+		model = ""
+		#API key / bearer token for OpenAI, Gemini, Player2 cloud or a custom endpoint. The local Player2 app needs none.
+		apiKey = ""
+		#When provider=player2, probe http://127.0.0.1:4315 for the local app and fill in endpoint/model automatically.
+		player2AutoDetect = true
+		#Value sent as player2-game-key for attribution and local app attribution checks.
+		player2GameKey = "berkbrain"
+		#HTTP timeout in seconds. AI calls are asynchronous, so this never blocks the server tick.
+		#Range: 2 ~ 300
+		timeoutSeconds = 20
+		#Response creativity. Unexpected response shapes are converted automatically, so this does not fix format errors.
+		#Range: 0.0 ~ 2.0
+		temperature = 0.8
+		#Maximum tokens in one AI reply.
+		#Range: 32 ~ 2048
+		maxTokens = 160
+		#Log the raw AI content at DEBUG level. Useful when a provider keeps returning strange formats.
+		logRawResponses = false
+
+	[berkbrain.spontaneous]
+		#Rare, AI-driven dragon remarks and dragon-to-dragon chatter. Requires a non-offline AI provider.
+		enabled = true
+		#How often the game checks whether a dragon should speak on its own.
+		#Range: 15 ~ 7200
+		intervalSeconds = 180
+		#Chance (0-1) of a remark on each check. Keep it low to stay rare.
+		#Range: 0.0 ~ 1.0
+		chance = 0.25
+		#Blocks around the dragon within which players hear a spontaneous remark.
+		#Range: 4 ~ 256
+		range = 32
+		#Dragon-to-dragon conversations only happen between tamed dragons.
+		tameDragonChatterOnly = true
+		#Chance (0-1) that a remark is directed at another nearby dragon instead of the players.
+		#Range: 0.0 ~ 1.0
+		dragonChatterChance = 0.45
+		#Legacy option, ignored: spontaneous dialogue is always wordless. The Rune of Speech only affects direct chat.
+		words = false
+
+	[berkbrain.tasks]
+		#Radius (blocks) enforced by 'stai in zona'. The dragon roams freely inside the circle; default 8 blocks in every direction.
+		#Range: 4 ~ 16
+		stayRadius = 8
+		#Radius (blocks) in which 'stai in guardia' detects hostile mobs and sends the dragon to attack.
+		#Range: 4 ~ 32
+		guardRadius = 12
+		#Search radius, in blocks, for hunt/fish commands.
+		#Range: 8 ~ 256
+		searchRange = 48
+		#Maximum time for a hunt/fish/flee/fly/guard task before it gives up.
+		#Range: 10 ~ 600
+		taskTimeoutSeconds = 90
+
+	[berkbrain.sleep]
+		#Let tired dragons fall asleep automatically and answer the dormi command. Sleeping dragons wake up automatically or when given a new order.
+		enabled = true
+		#Show the energy bar above the hunger bar only while riding, plus a 4-second fading reveal after dormi. Full bar = awake, empty bar = wants to sleep.
+		showBar = true
+		#How fast the energy bar empties. 0.7 means 30% slower than FAUNA's natural fatigue growth.
+		#Range: 0.2 ~ 1.0
+		drainMultiplier = 0.7
+		#How fast the energy bar refills while sleeping. 0.7 means 30% slower than FAUNA's natural rest.
+		#Range: 0.2 ~ 1.0
+		regenMultiplier = 0.7
+		#How often BerkBrain checks sleep and wake chances.
+		#Range: 1 ~ 60
+		checkIntervalSeconds = 3
+		#Multiplier applied to the energy-based sleep chance at night. 1.0 disables the night boost.
+		#Range: 1.0 ~ 3.0
+		nightBoost = 1.5
+		#Skip automatic sleep while the dragon is flying, steered by a rider, carrying passengers or moving. At 0% energy it lands first instead of sleeping in the air.
+		activityGuard = true
+		#Seconds of protection from automatic sleep after the dragon wakes up. Prevents an immediate nap loop.
+		#Range: 0 ~ 600
+		wakeGraceSeconds = 60
+		#How often the 20/50/90% sleep roll is made. Fatigue sampling stays at checkIntervalSeconds: the bands are unchanged, but sleep is less sudden.
+		#Range: 1 ~ 300
+		rollIntervalSeconds = 12
+
+	[berkbrain.compatibility]
+		#Enable extra reactions when DraggleTailUtils is installed (dragon root, sedatives, hunters, net, etc.).
+		draggletailUtils = true
+

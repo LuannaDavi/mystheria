@@ -1,0 +1,7 @@
+#The radius in which the pedestal effects apply.
+#Range: 1 ~ 16
+pedestalRadius = 4
+#The speed multiplier for furnaces near a pedestal with charcoal.
+#Range: 1.0 ~ 10.0
+charcoalSpeedMultiplier = 1.8
+

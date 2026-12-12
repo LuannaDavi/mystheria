@@ -47,8 +47,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["19502E0497E47D51"]
@@ -89,8 +89,8 @@
 				}
 			]
 			title: "Cobre e Prata"
-			x: 0d
-			y: -3d
+			x: 0.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["19502E0497E47D51"]
@@ -199,8 +199,8 @@
 				type: "item"
 			}]
 			title: "Ovo de Dragão"
-			x: 0d
-			y: 3d
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1DDCBDDD6DAA9609"]
@@ -314,8 +314,8 @@
 				}
 			]
 			title: "Coração de Gelo"
-			x: 0d
-			y: -6d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["3D9D9E3251AC2CE1"]
@@ -355,11 +355,14 @@
 				}
 			]
 			title: "Coração do Raio"
-			x: 5d
-			y: -3d
+			x: 5.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["10F0657B21C1C3E4", "161E8E58D79FF5A4"]
+			dependencies: [
+				"10F0657B21C1C3E4"
+				"161E8E58D79FF5A4"
+			]
 			description: [
 				"§7Osso de dragão sozinho já é mais resistente que ferro comum."
 				"§7Forjado em ferramenta, vira algo que nenhum minério natural"
@@ -413,11 +416,14 @@
 				}
 			]
 			title: "Ossos que Viram Aço"
-			x: 5d
-			y: 3d
+			x: 5.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["7DDE42CFFBD9E584", "6F70E338F12B9EE6"]
+			dependencies: [
+				"7DDE42CFFBD9E584"
+				"6F70E338F12B9EE6"
+			]
 			description: [
 				"§7Funda osso de dragão com o coração do elemento certo e"
 				"§7consegue um metal que não deveria existir na tabela"
@@ -445,7 +451,7 @@
 				}
 				{
 					count: 32
-					id: "E127A633784D816E"
+					id: "51DB6BF04B4EAF27"
 					item: "minecraft:string"
 					type: "item"
 				}
@@ -472,8 +478,8 @@
 				}
 			]
 			title: "Dragonsteel: As Três Fúrias"
-			x: 0d
-			y: 6d
+			x: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["6F69FC90A2F3199E"]
@@ -504,8 +510,8 @@
 				type: "item"
 			}]
 			title: "Armadura de Dragão"
-			x: -5d
-			y: 3d
+			x: -5.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["3D9D9E3251AC2CE1"]
@@ -556,8 +562,8 @@
 				}
 			]
 			title: "O Olho do Ciclope"
-			x: -5d
-			y: -3d
+			x: -5.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["06B49DAF3860FEEA"]
@@ -598,8 +604,8 @@
 				}
 			]
 			title: "As Cabeças da Hidra"
-			x: -2d
-			y: -7d
+			x: -2.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["231517092658B4B8"]
@@ -642,8 +648,8 @@
 				type: "item"
 			}]
 			title: "O Olhar que Petrifica"
-			x: 2d
-			y: -7d
+			x: 2.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["06B49DAF3860FEEA"]
@@ -688,7 +694,7 @@
 				}
 			]
 			title: "Bico de Cockatrice"
-			x: 5d
+			x: 5.0d
 			y: -5.5d
 		}
 		{
@@ -816,7 +822,7 @@
 				}
 			]
 			title: "Escamas da Serpente Marinha"
-			x: 5d
+			x: 5.0d
 			y: 5.5d
 		}
 		{
@@ -867,8 +873,8 @@
 				}
 			]
 			title: "Lágrima da Sereia"
-			x: 2d
-			y: 7d
+			x: 2.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["44435B3BC1FC763F"]
@@ -914,8 +920,8 @@
 				}
 			]
 			title: "Penas do Pássaro de Estínfalo"
-			x: -2d
-			y: 7d
+			x: -2.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["219FF37C1D70C423"]
@@ -961,7 +967,7 @@
 				}
 			]
 			title: "Pena da Anfíptere"
-			x: -5d
+			x: -5.0d
 			y: 5.5d
 		}
 		{
@@ -1109,7 +1115,7 @@
 				}
 			]
 			title: "Colônia do Deserto"
-			x: -5d
+			x: -5.0d
 			y: -5.5d
 		}
 		{
@@ -1157,8 +1163,8 @@
 				}
 			]
 			title: "Colônia da Selva"
-			x: 0d
-			y: -9d
+			x: 0.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["60AD3F428C431226"]
@@ -1191,7 +1197,7 @@
 				type: "item"
 			}]
 			title: "Ectoplasma"
-			x: 8d
+			x: 8.0d
 			y: -4.5d
 		}
 		{
@@ -1231,7 +1237,7 @@
 				type: "item"
 			}]
 			title: "Osso Amaldiçoado"
-			x: 8d
+			x: 8.0d
 			y: 4.5d
 		}
 		{
@@ -1273,8 +1279,8 @@
 				type: "item"
 			}]
 			title: "Pó de Fada"
-			x: 0d
-			y: 9d
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["5545766D7D28E838"]
@@ -1317,7 +1323,7 @@
 				type: "item"
 			}]
 			title: "O Tridente das Marés"
-			x: -8d
+			x: -8.0d
 			y: 4.5d
 		}
 		{
@@ -1361,11 +1367,14 @@
 				type: "item"
 			}]
 			title: "Lança de Pesca"
-			x: -8d
+			x: -8.0d
 			y: -4.5d
 		}
 		{
-			dependencies: ["33AB9EA0EBA7159F", "01242E07F981472D"]
+			dependencies: [
+				"33AB9EA0EBA7159F"
+				"01242E07F981472D"
+			]
 			description: [
 				"§7Um portal feito de pedra que não deveria existir na"
 				"§7superfície leva direto pro Reino Dread — e ninguém"
@@ -1405,8 +1414,8 @@
 				}
 			]
 			title: "O Portal Sombrio"
-			x: -2d
-			y: -10d
+			x: -2.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["265DE87B1CFFE980"]
@@ -1451,8 +1460,8 @@
 				}
 			]
 			title: "Pedra do Reino Dread"
-			x: 2d
-			y: -10d
+			x: 2.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["2C959956BBEE38CF"]
@@ -1499,8 +1508,8 @@
 				type: "item"
 			}]
 			title: "A Rainha do Dread"
-			x: 8d
-			y: -7d
+			x: 8.0d
+			y: -7.0d
 		}
 	]
 	title: "§3§lGelo e Fogo"

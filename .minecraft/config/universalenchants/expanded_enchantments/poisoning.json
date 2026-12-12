@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:trident",
+    "cataclysm:coral_spear",
+    "cataclysm:coral_bardiche",
+    "legendary_monsters:resurrected_javelin",
+    "apotheosis:other_tome"
+  ],
+  "incompatible": [
+    "swem:galaxy_coat"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:digger",
+    "mna:bound_charm",
+    "mna:fortune_ring_minor",
+    "mna:fortune_ring",
+    "mna:fortune_ring_greater",
+    "twilightforest:block_and_chain",
+    "quark:pickarang",
+    "quark:flamerang",
+    "legendary_monsters:withered_scythe",
+    "legendary_monsters:anchor_handle"
+  ],
+  "incompatible": [
+    "endlessbiomes:vwooping",
+    "minecraft:silk_touch",
+    "swem:galaxy_coat"
+  ]
+}

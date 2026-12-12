@@ -1,0 +1,11 @@
+
+[logging]
+	#Active diagnostic channel names separated by semicolons (e.g. "DISMOUNT;NAVIGATION;AI", "ALL" or "").
+	#Enables granular diagnostic tracking without flooding log outputs.
+	channels = ""
+
+[gameplay]
+	#Controls whether dragons lose affection and revert to wild status upon starvation.
+	#Default: false (prevents in-flight dismounts and corrupted NBT taming states).
+	allowStarvationUntaming = false
+

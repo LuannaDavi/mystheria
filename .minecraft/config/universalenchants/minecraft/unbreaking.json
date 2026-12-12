@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:breakable",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "l2complements:durable_armor",
+    "swem:galaxy_coat"
+  ]
+}

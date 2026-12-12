@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:pet",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "domesticationinnovation:intimidation",
+    "domesticationinnovation:psychic_wall",
+    "swem:galaxy_coat",
+    "endlessbiomes:vwooping",
+    "domesticationinnovation:herding",
+    "domesticationinnovation:shadow_hands",
+    "domesticationinnovation:chain_lightning",
+    "domesticationinnovation:vampire"
+  ]
+}

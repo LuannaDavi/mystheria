@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:trident",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "minecraft:channeling",
+    "endlessbiomes:vwooping",
+    "minecraft:loyalty",
+    "swem:galaxy_coat"
+  ]
+}

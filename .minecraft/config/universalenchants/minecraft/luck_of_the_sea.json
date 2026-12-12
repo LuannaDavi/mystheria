@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:fishing_rod",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "endlessbiomes:vwooping",
+    "minecraft:silk_touch",
+    "swem:galaxy_coat"
+  ]
+}

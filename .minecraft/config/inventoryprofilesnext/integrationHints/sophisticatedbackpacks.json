@@ -1,0 +1,29 @@
+{
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": {
+        "buttonHints": {
+            "MOVE_TO_PLAYER": {
+                "horizontalOffset": 64
+            },
+            "SORT": {
+                "horizontalOffset": 67
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": 66
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": 65
+            },
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": 25
+            },
+            "SHOW_EDITOR": {
+                "horizontalOffset": 2,
+                "top": 58
+            },
+            "SETTINGS": {
+                "horizontalOffset": -9,
+                "top": 43
+            }
+        }
+    }
+}

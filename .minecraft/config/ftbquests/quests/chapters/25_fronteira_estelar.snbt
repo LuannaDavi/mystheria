@@ -42,8 +42,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -78,8 +78,8 @@
 				type: "item"
 			}]
 			title: "Aço para as Estrelas"
-			x: 3d
-			y: 0d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0EFCD1B737AC8948"]
@@ -110,8 +110,8 @@
 				type: "item"
 			}]
 			title: "Fornalha Etriônica"
-			x: -3d
-			y: 0d
+			x: -3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0CE991C16070CA77"]
@@ -143,7 +143,7 @@
 			}]
 			title: "Compressor de Chapas"
 			x: 3.5d
-			y: 2d
+			y: 2.0d
 		}
 		{
 			dependencies: ["4A71978306440F67"]
@@ -171,7 +171,7 @@
 			}]
 			title: "Bancada de Engenharia Orbital"
 			x: -3.5d
-			y: -2d
+			y: -2.0d
 		}
 		{
 			dependencies: ["274F6D884DDF3334"]
@@ -250,7 +250,7 @@
 				}
 			]
 			title: "Traje Selado"
-			x: 3d
+			x: 3.0d
 			y: 4.5d
 		}
 		{
@@ -291,7 +291,7 @@
 				}
 			]
 			title: "Bolha de Ar Artificial"
-			x: -3d
+			x: -3.0d
 			y: -4.5d
 		}
 		{
@@ -316,7 +316,7 @@
 			}]
 			title: "Plataforma de Lançamento"
 			x: 0.5d
-			y: 6d
+			y: 6.0d
 		}
 		{
 			dependencies: ["794F7A1DA6250994"]
@@ -348,7 +348,7 @@
 			}]
 			title: "Foguete Nível 1"
 			x: -0.5d
-			y: -6d
+			y: -6.0d
 		}
 		{
 			dependencies: ["00ED46DCE1E27B24"]
@@ -384,7 +384,7 @@
 				type: "item"
 			}]
 			title: "Poeira Cinzenta"
-			x: -3d
+			x: -3.0d
 			y: 6.5d
 		}
 		{
@@ -417,7 +417,7 @@
 				type: "item"
 			}]
 			title: "Minério de Desh"
-			x: 3d
+			x: 3.0d
 			y: -6.5d
 		}
 		{
@@ -444,7 +444,7 @@
 			}]
 			title: "Rover Lunar"
 			x: -6.5d
-			y: 5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["794F7A1DA6250994"]
@@ -476,7 +476,7 @@
 			}]
 			title: "Refinaria de Combustível"
 			x: 6.5d
-			y: -5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4C6524A872D2BBE2"]
@@ -508,7 +508,7 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 2"
-			x: -9d
+			x: -9.0d
 			y: 1.5d
 		}
 		{
@@ -550,7 +550,7 @@
 				}
 			]
 			title: "Areias Vermelhas de Marte"
-			x: 9d
+			x: 9.0d
 			y: -1.5d
 		}
 		{
@@ -634,7 +634,10 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["178C34358A22E2AE", "2CAF894EE0B7F619"]
+			dependencies: [
+				"178C34358A22E2AE"
+				"2CAF894EE0B7F619"
+			]
 			description: [
 				"§7Mercúrio é pequeno, quente de um lado e congelante do outro,"
 				"§7e só se deixa visitar por quem já provou que sabe sobreviver."
@@ -666,7 +669,10 @@
 			y: -8.5d
 		}
 		{
-			dependencies: ["4C6524A872D2BBE2", "10561B76335973C7"]
+			dependencies: [
+				"4C6524A872D2BBE2"
+				"10561B76335973C7"
+			]
 			description: [
 				"§7Sem atmosfera, sem proteção, e mais perto do sol do que qualquer"
 				"§7lugar são deveria estar. Mercúrio não perdoa erro de cálculo."
@@ -754,7 +760,7 @@
 			]
 			title: "Ferramentas de Calorite"
 			x: -2.5d
-			y: -12d
+			y: -12.0d
 		}
 		{
 			dependencies: ["042B969A5799F34C"]
@@ -792,7 +798,7 @@
 			}]
 			title: "Liga Deshtrum"
 			x: 2.5d
-			y: 12d
+			y: 12.0d
 		}
 		{
 			dependencies: ["10561B76335973C7"]
@@ -827,11 +833,14 @@
 				type: "item"
 			}]
 			title: "A Lâmina Fundida"
-			x: 4d
-			y: -13d
+			x: 4.0d
+			y: -13.0d
 		}
 		{
-			dependencies: ["71C335CD7CFF3625", "2A2EEA35C85BEC62"]
+			dependencies: [
+				"71C335CD7CFF3625"
+				"2A2EEA35C85BEC62"
+			]
 			description: [
 				"§7O último degrau da engenharia conhecida. A partir daqui,"
 				"§7só resta um destino: o mundo mais distante do sistema."
@@ -859,11 +868,14 @@
 				type: "item"
 			}]
 			title: "Foguete Nível 4"
-			x: -4d
-			y: 13d
+			x: -4.0d
+			y: 13.0d
 		}
 		{
-			dependencies: ["1CD967359010EEDE", "1D2A4FCBED4DBC04"]
+			dependencies: [
+				"1CD967359010EEDE"
+				"1D2A4FCBED4DBC04"
+			]
 			description: [
 				"§7O único mundo, além do seu, onde é possível tirar o capacete"
 				"§7e respirar ar de verdade. Gelado, hostil, e estranhamente pacífico."
@@ -896,7 +908,10 @@
 			y: -10.5d
 		}
 		{
-			dependencies: ["0120E0BFF02575BC", "1CD967359010EEDE"]
+			dependencies: [
+				"0120E0BFF02575BC"
+				"1CD967359010EEDE"
+			]
 			description: [
 				"§7Quando nem o vácuo, nem o fogo do núcleo de um vulcão alienígena"
 				"§7conseguem te parar, é porque o traje que você veste já não é"
@@ -941,7 +956,10 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["628EEFD645FECA45", "71C335CD7CFF3625"]
+			dependencies: [
+				"628EEFD645FECA45"
+				"71C335CD7CFF3625"
+			]
 			description: [
 				"§7Cinco mundos catalogados, e ainda assim naves continuam"
 				"§7voltando com minério que não bate com nenhum deles. Centauro,"
@@ -973,7 +991,7 @@
 				type: "item"
 			}]
 			title: "Rumo às Estrelas Desconhecidas"
-			x: 15d
+			x: 15.0d
 			y: -4.5d
 		}
 	]

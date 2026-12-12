@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:armor",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "minecraft:unbreaking",
+    "endlessbiomes:vwooping",
+    "swem:galaxy_coat"
+  ]
+}

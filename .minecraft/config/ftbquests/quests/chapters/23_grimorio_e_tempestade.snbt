@@ -40,8 +40,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5FE5C4FA0EF0C15F"]
@@ -76,7 +76,7 @@
 				type: "item"
 			}]
 			title: "Grimório em Branco"
-			x: 0d
+			x: 0.0d
 			y: -4.5d
 		}
 		{
@@ -109,7 +109,7 @@
 			}]
 			title: "Bigorna Arcana"
 			x: 4.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4665B9B6DDB338A7"]
@@ -189,7 +189,7 @@
 				}
 			]
 			title: "Vestes de Aprendiz"
-			x: 0d
+			x: 0.0d
 			y: 4.5d
 		}
 		{
@@ -222,8 +222,8 @@
 				type: "item"
 			}]
 			title: "Escola do Fogo"
-			x: 0d
-			y: -9d
+			x: 0.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["5FE5C4FA0EF0C15F"]
@@ -254,7 +254,7 @@
 				type: "item"
 			}]
 			title: "Escola do Gelo"
-			x: 5d
+			x: 5.0d
 			y: -7.5d
 		}
 		{
@@ -286,7 +286,7 @@
 				type: "item"
 			}]
 			title: "Escola do Raio"
-			x: 8d
+			x: 8.0d
 			y: -3.5d
 		}
 		{
@@ -318,7 +318,7 @@
 				type: "item"
 			}]
 			title: "Escola Sagrada"
-			x: 9d
+			x: 9.0d
 			y: 1.5d
 		}
 		{
@@ -350,8 +350,8 @@
 				type: "item"
 			}]
 			title: "Escola da Natureza"
-			x: 7d
-			y: 6d
+			x: 7.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["4665B9B6DDB338A7"]
@@ -453,8 +453,8 @@
 				}
 			]
 			title: "Escola do Sangue"
-			x: -7d
-			y: 6d
+			x: -7.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["7AF5AF37B501DC39"]
@@ -485,8 +485,8 @@
 				type: "item"
 			}]
 			title: "Manuscrito Eldritch"
-			x: 4d
-			y: -13d
+			x: 4.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["7AF5AF37B501DC39"]
@@ -519,7 +519,7 @@
 			}]
 			title: "Anéis de Afinidade"
 			x: -4.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["51C887BBD44C3004"]
@@ -556,8 +556,8 @@
 				type: "item"
 			}]
 			title: "Câmara de Ascensão"
-			x: 10d
-			y: -9d
+			x: 10.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["27A27D1698ECAC0D"]
@@ -595,7 +595,7 @@
 				}
 			]
 			title: "Correntes de Aquamante"
-			x: -5d
+			x: -5.0d
 			y: -7.5d
 		}
 		{
@@ -631,7 +631,7 @@
 				type: "item"
 			}]
 			title: "Magma em Erupção"
-			x: -9d
+			x: -9.0d
 			y: 1.5d
 		}
 		{
@@ -667,7 +667,7 @@
 				type: "item"
 			}]
 			title: "Evangelho do Amanhecer"
-			x: -8d
+			x: -8.0d
 			y: -3.5d
 		}
 		{
@@ -701,7 +701,7 @@
 			}]
 			title: "Coração de Pedra"
 			x: 13.5d
-			y: -2d
+			y: -2.0d
 		}
 		{
 			dependencies: ["681787ECA643FF7F"]
@@ -821,7 +821,7 @@
 				}
 			]
 			title: "Liga de Abyssium"
-			x: 0d
+			x: 0.0d
 			y: 13.5d
 		}
 		{
@@ -969,7 +969,7 @@
 			}]
 			title: "O Martelo Proibido"
 			x: -13.5d
-			y: -2d
+			y: -2.0d
 		}
 		{
 			dependencies: ["6340C89B1933E44B"]
@@ -1008,8 +1008,8 @@
 				}
 			]
 			title: "O Livro das Tempestades"
-			x: -10d
-			y: -9d
+			x: -10.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["27A27D1698ECAC0D"]
@@ -1086,11 +1086,14 @@
 				}
 			]
 			title: "Vestes do Aeromante"
-			x: -4d
-			y: -13d
+			x: -4.0d
+			y: -13.0d
 		}
 		{
-			dependencies: ["718AF53A98393D1C", "1861B341D4480D4D"]
+			dependencies: [
+				"718AF53A98393D1C"
+				"1861B341D4480D4D"
+			]
 			description: [
 				"§7Não é o maior grimório. Não é o mais bonito. É, sem dúvida,"
 				"§7o mais consciente de que talvez não devesse ter sido escrito."
@@ -1119,10 +1122,13 @@
 			}]
 			title: "O Necronomicon"
 			x: -2.5d
-			y: 17d
+			y: 17.0d
 		}
 		{
-			dependencies: ["718AF53A98393D1C", "11030C9062D8C1BE"]
+			dependencies: [
+				"718AF53A98393D1C"
+				"11030C9062D8C1BE"
+			]
 			description: [
 				"§7Ele morreu há muito tempo. Isso nunca foi um problema real"
 				"§7pra ele. A filacteria é o que mantém sua vontade presa a"
@@ -1151,7 +1157,7 @@
 			}]
 			title: "O Rei Morto Ainda Governa"
 			x: 2.5d
-			y: 17d
+			y: 17.0d
 		}
 	]
 	title: "§d§lTintas e Tempestades"

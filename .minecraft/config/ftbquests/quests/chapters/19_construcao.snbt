@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["355344E623394C03"]
@@ -54,7 +54,13 @@
 			rewards: [
 				{
 					id: "34D6F3662403356A"
-					item: "farmersdelight:skillet"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -71,8 +77,8 @@
 				type: "item"
 			}]
 			title: "Sincronia Perfeita"
-			x: 0d
-			y: -12d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["5758A4A9B1E216E6"]
@@ -112,7 +118,7 @@
 			}]
 			title: "Calor do Lar"
 			x: 2.5d
-			y: -10d
+			y: -10.0d
 		}
 		{
 			dependencies: ["466084FA61CB5F76"]
@@ -197,7 +203,7 @@
 				}
 			]
 			title: "Mobília de Verdade"
-			x: 7d
+			x: 7.0d
 			y: -6.5d
 		}
 		{
@@ -280,7 +286,7 @@
 				}
 			]
 			title: "Blocos Camuflados"
-			x: 12d
+			x: 12.0d
 			y: -2.5d
 		}
 		{
@@ -321,8 +327,8 @@
 				}
 			]
 			title: "Jardim Exagerado"
-			x: 12d
-			y: 0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["573219C1DF103036"]
@@ -355,8 +361,8 @@
 				type: "item"
 			}]
 			title: "Vitrine de Cartas"
-			x: 12d
-			y: 3d
+			x: 12.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["573219C1DF103036"]
@@ -396,8 +402,8 @@
 				}
 			]
 			title: "Cozinha Funcional"
-			x: 12d
-			y: 6d
+			x: 12.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["20D11960C2D07DBD"]
@@ -442,8 +448,8 @@
 				}
 			]
 			title: "Estilo Oriental"
-			x: 12d
-			y: 9d
+			x: 12.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3AF369A8998BB993"]
@@ -483,7 +489,7 @@
 				}
 			]
 			title: "Defesas Baratas"
-			x: 9d
+			x: 9.0d
 			y: 9.5d
 		}
 		{
@@ -517,7 +523,7 @@
 				type: "item"
 			}]
 			title: "Formas Impossíveis"
-			x: 6d
+			x: 6.0d
 			y: 9.5d
 		}
 		{
@@ -558,7 +564,7 @@
 				}
 			]
 			title: "Travessias Elegantes"
-			x: 3d
+			x: 3.0d
 			y: 9.5d
 		}
 		{
@@ -599,7 +605,7 @@
 				}
 			]
 			title: "Madeira Tropical"
-			x: 0d
+			x: 0.0d
 			y: 9.5d
 		}
 		{
@@ -665,11 +671,14 @@
 				}
 			]
 			title: "Curiosidades da Casa"
-			x: -3d
+			x: -3.0d
 			y: 9.5d
 		}
 		{
-			dependencies: ["0AE8B69949961B62", "26633316F23357DB"]
+			dependencies: [
+				"0AE8B69949961B62"
+				"26633316F23357DB"
+			]
 			description: [
 				"§7Nem toda experiência precisa fazer sentido. Beber de um"
 				"§7cálice desconhecido, tomar sopa suspeita, comer sabão"
@@ -734,11 +743,14 @@
 				}
 			]
 			title: "Experimentos Duvidosos"
-			x: -6d
+			x: -6.0d
 			y: 9.5d
 		}
 		{
-			dependencies: ["27D0647DB9C5D3AA", "26633316F23357DB"]
+			dependencies: [
+				"27D0647DB9C5D3AA"
+				"26633316F23357DB"
+			]
 			description: [
 				"§7Um caçador de verdade não guarda só a carne — guarda a"
 				"§7prova. Cada troféu na parede conta a história de uma"
@@ -764,7 +776,7 @@
 				}
 				{
 					count: 8
-					id: "D376BF8441AE80B6"
+					id: "0974BAC081EC441A"
 					item: "minecraft:candle"
 					type: "item"
 				}
@@ -804,11 +816,14 @@
 				}
 			]
 			title: "Sala de Troféus"
-			x: -9d
+			x: -9.0d
 			y: 9.5d
 		}
 		{
-			dependencies: ["26633316F23357DB", "27D0647DB9C5D3AA"]
+			dependencies: [
+				"26633316F23357DB"
+				"27D0647DB9C5D3AA"
+			]
 			description: [
 				"§7Uma casa não é só paredes e teto. Cadeira, mesa, cômoda,"
 				"§7prateleira, armário e criado-mudo transformam qualquer"
@@ -867,11 +882,14 @@
 				}
 			]
 			title: "Móveis pra Casa de Verdade"
-			x: -12d
-			y: 9d
+			x: -12.0d
+			y: 9.0d
 		}
 		{
-			dependencies: ["59D4BC0EEFB0C725", "71ABB4C1959BD6BC"]
+			dependencies: [
+				"59D4BC0EEFB0C725"
+				"71ABB4C1959BD6BC"
+			]
 			description: [
 				"§7Esqueça tochas e fogueiras — essa é a casa de quem quer"
 				"§7conforto de verdade: banheiro, banheira, computador e"
@@ -930,11 +948,14 @@
 				}
 			]
 			title: "Casa Moderna"
-			x: -12d
-			y: 6d
+			x: -12.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["27D0647DB9C5D3AA", "26633316F23357DB"]
+			dependencies: [
+				"27D0647DB9C5D3AA"
+				"26633316F23357DB"
+			]
 			description: [
 				"§7Uma cozinha de verdade precisa de mais que uma fogueira."
 				"§7Fogão, pia, armários e uma torradeira transformam qualquer"
@@ -988,11 +1009,14 @@
 				}
 			]
 			title: "Cozinha Industrial"
-			x: -12d
-			y: 3d
+			x: -12.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["59D4BC0EEFB0C725", "71ABB4C1959BD6BC"]
+			dependencies: [
+				"59D4BC0EEFB0C725"
+				"71ABB4C1959BD6BC"
+			]
 			description: [
 				"§7Do trigo até a pizza pronta é um caminho longo — mas vale"
 				"§7cada etapa. Massa, molho, cobertura, e o forno certo pra"
@@ -1044,11 +1068,14 @@
 				}
 			]
 			title: "Pizzaria Caseira"
-			x: -12d
-			y: 0d
+			x: -12.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["0AE8B69949961B62", "26633316F23357DB"]
+			dependencies: [
+				"0AE8B69949961B62"
+				"26633316F23357DB"
+			]
 			description: [
 				"§7Nem só de pedra e granito vive a construção. O Calcite é"
 				"§7um mineral branco e denso, com sua própria linha completa"
@@ -1102,11 +1129,14 @@
 				}
 			]
 			title: "Um Mineral Novo: Calcite"
-			x: -12d
+			x: -12.0d
 			y: -2.5d
 		}
 		{
-			dependencies: ["71ABB4C1959BD6BC", "59D4BC0EEFB0C725"]
+			dependencies: [
+				"71ABB4C1959BD6BC"
+				"59D4BC0EEFB0C725"
+			]
 			description: [
 				"§7Um telhado de telha, uma lanterna de papel japonesa, e"
 				"§7piso de parquet transformam qualquer construção simples"
@@ -1213,7 +1243,7 @@
 				}
 			]
 			title: "Reforma da Casa"
-			x: -7d
+			x: -7.0d
 			y: -6.5d
 		}
 		{
@@ -1321,7 +1351,7 @@
 			]
 			title: "Cantaria Refinada"
 			x: -2.5d
-			y: -10d
+			y: -10.0d
 		}
 	]
 	title: "§9§lConstrução e Decoração"

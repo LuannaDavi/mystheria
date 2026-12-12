@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -82,8 +82,8 @@
 				type: "item"
 			}]
 			title: "O Mundo Chama"
-			x: 3d
-			y: 0d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4240DC2132303E9A"]
@@ -126,8 +126,8 @@
 				type: "advancement"
 			}]
 			title: "Colecionador de Paisagens"
-			x: 0d
-			y: 3d
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2B00000000000024"]
@@ -172,8 +172,8 @@
 				type: "item"
 			}]
 			title: "Profundezas do Mar"
-			x: -3d
-			y: 0d
+			x: -3.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7DAEDB761BEA0365"]
@@ -217,11 +217,14 @@
 				type: "item"
 			}]
 			title: "Rede de Teletransporte"
-			x: 0d
-			y: -3d
+			x: 0.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["2B0000000000001B", "158A53446D2A142A"]
+			dependencies: [
+				"2B0000000000001B"
+				"158A53446D2A142A"
+			]
 			description: [
 				"§7Dá pra pilotar biplanos e"
 				"§7girodinos construíveis — mais rápidos que Elytra, capazes"
@@ -270,11 +273,14 @@
 				type: "item"
 			}]
 			title: "Aviador de Biplano"
-			x: 2d
-			y: 2d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["2B00000000000056", "6A1A5E331BE801E7"]
+			dependencies: [
+				"2B00000000000056"
+				"6A1A5E331BE801E7"
+			]
 			description: [
 				"§7Com sua aeronave, você pode explorar o mundo"
 				"§7em escala muito maior em pouco tempo."
@@ -313,11 +319,14 @@
 				type: "advancement"
 			}]
 			title: "Cartógrafo do Mundo"
-			x: -2d
-			y: 2d
+			x: -2.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["4B0EBA82C839AD6F", "2148B207112156E1"]
+			dependencies: [
+				"4B0EBA82C839AD6F"
+				"2148B207112156E1"
+			]
 			description: [
 				"§7A pesca por aqui foi reinventada por completo — centenas de"
 				"§7peixes novos, varas especiais e uma bancada dedicada"
@@ -377,8 +386,8 @@
 				}
 			]
 			title: "Os Sete Mares"
-			x: -2d
-			y: -2d
+			x: -2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["0D0BF2F72822BF42"]
@@ -427,8 +436,8 @@
 				}
 			]
 			title: "Cavaleiro Errante"
-			x: 2d
-			y: -2d
+			x: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["698DC679F0106A74"]
@@ -481,8 +490,8 @@
 				type: "item"
 			}]
 			title: "Escalador de Montanhas"
-			x: 6d
-			y: 0d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["799E9D909D6DF9E7"]
@@ -530,8 +539,8 @@
 				type: "item"
 			}]
 			title: "Olhos no Horizonte"
-			x: 0d
-			y: 6d
+			x: 0.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -576,8 +585,8 @@
 				}
 			]
 			title: "Paraíso Tropical"
-			x: -6d
-			y: 0d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -618,8 +627,8 @@
 				}
 			]
 			title: "Pontes Decentes"
-			x: 0d
-			y: -6d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -658,8 +667,8 @@
 				}
 			]
 			title: "Acampamento de Verdade"
-			x: 4d
-			y: 4d
+			x: 4.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2AD4EE8A9E868F3F"]
@@ -705,8 +714,8 @@
 				}
 			]
 			title: "Um Mundo de Biomas"
-			x: -4d
-			y: 4d
+			x: -4.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -746,8 +755,8 @@
 				}
 			]
 			title: "Herbário Impossível"
-			x: -4d
-			y: -4d
+			x: -4.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["4BB80F843B2C07AE"]
@@ -787,8 +796,8 @@
 				}
 			]
 			title: "Estábulo Completo"
-			x: 4d
-			y: -4d
+			x: 4.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["2B00000000000002"]
@@ -834,8 +843,8 @@
 				}
 			]
 			title: "Peças de Aeronave"
-			x: 9d
-			y: 0d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["20645A9C06C4DBFD"]
@@ -880,8 +889,8 @@
 				}
 			]
 			title: "Aquário do Pescador"
-			x: 0d
-			y: 9d
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["17B658ABFBDE5864"]
@@ -899,7 +908,13 @@
 				{
 					count: 2
 					id: "372D52EB650A41BF"
-					item: "waystones:warp_stone"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -915,8 +930,8 @@
 				type: "item"
 			}]
 			title: "Aviador Amador"
-			x: -9d
-			y: 0d
+			x: -9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["07B3BCD271AE7863"]
@@ -954,8 +969,8 @@
 				type: "item"
 			}]
 			title: "Base Avançada"
-			x: 0d
-			y: -9d
+			x: 0.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["2B00000000000070"]
@@ -988,7 +1003,7 @@
 					xp: 550
 				}
 				{
-					id: "85F69168F4FC09D6"
+					id: "42A960F448A8142E"
 					item: "minecraft:compass"
 					type: "item"
 				}
@@ -1081,7 +1096,7 @@
 				}
 				{
 					count: 8
-					id: "8EF304CB950FC10B"
+					id: "343D6B11DEBFB9DA"
 					item: "minecraft:quartz_block"
 					type: "item"
 				}
@@ -1164,7 +1179,10 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["158A53446D2A142A", "5D6D7D50D7AC0228"]
+			dependencies: [
+				"158A53446D2A142A"
+				"5D6D7D50D7AC0228"
+			]
 			description: [
 				"§7Dezenas de biomas novos surgiram no Overworld — cada um"
 				"§7com sua própria vida, estruturas"
@@ -1216,7 +1234,10 @@
 			y: -5.5d
 		}
 		{
-			dependencies: ["2B00000000000056", "2B00000000000007"]
+			dependencies: [
+				"2B00000000000056"
+				"2B00000000000007"
+			]
 			description: [
 				"§7Cada bioma novo trouxe sua própria comida — mirtilos,"
 				"§7chapéus de cogumelo puffball, e até uma maçã verde"
@@ -1242,7 +1263,7 @@
 					xp: 700
 				}
 				{
-					id: "8C10805D864DE497"
+					id: "51958BCD397F0410"
 					item: "minecraft:clock"
 					type: "item"
 				}
@@ -1282,8 +1303,8 @@
 				}
 			]
 			title: "Sabores Esquecidos"
-			x: 12d
-			y: 0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6A1A5E331BE801E7"]
@@ -1345,8 +1366,8 @@
 				}
 			]
 			title: "Perigos e Curiosidades"
-			x: 0d
-			y: 12d
+			x: 0.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["2AD4EE8A9E868F3F"]
@@ -1394,8 +1415,8 @@
 				type: "advancement"
 			}]
 			title: "Primeira Pescaria"
-			x: -12d
-			y: 0d
+			x: -12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6A1A5E331BE801E7"]
@@ -1455,8 +1476,8 @@
 				}
 			]
 			title: "Pesca Fora do Comum"
-			x: 0d
-			y: -12d
+			x: 0.0d
+			y: -12.0d
 		}
 		{
 			dependencies: ["44EEC8D851BD411B"]
@@ -1496,8 +1517,8 @@
 				type: "advancement"
 			}]
 			title: "Arsenal de Varas"
-			x: 15d
-			y: 0d
+			x: 15.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["662AF4CFC39AD769"]
@@ -1550,11 +1571,14 @@
 				}
 			]
 			title: "Preservação e Ciência"
-			x: 0d
-			y: 15d
+			x: 0.0d
+			y: 15.0d
 		}
 		{
-			dependencies: ["2B00000000000047", "5982239922FEC3C8"]
+			dependencies: [
+				"2B00000000000047"
+				"5982239922FEC3C8"
+			]
 			description: [
 				"§7O diário de pesca tem mais de 100 espécies pra"
 				"§7catalogar. Chegar na metade já é uma prova de dedicação."
@@ -1590,11 +1614,14 @@
 				type: "advancement"
 			}]
 			title: "Diário Aquático pela Metade"
-			x: -15d
-			y: 0d
+			x: -15.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["158A53446D2A142A", "5D6D7D50D7AC0228"]
+			dependencies: [
+				"158A53446D2A142A"
+				"5D6D7D50D7AC0228"
+			]
 			description: [
 				"§7Peixes lendários não aparecem por acaso — são raros de"
 				"§7verdade, e pescar um é sorte pura (ou muita persistência)."
@@ -1637,11 +1664,14 @@
 				type: "advancement"
 			}]
 			title: "§6Um em um Milhão"
-			x: 0d
-			y: -15d
+			x: 0.0d
+			y: -15.0d
 		}
 		{
-			dependencies: ["2B0000000000001B", "158A53446D2A142A"]
+			dependencies: [
+				"2B0000000000001B"
+				"158A53446D2A142A"
+			]
 			description: [
 				"§7A prova final de qualquer pescador de verdade: catalogar"
 				"§7absolutamente todas as espécies do mod, e fechar o ciclo"
@@ -1705,8 +1735,8 @@
 				}
 			]
 			title: "§b§lO Círculo Completo"
-			x: 11d
-			y: 2d
+			x: 11.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["4BB80F843B2C07AE"]
@@ -1756,12 +1786,18 @@
 			size: 1.5d
 			tasks: [{
 				id: "3189639A092660BA"
-				item: "vc_gliders:paraglider_wood"
+				item: {
+					Count: 1
+					id: "vc_gliders:paraglider_wood"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
 			}]
 			title: "Primeiro Voo"
-			x: 9d
-			y: 6d
+			x: 9.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["2B00000000000056"]
@@ -1810,13 +1846,13 @@
 			]
 			size: 1.5d
 			tasks: [{
-				id: "9A45A8CBD09B8BAB"
+				id: "3F0E23173ABEB067"
 				item: "vc_gliders:paraglider_netherite_combined_upgrades"
 				type: "item"
 			}]
 			title: "Vento e Fogo"
-			x: 6d
-			y: 9d
+			x: 6.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["1DD8919D1C09A5F0"]
@@ -1862,11 +1898,14 @@
 				}
 			]
 			title: "Bússolas do Sábio"
-			x: 2d
-			y: 11d
+			x: 2.0d
+			y: 11.0d
 		}
 		{
-			dependencies: ["662AF4CFC39AD769", "6A1A5E331BE801E7"]
+			dependencies: [
+				"662AF4CFC39AD769"
+				"6A1A5E331BE801E7"
+			]
 			description: [
 				"§7O mundo esconde relíquias em ruínas, masmorras e no fundo"
 				"§7do oceano — cada uma com um truque só seu: o Magic Mirror"
@@ -1939,8 +1978,8 @@
 				}
 			]
 			title: "O Relicário"
-			x: -2d
-			y: 11d
+			x: -2.0d
+			y: 11.0d
 		}
 	]
 	title: "§3§lO Mundo e seus Biomas"

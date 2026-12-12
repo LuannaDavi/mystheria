@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 13d
+			x: 0.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["3225035F839A0E59"]
@@ -136,7 +136,7 @@
 				}
 			]
 			title: "Eternium: O Metal Eterno"
-			x: 4d
+			x: 4.0d
 			y: 12.5d
 		}
 		{
@@ -240,7 +240,7 @@
 				}
 			]
 			title: "Poseidite: Poder dos Mares"
-			x: 8d
+			x: 8.0d
 			y: 10.5d
 		}
 		{
@@ -344,8 +344,8 @@
 				}
 			]
 			title: "Sculkium: Ecos do Sculk"
-			x: 11d
-			y: 7d
+			x: 11.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["67EDDD0961DA18ED"]
@@ -449,7 +449,7 @@
 			]
 			title: "Shulkerate: Blindagem Shulker"
 			x: 12.5d
-			y: 3d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1A523A4016414B3D"]
@@ -484,7 +484,7 @@
 					xp: 1050
 				}
 				{
-					id: "8A080D894D3C6144"
+					id: "73D75ADD210A6CBA"
 					item: {
 						Count: 1
 						id: "minecraft:enchanted_book"
@@ -569,8 +569,8 @@
 				}
 			]
 			title: "Ouro Totêmico"
-			x: 13d
-			y: -1d
+			x: 13.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["308E800C8BA2278A"]
@@ -598,7 +598,7 @@
 				}
 				{
 					count: 3
-					id: "E84CD880B6FE4BD5"
+					id: "16F5C5FD13ADD167"
 					item: "minecraft:iron_block"
 					type: "item"
 				}
@@ -628,8 +628,8 @@
 				}
 			]
 			title: "Totens e Runas"
-			x: 12d
-			y: -5d
+			x: 12.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["00E49B90F4328497"]
@@ -700,10 +700,13 @@
 			]
 			title: "Varinhas Elementais"
 			x: 9.5d
-			y: -9d
+			y: -9.0d
 		}
 		{
-			dependencies: ["5FEA3DAEE127384B", "0F2874D2A46A380B"]
+			dependencies: [
+				"5FEA3DAEE127384B"
+				"0F2874D2A46A380B"
+			]
 			description: [
 				"§7No topo dessa forja está a Eternal Anvil — a única"
 				"§7forja capaz de trabalhar os materiais mais raros do mod,"
@@ -748,7 +751,7 @@
 				}
 			]
 			title: "§6§lA Bigorna Eterna"
-			x: 6d
+			x: 6.0d
 			y: -11.5d
 		}
 		{
@@ -828,8 +831,8 @@
 				}
 			]
 			title: "Arco e Flecha: Progressão Básica"
-			x: 2d
-			y: -13d
+			x: 2.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["46157D45E7B6AA0B"]
@@ -896,8 +899,8 @@
 				}
 			]
 			title: "Flechas Elementais"
-			x: -2d
-			y: -13d
+			x: -2.0d
+			y: -13.0d
 		}
 		{
 			dependencies: ["0F2874D2A46A380B"]
@@ -966,11 +969,14 @@
 				}
 			]
 			title: "Flechas dos Tiers Materiais"
-			x: -6d
+			x: -6.0d
 			y: -11.5d
 		}
 		{
-			dependencies: ["0F3C9112A3EE692F", "0F2874D2A46A380B"]
+			dependencies: [
+				"0F3C9112A3EE692F"
+				"0F2874D2A46A380B"
+			]
 			description: [
 				"§7No topo dessa progressão estão os arcos nomeados — cada um"
 				"§7com uma habilidade própria que nenhum arco comum tem."
@@ -1061,7 +1067,7 @@
 			]
 			title: "§b§lArcos Lendários"
 			x: -9.5d
-			y: -9d
+			y: -9.0d
 		}
 		{
 			dependencies: ["2EB2997884F4D8C4"]
@@ -1121,8 +1127,8 @@
 				}
 			]
 			title: "Pistolas de Bolso"
-			x: -12d
-			y: -5d
+			x: -12.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0F2874D2A46A380B"]
@@ -1186,8 +1192,8 @@
 				}
 			]
 			title: "Rifles de Assalto"
-			x: -13d
-			y: -1d
+			x: -13.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["264402F5D5D2D8F7"]
@@ -1245,7 +1251,7 @@
 			]
 			title: "Atiradores de Elite"
 			x: -12.5d
-			y: 3d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0F3C9112A3EE692F"]
@@ -1303,11 +1309,14 @@
 				}
 			]
 			title: "Armas Pesadas"
-			x: -11d
-			y: 7d
+			x: -11.0d
+			y: 7.0d
 		}
 		{
-			dependencies: ["5FEA3DAEE127384B", "1344C5BFF2B12537"]
+			dependencies: [
+				"5FEA3DAEE127384B"
+				"1344C5BFF2B12537"
+			]
 			description: [
 				"§7No topo desse arsenal estão as armas que nem"
 				"§7blindagem pesada resiste — feitas pra destruir veículos,"
@@ -1380,7 +1389,7 @@
 				}
 			]
 			title: "§c§lPoder Anti-Blindagem"
-			x: -8d
+			x: -8.0d
 			y: 10.5d
 		}
 		{
@@ -1433,7 +1442,7 @@
 				}
 			]
 			title: "Acessórios Táticos"
-			x: -4d
+			x: -4.0d
 			y: 12.5d
 		}
 		{
@@ -1568,7 +1577,7 @@
 			]
 			title: "Arsenal Básico"
 			x: -1.5d
-			y: 6d
+			y: 6.0d
 		}
 		{
 			dependencies: ["6FC9B324E51DB54B"]
@@ -1652,7 +1661,7 @@
 			]
 			title: "Ligas Estranhas"
 			x: 1.5d
-			y: 6d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0F2874D2A46A380B"]
@@ -1758,11 +1767,14 @@
 				}
 			]
 			title: "Aço das Dimensões"
-			x: 4d
+			x: 4.0d
 			y: 4.5d
 		}
 		{
-			dependencies: ["1344C5BFF2B12537", "5FEA3DAEE127384B"]
+			dependencies: [
+				"1344C5BFF2B12537"
+				"5FEA3DAEE127384B"
+			]
 			description: [
 				"§7O patamar mais alto dessas lâminas carrega o nome do"
 				"§7monstro mais temido do Deep Dark. Forjar essas armas"
@@ -1783,7 +1795,13 @@
 			rewards: [
 				{
 					id: "35747D6BC6EEF64B"
-					item: "create:netherite_diving_helmet"
+					item: {
+						Count: 1
+						id: "create:netherite_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 				{
@@ -1793,7 +1811,7 @@
 				}
 				{
 					count: 2
-					id: "CD91030AA042C9DE"
+					id: "5125FE38B806737B"
 					item: "minecraft:end_crystal"
 					type: "item"
 				}
@@ -1848,7 +1866,7 @@
 			]
 			title: "§d§lA Lâmina do Warden"
 			x: 5.5d
-			y: 2d
+			y: 2.0d
 		}
 		{
 			dependencies: ["569C98D8954BAFB5"]
@@ -1930,7 +1948,7 @@
 				}
 			]
 			title: "Lâminas do Oriente"
-			x: 6d
+			x: 6.0d
 			y: -0.5d
 		}
 		{
@@ -2024,11 +2042,14 @@
 				}
 			]
 			title: "Espadas Grandiosas"
-			x: 5d
+			x: 5.0d
 			y: -3.5d
 		}
 		{
-			dependencies: ["5FEA3DAEE127384B", "1344C5BFF2B12537"]
+			dependencies: [
+				"5FEA3DAEE127384B"
+				"1344C5BFF2B12537"
+			]
 			description: [
 				"§7No topo dessa coleção estão as armas com nome"
 				"§7próprio — cada uma carregando uma história (e um poder)"
@@ -2122,7 +2143,7 @@
 				}
 			]
 			title: "§5§lArmas Lendárias"
-			x: 3d
+			x: 3.0d
 			y: -5.5d
 		}
 		{
@@ -2209,8 +2230,8 @@
 				}
 			]
 			title: "Emboscada Armada"
-			x: 0d
-			y: -6d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["0F3C9112A3EE692F"]
@@ -2311,7 +2332,7 @@
 				}
 			]
 			title: "Arsenal Comprado a Ferro e Fogo"
-			x: -3d
+			x: -3.0d
 			y: -5.5d
 		}
 		{
@@ -2368,7 +2389,7 @@
 				}
 			]
 			title: "Caçada aos Esquadrões Perdidos"
-			x: -5d
+			x: -5.0d
 			y: -3.5d
 		}
 		{
@@ -2456,7 +2477,7 @@
 				}
 			]
 			title: "Machados e Cajados"
-			x: -6d
+			x: -6.0d
 			y: -0.5d
 		}
 		{
@@ -2556,10 +2577,13 @@
 			]
 			title: "Acessórios de Poder"
 			x: -5.5d
-			y: 2d
+			y: 2.0d
 		}
 		{
-			dependencies: ["1344C5BFF2B12537", "264402F5D5D2D8F7"]
+			dependencies: [
+				"1344C5BFF2B12537"
+				"264402F5D5D2D8F7"
+			]
 			description: [
 				"§7Além da linha de produção normal, existem 5 armas únicas —"
 				"§7cada uma com uma habilidade especial só sua, de veneno a"
@@ -2658,7 +2682,7 @@
 				}
 			]
 			title: "As Cinco Armas Únicas"
-			x: -4d
+			x: -4.0d
 			y: 4.5d
 		}
 	]

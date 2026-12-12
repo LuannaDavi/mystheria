@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:dreadbow",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "swem:galaxy_coat",
+    "alexscaves:relentless_darkness"
+  ]
+}

@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -85,8 +85,8 @@
 				}
 			]
 			title: "Osmium e Aço"
-			x: -3d
-			y: 5d
+			x: -3.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -129,8 +129,8 @@
 				}
 			]
 			title: "A Câmara de Enriquecimento"
-			x: 3d
-			y: 5d
+			x: 3.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["1D7681406D885F08"]
@@ -184,7 +184,7 @@
 			]
 			title: "Rede de Energia"
 			x: 5.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2ABAA6A5E69465A9"]
@@ -236,8 +236,8 @@
 				}
 			]
 			title: "Circuitos de Controle"
-			x: 3d
-			y: -5d
+			x: 3.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["0800FEA0AA8F39F6"]
@@ -282,8 +282,8 @@
 				type: "advancement"
 			}]
 			title: "Ligas e o Metallurgic Infuser"
-			x: -3d
-			y: -5d
+			x: -3.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["06D8F88ADEB476A5"]
@@ -329,7 +329,7 @@
 			]
 			title: "Fábricas de Processamento"
 			x: -5.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0800FEA0AA8F39F6"]
@@ -435,7 +435,7 @@
 				}
 			]
 			title: "Química Industrial"
-			x: 0d
+			x: 0.0d
 			y: 9.5d
 		}
 		{
@@ -529,7 +529,7 @@
 			]
 			title: "Voando com Hidrogênio"
 			x: 8.5d
-			y: 5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5D7F02A9102085FE"]
@@ -575,8 +575,8 @@
 				}
 			]
 			title: "QIO — Armazenamento Quântico"
-			x: 11d
-			y: 0d
+			x: 11.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1835B2A99A67F4C6"]
@@ -623,7 +623,7 @@
 			]
 			title: "Teleportação"
 			x: 8.5d
-			y: -5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3217A1518CC8B331"]
@@ -723,7 +723,7 @@
 				type: "advancement"
 			}]
 			title: "MekaSuit — Armadura do Futuro"
-			x: 0d
+			x: 0.0d
 			y: -9.5d
 		}
 		{
@@ -814,7 +814,7 @@
 			}]
 			title: "Antimatéria"
 			x: -8.5d
-			y: -5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["06D8F88ADEB476A5"]
@@ -866,8 +866,8 @@
 				}
 			]
 			title: "A Tríade dos Metais"
-			x: -11d
-			y: 0d
+			x: -11.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["074B8C058FB1AB54"]
@@ -905,7 +905,7 @@
 			}]
 			title: "Mekasuit: O Traje Definitivo"
 			x: -8.5d
-			y: 5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["1434A31CE9FEC99D"]
@@ -982,7 +982,7 @@
 				}
 			]
 			title: "Calor e Biomassa"
-			x: -3d
+			x: -3.0d
 			y: 14.5d
 		}
 		{
@@ -1006,7 +1006,7 @@
 				type: "item"
 			}]
 			title: "Turbina a Gás"
-			x: 3d
+			x: 3.0d
 			y: 14.5d
 		}
 		{
@@ -1089,7 +1089,7 @@
 					xp: 950
 				}
 				{
-					id: "FF7C306D31071A21"
+					id: "2895D51B17ECBC88"
 					item: "minecraft:music_disc_5"
 					type: "item"
 				}
@@ -1115,7 +1115,7 @@
 				}
 			]
 			title: "Fusão e Hohlraum"
-			x: 11d
+			x: 11.0d
 			y: 9.5d
 		}
 		{
@@ -1178,8 +1178,8 @@
 				}
 			]
 			title: "Ferramentas de Osmium"
-			x: 14d
-			y: 5d
+			x: 14.0d
+			y: 5.0d
 		}
 	]
 	title: "§b§lAs Leis da Física Quântica"

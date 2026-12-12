@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    "$minecraft:buddysteel_medal",
+    "mna:bound_charm"
+  ],
+  "incompatible": [
+    "swem:galaxy_coat",
+    "endlessbiomes:vwooping"
+  ]
+}

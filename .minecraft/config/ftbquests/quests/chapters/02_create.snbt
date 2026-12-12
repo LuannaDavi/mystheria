@@ -31,8 +31,8 @@
 				type: "item"
 			}]
 			title: "Abrir Capitulo"
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["62A4BC97F8BFD8FA"]
@@ -85,8 +85,8 @@
 				}
 			]
 			title: "Os Fundamentos do Create"
-			x: 0d
-			y: -11d
+			x: 0.0d
+			y: -11.0d
 		}
 		{
 			dependencies: ["7E38CC945F4EF332"]
@@ -133,7 +133,7 @@
 			]
 			title: "A Roda da Fortuna"
 			x: -2.5d
-			y: -8d
+			y: -8.0d
 		}
 		{
 			dependencies: ["59529EEFFA3389F9"]
@@ -186,7 +186,7 @@
 			]
 			title: "Alquimia Industrial"
 			x: -6.5d
-			y: -9d
+			y: -9.0d
 		}
 		{
 			dependencies: ["3C0000000000001D"]
@@ -235,8 +235,8 @@
 				}
 			]
 			title: "Linha de Produção"
-			x: -7d
-			y: -5d
+			x: -7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3C0000000000000D"]
@@ -341,10 +341,13 @@
 			]
 			title: "Engenharia de Fluidos"
 			x: -8.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6CB3D798DDF4A2D1", "08452BD8F1EE35FA"]
+			dependencies: [
+				"6CB3D798DDF4A2D1"
+				"08452BD8F1EE35FA"
+			]
 			description: [
 				"§7Água e fogo juntos criam algo que nenhuma engrenagem"
 				"§7simples consegue — §evapor§7. E vapor gera poder em escala."
@@ -389,7 +392,10 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["08452BD8F1EE35FA", "6CB3D798DDF4A2D1"]
+			dependencies: [
+				"08452BD8F1EE35FA"
+				"6CB3D798DDF4A2D1"
+			]
 			description: [
 				"§7Existem trens de verdade nesse universo de engrenagens."
 				"§7Estações, vagões, rotas automáticas — tudo funciona"
@@ -429,11 +435,14 @@
 				type: "item"
 			}]
 			title: "Rede Ferroviária"
-			x: -7d
-			y: 5d
+			x: -7.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["138F31D35B9EECA3", "268DF08CF9FACB08"]
+			dependencies: [
+				"138F31D35B9EECA3"
+				"268DF08CF9FACB08"
+			]
 			description: [
 				"§7Uma rota só com trilho é o começo. A §elocomativa a vapor §7é"
 				"§7o coração do sistema — ela precisa de bogeys (rodeiros),"
@@ -484,10 +493,13 @@
 			]
 			title: "A Locomotiva"
 			x: -6.5d
-			y: 9d
+			y: 9.0d
 		}
 		{
-			dependencies: ["74708539DA841FBA", "010609084A783A4F"]
+			dependencies: [
+				"74708539DA841FBA"
+				"010609084A783A4F"
+			]
 			description: [
 				"§7Com Create, você pode construir Contraptions — estruturas"
 				"§7que se movem, giram e funcionam como máquinas reais."
@@ -543,10 +555,13 @@
 			]
 			title: "Máquinas que se Movem"
 			x: -2.5d
-			y: 8d
+			y: 8.0d
 		}
 		{
-			dependencies: ["3E8F63664B0022D6", "3C0000000000003C"]
+			dependencies: [
+				"3E8F63664B0022D6"
+				"3C0000000000003C"
+			]
 			description: [
 				"§7Por que colher na mão quando máquinas existem?"
 				"§7A §eMechanical Harvester §7colhe plantações inteiras"
@@ -588,11 +603,14 @@
 				type: "item"
 			}]
 			title: "Fazenda Automatizada"
-			x: 0d
-			y: 11d
+			x: 0.0d
+			y: 11.0d
 		}
 		{
-			dependencies: ["63D6EA536BD219C4", "268DF08CF9FACB08"]
+			dependencies: [
+				"63D6EA536BD219C4"
+				"268DF08CF9FACB08"
+			]
 			description: [
 				"§7O §eEnchantment Industry §7(add-on do Create) permite"
 				"§7encantar itens usando XP líquida e automatizar encantamentos!"
@@ -699,7 +717,7 @@
 			}]
 			title: "Fábrica de Encantamentos"
 			x: 2.5d
-			y: 8d
+			y: 8.0d
 		}
 		{
 			dependencies: ["192BBDF59B4CC6E0"]
@@ -772,10 +790,13 @@
 			]
 			title: "Confeitaria Industrial"
 			x: 6.5d
-			y: 9d
+			y: 9.0d
 		}
 		{
-			dependencies: ["010609084A783A4F", "74708539DA841FBA"]
+			dependencies: [
+				"010609084A783A4F"
+				"74708539DA841FBA"
+			]
 			description: [
 				"§7Não é uma máquina nova —"
 				"§7ele adiciona RECEITAS novas pras máquinas que você já tem."
@@ -823,11 +844,14 @@
 				type: "item"
 			}]
 			title: "Reciclagem Industrial"
-			x: 7d
-			y: 5d
+			x: 7.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["1EF12C626BF0634A", "3C0000000000003C"]
+			dependencies: [
+				"1EF12C626BF0634A"
+				"3C0000000000003C"
+			]
 			description: [
 				"§7Construa uma cadeia de produção que processe automaticamente"
 				"§7minério → lingote → componente → produto final."
@@ -882,7 +906,10 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["407B73847979DB70", "3C00000000000101"]
+			dependencies: [
+				"407B73847979DB70"
+				"3C00000000000101"
+			]
 			description: [
 				"§7Esse jetpack mecânico é um dos itens de mobilidade mais"
 				"§7úteis do modpack. Ele usa fluidos como combustível."
@@ -925,10 +952,13 @@
 			}]
 			title: "Voar com Engrenagens"
 			x: 8.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["3C0000000000001D", "74708539DA841FBA"]
+			dependencies: [
+				"3C0000000000001D"
+				"74708539DA841FBA"
+			]
 			description: [
 				"§7Combine Mechanical Arm com espadas encantadas pra criar"
 				"§7um braço mecânico que ataca sozinho — e Crushing Wheels"
@@ -980,7 +1010,10 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["3C00000000000101", "407B73847979DB70"]
+			dependencies: [
+				"3C00000000000101"
+				"407B73847979DB70"
+			]
 			description: [
 				"§7A visão final do engenheiro: uma fábrica que respira sozinha."
 				"§7Minério entra. Produto sai. Você não precisa tocar em nada."
@@ -1036,8 +1069,8 @@
 				}
 			]
 			title: "§6O Engenheiro Supremo"
-			x: 7d
-			y: -5d
+			x: 7.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["08452BD8F1EE35FA"]
@@ -1095,10 +1128,13 @@
 			]
 			title: "Aditivos Cinéticos"
 			x: 6.5d
-			y: -9d
+			y: -9.0d
 		}
 		{
-			dependencies: ["3C0000000000000D", "6CB3D798DDF4A2D1"]
+			dependencies: [
+				"3C0000000000000D"
+				"6CB3D798DDF4A2D1"
+			]
 			description: [
 				"§7Chega de gambiarra. Chegou a hora de construir de verdade:"
 				"§7engrenagens, prensas e mecanismos que fariam Da Vinci chorar"
@@ -1157,7 +1193,7 @@
 			]
 			title: "Engenharia de Precisão"
 			x: 2.5d
-			y: -8d
+			y: -8.0d
 		}
 		{
 			dependencies: ["07ADB174A90B7E65"]
@@ -1204,8 +1240,8 @@
 				}
 			]
 			title: "Elevadores e Engrenagens Sequenciadas"
-			x: 0d
-			y: -6d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["62A4BC97F8BFD8FA"]
@@ -1267,7 +1303,7 @@
 				}
 			]
 			title: "Kit de Sobrevivência Create"
-			x: -4d
+			x: -4.0d
 			y: 2.5d
 		}
 		{
@@ -1317,7 +1353,7 @@
 				}
 			]
 			title: "Duas Escolas de Engenharia"
-			x: 4d
+			x: 4.0d
 			y: 2.5d
 		}
 		{
@@ -1360,8 +1396,8 @@
 				}
 			]
 			title: "Peças Incompletas"
-			x: -12d
-			y: -9d
+			x: -12.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["138F31D35B9EECA3"]
@@ -1427,7 +1463,7 @@
 			}]
 			title: "Elo Sem Fio"
 			x: 14.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3C00000000000002"]
@@ -1499,8 +1535,8 @@
 				type: "item"
 			}]
 			title: "A Engrenagem do Relógio"
-			x: 10d
-			y: 10d
+			x: 10.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["62A4BC97F8BFD8FA"]
@@ -1577,7 +1613,7 @@
 				type: "item"
 			}]
 			title: "Fôlego de Cobre"
-			x: 0d
+			x: 0.0d
 			y: 14.5d
 		}
 		{
@@ -1657,8 +1693,8 @@
 				}
 			]
 			title: "Painel da Fábrica"
-			x: -10d
-			y: 10d
+			x: -10.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["4C592D905633C600"]
@@ -1730,7 +1766,7 @@
 			]
 			title: "Trilhos no Ar"
 			x: -14.5d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7E38CC945F4EF332"]
@@ -1833,7 +1869,7 @@
 				}
 			]
 			title: "Mergulhador Blindado"
-			x: -10d
+			x: -10.0d
 			y: -10.5d
 		}
 		{
@@ -1891,7 +1927,7 @@
 				type: "item"
 			}]
 			title: "Controle a Distância"
-			x: 0d
+			x: 0.0d
 			y: -14.5d
 		}
 		{
@@ -1965,8 +2001,8 @@
 				type: "item"
 			}]
 			title: "Ticker do Mercado"
-			x: 10d
-			y: -10d
+			x: 10.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["010609084A783A4F"]
