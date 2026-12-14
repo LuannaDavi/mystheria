@@ -1,3 +1,0 @@
-quark:forgotten 27 ffffffffffffffff
-quark:stoneling 26 ffffffffffffffff
-alexsmobs:kangaroo 29 1
