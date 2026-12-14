@@ -28,8 +28,8 @@ function ambEntityId(e) {
 EntityEvents.checkSpawn(event => {
   try {
     if (String(event.type).toUpperCase() !== 'NATURAL') return
-    const id = ambEntityId(event.entity)
-    if (!AMB_PREFIXES.some(p => id.startsWith(p))) return
+    let ambId = ambEntityId(event.entity)
+    if (!AMB_PREFIXES.some(p => ambId.startsWith(p))) return
     if (Math.random() < AMB_CANCEL_CHANCE) { ambCut++; event.cancel() } else { ambKept++ }
     if ((ambCut + ambKept) % 200 === 0) console.info('[ambient_spawn] cortados=' + ambCut + ' mantidos=' + ambKept)
   } catch (e) {

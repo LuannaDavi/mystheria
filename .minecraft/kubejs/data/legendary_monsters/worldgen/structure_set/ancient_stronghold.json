@@ -7,8 +7,8 @@
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 70,
-    "separation": 32,
+    "spacing": 90,
+    "separation": 40,
     "salt": 5792349,
     "exclusion_zone": {
       "other_set": "legendary_monsters:cloudy_temple",

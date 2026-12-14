@@ -1,30 +1,36 @@
 Argumentos de JVM do Mysthéria (Java 17, G1GC).
 
-SE VOCÊ USA O INSTALADOR: nada a fazer. Ele escolhe o perfil pela sua RAM (ou você escolhe na janela / com -perfil economico|equilibrado|desempenho)
-e grava no perfil do launcher.
+SE VOCÊ USA O INSTALADOR: nada a fazer. Ele escolhe o perfil pela RAM do PC (ou você escolhe na janela / com -perfil economico|equilibrado|desempenho) e grava no perfil do launcher.
 
-MANUAL: Instalações > três pontinhos da versão do Forge > Mais opções > "Argumentos da JVM" > apague tudo e cole UMA das linhas abaixo.
-Regra: o -Xmx deve deixar pelo menos 2 GB livres para o Windows e o resto (feche Chrome etc. ao jogar). Se o PC tem 8 GB, use a ECONÔMICO.
-Nunca use -Xmx maior que ~70% da RAM: swap em disco é o que mais causa lag/"travada de segundos".
-Diferenças: Econômico = heap menor, pausa de GC maior, sem pré-alocação (abre mais rápido). Equilibrado = padrão. Desempenho = heap grande fixo e pré-alocado.
-Nota: -XX:+ExplicitGCInvokesConcurrent substitui o antigo DisableExplicitGC (o Distant Horizons avisa no log que desativar o GC explícito é problemático).
-Os valores de G1HeapRegionSize=32M, ParallelGCThreads e ReservedCodeCacheSize são ajustes por raciocínio, AINDA NÃO MEDIDOS neste pack; se o jogo piorar, volte à linha antiga (veja o histórico do git).
+MANUAL: Instalações > três pontinhos da versão do Forge > Mais opções > "Argumentos da JVM" > apague tudo e cole UMA linha abaixo, em UMA linha só.
+Regras: deixe pelo menos 2 GB de RAM livres para o Windows (feche navegador e outros programas pesados ao jogar). PC com 8 GB: use a ECONÔMICO.
+Nunca use -Xmx acima de ~70% da RAM: swap em disco causa as travadas de segundos.
 
-ECONÔMICO — PC com 8 GB (4 núcleos):
--Xms2G -Xmx4G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=150 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:ParallelGCThreads=2 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -Dfile.encoding=UTF-8
+O QUE MUDOU (v2 das flags):
+- O pack mantém ~6,5 GB vivos no heap. A configuração antiga (30% de geração jovem + 20% de reserva + IHOP 15) deixava só ~5 GB para a geração velha, e o G1 vivia no limite (ciclos de 100% de uso e fps zerado). Agora: jovem 20-35%, reserva 15%, IHOP 40, tenuring 4. (Hipótese baseada nos dados de memória; confirmar com gc.log.)
+- -XX:+UnlockExperimentalVMOptions precisa vir ANTES de G1NewSizePercent/G1MaxNewSizePercent, senão a JVM não abre ("Could not create the Java Virtual Machine").
+- ExplicitGCInvokesConcurrent no lugar de DisableExplicitGC (o Distant Horizons avisa que desativar o GC explícito é problemático).
+- Threads de GC proporcionais aos núcleos; code cache de 512 MB (muitos mods). Estes valores são raciocínio, não medição neste pack.
+- Linhas conferidas aceitas pela JVM (java -version); NÃO testadas com o jogo aberto, exceto a EQUILIBRADO 16 GB.
+
+DIAGNÓSTICO (opcional): acrescente no fim de qualquer linha, para gravar o log de GC e um perfil do Java (arquivos gc.log e gen.jfr na pasta do jogo):
+-Xlog:gc*:file=gc.log:time,uptime:filecount=3,filesize=20M -XX:StartFlightRecording=settings=profile,maxage=20m,filename=gen.jfr,dumponexit=true
+
+ECONÔMICO — PC com 8 GB de RAM (4 núcleos):
+-XX:+UnlockExperimentalVMOptions -Xms2G -Xmx4G -XX:+UseG1GC -XX:MaxGCPauseMillis=150 -XX:+ParallelRefProcEnabled -XX:+ExplicitGCInvokesConcurrent -XX:G1NewSizePercent=20 -XX:G1MaxNewSizePercent=35 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=15 -XX:InitiatingHeapOccupancyPercent=40 -XX:G1MixedGCCountTarget=8 -XX:G1HeapWastePercent=10 -XX:MaxTenuringThreshold=4 -XX:ParallelGCThreads=2 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -XX:+PerfDisableSharedMem -Dfile.encoding=UTF-8
 
 ECONÔMICO — PC com 12 GB:
--Xms3G -Xmx6G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=150 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:ParallelGCThreads=3 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -Dfile.encoding=UTF-8
+-XX:+UnlockExperimentalVMOptions -Xms3G -Xmx6G -XX:+UseG1GC -XX:MaxGCPauseMillis=150 -XX:+ParallelRefProcEnabled -XX:+ExplicitGCInvokesConcurrent -XX:G1NewSizePercent=20 -XX:G1MaxNewSizePercent=35 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=15 -XX:InitiatingHeapOccupancyPercent=40 -XX:G1MixedGCCountTarget=8 -XX:G1HeapWastePercent=10 -XX:MaxTenuringThreshold=4 -XX:ParallelGCThreads=3 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -XX:+PerfDisableSharedMem -Dfile.encoding=UTF-8
 
-EQUILIBRADO — PC com 16 GB (8 núcleos):
--Xms9G -Xmx9G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=100 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:ParallelGCThreads=4 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -Dfile.encoding=UTF-8
+EQUILIBRADO — PC com 16 GB (8 núcleos)  <- a que a Luanna usa:
+-XX:+UnlockExperimentalVMOptions -Xms9G -Xmx9G -XX:+UseG1GC -XX:MaxGCPauseMillis=100 -XX:+ParallelRefProcEnabled -XX:+ExplicitGCInvokesConcurrent -XX:+AlwaysPreTouch -XX:G1NewSizePercent=20 -XX:G1MaxNewSizePercent=35 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=15 -XX:InitiatingHeapOccupancyPercent=40 -XX:G1MixedGCCountTarget=8 -XX:G1HeapWastePercent=10 -XX:MaxTenuringThreshold=4 -XX:ParallelGCThreads=4 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -XX:+PerfDisableSharedMem -Dfile.encoding=UTF-8
 
 EQUILIBRADO — PC com 32 GB:
--Xms10G -Xmx10G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=100 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:ParallelGCThreads=4 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -Dfile.encoding=UTF-8
+-XX:+UnlockExperimentalVMOptions -Xms10G -Xmx10G -XX:+UseG1GC -XX:MaxGCPauseMillis=100 -XX:+ParallelRefProcEnabled -XX:+ExplicitGCInvokesConcurrent -XX:+AlwaysPreTouch -XX:G1NewSizePercent=20 -XX:G1MaxNewSizePercent=35 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=15 -XX:InitiatingHeapOccupancyPercent=40 -XX:G1MixedGCCountTarget=8 -XX:G1HeapWastePercent=10 -XX:MaxTenuringThreshold=4 -XX:ParallelGCThreads=4 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -XX:+PerfDisableSharedMem -Dfile.encoding=UTF-8
 
 DESEMPENHO — PC com 32 GB (8 núcleos):
--Xms14G -Xmx14G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=100 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:ParallelGCThreads=4 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -Dfile.encoding=UTF-8
+-XX:+UnlockExperimentalVMOptions -Xms14G -Xmx14G -XX:+UseG1GC -XX:MaxGCPauseMillis=100 -XX:+ParallelRefProcEnabled -XX:+ExplicitGCInvokesConcurrent -XX:+AlwaysPreTouch -XX:G1NewSizePercent=20 -XX:G1MaxNewSizePercent=35 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=15 -XX:InitiatingHeapOccupancyPercent=40 -XX:G1MixedGCCountTarget=8 -XX:G1HeapWastePercent=10 -XX:MaxTenuringThreshold=4 -XX:ParallelGCThreads=4 -XX:ConcGCThreads=1 -XX:ReservedCodeCacheSize=512M -XX:+PerfDisableSharedMem -Dfile.encoding=UTF-8
 
 DESEMPENHO — PC com 64 GB (16 núcleos):
--Xms14G -Xmx14G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=100 -XX:+UnlockExperimentalVMOptions -XX:+ExplicitGCInvokesConcurrent -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:ParallelGCThreads=8 -XX:ConcGCThreads=3 -XX:ReservedCodeCacheSize=512M -Dfile.encoding=UTF-8
+-XX:+UnlockExperimentalVMOptions -Xms14G -Xmx14G -XX:+UseG1GC -XX:MaxGCPauseMillis=100 -XX:+ParallelRefProcEnabled -XX:+ExplicitGCInvokesConcurrent -XX:+AlwaysPreTouch -XX:G1NewSizePercent=20 -XX:G1MaxNewSizePercent=35 -XX:G1HeapRegionSize=32M -XX:G1ReservePercent=15 -XX:InitiatingHeapOccupancyPercent=40 -XX:G1MixedGCCountTarget=8 -XX:G1HeapWastePercent=10 -XX:MaxTenuringThreshold=4 -XX:ParallelGCThreads=8 -XX:ConcGCThreads=3 -XX:ReservedCodeCacheSize=512M -XX:+PerfDisableSharedMem -Dfile.encoding=UTF-8
 

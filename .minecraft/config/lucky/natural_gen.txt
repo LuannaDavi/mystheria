@@ -1,10 +1,10 @@
 >minecraft:overworld
 
 / single block
-type=block,ID=lucky:lucky_block@chance=12000
+type=block,ID=lucky:lucky_block@chance=60000
 
 / lucky acropolis
-group(type=structure,ID=gen_acropolis;type=block,ID=lucky:lucky_block,posY=#bPosY+1,tileEntity=(Luck=75))@chance=12000
+group(type=structure,ID=gen_acropolis;type=block,ID=lucky:lucky_block,posY=#bPosY+1,tileEntity=(Luck=75))@chance=60000
 
 / ==== unlucky ruins ====
 / bottom layer
@@ -16,10 +16,10 @@ type=block,ID=#randList(infested,cracked,mossy)_stone_bricks,posOffset=#circleOf
 type=block,ID=netherrack,posOffset=#circleOffset(#rand(0,2)),amount=#rand(2,5); \
 type=block,ID=obsidian,posOffset=#circleOffset(#rand(0,2)),amount=#rand(0,2); \
 / lucky block
-type=block,ID=lucky:lucky_block,tileEntity=(Luck=-75))@chance=12000
+type=block,ID=lucky:lucky_block,tileEntity=(Luck=-75))@chance=60000
 
 >minecraft:the_nether
-type=block,ID=lucky:lucky_block@chance=8000
+type=block,ID=lucky:lucky_block@chance=30000
 
 >minecraft:the_end
-type=block,ID=lucky:lucky_block@chance=8000
+type=block,ID=lucky:lucky_block@chance=30000

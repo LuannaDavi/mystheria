@@ -1,0 +1,20 @@
+{
+	"forge:conditions": [
+		{
+			"type": "apotheosis:module",
+			"module": "adventure"
+		}
+	],
+	"structures": [
+		{
+			"structure": "apotheosis:tower_spruce",
+			"weight": 1
+		}
+	],
+	"placement": {
+		"type": "minecraft:random_spread",
+		"spacing": 52,
+		"separation": 39,
+		"salt": 89021723
+	}
+}

@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "plenty_of_golems:dungeon_golem_structure",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "plenty_of_golems:dungeon_golem_structure",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "spacing": 52,
+    "separation": 24,
+    "salt": 1955966095,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 6
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/plenty_of_golems__dungeon_golem_structure",
+      "chunk_count": 3
+    }
   }
- ],
- "placement": {
-  "type": "integrated_api:advanced_random_spread",
-  "spacing": 78,
-  "separation": 35,
-  "salt": 1955966095,
-  "exclusion_zone": {
-   "other_set": "minecraft:villages",
-   "chunk_count": 6
-  },
-  "super_exclusion_zone": {
-   "other_set": "#mysteria:avoid/plenty_of_golems__dungeon_golem_structure",
-   "chunk_count": 3
-  }
- }
 }

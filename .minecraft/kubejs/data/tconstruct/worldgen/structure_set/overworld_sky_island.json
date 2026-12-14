@@ -13,8 +13,8 @@
   "type": "integrated_api:advanced_random_spread",
   "frequency": 0.5,
   "salt": 14357800,
-  "separation": 4,
-  "spacing": 31,
+  "separation": 24,
+  "spacing": 64,
   "exclusion_zone": {
    "other_set": "minecraft:villages",
    "chunk_count": 5
