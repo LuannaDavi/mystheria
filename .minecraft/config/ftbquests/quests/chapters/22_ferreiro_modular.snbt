@@ -39,6 +39,7 @@
 			y: -5.0d
 		}
 		{
+			dependencies: ["6EAFCCE1C650077B"]
 			description: [
 				"§7O Tinkers' Construct tem livro pra tudo, e vale ler antes de"
 				"§7derreter qualquer coisa."
@@ -82,6 +83,7 @@
 			y: -5.0d
 		}
 		{
+			dependencies: ["6EAFCCE1C650077B"]
 			description: [
 				"§7Ferramenta modular nasce em duas etapas: a Bancada de Peças"
 				"§7(Part Builder) faz as peças, a Estação do Ferreiro (Tinker Station)"
@@ -310,6 +312,7 @@
 			y: -5.0d
 		}
 		{
+			dependencies: ["6EAFCCE1C650077B"]
 			description: [
 				"§7Uma estrutura oca de tijolos de Seared com um controlador,"
 				"§7dreno e torneira. Derreta minério aqui e o metal líquido sai"
@@ -440,6 +443,7 @@
 			y: -5.0d
 		}
 		{
+			dependencies: ["6EAFCCE1C650077B"]
 			description: [
 				"§7Ferramentas grandes não cabem na Estação: só a Forja de"
 				"§7Ferramentas (Tool Forge) aguenta o peso delas."
@@ -650,6 +654,7 @@
 			y: 1.0d
 		}
 		{
+			dependencies: ["6EAFCCE1C650077B"]
 			description: [
 				"§7Metal azul-escuro, vem das profundezas do Nether. A porta"
 				"§7pra quase todo material de ponta do Tinkers."
@@ -914,6 +919,7 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["6EAFCCE1C650077B"]
 			description: [
 				"§7O Overworld esconde ilhas de gosma: terra, céu e argila."
 				"§7Cada uma com bichos e materiais próprios."
@@ -971,6 +977,7 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["6EAFCCE1C650077B"]
 			description: [
 				"§7Duas ilhas fora do Overworld: a de sangue, no Nether, e a"
 				"§7de ender, nas ilhas do Fim."
@@ -1019,6 +1026,7 @@
 			y: 9.0d
 		}
 		{
+			dependencies: ["6EAFCCE1C650077B"]
 			description: [
 				"§7Cinco gosmas diferentes: terra, céu, ichor, ender e magma."
 				""
@@ -1107,6 +1115,28 @@
 				tag: {
 					Damage: 0
 					tic_broken: 0b
+					tic_modifiers: [
+						{
+							level: 1
+							name: "tconstruct:overslime_friend"
+						}
+						{
+							level: 1
+							name: "tconstruct:wings"
+						}
+					]
+					tic_multipliers: {
+						"tconstruct:attack_damage": 0.4f
+					}
+					tic_persistent: { }
+					tic_stats: {
+						"tconstruct:durability": 672.0f
+					}
+					tic_volatile_data: {
+						abilities: 1
+						"tconstruct:elyta": 1b
+						upgrades: 5
+					}
 				}
 			}
 			id: "2E2A9D51B2914725"

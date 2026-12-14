@@ -4317,6 +4317,10 @@
 			y: 12.0d
 		}
 		{
+			dependencies: [
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Os chefes deixam o minério que forja o Doom Ingot."
 				""

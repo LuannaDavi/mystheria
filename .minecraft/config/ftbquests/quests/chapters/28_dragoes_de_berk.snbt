@@ -94,6 +94,7 @@
 			y: -3.5d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7O livro só enche com o que você aprende na prática."
 				""
@@ -186,6 +187,7 @@
 			y: -7.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Existem cinco tipos de ninho: Cliff, Cave, Glade, Wetland e Barrens."
 				"§7Os Hooligans vendem mapas que apontam pra cada um."
@@ -261,6 +263,7 @@
 			y: -7.5d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Todo dragão pertence a uma de seis classes: Strike, Tracker, Boulder,"
 				"§7Stoker, Mystery e Sharp."
@@ -306,6 +309,7 @@
 			y: -7.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Alguns dragões fogem do padrão. Um deles baba fogo e come até"
 				"§7comida estragada."
@@ -359,6 +363,7 @@
 			y: -5.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Dragão selvagem sempre pede algo. Se você entregar o que ele quer,"
 				"§7ele descobre que você tem menos gosto de refeição do que parecia."
@@ -400,6 +405,7 @@
 			y: -3.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Amigos novos precisam de confiança. E de uma viagem arrancando"
 				"§7os cabelos."
@@ -454,6 +460,7 @@
 			y: -3.5d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Duas formas de mandar em dragão: o Apito chama o seu dragão"
 				"§7de longe (só funciona na superfície do Overworld) e o Cajado"
@@ -504,6 +511,7 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Dragão que confia em você aguenta mais, voa mais longe e atende"
 				"§7de mais longe também."
@@ -551,6 +559,7 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Voar é a parte fácil. Fazer manobra com um dragão debaixo de você"
 				"§7é a que custa o almoço."
@@ -616,6 +625,7 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7O livro diz: nunca enfrente. A única chance é se esconder e rezar."
 				"§7Você vai fazer o contrário."
@@ -661,6 +671,7 @@
 			y: 2.5d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7São dez espécies, cada uma com seus truques, mau humor e dieta."
 				""
@@ -814,6 +825,7 @@
 			y: 5.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Cada espécie deixa uma escama diferente. Pegar todas sem virar"
 				"§7petisco exige estratégia (ou muita cara de pau)."
@@ -914,7 +926,10 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["51BF677A7A1E370F"]
+			dependencies: [
+				"51BF677A7A1E370F"
+				"1BD773E0385B0D2A"
+			]
 			description: [
 				"§7O livro tem um capítulo por espécie. Cada capítulo só enche"
 				"§7se você realmente observar o bicho."
@@ -1108,6 +1123,7 @@
 			y: -3.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Quando conversa não resolve, tem rede. O Draggletail Utils traz"
 				"§7a rede e dois lançadores."
@@ -1169,6 +1185,7 @@
 			y: -5.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7Viking e dragão comem bem. Pelo menos quando tem sanduíche,"
 				"§7torta e enguia defumada."
@@ -1230,6 +1247,7 @@
 			y: -7.0d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7No MineColonies, o Dragon Roost é o centro da defesa aérea da"
 				"§7colônia: Beastmasters cuidam dos dragões e Dragon Riders patrulham."
@@ -1281,6 +1299,7 @@
 			y: -7.5d
 		}
 		{
+			dependencies: ["1BD773E0385B0D2A"]
 			description: [
 				"§7O Dragon Bond tem um menu próprio (tecla \\\"Open Bond Menu\\\"): ali você vê"
 				"§7o nível de vínculo, chama, renomeia e libera a reprodução de cada dragão."

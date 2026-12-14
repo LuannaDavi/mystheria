@@ -1,0 +1,149 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "north",
+			"enabled": "true"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "north",
+			"enabled": "true"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "south",
+			"enabled": "true"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "south",
+			"enabled": "true"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "west",
+			"enabled": "true"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "west",
+			"enabled": "true"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "east",
+			"enabled": "true"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "east",
+			"enabled": "true"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "north",
+			"enabled": "false"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "south",
+			"enabled": "false"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "south",
+			"enabled": "false"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "west",
+			"enabled": "false"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "west",
+			"enabled": "false"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "upper",
+			"facing": "east",
+			"enabled": "false"
+		},
+		"Name": "swem:pasture_hitching_post"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"half": "lower",
+			"facing": "east",
+			"enabled": "false"
+		},
+		"Name": "swem:pasture_hitching_post"
+	}
+]

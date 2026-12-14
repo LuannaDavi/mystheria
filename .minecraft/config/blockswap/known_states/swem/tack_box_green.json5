@@ -1,0 +1,1733 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "0"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "1"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "2"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "3"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "4"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "5"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "6"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "7"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "8"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "9"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "10"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "11"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "12"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "13"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "14"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "north",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "north",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "north",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "south",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "south",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "south",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "west",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "west",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "west",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "single",
+			"facing": "east",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "left",
+			"facing": "east",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"type": "right",
+			"facing": "east",
+			"color": "15"
+		},
+		"Name": "swem:tack_box_green"
+	}
+]

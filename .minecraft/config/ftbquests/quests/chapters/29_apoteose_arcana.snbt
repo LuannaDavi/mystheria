@@ -136,6 +136,11 @@
 			y: -3.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Nível 60 pede estantes melhoradas em volta da mesa: Hellshelf e"
 				"§7Seashelf infundidas rendem bem mais Eterna que as comuns."
@@ -176,6 +181,11 @@
 			y: -6.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Quanta alta é aposta; Arcana alta é qualidade. Vale testar os dois"
 				"§7extremos pra entender como a mesa responde."
@@ -226,6 +236,11 @@
 			y: -3.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7A Deepshelf nasce adormecida: você a desperta com um encantamento na"
 				"§7mesa. Depois vem a Sculkshelf, feita com um Tendril de Warden."
@@ -276,6 +291,11 @@
 			y: -6.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7A Enchantment Library guarda livros encantados num só bloco: você"
 				"§7deposita o livro e depois extrai os níveis que quiser. Ela é craftada com"
@@ -359,6 +379,11 @@
 			y: -9.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7A Endshelf usa tijolos de end stone, um Dragon's Breath infundido,"
 				"§7uma Ender Pearl e uma estante comum. Depois ela sobe de nível até"
@@ -451,6 +476,11 @@
 			y: -9.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7O fim do caminho: Eterna, Quanta e Arcana todos no limite."
 				""
@@ -602,6 +632,11 @@
 			y: -8.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Cada corte melhora uma gema, de rachada até perfeita."
 				"§7Pra subir de raridade a mesa pede Gem Dust e o material da raridade."
@@ -650,6 +685,11 @@
 			y: -12.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Gema não gruda sozinha: você precisa de um item com engaste e usa"
 				"§7a Smithing Table pra encaixar. Sigils de Socketing adicionam um"
@@ -740,6 +780,11 @@
 			y: -6.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Equipamento épico ou melhor já muda o jeito de jogar: afixos mais fortes"
 				"§7e mais engastes."
@@ -788,6 +833,11 @@
 			y: -12.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Itens míticos têm afixos de nível mais alto ainda. É coisa de boss,"
 				"§7de estrutura rara ou de muita lapidação."
@@ -833,6 +883,11 @@
 			y: -16.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7O Apotheosis tem chefes próprios, com afixos exclusivos."
 				"§7Eles surgem em Boss Spawners ou com o Apothic Boss Summoner."
@@ -875,6 +930,11 @@
 			y: -12.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Ancestral é a raridade máxima. E a gema perfeita, a Infinity Stone,"
 				"§7só sai de muito corte e muita sorte."
@@ -969,6 +1029,11 @@
 			y: 4.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7Itens comuns viram modificadores de spawner. Açúcar diminui o atraso"
 				"§7mínimo, fruta do coro desliga a IA dos mobs e comparador liga controle"
@@ -1018,6 +1083,11 @@
 			y: 7.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7O encantamento Capturing, numa arma, faz o mob que você mata dropar"
 				"§7um ovo dele. Combine com spawners e você nunca fica sem mobs."
@@ -1154,6 +1224,11 @@
 			y: -3.0d
 		}
 		{
+			dependencies: [
+				"71AECE755B5C71A8"
+				"0028DC3943F492EA"
+				"6EAFCCE1C650077B"
+			]
 			description: [
 				"§7O Enchantment Extractor tira um encantamento de um item e o põe num"
 				"§7livro, sem perder o item. A mesa dele tem Item, Livro e a ferramenta"

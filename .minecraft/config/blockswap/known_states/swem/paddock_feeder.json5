@@ -1,0 +1,964 @@
+/*
+This file uses the ".json5" file extension which allows for comments like this in a json file!
+Your text editor may show this file with invalid/no syntax, if so, we recommend you download:
+
+VSCode: https://code.visualstudio.com/
+JSON5 plugin(for VSCode): https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-json5
+
+to make editing this file much easier.
+*/
+[
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "upper",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "upper",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "upper",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "upper",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "upper",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "upper",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "upper",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "upper",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "lower",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "lower",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "lower",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "lower",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "lower",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "lower",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "lower",
+			"facing": "north"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "upper",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "upper",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "upper",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "upper",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "upper",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "upper",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "upper",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "upper",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "lower",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "lower",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "lower",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "lower",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "lower",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "lower",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "lower",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "lower",
+			"facing": "east"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "upper",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "upper",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "upper",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "upper",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "upper",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "upper",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "upper",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "upper",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "lower",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "lower",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "lower",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "lower",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "lower",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "lower",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "lower",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "lower",
+			"facing": "south"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "upper",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "upper",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "upper",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "upper",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "upper",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "upper",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "upper",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "upper",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "lower",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "lower",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "lower",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "lower",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "lower",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "lower",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "lower",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "lower",
+			"facing": "west"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "upper",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "upper",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "upper",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "upper",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "upper",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "upper",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "upper",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "upper",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "lower",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "lower",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "lower",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "lower",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "lower",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "lower",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "lower",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "lower",
+			"facing": "up"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "upper",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "upper",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "upper",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "upper",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "upper",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "upper",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "upper",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "upper",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "0",
+			"half": "lower",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "0",
+			"half": "lower",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "1",
+			"half": "lower",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "1",
+			"half": "lower",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "2",
+			"half": "lower",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "2",
+			"half": "lower",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "left",
+			"level": "3",
+			"half": "lower",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	},
+	{
+		// Properties define the state of this block/fluid.
+		"Properties": {
+			"side": "right",
+			"level": "3",
+			"half": "lower",
+			"facing": "down"
+		},
+		"Name": "swem:paddock_feeder"
+	}
+]
