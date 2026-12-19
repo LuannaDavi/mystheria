@@ -1,0 +1,69 @@
+{
+  "name": "Farmer's Delight",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "farmersdelight:cooking_pot",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Farmer's Delight$()$(br)Cozinha de verdade: facas, tábua, panela, frigideira e pratos que alimentam bem. Resumo das conquistas do mod."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Faca$()$(br)Faça uma Faca para tirar mais itens de plantas e animais. Com ela: colher grama, trigo ou arroz rende Palha (Straw); em Porcos ou Hoglins você extrai Presunto (Ham)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "farmersdelight:flint_knife"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tábua de corte$()$(br)Com uma ferramenta na mão, use a Cutting Board para desmontar um item."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "farmersdelight:cutting_board"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Composto e solo rico$()$(br)Organic Compost se decompõe devagar em Solo Rico (Rich Soil), melhoria para suas plantações. Compostar rende mais com sol, água e cogumelos. Uma Colônia de Cogumelos madura (para crescê-la o solo precisa ser bem rico) pode ser tosquiada."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "farmersdelight:organic_compost_from_tree_bark",
+      "text": "Uma das receitas de Organic Compost."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Plantações$()$(br)Quatro cultivos novos aparecem na natureza, em vários climas, ou em baús. Arroz se planta em poça rasa de água. Pendure corda acima de um tomateiro para ele crescer mais alto. Um Tomate Podre pode ser jogado em saqueadores."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cozinhar$()$(br)A Panela (Cooking Pot) prepara refeições. A Frigideira (Skillet) cozinha em movimento: fique perto do calor e segure a comida na outra mão; agache para colocá-la como bloco. Fogueiras também cozinham."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "farmersdelight:cooking_pot"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "farmersdelight:skillet"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Banquetes$()$(br)Algumas refeições são grandes e podem ser colocadas como bloco para dividir com amigos. Uma refeição equilibrada e variada mantém você alimentado por muito tempo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Efeitos$()$(br)Nourishment: impede a barra de fome de diminuir (exceto ao curar com saturação). Comfort: regeneração natural, não importa a fome."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Bebidas$()$(br)Garrafa de leite: remove 1 efeito. Chocolate quente: remove 1 efeito nocivo. Suco de melancia: cura instantânea pequena."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Faca de Netherite$()$(br)Gaste um lingote inteiro de Netherite para melhorar sua faca."
+    }
+  ]
+}

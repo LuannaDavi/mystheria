@@ -1,0 +1,160 @@
+{
+  "name": "Alex's Caves",
+  "category": "patchouli:exploracao",
+  "icon": "alexscaves:cave_book",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Alex's Caves$()$(br)Biomas de caverna raros e cheios de conteúdo lendário. Resumo do Compêndio das Cavernas (o livro do próprio mod). Há seis cavernas conhecidas: Magnéticas, Primordiais, Tóxicas, Abismo Abissal, Covas Sombrias (Forlorn Hollows) e Cavidade de Doces."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Como ganhar o livro$()$(br)Para saber mais de cada caverna, procure uma $(bold)Cabana Subterrânea$() (Underground Cabin), que aparece de vez em quando em cavernas do Overworld. Cartógrafos às vezes vendem mapas até elas, e há mapas em baús de minas. A Tábua das Cavernas (Cave Tablet) se obtém lá, e o Compêndio é feito com um livro, a tábua e uma pepita de ouro."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:cave_book"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cavernas Magnéticas$()$(br)Cristais gigantes de Neodímio (Escarlate atrai metais como ferro e netherite; Azul repele) sobre Galena, pedra rica em ferro. Explore com armadura e ferramentas não magnéticas. Galena compactada vira pepita de ferro: muita pedra para pouco ferro, mas é abundante."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ímãs$()$(br)De lingotes de Neodímio saem os ímãs Azul e Escarlate: o azul afasta blocos magnéticos, o escarlate atrai. Cada ímã move até 27 blocos adjacentes (metálicos ou presos a metal por slime), com alcance de poucos blocos. Usar o lingote do mesmo tipo no bloco aumenta o alcance em 1; o oposto diminui."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:azure_magnet"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:scarlet_magnet"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Luva de Galena$()$(br)O Telecore, obtido de um Teletor, serve para criar novas Tesla Bulbs com Energized Galena e para a poderosa Galena Gauntlet."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:galena_gauntlet"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cavernas Primordiais$()$(br)Isoladas há milhões de anos, com geologia, flora e fauna extintas no resto do mundo. A Ambersol ilumina tudo abaixo dela, dando brilho de dia, por isso não há monstros. Árvores Pewen dão Pinhões comestíveis; a Árvore da Selva Antiga dá Estrelas de Árvore, comida preferida de muitos animais pré-históricos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Calcário e Âmbar$()$(br)Calcário vira lanças (dano baixo, empilháveis); Calcário Liso com carvão faz Pinturas Rupestres. Quebrando âmbar pode sair uma Curiosidade de Âmbar, usada para criar Monolitos de Âmbar, que repovoam a área com animais ao longo de alguns dias."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:amber_monolith"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Pratos primordiais$()$(br)A Salada Serena remove o efeito Stunned e ajuda a domar alguns dinossauros. O Ensopado Fervente dá o efeito Rage, que aumenta o dano conforme menos vida você tem."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:serene_salad"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:seething_stew"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cavernas Tóxicas$()$(br)Terra devastada de Radrock (rocha irradiada), com Minério de Urânio quase exclusivo daqui. Poços de Ácido corroem armadura e depois a criatura. Urânio vira nuggets, blocos ou Barras de Urânio, uma fonte de luz. Enxofre dá comida que cura mesmo com Irradiated ativo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Equipamento tóxico$()$(br)Placas de Polímero montam a Armadura Hazmat, que reduz dano e efeitos de Irradiated e Ácido, e o Detonador Remoto, que ativa explosivos marcados à distância."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:hazmat_mask"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:remote_detonator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Raygun$()$(br)Com Fissile Core e Barras de Urânio: raio radioativo que atravessa todos os alvos. Dá 1 de dano por ataque, mas ataca quatro vezes mais rápido que o normal, causa Irradiated e usa Barras de Urânio como combustível."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:raygun"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:uranium_rod"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Abismo Abissal$()$(br)Fica só sob oceanos, como uma fossa enorme onde quase não chega luz, forrada de Abyssmarine e Muck (que atrasa quem anda). Há Vents Hidrotermais com fumaça preta. Mexilhões crescem em qualquer superfície sólida, mais rápido em troncos, e podem soltar Pérolas, usadas no Altar Abissal."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:abyssal_altar"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Utilidades do abismo$()$(br)Peixes se combinam em Deep Sea Sushi Roll. Neve Marinha dos Sea Pigs revive corais mortos. A Bioluminescência dos Gossamer Worms faz poção de brilho, o Floater (que leva à superfície em segundos) e Tochas Bioluminescentes que brilham debaixo d'água. Afogados do abismo podem usar partes da armadura de mergulho."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:floater"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:bioluminescent_torch"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Covas Sombrias$()$(br)Cavernas em escuridão total. Cuidado ao colocar luz, pois ela atrai atenção indesejada. Guano petrificado vira Guanostone e Coprolito; o Guano vira Fertilizante, mais forte que farinha de osso e capaz de criar mudas de Thornwood. O Guanostone pode trazer Redstone em profundidades mais rasas que o normal."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:fertilizer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Traças e totens$()$(br)O Pó de Mariposa, solto por Gloomoths, marca a criatura atingida como mariposa, atacada pela maioria dos mobs da caverna; vira Bolas de Naftalina que afastam Gloomoths da luz. A Gema Oculta faz o Totem da Possessão, que controla a criatura que ele atinge, desde que ela esteja visível."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:moth_ball"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:totem_of_possession"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cavidade de Doces$()$(br)Bioma feito de doces, criado, ao que se crê, pelos feiticeiros Licowitches. Terreno de chocolate e Cake Layers, estradas de Rock Candy e rios de Refrigerante Roxo, iluminado por Sundrops. Garrafas de Chocolate Quente reduzem os piores efeitos de não dormir, como fantasmas (phantoms). Comida doce tem pequena chance de dar Sugar Rush."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:hot_chocolate_bottle"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Equipamento de doces$()$(br)Rainbounce Boots: gelatina + Sundrops, anulam dano de queda quicando e deixam rastro de arco-íris. Candy Cane Hook: gancho para as formações de bolo (pode ser usado nas duas mãos). Shot Gum: dispara duas bolas de goma que ricocheteiam; cada pilha de goma vale cinco tiros."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:rainbounce_boots"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:candy_cane_hook"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alexscaves:shot_gum"
+    }
+  ]
+}

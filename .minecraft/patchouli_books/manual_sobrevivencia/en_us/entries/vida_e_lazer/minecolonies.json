@@ -1,0 +1,52 @@
+{
+  "name": "MineColonies",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "minecolonies:blockhuttownhall",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)MineColonies$()$(br)Você constrói uma colônia e cidadãos trabalham nela. Fonte: guia oficial \"Getting Started\" em minecolonies.com. O guia não descreve felicidade, limites de cabana nem detalhes de ataques."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Onde começar$()$(br)Escolha um terreno plano com espaço para cidade (pelo menos 8x8 chunks). Pegue madeira, cobble, carvão, ferro, flores, barbante, couro, lã, mudas e comida. Aperte F3 para ver a distância até outra colônia: não coloque o Town Hall perto de outra."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Supply Camp ou Ship$()$(br)Só existe um por mundo. O Ship precisa de água de ao menos 32 x 20; o Camp, de terreno limpo e plano de ao menos 16x17. $(bold)Clique direito com o item$() no chão ou na água, não use a Build Tool. Sem buracos, flores, grama, samambaias, algas ou corais. Se falhar, desloque um bloco por vez. Dentro vêm o Town Hall e uma Build Tool (se não vier, dá para craftar)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Town Hall$()$(br)Define a área protegida: raio de 4 chunks (64 blocos para cada lado, do bedrock ao céu na config padrão). Use a Build Tool para pré-visualizar posição, direção e altura e confirme com o visto verde. Depois, direito no Town Hall e Create New Colony. Aparecem 4 cidadãos. O centro não pode ser mudado depois."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Builder$()$(br)Faça a Builder's Hut e coloque com a Build Tool. A cabana constrói a si mesma primeiro: o Builder não constrói nem melhora nada acima do nível da própria cabana. Direito na cabana, Build Options, Build Building. Ícone vermelho sobre o Builder: direito nele mostra o que falta; também há recursos em vermelho na página 2 da cabana. Se travar, recolha o Builder e espere. Considere melhorar a cabana do Builder para o nível 2 cedo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Materiais$()$(br)Níveis iniciais pedem sobretudo madeira, cobblestone e tochas; melhorias maiores pedem mais, conforme o estilo. Junte muito antes de o Builder começar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Ordem sugerida$()$(br)1. Tavern (casa e dormitório; atrai visitantes recrutáveis). 2. Fisher's Hut (comida mais rápida; ou Farmer e pecuaristas). 3. Restaurant, opcional. 4. Forester. 5. Mine (pedra e minério). 6. Warehouse e Courier (movem itens entre armazém e trabalhos). 7. Guard Tower, Hospital, Sawmill, Farmer, Bakery e o resto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cidadãos$()$(br)Começa com 4. Para crescer, construa Residências (cada casa dá mais cidadãos por nível). Cada cabana de trabalho tem 1 trabalhador, então construa mais cabanas para empregar mais gente. O Resource Scroll (feito com Clipboard) controla o que cada Builder precisa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Defesa$()$(br)Com 7 cidadãos já podem vir ataques de saqueadores. Faça uma Guard Tower. Construa um Hospital para cidadãos doentes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Níveis$()$(br)Melhore as cabanas até o nível máximo (5, exceto a Tavern): rende conquistas e os trabalhadores sobem de nível mais rápido."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Erros comuns$()$(br)Usar a Build Tool no Supply Camp; colocar o Camp em terreno com plantas ou buracos; colocar o Town Hall perto de outra colônia; construir algo antes da cabana do Builder; esquecer de clicar em Build Building; não olhar a tela do Builder quando ele parece parado."
+    }
+  ]
+}

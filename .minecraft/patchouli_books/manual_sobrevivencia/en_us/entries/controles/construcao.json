@@ -1,0 +1,32 @@
+{
+  "name": "Construção",
+  "category": "patchouli:controles",
+  "icon": "minecraft:bricks",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Effortless Building$()$(br2)$(k:key.effortlessbuilding.mode.desc) — menu radial$(br)$(k:key.effortlessbuilding.hud.desc) — menu de modificadores$(br)$(k:key.effortlessbuilding.undo.desc) — desfazer$(br)$(k:key.effortlessbuilding.redo.desc) — refazer$(br)$(k:key.effortlessbuilding.previous_build_mode.desc) — ativar o modo de construção anterior$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.effortlessbuilding.disable_build_mode_toggle.desc) — alternar entre desativado e o modo anterior$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Chisels & Bits$()$(br2)$(k:mod.chiselsandbits.keys.key.modded-tool.open) — abrir o menu da ferramenta$(br)$(k:mod.chiselsandbits.keys.key.modded-tool.cycle.left) — modo da ferramenta: esquerda$(br)$(k:mod.chiselsandbits.keys.key.modded-tool.cycle.right) — modo da ferramenta: direita$(br)$(k:mod.chiselsandbits.keys.key.undo) — desfazer a última escultura$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:mod.chiselsandbits.keys.key.redo) — refazer a escultura desfeita$(br)$(k:mod.chiselsandbits.keys.key.zoom) — zoom do monóculo$(br)$(k:mod.chiselsandbits.keys.key.measuring-tape.reset) — zerar as medidas da fita métrica$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)MineColonies, Structurize e Structure Gel$()$(br2)$(k:key.minecolonies.toggle_goggles) — MineColonies: alternar a prévia dos óculos$(br)$(k:key.structurize.teleport) — Structurize: teleporte da ferramenta de escaneamento$(br)$(k:key.structurize.place) — Structurize: colocar a estrutura$(br)$(k:key.structurize.rotate_cw) — Structurize: girar no sentido horário$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.structurize.rotate_ccw) — Structurize: girar no anti-horário$(br)$(k:key.structurize.mirror) — Structurize: espelhar$(br)$(k:key.structure_gel.open_building_tool_gui) — Structure Gel: abrir a ferramenta de construção$(br)"
+    }
+  ]
+}

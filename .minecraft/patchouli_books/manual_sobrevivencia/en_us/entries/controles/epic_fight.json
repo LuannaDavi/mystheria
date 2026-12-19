@@ -1,0 +1,20 @@
+{
+  "name": "Epic Fight",
+  "category": "patchouli:controles",
+  "icon": "epicfight:skillbook",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teclas do combate do Epic Fight.$(br2)$(k:key.epicfight.switch_mode) — alternar Modo Batalha / Modo Mineração$(br)$(k:key.epicfight.attack) — atacar$(br)$(k:key.epicfight.guard) — defender (Guard)$(br)$(k:key.epicfight.dodge) — esquiva$(br)$(k:key.epicfight.mover_skill) — habilidade de mobilidade$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.epicfight.weapon_innate_skill) — habilidade inata da arma$(br)$(k:key.epicfight.show_tooltip) — mostrar o que faz a habilidade inata$(br)$(k:key.epicfight.skill_gui) — abrir o Editor de Habilidades$(br)$(k:key.epicfight.lock_on) — fixar a mira no alvo$(br)$(k:key.epicfight.lock_on_shift_left) — trocar o alvo fixado: esquerda$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.epicfight.lock_on_shift_right) — trocar o alvo fixado: direita$(br)$(k:key.epicfight.lock_on_shift_freely) — trocar o alvo fixado livremente$(br)$(k:key.epicfight.config) — abrir as configurações do mod$(br)"
+    }
+  ]
+}

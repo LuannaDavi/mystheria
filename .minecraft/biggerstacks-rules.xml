@@ -16,7 +16,7 @@
     <!-- (Mekanism, Create, Mystical Agriculture, etc)        -->
     <!-- 1000x o vanilla                                      -->
     <!-- ================================================= -->
-    <rule stacksize="64000">
+    <rule stacksize="6400">
         <or>
             <condition>tag forge:ores</condition>
             <condition>tag forge:ingots</condition>

@@ -1,0 +1,24 @@
+{
+  "name": "Mochilas",
+  "category": "patchouli:controles",
+  "icon": "sophisticatedbackpacks:backpack",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sophisticated Backpacks e Storage$()$(br2)$(k:key.sophisticatedbackpacks.open_backpack) — abrir a mochila$(br)$(k:key.sophisticatedbackpacks.inventory_interaction) — executar upgrades de interação com o inventário$(br)$(k:key.sophisticatedbackpacks.tool_swap) — trocar a ferramenta conforme bloco ou entidade$(br)$(k:key.sophisticatedbackpacks.toggle_upgrade_1) — ligar/desligar upgrade do 1º slot$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.sophisticatedbackpacks.toggle_upgrade_2) — ligar/desligar upgrade do 2º slot$(br)$(k:key.sophisticatedcore.sort) — ordenar armazenamento ou mochila$(br)$(k:key.sophisticatedcore.transfer_to_storage) — transferir para o armazenamento$(br)$(k:key.sophisticatedcore.transfer_to_inventory) — transferir para o inventário$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Traveler's Backpack$()$(br2)$(k:key.travelersbackpack.inventory) — abrir a mochila$(br)$(k:key.travelersbackpack.sort) — ordenar a mochila$(br)$(k:key.travelersbackpack.ability) — ligar/desligar a habilidade especial$(br)$(k:key.travelersbackpack.cycle_tool) — trocar ferramenta / modo da mangueira$(br)$(k:key.travelersbackpack.toggle_upgrade_0) — ligar/desligar upgrade do 1º slot$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(k:key.travelersbackpack.toggle_upgrade_1) — ligar/desligar upgrade do 2º slot$(br)"
+    }
+  ]
+}

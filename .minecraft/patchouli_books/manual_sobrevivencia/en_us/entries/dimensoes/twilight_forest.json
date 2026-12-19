@@ -96,7 +96,7 @@
       "type": "patchouli:entity",
       "entity": "twilightforest:hydra",
       "name": "Hydra",
-      "scale": 0.5,
+      "scale": 0.2,
       "offset": 0.0
     },
     {
