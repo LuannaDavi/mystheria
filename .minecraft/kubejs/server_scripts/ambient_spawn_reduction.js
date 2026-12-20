@@ -26,13 +26,17 @@ function ambEntityId(e) {
 }
 
 EntityEvents.checkSpawn(event => {
+  // IMPORTANTE: event.cancel() funciona lancando uma excecao interna (EventExit) para sair do handler.
+  // Por isso o cancel fica FORA do try/catch; se ficar dentro, o catch engole a excecao e o spawn NAO e cancelado.
+  let cortar = false
   try {
     if (String(event.type).toUpperCase() !== 'NATURAL') return
     let ambId = ambEntityId(event.entity)
     if (!AMB_PREFIXES.some(p => ambId.startsWith(p))) return
-    if (Math.random() < AMB_CANCEL_CHANCE) { ambCut++; event.cancel() } else { ambKept++ }
+    if (Math.random() < AMB_CANCEL_CHANCE) { ambCut++; cortar = true } else { ambKept++ }
     if ((ambCut + ambKept) % 200 === 0) console.info('[ambient_spawn] cortados=' + ambCut + ' mantidos=' + ambKept)
   } catch (e) {
     console.error('[ambient_spawn] ERRO: ' + e)
   }
+  if (cortar) event.cancel()
 })
