@@ -11,8 +11,8 @@
 			description: [
 				"§7Espécies estranhas espalhadas por todo canto — cada bioma esconde algo que ainda não foi catalogado."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Feather."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:feather"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -66,9 +66,9 @@
 					xp: 400
 				}
 				{
-					count: 8
+					count: 4
 					id: "6A3FFE28ECEE09C2"
-					item: "minecraft:fire_charge"
+					item: "minecraft:honey_bottle"
 					type: "item"
 				}
 			]
@@ -485,17 +485,9 @@
 					xp: 1200
 				}
 				{
+					count: 2
 					id: "57803AE9DD36AB95"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:fire_protection"
-								lvl: 4
-							}]
-						}
-					}
+					item: "minecraft:soul_campfire"
 					type: "item"
 				}
 			]
@@ -569,16 +561,7 @@
 				}
 				{
 					id: "483F316E4D2E2F69"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:loyalty"
-								lvl: 3
-							}]
-						}
-					}
+					item: "minecraft:chainmail_chestplate"
 					type: "item"
 				}
 			]
@@ -639,17 +622,9 @@
 					xp: 1300
 				}
 				{
+					count: 4
 					id: "642FA5B545DBA4C3"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:bane_of_arthropods"
-								lvl: 5
-							}]
-						}
-					}
+					item: "minecraft:fermented_spider_eye"
 					type: "item"
 				}
 			]
@@ -717,16 +692,7 @@
 				}
 				{
 					id: "7BE848478F0140E1"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:projectile_protection"
-								lvl: 4
-							}]
-						}
-					}
+					item: "minecraft:turtle_helmet"
 					type: "item"
 				}
 			]
@@ -800,7 +766,7 @@
 				{
 					count: 8
 					id: "58F07595C87F2068"
-					item: "minecraft:fire_charge"
+					item: "minecraft:gold_ingot"
 					type: "item"
 				}
 			]
@@ -1398,16 +1364,7 @@
 				}
 				{
 					id: "183F0CA7C0A24902"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:multishot"
-								lvl: 1
-							}]
-						}
-					}
+					item: "minecraft:crossbow"
 					type: "item"
 				}
 			]
@@ -1577,9 +1534,9 @@
 					xp: 950
 				}
 				{
-					count: 8
+					count: 16
 					id: "127E4235D94778E8"
-					item: "minecraft:fire_charge"
+					item: "minecraft:glow_berries"
 					type: "item"
 				}
 			]

@@ -11,8 +11,8 @@
 			description: [
 				"§7Golens de todo tipo e horrores que preferiam continuar escondidos."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Pumpkin."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:pumpkin"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -116,9 +116,8 @@
 					xp: 600
 				}
 				{
-					count: 8
 					id: "5A93D9B42C6C0BFC"
-					item: "minecraft:fire_charge"
+					item: "minecraft:grindstone"
 					type: "item"
 				}
 			]
@@ -232,17 +231,9 @@
 					xp: 1100
 				}
 				{
+					count: 2
 					id: "7B50E81A1E744A5D"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:power"
-								lvl: 5
-							}]
-						}
-					}
+					item: "minecraft:ghast_tear"
 					type: "item"
 				}
 			]
@@ -802,17 +793,9 @@
 					xp: 1500
 				}
 				{
+					count: 4
 					id: "528BEAE07C54A864"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:feather_falling"
-								lvl: 4
-							}]
-						}
-					}
+					item: "minecraft:phantom_membrane"
 					type: "item"
 				}
 			]
@@ -1186,9 +1169,9 @@
 					xp: 600
 				}
 				{
-					count: 8
+					count: 4
 					id: "75ACC3A2038D0811"
-					item: "minecraft:fire_charge"
+					item: "minecraft:carved_pumpkin"
 					type: "item"
 				}
 			]
@@ -1348,17 +1331,9 @@
 					xp: 950
 				}
 				{
+					count: 2
 					id: "5F81C54D6BCAD5B3"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:channeling"
-								lvl: 1
-							}]
-						}
-					}
+					item: "minecraft:lightning_rod"
 					type: "item"
 				}
 			]
@@ -1416,17 +1391,9 @@
 					xp: 1000
 				}
 				{
+					count: 2
 					id: "4246A280E8C5CADB"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:thorns"
-								lvl: 3
-							}]
-						}
-					}
+					item: "minecraft:gold_block"
 					type: "item"
 				}
 			]

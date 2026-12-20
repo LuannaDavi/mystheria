@@ -11,8 +11,8 @@
 			description: [
 				"§7Estruturas escondidas, pesca lendária, ruínas de todo tipo de bioma — o mundo é maior do que parece."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Map."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:map"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -1337,9 +1337,9 @@
 					xp: 650
 				}
 				{
-					count: 8
+					count: 4
 					id: "005A46F1E23F0571"
-					item: "minecraft:fire_charge"
+					item: "minecraft:honey_bottle"
 					type: "item"
 				}
 			]

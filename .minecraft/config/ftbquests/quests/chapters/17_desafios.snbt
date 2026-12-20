@@ -34,6 +34,9 @@
 				"3F00000000000025"
 				"3E044BD1CD24C664"
 				"3F00000000000027"
+				"526F97B3BFD5D9E1"
+				"343132534DF88281"
+				"6469804A60EFFB3E"
 			]
 			description: [
 				"§7Você concluiu todos os outros capítulos."
@@ -2045,7 +2048,7 @@
 									lvl: 5
 								}
 								{
-									id: "minecraft:sweeping_edge"
+									id: "minecraft:sweeping"
 									lvl: 5
 								}
 								{

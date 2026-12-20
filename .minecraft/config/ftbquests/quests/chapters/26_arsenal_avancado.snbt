@@ -11,8 +11,8 @@
 			description: [
 				"§7Arcos, armas de fogo e artilharia pesada pra quem já cansou de espada e escudo."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Flint."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:flint"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 13.0d
 		}
@@ -484,17 +484,9 @@
 					xp: 1050
 				}
 				{
+					count: 4
 					id: "73D75ADD210A6CBA"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:smite"
-								lvl: 5
-							}]
-						}
-					}
+					item: "minecraft:glow_item_frame"
 					type: "item"
 				}
 			]
@@ -785,9 +777,9 @@
 					xp: 550
 				}
 				{
-					count: 8
+					count: 16
 					id: "0DA2A0D63FF8C2D4"
-					item: "minecraft:fire_charge"
+					item: "minecraft:spectral_arrow"
 					type: "item"
 				}
 			]

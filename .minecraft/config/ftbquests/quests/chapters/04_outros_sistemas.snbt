@@ -30,7 +30,7 @@
 				item: "minecraft:hopper"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 0.0d
 		}

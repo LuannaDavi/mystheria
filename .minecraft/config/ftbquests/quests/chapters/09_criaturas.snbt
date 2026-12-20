@@ -11,8 +11,8 @@
 			description: [
 				"§7Bosses, feras raras e caçadas que vão testar seu equipamento até o limite."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Bone."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:bone"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.5d
 			y: 0.0d
 		}
@@ -248,16 +248,7 @@
 				}
 				{
 					id: "7C34DB16605714CC"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:punch"
-								lvl: 2
-							}]
-						}
-					}
+					item: "minecraft:spyglass"
 					type: "item"
 				}
 			]
@@ -700,17 +691,9 @@
 					xp: 1000
 				}
 				{
+					count: 16
 					id: "692ECB78B54D906F"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:looting"
-								lvl: 3
-							}]
-						}
-					}
+					item: "minecraft:cooked_chicken"
 					type: "item"
 				}
 			]
@@ -1773,17 +1756,9 @@
 					xp: 1500
 				}
 				{
+					count: 8
 					id: "4D6B0DD020D1996C"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:flame"
-								lvl: 1
-							}]
-						}
-					}
+					item: "minecraft:blaze_rod"
 					type: "item"
 				}
 			]
@@ -2680,17 +2655,9 @@
 					xp: 1300
 				}
 				{
+					count: 3
 					id: "1611F8118F02C361"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:piercing"
-								lvl: 4
-							}]
-						}
-					}
+					item: "minecraft:diamond"
 					type: "item"
 				}
 			]
@@ -2767,17 +2734,9 @@
 					xp: 1400
 				}
 				{
+					count: 4
 					id: "162AF29944AC33A3"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:quick_charge"
-								lvl: 3
-							}]
-						}
-					}
+					item: "minecraft:soul_lantern"
 					type: "item"
 				}
 			]
@@ -2849,17 +2808,9 @@
 					xp: 1500
 				}
 				{
+					count: 2
 					id: "6FD556A46BF110A7"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:blast_protection"
-								lvl: 4
-							}]
-						}
-					}
+					item: "minecraft:nautilus_shell"
 					type: "item"
 				}
 			]
@@ -2951,17 +2902,9 @@
 					xp: 1400
 				}
 				{
+					count: 32
 					id: "44BD56638FDCE468"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:lure"
-								lvl: 3
-							}]
-						}
-					}
+					item: "minecraft:moss_block"
 					type: "item"
 				}
 			]
@@ -3943,16 +3886,7 @@
 				}
 				{
 					id: "5B93AEA46FC186FC"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:fortune"
-								lvl: 3
-							}]
-						}
-					}
+					item: "minecraft:saddle"
 					type: "item"
 				}
 			]
@@ -4453,7 +4387,7 @@
 						id: "minecraft:enchanted_book"
 						tag: {
 							StoredEnchantments: [{
-								id: "minecraft:sweeping_edge"
+								id: "minecraft:sweeping"
 								lvl: 3
 							}]
 						}

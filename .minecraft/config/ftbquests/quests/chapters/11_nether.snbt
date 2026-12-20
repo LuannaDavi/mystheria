@@ -11,8 +11,8 @@
 			description: [
 				"§7O Nether reinventado, com cantos e perigos que a versão original nunca teve."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Netherrack."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:netherrack"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -843,17 +843,9 @@
 					xp: 1100
 				}
 				{
+					count: 8
 					id: "14E00CF6D33A1400"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:aqua_affinity"
-								lvl: 1
-							}]
-						}
-					}
+					item: "minecraft:crying_obsidian"
 					type: "item"
 				}
 			]
@@ -1222,7 +1214,7 @@
 				{
 					count: 8
 					id: "4978A053777D5FB9"
-					item: "minecraft:fire_charge"
+					item: "minecraft:glowstone"
 					type: "item"
 				}
 			]
@@ -1277,7 +1269,7 @@
 				{
 					count: 8
 					id: "74A05F5C5BDB0407"
-					item: "minecraft:fire_charge"
+					item: "minecraft:shroomlight"
 					type: "item"
 				}
 			]

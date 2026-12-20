@@ -11,8 +11,8 @@
 			description: [
 				"§7Blocos decorativos, móveis e tudo que transforma um abrigo numa casa de verdade."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Bricks."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:bricks"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -428,9 +428,9 @@
 					xp: 350
 				}
 				{
-					count: 8
+					count: 16
 					id: "466A61DA01B07BC2"
-					item: "minecraft:fire_charge"
+					item: "minecraft:bamboo_mosaic"
 					type: "item"
 				}
 			]

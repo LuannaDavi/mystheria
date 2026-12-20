@@ -11,8 +11,8 @@
 			description: [
 				"§7Ilhas flutuantes, um paraíso logo acima das nuvens que ninguém no chão sabia que existia."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Skyroot Planks."
 			]
@@ -30,7 +30,7 @@
 				item: "aether:skyroot_planks"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 12.0d
 		}
@@ -1509,6 +1509,7 @@
 			y: 17.0d
 		}
 		{
+			dependencies: ["0F937D7B23367E19"]
 			description: [
 				"§7Todo mundo conhece essa história. Quase todo mundo acaba mal."
 				""

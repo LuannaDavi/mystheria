@@ -11,8 +11,8 @@
 			description: [
 				"§7Um mundo doce e lunar que desafia toda lógica de bioma que você já conhecia."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Horizonite Ingot."
 			]
@@ -30,7 +30,7 @@
 				item: "blue_skies:horizonite_ingot"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 7.0d
 			y: 6.0d
 		}

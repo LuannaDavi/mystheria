@@ -11,8 +11,8 @@
 			description: [
 				"§7Ruínas, vilarejos reconstruídos e naufrágios: o mundo gerado tem mais história do que aparenta."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Compass."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:compass"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: -12.0d
 			y: 8.0d
 		}
@@ -588,17 +588,9 @@
 					xp: 1200
 				}
 				{
+					count: 3
 					id: "6232B2D23884E479"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:protection"
-								lvl: 4
-							}]
-						}
-					}
+					item: "minecraft:echo_shard"
 					type: "item"
 				}
 			]
@@ -717,7 +709,7 @@
 				{
 					count: 8
 					id: "190DB5B3E23484E0"
-					item: "minecraft:fire_charge"
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 			]
@@ -1213,17 +1205,9 @@
 					xp: 1050
 				}
 				{
+					count: 2
 					id: "408BB5AEDC953682"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:sharpness"
-								lvl: 5
-							}]
-						}
-					}
+					item: "minecraft:emerald_block"
 					type: "item"
 				}
 			]
@@ -1290,9 +1274,8 @@
 					xp: 600
 				}
 				{
-					count: 8
 					id: "488327966176EF49"
-					item: "minecraft:fire_charge"
+					item: "minecraft:blast_furnace"
 					type: "item"
 				}
 			]
@@ -2210,17 +2193,9 @@
 					xp: 1100
 				}
 				{
+					count: 2
 					id: "46E50B10DA80E9E2"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:impaling"
-								lvl: 5
-							}]
-						}
-					}
+					item: "minecraft:wither_rose"
 					type: "item"
 				}
 			]
@@ -2296,16 +2271,7 @@
 				}
 				{
 					id: "62B62A603D47325D"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:efficiency"
-								lvl: 5
-							}]
-						}
-					}
+					item: "minecraft:enchanting_table"
 					type: "item"
 				}
 			]

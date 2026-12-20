@@ -11,8 +11,8 @@
 			description: [
 				"§7Pratos do mundo inteiro — porque sobreviver bem também é comer bem."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Bread."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:bread"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: -2.0d
 			y: 9.0d
 		}

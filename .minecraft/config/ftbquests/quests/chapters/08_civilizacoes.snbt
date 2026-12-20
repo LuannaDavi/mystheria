@@ -11,8 +11,8 @@
 			description: [
 				"§7Aldeias, comércio, exércitos de recrutas e a fundação da sua própria colônia."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Emerald."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:emerald"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 14.0d
 		}
@@ -1972,9 +1972,8 @@
 					xp: 700
 				}
 				{
-					count: 8
 					id: "1C31B84F8F14463F"
-					item: "minecraft:fire_charge"
+					item: "minecraft:cartography_table"
 					type: "item"
 				}
 			]

@@ -11,8 +11,8 @@
 			description: [
 				"§7Mecânicas por puro prazer — sem pressa, sem progressão, só coisas divertidas de descobrir."
 				""
-				"§7Esse capitulo comeca trancado ate voce decidir abri-lo."
-				"§7Entregue o item abaixo pra revelar todas as missoes de uma vez."
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Firework Rocket."
 			]
@@ -30,7 +30,7 @@
 				item: "minecraft:firework_rocket"
 				type: "item"
 			}]
-			title: "Abrir Capitulo"
+			title: "Abrir Capítulo"
 			x: 0.0d
 			y: 0.0d
 		}
@@ -736,9 +736,8 @@
 					xp: 650
 				}
 				{
-					count: 8
 					id: "27A8B9C1F08893DF"
-					item: "minecraft:fire_charge"
+					item: "minecraft:oak_chest_boat"
 					type: "item"
 				}
 			]
@@ -808,16 +807,7 @@
 				}
 				{
 					id: "62D770ED972A8126"
-					item: {
-						Count: 1
-						id: "minecraft:enchanted_book"
-						tag: {
-							StoredEnchantments: [{
-								id: "minecraft:luck_of_the_sea"
-								lvl: 3
-							}]
-						}
-					}
+					item: "minecraft:heart_of_the_sea"
 					type: "item"
 				}
 			]
