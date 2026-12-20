@@ -1,0 +1,26 @@
+{
+  "name": "Wares (Entregas)",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "wares:delivery_table",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Wares$()$(br)Trocas de aldeões, com etapas extras: entregas. Uma nova profissão de aldeão, o Packager, oferece Acordos de Entrega (Delivery Agreements), que têm validade."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "wares:delivery_table",
+      "text": "A Mesa de Entregas permite entregar manualmente."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "wares:cardboard_box",
+      "text": "Caixa de papelão: 2x2 de papel rende 2."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pacotes (Package) e acordos selados (Sealed Agreement) fazem parte do ciclo de entrega. Lembre que o Delivery Agreement tem prazo de validade."
+    }
+  ]
+}

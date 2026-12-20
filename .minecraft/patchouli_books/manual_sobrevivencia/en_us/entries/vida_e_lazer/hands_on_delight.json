@@ -1,0 +1,20 @@
+{
+  "name": "Mãos na Massa (Cozinha)",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "farmersdelight:cooking_pot",
+  "sortnum": 28,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Hands-On Delight$()$(br)A cozinha do Farmer's Delight vira cenas interativas: panela, tábua e outras estações são usadas com as mãos. Vale também para a versão Let's Do."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Regras deste pack$()$(br)Receitas de comida do Farmer's Delight não saem mais na mesa de trabalho: são feitas na Tábua de Corte. A panela precisa de uma fonte de calor embaixo, e é preciso mexer o preparo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Livro de receitas$()$(br)Há abas: All recipes, Made lately, Dishes, Knife cuts, Other tools, Sushi, Rolls, In bamboo, Furnace food, Campfire dishes e In bakeware. A opção Showing what you can make mostra só o que você consegue fazer agora."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Envelope (Correio)",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "envelope:mailbox",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Envelope$()$(br)Um sistema de correio: escreva cartas, empacote itens e envie entre jogadores usando caixas de correio."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "envelope:letter_and_quill",
+      "text": "Carta e pena: papel, bolsa de tinta e pena."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "envelope:address_tag",
+      "text": "A Etiqueta de Endereço (Address Tag): papel e uma placa."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "envelope:mailbox",
+      "text": "A Caixa de Correio. Defina o endereço nela; o correio endereçado ao seu nome cai na caixa marcada como padrão."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Entregas$()$(br)A caixa mostra as cartas recebidas (Inbox) e permite enviar. A entrega depende do horário, e o carteiro é um pombo ou um morcego; se o destino não existir, a carta volta (Returned). O Delivery Log mostra o caminho."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "envelope:oak_pigeonhole",
+      "text": "Pigeonhole: casa do pombo. Existe em todas as madeiras."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "envelope:seal_stamp",
+      "text": "Selo de lacre, para fechar cartas e pacotes."
+    }
+  ]
+}

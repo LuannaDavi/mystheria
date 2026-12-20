@@ -1,0 +1,12 @@
+{
+  "name": "Avisos de itens",
+  "category": "patchouli:controles",
+  "icon": "minecraft:hopper",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Pick Up Notifier$()$(br)Mostra na tela um aviso de tudo o que você acabou de coletar. Não exige nenhum comando."
+    }
+  ]
+}

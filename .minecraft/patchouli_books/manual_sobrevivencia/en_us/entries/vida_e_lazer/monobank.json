@@ -1,0 +1,25 @@
+{
+  "name": "Monobank (Cofre)",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "monobank:monobank",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Monobank$()$(br)Seu cofre pessoal. Só quem tem a combinação abre; o dono do cofre aparece nele, e tentativas de arrombamento ficam registradas na dica do item."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "monobank:monobank"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fechadura$()$(br)A fechadura pode ser trocada apenas pelo dono, com o cofre destrancado. Ao pegar itens: CTRL tira um item, CTRL + SHIFT tira todos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "monobank:replacement_lock",
+      "text": "Fechadura de reposição."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Night Lights (Luzes)",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "nightlights:fairy_lights_default",
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Night Lights$()$(br)Luzes decorativas: sapos, cogumelos, polvos, luzes penduradas (Hanging Lights) e luzes de fada (Fairy Lights), em 16 cores."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "nightlights:fairy_lights",
+      "text": "Luzes de fada: 3 fios (string) sobre 3 poeira de glowstone rendem 6."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "nightlights:hanging_lights",
+      "text": "Luzes penduradas: 6 fios sobre 3 poeira de glowstone rendem 6."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cores$()$(br)Tingir as luzes é sem forma: a luz + 1 corante. Sapos, cogumelos e polvos são feitos com botão, vidro, poeira de glowstone, redstone e corante, mais um item que dá o tema: vitória-régia para o sapo, cogumelo para o cogumelo e bolsa de tinta para o polvo."
+    }
+  ]
+}

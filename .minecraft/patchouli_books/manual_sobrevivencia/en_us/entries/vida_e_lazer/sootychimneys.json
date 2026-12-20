@@ -1,0 +1,21 @@
+{
+  "name": "Sooty Chimneys (Chaminés)",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "sootychimneys:brick_chimney",
+  "sortnum": 24,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Sooty Chimneys$()$(br)O sucessor espiritual das fogueiras: chaminés para colocar sobre o fogo. Existem de tijolo, cobblestone, cobre, ferro, tijolo de lama, tijolo de pedra e terracota; todas usam carvão na receita."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "sootychimneys:brick_chimney",
+      "text": "Exemplo: chaminé de tijolo. As outras seguem a mesma ideia com outro material."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fuligem$()$(br)Chaminés ficam sujas com o uso. Raspar a fuligem rende tinta preta, com 50% a 75% de chance."
+    }
+  ]
+}

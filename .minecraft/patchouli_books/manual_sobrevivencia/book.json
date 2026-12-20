@@ -5,5 +5,8 @@
   "model": "patchouli:book_red",
   "show_progress": false,
   "dont_generate_book": false,
-  "subtitle": "Manual do Aventureiro"
+  "subtitle": "Manual do Aventureiro",
+  "extra_recipe_mappings": {
+    "patchouli:guide_book": "controles/leia_primeiro:0"
+  }
 }

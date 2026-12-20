@@ -1,0 +1,33 @@
+{
+  "name": "Mãos na Pesca",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "handson_fishing:angler_journal",
+  "sortnum": 29,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Hands-On Fishing$()$(br)A pesca vira uma cena interativa. Só existe uma vara: o Rod Blank, montado nas suas mãos. Segure a tecla indicada na dica do item e clique com o botão direito e arraste carretilha, linha e boia; anzol e isca são opcionais."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "handson_fishing:angler_journal",
+      "text": "O Angler's Journal: guia de como pescar, lista de peixes, nível de pescador e recordes. Aparece uma dica no jogo quando você o recebe."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Peças$()$(br)Carretilhas: madeira, cobre, ferro, ouro, prismarine, netúnio. Linhas: seda, trançada, brilhante. Boias: pena, cortiça, brilhante, pato, cogumelo, baiacu. Anzóis: osso, ferro, ouro. Colheres: ferro, cobre, ouro. A vara melhora com ferro, ouro, diamante ou netúnio."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)A pesca$()$(br)Sem isca os peixes mordem 3 vezes mais devagar: encaixe um anzol e lance com a isca na mão secundária. Clique com o botão direito assim que a boia afundar. Se a linha ficar vermelha, solte; se o peixe correr para o lado, vire o mouse para o outro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Diário e nível$()$(br)O Angler's Journal mostra o guia e os peixes pegos: onde vive, que vara pede e quando morde. Peixes dão experiência de pescador; peixes novos e gigantes rendem mais. O peixe pego pode ser cortado em filés, com a faca de filé no crafting."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Lava e vazio$()$(br)Em lava só funciona um anzol à prova de lava. Peixes do céu e do vazio exigem lançar sobre um precipício."
+    }
+  ]
+}

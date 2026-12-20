@@ -1,0 +1,26 @@
+{
+  "name": "Chalk",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "chalk:white_chalk",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Chalk$()$(br)Deixe a sua marca: giz colorido para riscar o chão e as paredes. Ótimo para sinalizar caminhos, minas e bases."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "chalk:chalk_box",
+      "text": "A Caixa de Giz (Chalk Box): papel e uma bola de slime."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cores$()$(br)Cada giz é sem forma: 1 Calcita (calcite) + 1 corante da cor desejada. Existem as 16 cores do jogo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "chalk:chalk_from_red_dye",
+      "text": "Exemplo: giz vermelho. As outras cores seguem o mesmo molde."
+    }
+  ]
+}

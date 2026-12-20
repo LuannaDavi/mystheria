@@ -1,0 +1,16 @@
+{
+  "name": "Chat de voz",
+  "category": "patchouli:controles",
+  "icon": "minecraft:note_block",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Simple Voice Chat$()$(br)Chat de voz dentro do jogo. As teclas ficam na categoria Voice Chat em Controles. Falar: $(k:key.push_to_talk). Sussurrar: $(k:key.whisper). Mutar o microfone: $(k:key.mute_microphone). Menu do chat de voz: $(k:key.voice_chat)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Mais teclas$()$(br)Grupos: $(k:key.voice_chat_group). Volumes: $(k:key.voice_chat_adjust_volumes). Configurações: $(k:key.voice_chat_settings). Gravar: $(k:key.voice_chat_toggle_recording). Desligar o chat: $(k:key.disable_voice_chat). Esconder ícones: $(k:key.hide_icons)."
+    }
+  ]
+}

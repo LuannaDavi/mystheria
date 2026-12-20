@@ -1,0 +1,60 @@
+{
+  "name": "Exposure (Fotografia)",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "exposure:camera",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Exposure$()$(br)Uma câmera de verdade, com ênfase no processo: você tira a foto, revela o filme e imprime. Segure Shift no item para ver detalhes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "exposure:camera",
+      "text": "A Câmera. Use agachado para configurar lente, filtro, flash, temporizador e filme."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "exposure:camera_stand",
+      "text": "O Tripé (Camera Stand) segura a câmera no mundo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Filme$()$(br)O filme preto e branco leva pepitas de ferro, bone meal, ferro, pólvora e alga seca. O colorido leva ouro, lápis-lazúli, pólvora e alga seca. As versões de alta sensibilidade pedem cristais de prismarine."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "exposure:black_and_white_film"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "exposure:color_film"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Revelação$()$(br)Filme preto e branco: revele no crafting com uma poção de água. Filme colorido: com poções Awkward, Thick e Mundane. Com o Create, também existe a revelação por montagem sequenciada."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "exposure:lightroom",
+      "text": "A Lightroom imprime a foto a partir do filme revelado; ela precisa de luz suficiente."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Fotos e álbuns$()$(br)Cada foto guarda quem a tirou e a geração (original, cópia, cópia de cópia, desgastada). Copiar é feito no crafting. O Álbum guarda as fotos; as molduras (comum e de vidro) as expõem."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "exposure:album"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "exposure:photograph_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "exposure:interplanar_projector",
+      "text": "O Projetor Interplanar projeta uma imagem externa quando renomeado como filtro; é consumido no uso."
+    }
+  ]
+}

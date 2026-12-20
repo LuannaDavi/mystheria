@@ -1,0 +1,25 @@
+{
+  "name": "Thief (Reputação)",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "minecraft:emerald",
+  "sortnum": 27,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Thief$()$(br)Roubar de vilas tem consequências. Aldeões testemunham crimes leves, médios e pesados, e passam a falar de você."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Reputação$()$(br)Seus níveis: Neutral (tudo normal), Accepted (crimes leves são ignorados), Respected (médios são perdoados), Honored (pesados são tolerados), Distrusted (tratam com cautela), Unwelcome (sem serviços) e Hated (você é uma ameaça grave e as defesas ficam ativas)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:emerald",
+      "text": "Presentes a aldeões melhoram a relação e a reputação. A reputação aparece na dica ao passar o mouse no aldeão, se a opção estiver ativa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Presentes$()$(br)Dar um presente a um aldeão o faz gostar mais de você. Agradar a vila rende a conquista A Kind Gesture; provocar uma resposta violenta rende This Is The Part Where They Kill You."
+    }
+  ]
+}
