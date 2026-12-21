@@ -1,5 +1,5 @@
 // ============================================================
-// starter_chest.js  --  v2
+// starter_chest.js  --  v3
 // Coloca um bau com itens iniciais PERTO de onde o jogador esta, uma vez por jogador.
 // v2 (corrige o erro "redeclaration of const CHAVE_ANTIGA_MUNDO"):
 //  - Todos os scripts de server_scripts compartilham o MESMO escopo global; o clear_starter_junk.js
@@ -9,6 +9,11 @@
 //    (que pode mover o jogador do oceano para terra aos ~4 s). Assim o bau fica onde o jogador realmente esta.
 // Protecoes (iguais as do clear_starter_junk.js): so atua em jogador realmente novo
 // (tempo de jogo <= 2 min) e nunca em mundo que ja tinha o marcador antigo.
+// v3: corrige a busca de lugar (scAcharLugar). Na v2 o 'break' fazia a coluna ser descartada no PRIMEIRO bloco de
+//  ar visto de cima (sempre o ar do ceu, com ar embaixo), entao em terreno aberto NUNCA achava lugar e o log dizia
+//  "sem lugar livre perto de ...". Agora procura de baixo p/ cima a partir dos pes do jogador (dy 0,+1,-1,+2,...),
+//  aceita grama alta/samambaia como espaco livre e exige chao firme (nao ar/agua/lava) embaixo.
+//  Testado so com um mundo falso em Node (terreno plano, grama alta, oceano); NAO testado no jogo.
 // IDs conferidos nos jars: artifacts:whoopee_cushion e sophisticatedbackpacks:backpack.
 // NAO TESTADO no jogo: se nao aparecer o bau, ver logs/kubejs/server.log (linhas [starter_chest]).
 // Para mudar os itens/quantidades, editar a lista SC_ITENS.
@@ -33,20 +38,22 @@ const SC_DESLOCAMENTOS = [[3, 2], [-3, 2], [3, -2], [-3, -2], [4, 0], [0, 4], [-
 
 function scChave(player) { return 'starter_chest_' + String(player.uuid) }
 
+const SC_LIVRES = ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air', 'minecraft:grass', 'minecraft:short_grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern', 'minecraft:dead_bush', 'minecraft:snow']
+const SC_PROIBIDOS_CHAO = ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air', 'minecraft:water', 'minecraft:lava', 'minecraft:fire', 'minecraft:bubble_column']
+const SC_ORDEM_DY = [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6]
+
+function scLivre(id) { return SC_LIVRES.indexOf(String(id)) !== -1 }
+function scChaoFirme(id) { return SC_PROIBIDOS_CHAO.indexOf(String(id)) === -1 && !scLivre(id) }
+
 function scAcharLugar(level, px, py, pz) {
     for (let d of SC_DESLOCAMENTOS) {
         let x = Math.floor(px) + d[0]
         let z = Math.floor(pz) + d[1]
-        for (let y = Math.floor(py) + 6; y >= Math.floor(py) - 6; y--) {
+        for (let dy of SC_ORDEM_DY) {
+            let y = Math.floor(py) + dy
             let aqui = level.getBlock(x, y, z)
-            let abaixo = level.getBlock(x, y - 1, z)
-            let acima = level.getBlock(x, y + 1, z)
-            if (aqui.id === 'minecraft:air' && acima.id === 'minecraft:air') {
-                let b = String(abaixo.id)
-                if (b !== 'minecraft:air' && b !== 'minecraft:water' && b !== 'minecraft:lava' && b !== 'minecraft:cave_air') {
-                    return aqui
-                }
-                break   // topo do terreno nesta coluna nao serve; tenta o proximo deslocamento
+            if (scLivre(aqui.id) && scLivre(level.getBlock(x, y + 1, z).id) && scChaoFirme(level.getBlock(x, y - 1, z).id)) {
+                return aqui
             }
         }
     }
