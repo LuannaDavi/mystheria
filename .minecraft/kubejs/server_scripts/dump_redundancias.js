@@ -38,10 +38,10 @@ ServerEvents.loaded(event => {
 
     // ---------- B) armas, ferramentas e armaduras ----------
     try {
-        const $Sword = Java.loadClass('net.minecraft.world.item.SwordItem')
-        const $Digger = Java.loadClass('net.minecraft.world.item.DiggerItem')
-        const $Armor = Java.loadClass('net.minecraft.world.item.ArmorItem')
-        const $MAINHAND = Java.loadClass('net.minecraft.world.entity.EquipmentSlot').MAINHAND
+        var $Sword = Java.loadClass('net.minecraft.world.item.SwordItem')
+        var $Digger = Java.loadClass('net.minecraft.world.item.DiggerItem')
+        var $Armor = Java.loadClass('net.minecraft.world.item.ArmorItem')
+        var $MAINHAND = Java.loadClass('net.minecraft.world.entity.EquipmentSlot').MAINHAND
         let n = 0
         $FR.ITEMS.forEach(item => {
             let id = String($FR.ITEMS.getKey(item))
@@ -67,15 +67,15 @@ ServerEvents.loaded(event => {
 
     // ---------- C) estruturas e conjuntos de estruturas ----------
     try {
-        const $RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
-        const $RK = Java.loadClass('net.minecraft.resources.ResourceKey')
-        const access = event.server.registryAccess()
+        var $RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+        var $RK = Java.loadClass('net.minecraft.resources.ResourceKey')
+        var access = event.server.registryAccess()
         let regS = access.registryOrThrow($RK.createRegistryKey(new $RL('worldgen/structure')))
         let c = 0
         regS.keySet().forEach(k => { c++; console.info('[redund_struct] ' + k) })
         console.info('[redund_struct] total: ' + c)
         try {
-            const $RandomSpread = Java.loadClass('net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement')
+            var $RandomSpread = Java.loadClass('net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement')
             let regSet = access.registryOrThrow($RK.createRegistryKey(new $RL('worldgen/structure_set')))
             regSet.entrySet().forEach(en => {
                 let set = en.getValue()

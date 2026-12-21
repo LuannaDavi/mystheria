@@ -41,7 +41,7 @@ graphicsMode:1
 ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
-renderClouds:"false"
+renderClouds:"true"
 resourcePacks:["vanilla","tacz_resources","serilum_mod_translations","pointblank_resources","mod_resources","Moonlight Mods Dynamic Assets","bookofdragons_genetics_core","builtin/aether_ctm_fix","builtin/resource/overrides_pack","rgbblocks_textures","file/Better-Leaves-9.5.zip","file/Fluid \u0026 Foolish 1.0.1.zip","file/MandalasGUI+Dakmode_1.21.8_v2.5.zip","file/Trashcan+MandalasGUI+Darkmode+Compat.zip","file/[Compressed] Alternative Rain Sounds 1.20-1.20.1.zip"]
 incompatibleResourcePacks:["file/MandalasGUI+Dakmode_1.21.8_v2.5.zip","file/Trashcan+MandalasGUI+Darkmode+Compat.zip"]
 lastServer:

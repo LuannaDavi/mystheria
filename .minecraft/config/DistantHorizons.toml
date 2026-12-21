@@ -505,7 +505,7 @@ _version = 6
 			#  
 			# IE disabling vanilla clouds (which render on top of DH LODs), 
 			#    and chunk fading (DH already fades MC chunks)
-			overrideVanillaGraphicsSettings = true
+			overrideVanillaGraphicsSettings = false
 
 			[client.advanced.graphics.culling]
 				#
@@ -837,7 +837,7 @@ _version = 6
 				# Note: this is a best effort number. 
 				# The actual render distance may be above or below this number 
 				# depending on your other graphic settings.
-				lodChunkRenderDistanceRadius = 60
+				lodChunkRenderDistanceRadius = 50
 				#
 				# How should the sides and bottom of grass block LODs render? 
 				# 
