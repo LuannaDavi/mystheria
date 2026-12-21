@@ -14,18 +14,18 @@
 // ============================================================
 
 ServerEvents.loaded(event => {
-    const FR = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
+    const $FR = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
     const nsOf = id => String(id).split(':')[0]
 
     // ---------- A) tags forge:* com itens de varios mods ----------
     try {
         let total = 0, dup = 0
-        FR.ITEMS.tags().forEach(tag => {
+        $FR.ITEMS.tags().forEach(tag => {
             let tid = String(tag.getKey().location())
             if (tid.indexOf('forge:') !== 0 && tid.indexOf('c:') !== 0) return
             total++
             let ids = []
-            tag.forEach(item => { ids.push(String(FR.ITEMS.getKey(item))) })
+            tag.forEach(item => { ids.push(String($FR.ITEMS.getKey(item))) })
             let ns = {}
             ids.forEach(i => { ns[nsOf(i)] = true })
             if (Object.keys(ns).length >= 2) {
@@ -38,22 +38,22 @@ ServerEvents.loaded(event => {
 
     // ---------- B) armas, ferramentas e armaduras ----------
     try {
-        const SwordItem = Java.loadClass('net.minecraft.world.item.SwordItem')
-        const DiggerItem = Java.loadClass('net.minecraft.world.item.DiggerItem')
-        const ArmorItem = Java.loadClass('net.minecraft.world.item.ArmorItem')
-        const MAINHAND = Java.loadClass('net.minecraft.world.entity.EquipmentSlot').MAINHAND
+        const $Sword = Java.loadClass('net.minecraft.world.item.SwordItem')
+        const $Digger = Java.loadClass('net.minecraft.world.item.DiggerItem')
+        const $Armor = Java.loadClass('net.minecraft.world.item.ArmorItem')
+        const $MAINHAND = Java.loadClass('net.minecraft.world.entity.EquipmentSlot').MAINHAND
         let n = 0
-        FR.ITEMS.forEach(item => {
-            let id = String(FR.ITEMS.getKey(item))
+        $FR.ITEMS.forEach(item => {
+            let id = String($FR.ITEMS.getKey(item))
             let tipo = null
-            if (item instanceof SwordItem) tipo = 'espada'
-            else if (item instanceof DiggerItem) tipo = 'ferramenta'
-            else if (item instanceof ArmorItem) tipo = 'armadura'
+            if (item instanceof $Sword) tipo = 'espada'
+            else if (item instanceof $Digger) tipo = 'ferramenta'
+            else if (item instanceof $Armor) tipo = 'armadura'
             if (!tipo) return
             let dano = '', vel = ''
             if (tipo !== 'armadura') {
-                item.getDefaultInstance().getAttributeModifiers(MAINHAND).entries().forEach(en => {
-                    let a = String(FR.ATTRIBUTES.getKey(en.getKey()))
+                item.getDefaultInstance().getAttributeModifiers($MAINHAND).entries().forEach(en => {
+                    let a = String($FR.ATTRIBUTES.getKey(en.getKey()))
                     if (a === 'minecraft:generic.attack_damage') dano = String(en.getValue().getAmount())
                     if (a === 'minecraft:generic.attack_speed') vel = String(en.getValue().getAmount())
                 })
@@ -67,16 +67,16 @@ ServerEvents.loaded(event => {
 
     // ---------- C) estruturas e conjuntos de estruturas ----------
     try {
-        const RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
-        const RK = Java.loadClass('net.minecraft.resources.ResourceKey')
+        const $RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+        const $RK = Java.loadClass('net.minecraft.resources.ResourceKey')
         const access = event.server.registryAccess()
-        let regS = access.registryOrThrow(RK.createRegistryKey(new RL('worldgen/structure')))
+        let regS = access.registryOrThrow($RK.createRegistryKey(new $RL('worldgen/structure')))
         let c = 0
         regS.keySet().forEach(k => { c++; console.info('[redund_struct] ' + k) })
         console.info('[redund_struct] total: ' + c)
         try {
-            const RandomSpread = Java.loadClass('net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement')
-            let regSet = access.registryOrThrow(RK.createRegistryKey(new RL('worldgen/structure_set')))
+            const $RandomSpread = Java.loadClass('net.minecraft.world.level.levelgen.structure.placement.RandomSpreadStructurePlacement')
+            let regSet = access.registryOrThrow($RK.createRegistryKey(new $RL('worldgen/structure_set')))
             regSet.entrySet().forEach(en => {
                 let set = en.getValue()
                 let membros = []
@@ -85,7 +85,7 @@ ServerEvents.loaded(event => {
                     membros.push(ok.isPresent() ? String(ok.get().location()) : '?')
                 })
                 let p = set.placement()
-                let det = (p instanceof RandomSpread) ? ('spacing=' + p.spacing() + ' separation=' + p.separation()) : 'outro-tipo'
+                let det = (p instanceof $RandomSpread) ? ('spacing=' + p.spacing() + ' separation=' + p.separation()) : 'outro-tipo'
                 console.info('[redund_set] ' + en.getKey().location() + ' | ' + det + ' | ' + membros.join(', '))
             })
         } catch (e2) { console.info('[redund_erro] conjuntos: ' + e2) }
