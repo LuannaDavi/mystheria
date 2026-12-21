@@ -561,7 +561,13 @@
 				}
 				{
 					id: "483F316E4D2E2F69"
-					item: "minecraft:chainmail_chestplate"
+					item: {
+						Count: 1
+						id: "minecraft:chainmail_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
@@ -692,7 +698,13 @@
 				}
 				{
 					id: "7BE848478F0140E1"
-					item: "minecraft:turtle_helmet"
+					item: {
+						Count: 1
+						id: "minecraft:turtle_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]
@@ -1364,7 +1376,13 @@
 				}
 				{
 					id: "183F0CA7C0A24902"
-					item: "minecraft:crossbow"
+					item: {
+						Count: 1
+						id: "minecraft:crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]

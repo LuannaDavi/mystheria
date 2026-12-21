@@ -678,7 +678,7 @@
 				"§eDome um dragão de cada espécie."
 			]
 			hide_until_deps_complete: true
-			icon: "bookofdragons:speed_stinger_egg"
+			icon: "draggletailutils:dragon_heart"
 			id: "404E25DF90745860"
 			rewards: [
 				{
