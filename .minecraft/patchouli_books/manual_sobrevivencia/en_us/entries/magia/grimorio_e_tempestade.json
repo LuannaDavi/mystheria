@@ -31,6 +31,14 @@
     },
     {
       "type": "patchouli:text",
+      "text": "$(bold)Não consegue inscrever?$()$(br)Se o botão de inscrever fica apagado e aparece um $(bold)X$() perto do livro, o grimório é fraco demais para esse feitiço. Passe o mouse sobre o X para ler o aviso.$(br2)A raridade do feitiço sobe com o $(bold)nível$() do pergaminho, e ela aparece no tooltip dele. Um grimório de tier menor não aceita um feitiço de raridade maior."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)O que fazer$()$(br)Use um grimório de tier maior, ou um pergaminho de nível menor do mesmo feitiço.$(br2)Se não houver X, a causa é outra: o espaço escolhido já tem um feitiço, o grimório está cheio, ele já tem esse mesmo feitiço (não repete) ou é um grimório único, com feitiços fixos."
+    },
+    {
+      "type": "patchouli:text",
       "text": "$(bold)Grimórios básicos$()$(br)Vários podem ser feitos com materiais comuns e arcanos. Cada tier a mais aumenta os espaços do livro e costuma dar bônus extras."
     },
     {
