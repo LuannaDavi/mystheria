@@ -1,11 +1,44 @@
 // ============================================================
-// DODONA - Mob Equipment
+// DODONA - Mob Equipment   (v2: corrigido em 22/12/2026, NAO TESTADO no jogo)
 // Mobs comuns com chance de nascer com armas de outros mods
+//
+// v2:
+//  1) EntityEvents.spawned dispara tambem quando a entidade e RECARREGADA do disco
+//     (chunk que volta a carregar). Antes o equipamento era sorteado de novo a cada
+//     recarga e podia apagar o que o mob ja tinha. Agora cada mob e sorteado UMA vez
+//     (marca 'mysth_equip_mob' no persistentData). Mobs que ja existem no mundo serao
+//     sorteados mais uma vez, na primeira recarga depois desta atualizacao.
+//  2) Sai cedo (sem sorteio) para tudo que nao e criatura viva ou nao e de um tipo tratado
+//     aqui: itens, flechas, orbes de XP, borboletas, etc.
+//  3) Goblins e monstros lendarios: o sorteio da arma reaproveitava o mesmo numero que
+//     decidiu SE ganham arma, entao so as primeiras armas da lista saiam. Agora usa um
+//     segundo sorteio. As chances de ganhar arma continuam as mesmas.
 // ============================================================
+
+const MYS_EQ_EXACT = [
+  'minecraft:zombie', 'minecraft:zombie_villager', 'minecraft:skeleton', 'minecraft:wither_skeleton',
+  'minecraft:piglin', 'minecraft:piglin_brute', 'minecraft:vindicator', 'minecraft:pillager'
+]
+const MYS_EQ_NAMESPACES = [
+  'goblins_tyranny:', 'born_in_chaos_v1:', 'savage_and_ravage:', 'legendarymonsters:', 'graveyard:', 'aether:'
+]
+function mysEqHandled(type) {
+  if (MYS_EQ_EXACT.indexOf(type) >= 0) return true
+  for (let i = 0; i < MYS_EQ_NAMESPACES.length; i++) if (type.startsWith(MYS_EQ_NAMESPACES[i])) return true
+  return false
+}
+function mysEqIsLiving(entity) {
+  try { return !!entity.isLiving() } catch (e) { return true }
+}
 
 EntityEvents.spawned(event => {
   const entity = event.entity;
-  const type = entity.type;
+  const type = String(entity.type);
+  if (!mysEqHandled(type)) return;
+  if (!mysEqIsLiving(entity)) return;
+  const pd = entity.persistentData;
+  if (pd.getBoolean('mysth_equip_mob')) return;
+  pd.putBoolean('mysth_equip_mob', true);
   const random = Math.random();
 
   // === ZUMBIS ===
@@ -69,7 +102,7 @@ EntityEvents.spawned(event => {
     ];
     if (random < 0.50) {
       entity.mainHandItem = Item.of(
-        goblinWeapons[Math.floor(random * goblinWeapons.length)]
+        goblinWeapons[Math.floor(Math.random() * goblinWeapons.length)]
       );
     }
   }
@@ -116,7 +149,7 @@ EntityEvents.spawned(event => {
     ];
     if (random < 0.40) {
       entity.mainHandItem = Item.of(
-        epicWeapons[Math.floor(random * epicWeapons.length)]
+        epicWeapons[Math.floor(Math.random() * epicWeapons.length)]
       );
     }
     // Legendary monsters tem chance de armadura

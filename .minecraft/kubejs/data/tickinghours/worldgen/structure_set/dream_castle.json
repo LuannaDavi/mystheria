@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "tickinghours:dream_castle",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "spacing": 160,
+    "separation": 80,
+    "salt": 5520913,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 6
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/tickinghours__dream_castle",
+      "chunk_count": 4
+    }
+  }
+}

@@ -1,11 +1,33 @@
 // ============================================================
-// DODONA - Guard Equipment
+// DODONA - Guard Equipment   (v2: corrigido em 22/12/2026, NAO TESTADO no jogo)
 // Guardas e NPCs equipam armas de outros mods aleatoriamente
+//
+// v2: igual ao mob_equipment v2. Cada guarda/anao/companion e sorteado UMA vez
+// (marca 'mysth_equip_guard'), e o script sai cedo para entidades de outros tipos.
+// EXCECAO: cidadaos do MineColonies continuam como antes (sem marca), porque o
+// emprego so e conhecido depois que o cidadao existe; marcar no primeiro spawn
+// faria o script nunca equipar o guarda/arqueiro.
 // ============================================================
+
+function mysGuardHandled(type) {
+  return type === 'guardvillagers:archer_guard' || type === 'guardvillagers:guard' ||
+    type === 'minecolonies:citizen' || type === 'companions:companion' ||
+    type.startsWith('simpledwarves:') || type.startsWith('themerchantsguild:')
+}
+function mysGuardIsLiving(entity) {
+  try { return !!entity.isLiving() } catch (e) { return true }
+}
 
 EntityEvents.spawned(event => {
   const entity = event.entity;
-  const type = entity.type;
+  const type = String(entity.type);
+  if (!mysGuardHandled(type)) return;
+  if (!mysGuardIsLiving(entity)) return;
+  if (type !== 'minecolonies:citizen') {
+    const pd = entity.persistentData;
+    if (pd.getBoolean('mysth_equip_guard')) return;
+    pd.putBoolean('mysth_equip_guard', true);
+  }
   const random = Math.random();
 
   // === GUARDAS DE ALDEIAS (Guard Villagers) ===

@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "tickinghours:thread_library",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "spacing": 110,
+    "separation": 66,
+    "salt": 7714203,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 6
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/tickinghours__thread_library",
+      "chunk_count": 4
+    }
+  }
+}
