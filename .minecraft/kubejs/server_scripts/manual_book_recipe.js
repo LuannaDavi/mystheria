@@ -13,7 +13,7 @@
 // ============================================================
 
 ServerEvents.recipes(event => {
-    const TERRAS = [
+    let TERRAS = [
         'minecraft:dirt',
         'minecraft:coarse_dirt',
         'minecraft:grass_block',
@@ -23,7 +23,7 @@ ServerEvents.recipes(event => {
     ]
 
     TERRAS.forEach(terra => {
-        const nome = terra.split(':')[1]
+        let nome = terra.split(':')[1]
         event.shapeless(
             Item.of('patchouli:guide_book', { 'patchouli:book': 'patchouli:manual_sobrevivencia' }),
             [

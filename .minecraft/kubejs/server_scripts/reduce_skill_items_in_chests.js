@@ -22,8 +22,8 @@
 //   0.90 = sobra ~10%.   0.00 = nao remove nada.
 // ============================================================
 
-const REMOVE_FRAGMENT_CHANCE = 0.70
-const REMOVE_PAGES_CHANCE = 0.70
+let REMOVE_FRAGMENT_CHANCE = 0.70
+let REMOVE_PAGES_CHANCE = 0.70
 
 LootJS.modifiers(event => {
 

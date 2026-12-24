@@ -53,7 +53,7 @@
 // ============================================================
 
 // UUID -> tick em que foi visto pela ultima vez
-const seenUUIDs = new Map()
+let seenUUIDs = new Map()
 let tickCounter = 0
 
 ServerEvents.tick(event => {
@@ -61,7 +61,7 @@ ServerEvents.tick(event => {
     // limpa entradas com mais de 10 segundos (200 ticks) a cada
     // 5 segundos, pra nao vazar memoria numa sessao longa
     if (tickCounter % 100 === 0) {
-        for (const [uuid, seenAt] of seenUUIDs) {
+        for (let [uuid, seenAt] of seenUUIDs) {
             if (tickCounter - seenAt > 200) {
                 seenUUIDs.delete(uuid)
             }

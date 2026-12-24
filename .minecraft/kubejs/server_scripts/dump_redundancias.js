@@ -14,8 +14,8 @@
 // ============================================================
 
 ServerEvents.loaded(event => {
-    const $FR = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
-    const nsOf = id => String(id).split(':')[0]
+    let $FR = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
+    let nsOf = id => String(id).split(':')[0]
 
     // ---------- A) tags forge:* com itens de varios mods ----------
     try {

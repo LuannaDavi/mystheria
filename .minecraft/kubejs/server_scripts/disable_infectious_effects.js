@@ -1,22 +1,20 @@
-// disable_infectious_effects.js  (v2: 22/12/2026, NAO TESTADO no jogo)
-// Remove Radiation e Infection dos jogadores. Mesma regra de antes (todo tick);
-// a unica mudanca e que os efeitos sao buscados no registro UMA vez, nao 20x por segundo.
-
-let mysRadiation = null
-let mysInfection = null
-let mysEffectsLoaded = false
+// kubejs/server_scripts/disable_infectious_effects.js
+// Desativa os efeitos de Radiacao e Infeccao do mod Infectious.
+// Roda no fim do tick do servidor, depois do tick das entidades.
+// IMPORTANTE: usar "let" dentro do evento. No KubeJS, "let" aqui
+// pode falhar com "redeclaration" a partir do segundo tick.
 
 ServerEvents.tick(event => {
-    if (!mysEffectsLoaded) {
-        const reg = Utils.getRegistry(Utils.id('minecraft:mob_effect'))
-        mysRadiation = reg.getValue(Utils.id('infectious:radiation'))
-        mysInfection = reg.getValue(Utils.id('infectious:infection'))
-        mysEffectsLoaded = true
-    }
-    if (!mysRadiation && !mysInfection) return
+    let registro = Utils.getRegistry(Utils.id('minecraft:mob_effect'))
+    let radiacao = registro.getValue(Utils.id('infectious:radiation'))
+    let infeccao = registro.getValue(Utils.id('infectious:infection'))
 
     event.server.getPlayerList().getPlayers().forEach(player => {
-        if (mysRadiation && player.potionEffects.isActive(mysRadiation)) player.removeEffect(mysRadiation)
-        if (mysInfection && player.potionEffects.isActive(mysInfection)) player.removeEffect(mysInfection)
+        if (radiacao && player.potionEffects.isActive(radiacao)) {
+            player.removeEffect(radiacao)
+        }
+        if (infeccao && player.potionEffects.isActive(infeccao)) {
+            player.removeEffect(infeccao)
+        }
     })
 })

@@ -28,19 +28,19 @@
 //   player.blockPosition(), BlockPos.offset(x,y,z), player.tell, player.isInWater().
 // ============================================================
 
-const SS_LIMITE_TICKS = 2400          // jogador com mais de 2 min de jogo = nao e novo
-const SS_ESPERA_MS = 4000             // espera apos o login
-const SS_ANEIS = [96, 192, 320, 480, 700, 1000, 1400]   // raios (blocos) testados, um por tick
-const SS_ANGULOS = 24                 // direcoes por anel
-const SS_RAIO_FINAL = 24              // raio do spreadplayers final (pequeno de proposito)
+let SS_LIMITE_TICKS = 2400          // jogador com mais de 2 min de jogo = nao e novo
+let SS_ESPERA_MS = 4000             // espera apos o login
+let SS_ANEIS = [96, 192, 320, 480, 700, 1000, 1400]   // raios (blocos) testados, um por tick
+let SS_ANGULOS = 24                 // direcoes por anel
+let SS_RAIO_FINAL = 24              // raio do spreadplayers final (pequeno de proposito)
 // Biomas aceitos como destino = os ligados em config/biomespawnpoint/spawnbiomes.txt
-const SS_TERRA = [
+let SS_TERRA = [
     'minecraft:birch_forest', 'minecraft:flower_forest', 'minecraft:forest',
     'minecraft:meadow', 'biomeswevegone:orchard', 'minecraft:plains',
     'biomeswevegone:prairie', 'biomeswevegone:rose_fields', 'minecraft:savanna',
     'minecraft:sunflower_plains', 'minecraft:taiga', 'biomeswevegone:temperate_grove'
 ]
-const SS_FILA = []
+let SS_FILA = []
 
 function ssChave(p) { return 'safe_spawn_' + String(p.uuid) }
 

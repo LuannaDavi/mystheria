@@ -17,7 +17,7 @@
 // ============================================================
 
 ServerEvents.recipes(event => {
-    const PRATOS = [
+    let PRATOS = [
         { nome: 'canjica_pot', antigo: 'braziliandelight:farmersdelight/cooking/canjica_pot_cooking_pot', receita: {"type": "farmersdelight:cooking", "cookingtime": 200, "experience": 1.0, "ingredients": [{"item": "braziliandelight:white_kernels"}, {"item": "braziliandelight:peanut"}, {"item": "braziliandelight:coconut_milk"}, {"item": "braziliandelight:coconut_slice"}, {"item": "braziliandelight:condensed_milk"}, {"item": "braziliandelight:cinnamon"}], "result": {"item": "braziliandelight:canjica_pot"}} },
         { nome: 'feijoada_pot', antigo: 'braziliandelight:farmersdelight/cooking/feijoada_pot_cooking_pot', receita: {"type": "farmersdelight:cooking", "cookingtime": 200, "experience": 1.0, "ingredients": [{"item": "braziliandelight:black_beans"}, {"item": "braziliandelight:garlic_clove"}, {"item": "braziliandelight:garlic_bulb"}, {"item": "braziliandelight:collard_greens"}, {"tag": "deltaboxlib:bacon"}, {"tag": "deltaboxlib:bacon"}], "result": {"item": "braziliandelight:feijoada_pot"}} },
         { nome: 'fish_moqueca_pot', antigo: 'braziliandelight:farmersdelight/cooking/fish_moqueca_pot_cooking_pot', receita: {"type": "farmersdelight:cooking", "cookingtime": 200, "experience": 1.0, "ingredients": [{"tag": "deltaboxlib:raw_fishes/cod"}, {"tag": "deltaboxlib:vegetables/onion"}, {"tag": "deltaboxlib:vegetables/tomato"}, {"item": "braziliandelight:heavy_cream_bucket"}, {"item": "braziliandelight:lemon"}, {"item": "braziliandelight:coconut_milk"}], "result": {"item": "braziliandelight:fish_moqueca_pot"}} },

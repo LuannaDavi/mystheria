@@ -1,7 +1,7 @@
 // ============================================================
 // starter_chest.js  --  v3
 // Coloca um bau com itens iniciais PERTO de onde o jogador esta, uma vez por jogador.
-// v2 (corrige o erro "redeclaration of const CHAVE_ANTIGA_MUNDO"):
+// v2 (corrige o erro "redeclaration of let CHAVE_ANTIGA_MUNDO"):
 //  - Todos os scripts de server_scripts compartilham o MESMO escopo global; o clear_starter_junk.js
 //    ja declara LIMITE_JA_JOGOU_TICKS e CHAVE_ANTIGA_MUNDO. Aqui todos os nomes ganharam o prefixo SC_
 //    para nunca mais colidir.
@@ -19,7 +19,7 @@
 // Para mudar os itens/quantidades, editar a lista SC_ITENS.
 // ============================================================
 
-const SC_ITENS = [
+let SC_ITENS = [
     ['sophisticatedbackpacks:backpack', 1],
     ['minecraft:oak_log', 16],
     ['minecraft:stone_pickaxe', 1],
@@ -29,18 +29,18 @@ const SC_ITENS = [
     ['minecraft:apple', 8],
     ['minecraft:torch', 16]
 ]
-const SC_LIMITE_TICKS = 2400
-const SC_CHAVE_ANTIGA = 'pack_setup_done'
-const SC_ESPERA_MS = 7000
-const SC_FILA = []
+let SC_LIMITE_TICKS = 2400
+let SC_CHAVE_ANTIGA = 'pack_setup_done'
+let SC_ESPERA_MS = 7000
+let SC_FILA = []
 // deslocamentos (x, z) tentados em ordem; o primeiro com chao livre e usado
-const SC_DESLOCAMENTOS = [[3, 2], [-3, 2], [3, -2], [-3, -2], [4, 0], [0, 4], [-4, 0], [0, -4]]
+let SC_DESLOCAMENTOS = [[3, 2], [-3, 2], [3, -2], [-3, -2], [4, 0], [0, 4], [-4, 0], [0, -4]]
 
 function scChave(player) { return 'starter_chest_' + String(player.uuid) }
 
-const SC_LIVRES = ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air', 'minecraft:grass', 'minecraft:short_grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern', 'minecraft:dead_bush', 'minecraft:snow']
-const SC_PROIBIDOS_CHAO = ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air', 'minecraft:water', 'minecraft:lava', 'minecraft:fire', 'minecraft:bubble_column']
-const SC_ORDEM_DY = [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6]
+let SC_LIVRES = ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air', 'minecraft:grass', 'minecraft:short_grass', 'minecraft:tall_grass', 'minecraft:fern', 'minecraft:large_fern', 'minecraft:dead_bush', 'minecraft:snow']
+let SC_PROIBIDOS_CHAO = ['minecraft:air', 'minecraft:cave_air', 'minecraft:void_air', 'minecraft:water', 'minecraft:lava', 'minecraft:fire', 'minecraft:bubble_column']
+let SC_ORDEM_DY = [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6]
 
 function scLivre(id) { return SC_LIVRES.indexOf(String(id)) !== -1 }
 function scChaoFirme(id) { return SC_PROIBIDOS_CHAO.indexOf(String(id)) === -1 && !scLivre(id) }

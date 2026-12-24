@@ -5,9 +5,9 @@
 // (A versão anterior usava EntityEvents.spawned, que roda a cada entidade carregada
 //  e apagava mobs/chefes sem nenhuma checagem de motivo de spawn.)
 
-const HOSTILE_SPAWN_CANCEL_CHANCE = 0.45
-const REDUCED_SPAWN_TYPES = ['NATURAL']           // tipos de spawn afetados
-const SPAWN_WHITELIST = [
+let HOSTILE_SPAWN_CANCEL_CHANCE = 0.45
+let REDUCED_SPAWN_TYPES = ['NATURAL']           // tipos de spawn afetados
+let SPAWN_WHITELIST = [
   'minecraft:wither', 'minecraft:ender_dragon',
   'goblintraders:goblin_trader', 'goblintraders:goblin', 'goblintraders:trader'
 ]
@@ -29,10 +29,10 @@ function mysCategory(e) {
 let mysCatWarned = false
 EntityEvents.checkSpawn(event => {
   if (!REDUCED_SPAWN_TYPES.includes(String(event.type).toUpperCase())) return
-  const id = mysEntityId(event.entity)
+  let id = mysEntityId(event.entity)
   if (SPAWN_WHITELIST.includes(id)) return
   if (id.startsWith('lycanitesmobs:')) return    // tratado em lycanites_spawn_control.js
-  const cat = mysCategory(event.entity)
+  let cat = mysCategory(event.entity)
   if (cat === '') {
     if (!mysCatWarned) { mysCatWarned = true; console.warn('[Mysthéria] mob_spawn_reduction: não consegui ler a categoria do mob; nada será cancelado.') }
     return

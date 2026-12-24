@@ -15,11 +15,11 @@
 //     segundo sorteio. As chances de ganhar arma continuam as mesmas.
 // ============================================================
 
-const MYS_EQ_EXACT = [
+let MYS_EQ_EXACT = [
   'minecraft:zombie', 'minecraft:zombie_villager', 'minecraft:skeleton', 'minecraft:wither_skeleton',
   'minecraft:piglin', 'minecraft:piglin_brute', 'minecraft:vindicator', 'minecraft:pillager'
 ]
-const MYS_EQ_NAMESPACES = [
+let MYS_EQ_NAMESPACES = [
   'goblins_tyranny:', 'born_in_chaos_v1:', 'savage_and_ravage:', 'legendarymonsters:', 'graveyard:', 'aether:'
 ]
 function mysEqHandled(type) {
@@ -32,14 +32,14 @@ function mysEqIsLiving(entity) {
 }
 
 EntityEvents.spawned(event => {
-  const entity = event.entity;
-  const type = String(entity.type);
+  let entity = event.entity;
+  let type = String(entity.type);
   if (!mysEqHandled(type)) return;
   if (!mysEqIsLiving(entity)) return;
-  const pd = entity.persistentData;
+  let pd = entity.persistentData;
   if (pd.getBoolean('mysth_equip_mob')) return;
   pd.putBoolean('mysth_equip_mob', true);
-  const random = Math.random();
+  let random = Math.random();
 
   // === ZUMBIS ===
   if (type === 'minecraft:zombie' || type === 'minecraft:zombie_villager') {
@@ -93,7 +93,7 @@ EntityEvents.spawned(event => {
 
   // === GOBLINS TYRANNY ===
   if (type.startsWith('goblins_tyranny:')) {
-    const goblinWeapons = [
+    let goblinWeapons = [
       'minecraft:stone_sword',
       'minecraft:wooden_axe',
       'l2archery:shortbow',
@@ -141,7 +141,7 @@ EntityEvents.spawned(event => {
 
   // === LEGENDARY MONSTERS - versoes epicas ===
   if (type.startsWith('legendarymonsters:')) {
-    const epicWeapons = [
+    let epicWeapons = [
       'fantasy_weapons:bloodmoon_sword',
       'knightquest:dragon_sword',
       'irons_spellbooks:arcane_staff',

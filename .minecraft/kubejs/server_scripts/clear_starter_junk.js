@@ -17,15 +17,15 @@
 // 2 min (player.stats.playTime). Se nao conseguir ler o tempo, NAO limpa.
 // ============================================================
 
-const LIVRO_ID = 'patchouli:manual_sobrevivencia'
-const PASSOS_TOTAIS = 15
-const INTERVALO_MS = 1000
-const ESTADO = { fila: [] }
+let LIVRO_ID = 'patchouli:manual_sobrevivencia'
+let PASSOS_TOTAIS = 15
+let INTERVALO_MS = 1000
+let ESTADO = { fila: [] }
 // Jogador com mais que isso de tempo de jogo (em ticks; 2400 = 2 min) ja jogou
 // neste mundo antes do script existir -> NUNCA limpa. O processo todo dura 15 s
 // (300 ticks), entao 2400 cobre com folga quem sai e volta durante a janela.
-const LIMITE_JA_JOGOU_TICKS = 2400
-const CHAVE_ANTIGA_MUNDO = 'pack_setup_done'   // marcador unico do mundo usado pelas versoes antigas
+let LIMITE_JA_JOGOU_TICKS = 2400
+let CHAVE_ANTIGA_MUNDO = 'pack_setup_done'   // marcador unico do mundo usado pelas versoes antigas
 
 function chave(player) { return 'pack_setup_' + String(player.uuid) }
 

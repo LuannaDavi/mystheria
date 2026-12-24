@@ -12,8 +12,8 @@
 // Para ajustar: mude CANCEL_CHANCE (0 = nada, 1 = nenhum spawn natural).
 // ============================================================
 
-const AMB_PREFIXES = ['butterflies:', 'bugs_aplenty:']
-const AMB_CANCEL_CHANCE = 0.6
+let AMB_PREFIXES = ['butterflies:', 'bugs_aplenty:']
+let AMB_CANCEL_CHANCE = 0.6
 let ambCut = 0, ambKept = 0
 
 function ambEntityId(e) {

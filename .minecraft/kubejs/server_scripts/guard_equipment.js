@@ -19,20 +19,20 @@ function mysGuardIsLiving(entity) {
 }
 
 EntityEvents.spawned(event => {
-  const entity = event.entity;
-  const type = String(entity.type);
+  let entity = event.entity;
+  let type = String(entity.type);
   if (!mysGuardHandled(type)) return;
   if (!mysGuardIsLiving(entity)) return;
   if (type !== 'minecolonies:citizen') {
-    const pd = entity.persistentData;
+    let pd = entity.persistentData;
     if (pd.getBoolean('mysth_equip_guard')) return;
     pd.putBoolean('mysth_equip_guard', true);
   }
-  const random = Math.random();
+  let random = Math.random();
 
   // === GUARDAS DE ALDEIAS (Guard Villagers) ===
   if (type === 'guardvillagers:archer_guard') {
-    const bows = [
+    let bows = [
       'l2archery:longbow',
       'l2archery:shortbow',
       'minecraft:crossbow',
@@ -73,13 +73,13 @@ EntityEvents.spawned(event => {
 
   // === GUARDAS DE MINECOLONIES ===
   if (type === 'minecolonies:citizen') {
-    const nbt = entity.nbt;
+    let nbt = entity.nbt;
     if (!nbt) return;
 
-    const job = nbt.getString('Job') || '';
+    let job = nbt.getString('Job') || '';
 
     if (job.toLowerCase().includes('knight') || job.toLowerCase().includes('guard')) {
-      const knightWeapons = [
+      let knightWeapons = [
         'knightquest:knight_sword',
         'fantasy_weapons:knights_blade',
         'irons_spellbooks:iron_sword',
@@ -132,7 +132,7 @@ EntityEvents.spawned(event => {
   // === COMPANIONS - equipamento por bioma ===
   if (type === 'companions:companion') {
     try {
-      const biome = entity.level.getBiome(entity.blockPosition()).toString();
+      let biome = entity.level.getBiome(entity.blockPosition()).toString();
 
       if (biome.includes('desert') || biome.includes('savanna')) {
         entity.mainHandItem = Item.of('l2archery:shortbow');

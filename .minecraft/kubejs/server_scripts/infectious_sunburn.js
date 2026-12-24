@@ -12,12 +12,12 @@
 // a cada 60 s quando N > 0.
 // ============================================================
 
-const SUN_ZOMBIES = new Map()      // uuid -> entidade
+let SUN_ZOMBIES = new Map()      // uuid -> entidade
 let sunTick = 0
 
 EntityEvents.spawned(event => {
-    const e = event.entity
-    const t = String(e.type)
+    let e = event.entity
+    let t = String(e.type)
     if (!t.startsWith('infectious:') || !t.includes('zombie')) return
     SUN_ZOMBIES.set(String(e.uuid), e)
 })
@@ -27,12 +27,12 @@ ServerEvents.tick(event => {
     if (sunTick % 20 !== 0) return          // 1x por segundo, como antes
     if (SUN_ZOMBIES.size === 0) return
 
-    for (const [uuid, e] of SUN_ZOMBIES) {
+    for (let [uuid, e] of SUN_ZOMBIES) {
         let removido = false
         try { removido = e.isRemoved() || !e.isAlive() } catch (err) { removido = true }
         if (removido) { SUN_ZOMBIES.delete(uuid); continue }
 
-        const level = e.level
+        let level = e.level
         if (!level.isDay()) continue
         if (e.isOnFire()) continue
         if (!level.canSeeSky(e.blockPosition())) continue

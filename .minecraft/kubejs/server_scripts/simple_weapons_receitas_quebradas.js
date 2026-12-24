@@ -6,7 +6,7 @@
 // Remocao por id (RecipesEventJS.remove(RecipeFilter), confirmado no jar KubeJS 2001.6.5).
 
 ServerEvents.recipes(event => {
-    const quebradas = [
+    let quebradas = [
         // adamantite
         'simple_weapons:adamantite_crowbill_recipe',
         'simple_weapons:adamantite_dagger_recipe',
