@@ -6,28 +6,96 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Hands-On Fishing$()$(br)A pesca vira uma cena interativa. Só existe uma vara: o Rod Blank, montado nas suas mãos. Segure a tecla indicada na dica do item e clique com o botão direito e arraste carretilha, linha e boia; anzol e isca são opcionais."
+      "text": "$(bold)Hands-On Fishing$()$(br)A pesca vira uma cena interativa. Só existe uma vara: o $(bold)Rod Blank$(), montado nas suas mãos. Segure a tecla indicada na dica do item e clique com o botão direito; arraste carretilha, linha e boia para o lugar certo. Anzol e isca são opcionais."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Passo a passo$()$(br)1) Faça o Rod Blank.$(br)2) Monte: carretilha, linha e boia (e anzol).$(br)3) Lance, com a isca na mão secundária.$(br)4) Quando a boia afundar, clique com o botão direito."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:rod"
     },
     {
       "type": "patchouli:spotlight",
       "item": "handson_fishing:angler_journal",
-      "text": "O Angler's Journal: guia de como pescar, lista de peixes, nível de pescador e recordes. Aparece uma dica no jogo quando você o recebe."
+      "text": "O Angler's Journal: guia de como pescar, lista de peixes, nível de pescador e recordes. Receita: livro + fio."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:angler_journal"
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Peças$()$(br)Carretilhas: madeira, cobre, ferro, ouro, prismarine, netúnio. Linhas: seda, trançada, brilhante. Boias: pena, cortiça, brilhante, pato, cogumelo, baiacu. Anzóis: osso, ferro, ouro. Colheres: ferro, cobre, ouro. A vara melhora com ferro, ouro, diamante ou netúnio."
+      "text": "$(bold)Varas mais fortes$()$(br)O Rod Blank melhora com ferro, ouro ou diamante, na mesa de crafting ou direto nas mãos. Varas mais fortes seguram peixes maiores. Um gigante muito grande só fica no Diamond Rod Blank com a Braided Line."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)A pesca$()$(br)Sem isca os peixes mordem 3 vezes mais devagar: encaixe um anzol e lance com a isca na mão secundária. Clique com o botão direito assim que a boia afundar. Se a linha ficar vermelha, solte; se o peixe correr para o lado, vire o mouse para o outro."
+      "text": "$(bold)Carretilhas$()$(br)Madeira: 2 tábuas, graveto e fio.$(br)Cobre, ferro ou ouro: 2 lingotes, graveto e 1 pepita de ferro.$(br)Prismarine: 1 cristal, 2 fragmentos de prismarine e graveto."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:wooden_reel"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:iron_reel"
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Diário e nível$()$(br)O Angler's Journal mostra o guia e os peixes pegos: onde vive, que vara pede e quando morde. Peixes dão experiência de pescador; peixes novos e gigantes rendem mais. O peixe pego pode ser cortado em filés, com a faca de filé no crafting."
+      "text": "$(bold)Linhas$()$(br)Seda (Silk Line): teia de aranha + graveto.$(br)Trançada (Braided Line): 4 fios, favo de mel e graveto. Segura peixes grandes.$(br)Brilhante (Glow Line): uma linha base + tinta brilhante."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:silk_line"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:braided_line"
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Lava e vazio$()$(br)Em lava só funciona um anzol à prova de lava. Peixes do céu e do vazio exigem lançar sobre um precipício."
+      "text": "$(bold)Boias$()$(br)Pena (Quill): pena + graveto; mostra mordidas pequenas.$(br)Cortiça: tora + fio.$(br)Pato: pena + corante amarelo + fio.$(br)Cogumelo: cogumelo vermelho + fio.$(br)Baiacu: baiacu + fio.$(br)Brilhante: boia base + tinta brilhante."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:quill_float"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:cork_float"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Anzóis e colheres$()$(br)Anzol de osso: osso + sílex.$(br)Anzol de ferro ou de ouro: 4 pepitas em forma de gancho.$(br)Colheres (ferro, cobre, ouro): um lingote sobre uma pepita de ferro. Quando um peixe bater na colher, solte o botão e clique de novo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:bone_hook"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:iron_hook"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "handson_fishing:iron_spoon"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)A pesca$()$(br)Sem isca os peixes mordem 3 vezes mais devagar: encaixe um anzol e lance com a isca na mão secundária. Clique assim que a boia afundar. Se a linha ficar vermelha, solte; se o peixe correr para o lado, vire o mouse para o outro. Lance longe da margem, sobre água mais funda."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Diário e nível$()$(br)O Angler's Journal mostra onde cada peixe vive, que vara pede e quando morde. Peixes dão experiência de pescador; espécies novas e gigantes rendem mais, e peixes pescados demais rendem menos. O peixe pode virar filés: o peixe + uma faca de filé na mesa de crafting."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Lava, céu e vazio$()$(br)Em lava só vale um anzol à prova de lava. Peixes do céu e do vazio pedem lançar sobre um precipício, com anzol ou boia que fique no ar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Varas antigas$()$(br)As varas e peças de crafting da Tide foram aposentadas: uma vara da Tide vira Rod Blank na sua mão. Veja a página da Tide."
     }
   ]
 }

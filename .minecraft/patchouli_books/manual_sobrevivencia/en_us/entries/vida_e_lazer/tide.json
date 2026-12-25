@@ -6,7 +6,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Tide$()$(br)Pesca de verdade: varas, linhas, anzóis, iscas, um diário de pesca e peixes ligados a bioma, clima e horário."
+      "text": "$(bold)Tide$()$(br)Peixes ligados a bioma, clima e horário, e um diário de pesca. No Mysthéria, a $(bold)vara$() vem do Hands-On Fishing (veja a página Mãos na Pesca); a Tide fornece os peixes, o diário e os itens ao redor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)O que mudou$()$(br)O Hands-On Fishing retira as receitas da Tide de: varas, mesa de pesca (Angling Table), anzóis (inclusive Fiery, Lavaproof, Permafrost, Twilight e Void), linhas e iscas (Bait, Lucky, Magnetic, Incandescent, Abyss). Uma vara da Tide na mão vira Rod Blank."
     },
     {
       "type": "patchouli:text",
@@ -18,75 +22,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Equipamento básico$()$(br)Anzol (Fishing Hook): duas pepitas de ferro com cobblestone no meio. Bait: tag de plantas de isca + carne podre + sementes + bone meal, sem forma. Lucky Bait: 8 iscas em volta de uma pata de coelho. Magnetic Bait: iscas com lapis, prismarine, redstone e pepitas de ferro."
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:fishing_hook"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:bait"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:lucky_bait"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:magnetic_bait"
+      "text": "$(bold)Peixes: onde procurar$()$(br)Lagos de lava: Ash Perch, Ember Koi, Magma Mackerel, Warped Guppy, Inferno Guppy, Volcano Tuna. Vazio: Voidseeker, Snatcher Squid, Red 40. End: Ender Glider, Endergazer, Enderfin, Chorus Cod. Subterrâneo: Coelacanth, Cave Eel, Cave Crawler, Dripstone Darter, Iron Tetra, Crystal Shrimp. Rios e lagos: Brook Trout, Rainbow Trout, Largemouth Bass, Pike, Sturgeon, Carp."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Anzóis para ambientes$()$(br)Fiery Hook (vara de blaze + ferro), Lavaproof Hook (ouro + obsidiana), Permafrost Hook (gelo azul + ferro), Twilight Hook (relógio + ferro), Void Hook (crying obsidian + dragon breath). Há peixes específicos desses ambientes, como o Ash Perch (lagos de lava) e o Snatcher Squid (vazio)."
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:fiery_hook"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:lavaproof_hook"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:permafrost_hook"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:twilight_hook"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:void_hook"
+      "text": "$(bold)Peixes raros e curiosos$()$(br)Midas Fish (transforma em ouro), Uranias Pisces (sorte para quem pega), Neptune Koi (protege contra maus espíritos), Magic Carp (potencial imenso), Dragon Fish (ovo de dragão submerso por anos), Witherfin (infecção mortal), Judgment Fish, Flopper. Blazing Swordfish pode ser usado como arma."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Linhas e vara$()$(br)Linhas de cobre, ferro, ouro e diamante e a Stone Fishing Rod têm receita própria."
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:stone_fishing_rod"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:iron_line"
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "tide:diamond_line"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(bold)Peixes: onde procurar (pelas descrições)$()$(br)Lagos de lava: Ash Perch, Ember Koi, Magma Mackerel, Warped Guppy, Inferno Guppy, Volcano Tuna. Vazio: Voidseeker, Snatcher Squid, Red 40. End: Ender Glider, Endergazer, Enderfin, Chorus Cod. Subterrâneo: Coelacanth, Cave Eel, Cave Crawler, Dripstone Darter, Iron Tetra, Crystal Shrimp. Rios e lagos: Brook Trout, Rainbow Trout, Largemouth Bass, Pike, Sturgeon, Carp."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(bold)Peixes raros e curiosos$()$(br)Midas Fish (transforma em ouro), Uranias Pisces (sorte para quem pega), Neptune Koi (protege contra maus espíritos), Magic Carp (potencial imenso), Dragon Fish (ovo de dragão submerso por anos), Witherfin (infecção mortal), Judgment Fish, Flopper. Peixes bons: Blazing Swordfish pode ser usado como arma."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(bold)Caixa de madeira$()$(br)Wooden Crate guarda itens da pesca. Ajustes: o minigame de pesca tem mensagens de pontuação (\"Perfect Catch!\"), e há opções para a posição das informações na tela."
+      "text": "$(bold)Outros itens$()$(br)Wooden Crate guarda itens da pesca. Também há Fish Satchel (coleta peixes sozinha enquanto aberta), Fish Finder, Climate Gauge, Depth Meter, Pocket Watch, Lunar Calendar e Weather Radio, que mostram clima, hora e fase da lua."
     },
     {
       "type": "patchouli:crafting",
