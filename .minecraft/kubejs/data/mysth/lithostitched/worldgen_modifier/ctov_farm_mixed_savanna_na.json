@@ -1,0 +1,24 @@
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "predicate": {
+    "type": "lithostitched:all_of",
+    "predicates": [
+      {
+        "type": "lithostitched:mod_loaded",
+        "mod_id": "ctov"
+      }
+    ]
+  },
+  "template_pools": "ctov:village/savanna_na/house",
+  "elements": [
+    {
+      "weight": 9,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "processors": "ctov:farm/default",
+        "location": "ctov:village/savanna_na/jobsite/farm_mixed"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "predicate": {
+    "type": "lithostitched:all_of",
+    "predicates": [
+      {
+        "type": "lithostitched:mod_loaded",
+        "mod_id": "ctov"
+      },
+      {
+        "type": "lithostitched:mod_loaded",
+        "mod_id": "farmersdelight"
+      }
+    ]
+  },
+  "template_pools": "ctov:village/mushroom/house",
+  "elements": [
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "ctov:village/mushroom/jobsite/fd_farm",
+        "processors": "ctov:farm/mushroom/red"
+      }
+    }
+  ]
+}

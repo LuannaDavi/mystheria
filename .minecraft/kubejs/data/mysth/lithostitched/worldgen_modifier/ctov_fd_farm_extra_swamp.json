@@ -1,0 +1,28 @@
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "predicate": {
+    "type": "lithostitched:all_of",
+    "predicates": [
+      {
+        "type": "lithostitched:mod_loaded",
+        "mod_id": "ctov"
+      },
+      {
+        "type": "lithostitched:mod_loaded",
+        "mod_id": "farmersdelight"
+      }
+    ]
+  },
+  "template_pools": "ctov:village/swamp/house",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "ctov:village/swamp/jobsite/fd_farm",
+        "processors": "ctov:farm/swamp"
+      }
+    }
+  ]
+}
