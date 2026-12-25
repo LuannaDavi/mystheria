@@ -99,6 +99,10 @@
   "jadeaddons": {
     "equipment_requirement": ""
   },
+  "exposure": {
+    "lightroom": true,
+    "photograph_frame": true
+  },
   "hammerlib": {
     "root": true
   },
@@ -137,5 +141,8 @@
     "infused_farmland": true,
     "crop": true,
     "inferium_crop": true
+  },
+  "villagerbreeding": {
+    "villager_breeding": true
   }
 }

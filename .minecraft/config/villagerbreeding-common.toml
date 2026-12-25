@@ -1,76 +1,22 @@
+# Villager Breeding 1.0.4 - ajustes do Mysthéria (so o que difere do padrao do mod)
+# Chaves nao listadas aqui voltam ao padrao e o mod as completa na primeira abertura.
+#
+# DIAGNOSTICO: se os aldeoes continuarem sem pegar profissao, ponha enabled = false em [general]
+# e teste de novo. Se passarem a pegar profissao, a causa e este mod.
 
-#Villager Breeding / 村民繁育
-[general]
-	#总开关。关闭后村民不再捡食生物品，也不会有本模组带来的繁殖/成长。
-	enabled = true
-	#是否在日志中打印村民吃食/繁殖的调试信息。
-	debug_log = false
-
-#寻找与拾取食物 / Food search & pickup
 [food]
-	#村民寻找食物（地上掉落物，以及其它村民背包里囤积的食物）的水平半径（格）。
-	#Range: 1 ~ 64
-	search_radius = 16
-	#垂直搜索范围（格）。
-	#Range: 0 ~ 64
-	vertical_search = 8
-	#每隔多少 tick 扫描一次周围的食物（20 tick = 1 秒）。
-	#Range: 1 ~ 200
-	food_scan_interval = 10
-	#发现食物后，即使暂时看不到也会继续走向它的时长上限（tick）。
-	#Range: 20 ~ 2400
-	food_memory_ticks = 200
-	#村民走向食物时的移动速度倍率。
-	#Range: 0.1 ~ 3.0
-	move_speed = 0.6
-	#每名村民两次进食之间的最短间隔（tick）。防止一口气把一地食物吃光。
-	#Range: 0 ~ 12000
-	food_cooldown_ticks = 60
-	#为 true 时，村民只要看到食物就会吃（用于繁殖/回血），不要求饥饿。
-	eat_always = true
-	#村民血量低于上限时，优先寻找食物回血。
-	eat_when_hurt = true
-	#每点营养值恢复的血量（原版金苹果为 4 营养 → 4 点血量 = 2 颗心）。设为 0 关闭回血。
-	#Range: 0.0 ~ 20.0
-	heal_per_nutrition = 1.0
+	# Padrao 10. 20 = metade das buscas de comida por aldeao (menos custo; ESTIMATIVA, nao medido).
+	food_scan_interval = 20
+	# Padrao 60. Minimo de ticks entre duas refeicoes do MESMO aldeao. 3000 = 2,5 min,
+	# para eles nao ficarem o tempo todo atras de comida (e sobrar tempo para ir ao posto de trabalho).
+	food_cooldown_ticks = 3000
+	# Padrao 16. So comida bem perto atrai o aldeao.
+	search_radius = 10
+	# Padrao 200. Quanto tempo (ticks) ele insiste em ir atras de uma comida.
+	food_memory_ticks = 100
 
-#繁殖 / Breeding
 [breeding]
-	#繁殖冷却时间（tick）。5 分钟 = 6000 tick。
-	#Range: 0 ~ 240000
-	cooldown_ticks = 6000
-	#饭后寻找配偶的半径（格）。
-	#Range: 2.0 ~ 64.0
-	partner_search_radius = 16.0
-	#开始接近时，配偶必须在多近的范围内才算数（格）。
-	#Range: 2.0 ~ 64.0
-	partner_start_distance = 12.0
-	#两名村民靠到多近（格）且对视满 time 后开始'准备中'阶段。
-	#Range: 1.0 ~ 8.0
-	breed_distance = 3.5
-	#进入准备阶段（原版爱心粒子）后，需要持续多久才会生小孩（tick）。
-	#Range: 20 ~ 1200
-	prepare_ticks = 60
-	#一次繁殖成功生出小孩的概率。失败时只会冷却、不会生小孩。
-	#Range: 0.0 ~ 1.0
-	offspring_chance = 1.0
-	#生出的孩子是小村民（婴儿）的概率。
-	#Range: 0.0 ~ 1.0
-	baby_chance = 0.05
-	#为 true 时，村民只和其它村民繁殖；为 false 时也会找流浪商人。
-	villagers_only = true
-
-#小村民成长 / Baby growth
-[baby]
-	#小村民吃食物后是否有概率直接长大。
-	growth_enabled = false
-	#每顿饭触发直接长大的概率。
-	#Range: 0.0 ~ 1.0
-	growth_chance = 0.5
-	#小村民两次成长判定的最短间隔（tick）。1 分钟 = 1200 tick。
-	#Range: 0 ~ 240000
-	growth_cooldown_ticks = 1200
-	#每顿饭额外推进的成长年龄（tick），相当于喂面包加速成长。0 表示只靠概率长大。
-	#Range: 0 ~ 120000
-	age_progress_per_meal = 0
-
+	# Padrao 6000 (5 min). 3000 = 2,5 min entre procriacoes.
+	cooldown_ticks = 3000
+	# Padrao 0.05 (so 5% dos filhos eram bebes; o resto nascia adulto). 1.0 = todo filho nasce bebe.
+	baby_chance = 1.0

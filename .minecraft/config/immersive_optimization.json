@@ -6,14 +6,28 @@
   "enableDistanceCulling": true,
   "enableTrackingCulling": false,
   "enableViewportCulling": false,
+  "minDistance": 6,
+  "blocksPerLevel": 64,
+  "blocksPerLevelDistanceCulled": 10,
+  "blocksPerLevelTrackingCulled": 10,
+  "blocksPerLevelViewportCulled": 20,
+  "maxLevel": 20,
+  "blocksPerLevelBlockEntities": 32,
+  "stressedThreshold": 45,
+  "minDecreaseFactor": 0.25,
+  "dimensions": {
+    "minecraft:overworld": true,
+    "minecraft:the_nether": true,
+    "minecraft:the_end": true
+  },
   "entities": {
-    "minecraft:player": false,
-    "minecraft:ender_dragon": false,
     "minecraft:ender_pearl": false,
     "fromanotherworld:starship": false,
-    "create": false,
-    "valkyrienskies": false,
     "#minecraft:arrows": false,
+    "minecraft:player": false,
+    "valkyrienskies": false,
+    "create": false,
+    "minecraft:ender_dragon": false,
     "minecraft:villager": false,
     "minecraft:wandering_trader": false,
     "minecraft:zombie_villager": false,
@@ -34,5 +48,12 @@
     "man_of_many_planes": false,
     "swem": false,
     "*": true
-  }
+  },
+  "blockEntities": {
+    "the_bumblezone:potion_candle": false,
+    "the_bumblezone:essence_block": false,
+    "*": true
+  },
+  "version": 2,
+  "name": "immersive_optimization"
 }
