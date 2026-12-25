@@ -11,6 +11,9 @@
 
 const LIVRO_ID = 'patchouli:manual_sobrevivencia'
 
+// Sem o JEI instalado (perfil "PC batata" ou extra desmarcado) este script nao faz nada.
+if (typeof JEIEvents !== 'undefined') {
+
 // 1) Faz o JEI diferenciar os guide_book pelo NBT (cada livro e um item distinto).
 JEIEvents.subtypes(event => {
     event.useNBT('patchouli:guide_book')
@@ -22,3 +25,5 @@ JEIEvents.addItems(event => {
     event.add(Item.of('patchouli:guide_book', { 'patchouli:book': LIVRO_ID }))
     console.info('[jei_manual_book] livro ' + LIVRO_ID + ' enviado ao JEI')
 })
+
+}

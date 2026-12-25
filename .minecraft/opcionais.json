@@ -1,0 +1,282 @@
+{
+  "grupos": [
+    {
+      "id": "jei",
+      "categoria": "Consulta e mapa",
+      "nome": "JEI (receitas e itens)",
+      "desc": "Lista de todos os itens e receitas dentro do jogo (tecla R sobre um item mostra como fazer). Inclui os complementos JER (drops e geração de minérios), JEED (efeitos) e otimizações do JEI.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/jei-*.jar",
+        "mods/mezz_config-*.jar",
+        "mods/jeioptimizations-*.jar",
+        "mods/JustEnoughResources-*.jar",
+        "mods/jeed-*.jar"
+      ]
+    },
+    {
+      "id": "emi",
+      "categoria": "Consulta e mapa",
+      "nome": "EMI (receitas e itens, alternativa ao JEI)",
+      "desc": "Outro visualizador de receitas e itens, com busca e favoritos. Inclui os complementos de loot, trocas de aldeões, busca no criativo e compatibilidade com Let's Do.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/emi-[0-9]*.jar",
+        "mods/emi_loot-*.jar",
+        "mods/emitrades-*.jar",
+        "mods/emi-creative-search-*.jar",
+        "mods/emi-letsdo-compat-*.jar"
+      ]
+    },
+    {
+      "id": "journeymap",
+      "categoria": "Consulta e mapa",
+      "nome": "JourneyMap (minimapa)",
+      "desc": "Minimapa na tela e mapa grande com marcadores e pontos de interesse.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/journeymap-*.jar"
+      ]
+    },
+    {
+      "id": "betterf3",
+      "categoria": "Consulta e mapa",
+      "nome": "Better F3 (tela de depuração)",
+      "desc": "Deixa a tela F3 organizada e colorida. Só muda como as informações aparecem.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/BetterF3-*.jar"
+      ]
+    },
+    {
+      "id": "travelerstitles",
+      "categoria": "Consulta e mapa",
+      "nome": "Travelers Titles (títulos de lugares)",
+      "desc": "Mostra o nome do bioma ou dimensão na tela quando você entra nele.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/TravelersTitles-*.jar"
+      ]
+    },
+    {
+      "id": "distant-horizons",
+      "categoria": "Terreno e céu",
+      "nome": "Distant Horizons (terreno distante)",
+      "desc": "Mostra o relevo bem longe, muito além da distância normal. Bonito, mas é o que mais pesa no PC. Inclui o complemento que liga/desliga por dimensão.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/DistantHorizons-*.jar",
+        "mods/dh_dimension_toggler-*.jar"
+      ]
+    },
+    {
+      "id": "starlit",
+      "categoria": "Terreno e céu",
+      "nome": "Starlit (céu estrelado)",
+      "desc": "Céu noturno melhor: mais estrelas, auroras, galáxias e estrelas cadentes.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/starlit-*.jar"
+      ]
+    },
+    {
+      "id": "billow",
+      "categoria": "Terreno e céu",
+      "nome": "Billow (nuvens)",
+      "desc": "Nuvens arredondadas ou realistas no lugar das nuvens quadradas do jogo.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/billow-*.jar"
+      ]
+    },
+    {
+      "id": "subtleeffects",
+      "categoria": "Efeitos visuais",
+      "nome": "Subtle Effects (efeitos sutis)",
+      "desc": "Partículas e efeitos pequenos que dão vida ao ambiente (fumaça, faíscas, poeira e similares).",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/SubtleEffects-*.jar"
+      ]
+    },
+    {
+      "id": "particlerain",
+      "categoria": "Efeitos visuais",
+      "nome": "Particle Rain (chuva e clima com partículas)",
+      "desc": "Chuva, neve e vento com partículas e sons mais ricos.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/particlerain-*.jar"
+      ]
+    },
+    {
+      "id": "fallingleaves",
+      "categoria": "Efeitos visuais",
+      "nome": "Falling Leaves (folhas caindo)",
+      "desc": "Folhas caem das árvores enquanto você anda por perto.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/fallingleaves-*.jar"
+      ]
+    },
+    {
+      "id": "itemphysic",
+      "categoria": "Efeitos visuais",
+      "nome": "Item Physic (física dos itens)",
+      "desc": "Itens largados no chão ficam deitados e giram de forma realista em vez de flutuarem.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/ItemPhysicLite_*.jar"
+      ]
+    },
+    {
+      "id": "spawnanimations",
+      "categoria": "Efeitos visuais",
+      "nome": "Spawn Animations (nascimento de criaturas)",
+      "desc": "Animação quando as criaturas aparecem no mundo.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/spawnanimations-*.jar"
+      ]
+    },
+    {
+      "id": "skinlayers3d",
+      "categoria": "Personagem e câmera",
+      "nome": "3D Skin Layers (skin em 3D)",
+      "desc": "As camadas externas da skin (chapéu, jaqueta, mangas) ganham volume em 3D.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/skinlayers3d-*.jar"
+      ]
+    },
+    {
+      "id": "cameraoverhaul",
+      "categoria": "Personagem e câmera",
+      "nome": "Camera Overhaul (câmera dinâmica)",
+      "desc": "A câmera acompanha os movimentos do personagem: inclina ao andar de lado, balança ao correr e cair.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/CameraOverhaul-*.jar"
+      ]
+    },
+    {
+      "id": "punchy-moves",
+      "categoria": "Personagem e câmera",
+      "nome": "Punchy Moves + Fluid & Foolish (animações em 3ª pessoa)",
+      "desc": "Animações e emotes do personagem em terceira pessoa e câmera dinâmica. O mod só funciona junto com o resource pack Fluid & Foolish, por isso os dois são uma opção só.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/punchy-moves-*.jar",
+        "resourcepacks/Fluid & Foolish 1.0.1.zip"
+      ]
+    },
+    {
+      "id": "soundphysics",
+      "categoria": "Sons",
+      "nome": "Sound Physics (eco e abafamento)",
+      "desc": "O som muda conforme o lugar: eco em cavernas, abafado atrás de paredes.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/sound-physics-remastered-*.jar"
+      ]
+    },
+    {
+      "id": "presencefootsteps",
+      "categoria": "Sons",
+      "nome": "Presence Footsteps (passos realistas)",
+      "desc": "Sons de passos diferentes para cada tipo de piso e de criatura.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/PresenceFootsteps-*.jar"
+      ]
+    },
+    {
+      "id": "rp-better-leaves",
+      "categoria": "Resource packs de visual detalhado",
+      "nome": "Better Leaves (folhas mais cheias)",
+      "desc": "Folhas das árvores com volume. Mais bonito e mais pesado.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "resourcepacks/Better-Leaves-9.5.zip"
+      ]
+    },
+    {
+      "id": "rp-fancy-crops",
+      "categoria": "Resource packs de visual detalhado",
+      "nome": "Fancy Crops (plantações detalhadas)",
+      "desc": "Plantações mais detalhadas e cheias.",
+      "perfis": [
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "resourcepacks/Fancy Crops v1.3.zip"
+      ]
+    }
+  ]
+}

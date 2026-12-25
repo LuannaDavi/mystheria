@@ -136,7 +136,7 @@ key_info.structure_gel.building_tool.undo:key.keyboard.unknown
 key_info.structure_gel.building_tool.redo:key.keyboard.unknown
 key_key.structure_gel.open_building_tool_gui:key.keyboard.unknown
 key_key.corpse.death_history:key.keyboard.keypad.divide
-key_key.block_factorys_bosses.dodge_roll:key.keyboard.unknown
+key_key.block_factorys_bosses.dodge_roll:key.keyboard.z
 key_iris.keybind.reload:key.keyboard.keypad.subtract
 key_iris.keybind.toggleShaders:key.keyboard.keypad.subtract
 key_iris.keybind.shaderPackSelection:key.keyboard.o
@@ -376,8 +376,8 @@ key_key.swem.horse.stomp:key.keyboard.unknown
 key_key.swem.horse.toggle_tank_controls:key.keyboard.n
 key_key.ars_nouveau.open_book:key.keyboard.insert
 key_key.ars_nouveau.selection_hud:key.keyboard.comma
-key_key.ars_nouveau.next_slot:key.keyboard.x
-key_key.ars_nouveau.previous_slot:key.keyboard.z
+key_key.ars_nouveau.next_slot:key.keyboard.c
+key_key.ars_nouveau.previous_slot:key.keyboard.x
 key_key.ars_nouveau.head_curio_hotkey:key.keyboard.end
 key_key.ars_nouveau.qc1:key.keyboard.unknown
 key_key.ars_nouveau.qc2:key.keyboard.unknown
@@ -488,7 +488,7 @@ key_quark.keybind.patreon_emote.dab:key.keyboard.unknown
 key_quark.keybind.patreon_emote.jet:key.keyboard.unknown
 key_quark.keybind.patreon_emote.exorcist:key.keyboard.unknown
 key_quark.keybind.patreon_emote.zombie:key.keyboard.unknown
-key_quark.keybind.change_hotbar:key.keyboard.z
+key_quark.keybind.change_hotbar:key.keyboard.f9
 key_quark.keybind.sort_player:key.keyboard.unknown
 key_quark.keybind.sort_container:key.keyboard.unknown
 key_quark.keybind.lock_rotation:key.keyboard.keypad.7
