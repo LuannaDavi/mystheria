@@ -1,7 +1,7 @@
 
 ["General Settings"]
 	#Enable or disable chat announcements from the mod.
-	enableChatAnnouncements = true
+	enableChatAnnouncements = false
 	#Enable or disable debug logging from the mod. Disable this if the mod spams the console.
 	enableDebugLogging = false
 	#Enable or disable day-based mob health scaling. If false, mobs will keep their normal health, but gear and armor features will still work.
