@@ -1,15 +1,19 @@
 {
-  "structures": [
-    {
-      "structure": "repurposed_structures:stronghold_nether",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "salt": 319889469,
-    "spacing": 432,
-    "separation": 170,
-    "min_distance_from_world_origin": 2817
+ "structures": [
+  {
+   "structure": "repurposed_structures:stronghold_nether",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "repurposed_structures:advanced_random_spread",
+  "salt": 319889469,
+  "spacing": 432,
+  "separation": 170,
+  "min_distance_from_world_origin": 2817,
+  "super_exclusion_zone": {
+   "chunk_count": 3,
+   "other_set": "#mysteria:avoid/repurposed_structures__strongholds_nether"
+  }
+ }
 }

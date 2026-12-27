@@ -1,14 +1,18 @@
 {
-  "structures": [
-    {
-      "structure": "repurposed_structures:pyramid_nether",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "repurposed_structures:advanced_random_spread",
-    "salt": 1834904924,
-    "spacing": 144,
-    "separation": 64
+ "structures": [
+  {
+   "structure": "repurposed_structures:pyramid_nether",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "repurposed_structures:advanced_random_spread",
+  "salt": 1834904924,
+  "spacing": 144,
+  "separation": 64,
+  "super_exclusion_zone": {
+   "chunk_count": 3,
+   "other_set": "#mysteria:avoid/repurposed_structures__pyramids_nether"
+  }
+ }
 }

@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "brazil_legends:lost_cathedral",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "integrated_api:advanced_random_spread",
+  "salt": 1203666248,
+  "spacing": 80,
+  "separation": 40,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 5
+  },
+  "super_exclusion_zone": {
+   "other_set": "#mysteria:avoid/brazil_legends__lost_cathedral",
+   "chunk_count": 3
+  }
+ }
+}

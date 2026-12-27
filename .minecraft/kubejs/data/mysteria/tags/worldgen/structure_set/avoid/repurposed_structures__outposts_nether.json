@@ -1,0 +1,57 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:nether_complexes",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:cities_nether",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:villages_nether",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:monuments_nether",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:strongholds_nether",
+   "required": false
+  },
+  {
+   "id": "repurposed_structures:ancient_cities_nether",
+   "required": false
+  },
+  {
+   "id": "bygonenether:citadel",
+   "required": false
+  },
+  {
+   "id": "bygonenether:piglin_manor",
+   "required": false
+  },
+  {
+   "id": "bygonenether:catacomb",
+   "required": false
+  },
+  {
+   "id": "bygonenether:bunker",
+   "required": false
+  },
+  {
+   "id": "bygonenether:portlet",
+   "required": false
+  },
+  {
+   "id": "idas:idas_nether",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:soul_fortress_remains",
+   "required": false
+  }
+ ]
+}
