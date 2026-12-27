@@ -16,7 +16,7 @@
   "template_pools": "ctov:village/mountain/house",
   "elements": [
     {
-      "weight": 4,
+      "weight": 8,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",

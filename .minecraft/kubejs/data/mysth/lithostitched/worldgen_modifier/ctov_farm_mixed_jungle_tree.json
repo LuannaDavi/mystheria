@@ -12,7 +12,7 @@
   "template_pools": "ctov:village/jungle_tree/house",
   "elements": [
     {
-      "weight": 7,
+      "weight": 17,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",

@@ -16,7 +16,7 @@
   "template_pools": "ctov:village/savanna_na/house",
   "elements": [
     {
-      "weight": 6,
+      "weight": 12,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",

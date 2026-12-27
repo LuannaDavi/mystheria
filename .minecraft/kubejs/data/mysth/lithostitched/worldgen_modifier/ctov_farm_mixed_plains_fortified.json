@@ -12,7 +12,7 @@
   "template_pools": "ctov:village/plains_fortified/house",
   "elements": [
     {
-      "weight": 16,
+      "weight": 38,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",

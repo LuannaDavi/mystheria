@@ -16,7 +16,7 @@
   "template_pools": "ctov:village/mushroom/house",
   "elements": [
     {
-      "weight": 6,
+      "weight": 12,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",

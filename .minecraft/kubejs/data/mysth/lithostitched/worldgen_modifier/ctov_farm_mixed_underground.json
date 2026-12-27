@@ -12,7 +12,7 @@
   "template_pools": "ctov:village/underground/house",
   "elements": [
     {
-      "weight": 11,
+      "weight": 26,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
