@@ -277,6 +277,34 @@
       "arquivos": [
         "resourcepacks/Fancy Crops v1.3.zip"
       ]
+    },
+    {
+      "id": "handson-delight",
+      "categoria": "Interação com as mãos (Hands-On)",
+      "nome": "Hands-On Delight (cozinhar com as mãos)",
+      "desc": "Panela, fogão, tábua de corte e utensílios do Farmer's Delight (e dos complementos) viram estações no mundo, que você usa com as mãos, em vez de abrir menus. Itens e receitas são os mesmos; sem este mod o jogo usa os menus normais.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/handson_delight-forge-*.jar"
+      ]
+    },
+    {
+      "id": "handson-letsdo",
+      "categoria": "Interação com as mãos (Hands-On)",
+      "nome": "Hands-On Let's Do (estações do Let's Do com as mãos)",
+      "desc": "O mesmo para as estações dos mods Let's Do (vinho, queijo, ervas e outros): em vez de menus, você trabalha nelas com as mãos no mundo. Itens e receitas não mudam.",
+      "perfis": [
+        "economico",
+        "equilibrado",
+        "desempenho"
+      ],
+      "arquivos": [
+        "mods/handson_letsdo-forge-*.jar"
+      ]
     }
   ]
 }
