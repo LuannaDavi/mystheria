@@ -1,0 +1,72 @@
+{
+  "name": "Brazil Legends",
+  "category": "patchouli:exploracao",
+  "icon": "brazil_legends:sieve",
+  "sortnum": 42,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Brazil Legends$()$(br)Criaturas e estruturas do folclore brasileiro: Saci, Cuca, Mula sem Cabeça, Capelobo e Mapinguari, com itens e armas feitos a partir delas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Onde aparecem$()$(br)Saci Pererê: bambuzais (grupos de 2 a 3). Capelobo observador: floresta, floresta de bétulas e floresta de flores. Mapinguari: floresta esparsa de selva e savana. Mapinguary (a versão gelada): taiga de pinheiros antigos e planícies de espinhos de gelo (ice spikes). Todos são raros."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Estruturas$()$(br)Cabana da Cuca, Catedral Perdida e Depósito do Saci. Ficam longe de vilas; o Depósito do Saci é a mais comum e a Catedral Perdida a mais rara."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Conquistas do mod$()$(br)Malandro de uma perna só: capture o Saci numa garrafa. Montaria Infernal: derrote a Mula sem Cabeça (corte as rédeas). Sonhos Roubados: resgate uma criança sequestrada pela Cuca. O Linguarudo: invoque o Capelobo. O olho que tudo vê: sobreviva a um ataque do Mapinguari sem tomar dano."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Capelobo$()$(br)Segure o $(bold)Sangue de Cachorro$() e clique com o botão direito numa $(bold)fogueira das almas$() para invocá-lo. Ele deixa a Garra do Capelobo e a Língua Grande."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Peneira$()$(br)Receita: gravetos e linhas. Peneira + areia no crafting dá uma pepita de ouro; o mod tem outras receitas de peneira parecidas (veja no JEI)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "brazil_legends:sieve_craft"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armas do Mapinguari$()$(br)Quebra Dentes: 2 lingotes de ferro, a Presa do Mapinguari, um graveto e uma pepita de ferro. Quebra Fogo: na mesa de ferraria, Quebra Dentes como molde, Couro Flamejante e uma vara de blaze."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "brazil_legends:tooth_breaker_craft"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Foice da Lua Sangrenta$()$(br)Garra do Capelobo em cima, Língua Grande no meio e um osso embaixo. Língua Grande + 2 gravetos rende 2 Espetinhos de Língua, que podem ser cozidos."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "brazil_legends:bloodmoon_sickle_recipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Elmo da Presa$()$(br)Lápis-lazúli, penas e ouro em volta da Presa do Mapinguari. Depois, na mesa de ferraria com o molde de netherite, vira o Elmo da Besta."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "brazil_legends:carved_mapinguari_fang_craft"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Livros mágicos$()$(br)Há livros em branco de Fogo (livro + Couro Flamejante + carga de fogo, na mesa de ferraria), Visão (livro + Olho do Mapinguari + lágrima de ghast), Fúria e Alteração. O texto do item diz \"em branco, ative com a Cuca\"."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Pérola de âmbar$()$(br)Fragmentos de âmbar em volta de um creme de magma fazem o bloco Pérola de âmbar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "brazil_legends:amber_pearl_recipe"
+    }
+  ]
+}

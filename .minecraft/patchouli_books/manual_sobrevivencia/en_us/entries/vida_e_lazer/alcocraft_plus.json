@@ -1,0 +1,40 @@
+{
+  "name": "AlcoCraft+",
+  "category": "patchouli:vida_e_lazer",
+  "icon": "alcocraftplus:keg",
+  "sortnum": 31,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)AlcoCraft+$()$(br)Cervejas e bebidas de taverna, preparadas num barril. Beba com os amigos; cada bebida vem numa caneca."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Começando$()$(br)Lúpulo (Hop): cresce de sementes plantadas $(bold)no lado de baixo$() de um bloco. Transforme o lúpulo em sementes de lúpulo (shapeless). Sementes de trigo queimadas na fornalha viram $(bold)sementes secas$(), usadas nas cervejas. Caneca: 4 por receita de tábuas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alcocraftplus:spruce_keg"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alcocraftplus:spruce_mug"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Cervejas básicas$()$(br)Kvass: açúcar, maçã, favo de mel e pão (sem lúpulo). As demais levam lúpulo e semente seca mais 2 ingredientes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Receitas (além de lúpulo + semente seca)$()$(br)Cerveja de Gelo: bola de neve e gelo compacto. Magnet Pilsner: pepita de ferro e redstone. Nether Porter: pepita de ouro e pó de blaze. Sun Pale Ale: girassol e fatia de melancia reluzente. Night Rauch: carvão e membrana de phantom. Chorus Ale: membrana de phantom e fruta do coro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Receitas (continuação)$()$(br)Drowned Ale: cristal e fragmento de prismarinho. Digger Bitter: líquen brilhante e diamante. Leprechaun Cider: esmeralda e pé de coelho. Wither Stout: fungo do Nether e crânio de wither skeleton. Nether Star Lager: diamante e estrela do Nether."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Efeitos e caneca$()$(br)O mod tem efeitos próprios: Magnetismo, Gelo, Fantasmismo e Poder do Wither. Segure Shift para ver os detalhes da bebida; com Shift você coloca a caneca no chão e, de mão vazia, clique nela para pegar de volta."
+    }
+  ]
+}

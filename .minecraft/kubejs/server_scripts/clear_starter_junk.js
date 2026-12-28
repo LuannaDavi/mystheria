@@ -1,5 +1,8 @@
 // ============================================================
-// clear_starter_junk.js  --  v11 (baseado na v10)
+// clear_starter_junk.js  --  v12 (baseado na v11)
+// v12: o Amuleto Enigmatico (item inicial do Enigmatic Legacy) NAO e apagado: o script o
+// guarda (com cor e inscricao) antes de cada limpeza e devolve no fim. O Anel das Sete
+// Maldicoes continua sendo apagado. NAO TESTADO NO JOGO; log '[clear_starter] amuleto'.
 // Novidade v10: junto com o Manual de Sobrevivencia, entrega o item
 // 'bookofdragons:book_of_dragons' (o Manual de Dragoes), para ninguem ficar
 // sem ele. A conquista raiz do mod dispara por inventory_changed, entao ela
@@ -26,6 +29,26 @@ let ESTADO = { fila: [] }
 // (300 ticks), entao 2400 cobre com folga quem sai e volta durante a janela.
 let LIMITE_JA_JOGOU_TICKS = 2400
 let CHAVE_ANTIGA_MUNDO = 'pack_setup_done'   // marcador unico do mundo usado pelas versoes antigas
+
+
+let AMULETO_ID = 'enigmaticlegacy:enigmatic_amulet'
+// Procura o amuleto no inventario do jogador; guarda uma copia (com NBT) em 'e.amuleto' na 1a vez.
+function guardarAmuleto(e) {
+    if (e.amuleto) return
+    try {
+        let inv = e.player.getInventory()
+        for (let i = 0; i < inv.getContainerSize(); i++) {
+            let st = inv.getItem(i)
+            if (!st.isEmpty() && String(st.id) === AMULETO_ID) {
+                e.amuleto = st.copy()
+                console.info('[clear_starter] amuleto guardado de ' + e.nome + ' (slot ' + i + ')')
+                return
+            }
+        }
+    } catch (err) {
+        console.error('[clear_starter] erro ao guardar amuleto: ' + err)
+    }
+}
 
 function chave(player) { return 'pack_setup_' + String(player.uuid) }
 
@@ -60,17 +83,20 @@ PlayerEvents.loggedIn(event => {
         console.info('[clear_starter] ' + player.username + ': jogador novo (playTime=' + ticksJogados + ')')
         // -----------------------------------------------------------------
 
+        let guardado = { nome: String(player.username), player: player, amuleto: null }
+        guardarAmuleto(guardado)
         player.getInventory().clearContent()
 
         for (let e of ESTADO.fila) {
             if (e.nome === String(player.username)) {
                 e.player = player                       // usa o objeto novo
+                if (!e.amuleto && guardado.amuleto) e.amuleto = guardado.amuleto
                 e.proximo = Date.now() + INTERVALO_MS
                 console.info('[clear_starter] reentrou na janela; fila atualizada')
                 return
             }
         }
-        ESTADO.fila.push({ nome: String(player.username), player: player, passos: 0, proximo: Date.now() + INTERVALO_MS })
+        ESTADO.fila.push({ nome: String(player.username), player: player, passos: 0, proximo: Date.now() + INTERVALO_MS, amuleto: guardado.amuleto })
         console.info('[clear_starter] na fila; tamanho=' + ESTADO.fila.length)
     } catch (e) {
         console.error('[clear_starter] ERRO no loggedIn: ' + e)
@@ -84,6 +110,7 @@ ServerEvents.tick(event => {
         let e = ESTADO.fila[i]
         if (agora < e.proximo) continue
         try {
+            guardarAmuleto(e)
             e.player.getInventory().clearContent()
             e.passos++
             e.proximo = agora + INTERVALO_MS
@@ -91,6 +118,12 @@ ServerEvents.tick(event => {
             if (e.passos >= PASSOS_TOTAIS) {
                 e.player.give(Item.of('patchouli:guide_book', { 'patchouli:book': LIVRO_ID }))
                 e.player.give(Item.of('bookofdragons:book_of_dragons'))
+                if (e.amuleto) {
+                    e.player.give(e.amuleto)
+                    console.info('[clear_starter] amuleto devolvido a ' + e.nome)
+                } else {
+                    console.info('[clear_starter] amuleto NAO encontrado para ' + e.nome + ' (nada devolvido)')
+                }
                 e.player.server.overworld().getPersistentData().putBoolean(chave(e.player), true)
                 e.player.tell(Text.gold('Seu inventário foi limpo dos itens de tutorial padrão dos mods.'))
                 e.player.tell(Text.gold('Você recebeu o Manual de Mysthéria!'))

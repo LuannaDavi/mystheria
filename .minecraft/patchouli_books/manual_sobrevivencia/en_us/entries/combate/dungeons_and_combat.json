@@ -1,0 +1,36 @@
+{
+  "name": "Dungeons and Combat",
+  "category": "patchouli:combate",
+  "icon": "dungeons_and_combat:silver_ingot",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Dungeons and Combat$()$(br)Um mod grande de armas, armaduras, minérios novos e 17 estruturas com chefes. Muitas armas funcionam com o sistema de ataque do Better Combat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Minérios novos$()$(br)Prata, titânio, ébano e rocha ígnea, que aparecem em veios no mundo (a prata e o titânio também em versão deepslate). Dão materiais de armas e armaduras: prata, titânio, bronze, aço, ébano, entre outros."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Estruturas$()$(br)Árvore Ancestral, Fortaleza Flamejante, Ruínas Ecoantes, Caverna de Ernos, Acampamento Remanescente, Torre de Vigia Remanescente, Taverna, Casa do Ferreiro, Catacumbas Lúgubres, Catedral, Igreja, Campo dos Caídos, Areias Esquecidas, Panteão de Sunleia, Ruínas de Kamath, Torre de Eldrich e Casa da Bruxa Eremita."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Chefes$()$(br)Entre os mobs do mod estão Ammit, Ernos, Kamath, Sunleia, Horuso, Infernus, Lady Blaze, o Sumo Sacerdote, o Aberrador e o Vigia do Túmulo, além de esqueletos, múmias e escorpiões gigantes. Vá preparado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Rituais$()$(br)Mesa de sacrifício, Totem do Sacrifício, cálices com sangue e pilão (Mortar and Pestle) fazem parte de receitas do mod. Cada pilão tem uma variante (veneno, toxina, fogo ácido, pó de Ammit e outras)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Conquistas$()$(br)O mod tem uma linha de conquistas por conjunto de armadura (O Titã, O Caçador de Recompensas, O Matador de Oni, O Vagabundo e outras), que mostram o caminho de cada conjunto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)No Mysthéria$()$(br)Mantenha o Epic Fight e o Better Combat em mente: o mod traz atributos de arma para o Better Combat. Compare as armas novas com as que você já tem antes de gastar materiais raros."
+    }
+  ]
+}

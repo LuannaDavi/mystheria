@@ -1,0 +1,36 @@
+{
+  "name": "Enigmatic Legacy",
+  "category": "patchouli:combate",
+  "icon": "enigmaticlegacy:enigmatic_amulet",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Enigmatic Legacy$()$(br)Acessórios (curios), armas e amuletos com poderes e riscos próprios. O mod tem um livro dentro do jogo, $(bold)O Reconhecimento$() (The Acknowledgment), que explica cada item."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Obter o livro$()$(br)Livro + lanterna, sem forma fixa."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "enigmaticlegacy:the_acknowledgment"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Amuleto Enigmático$()$(br)Você começa com ele. Acessório de charm; a cor é sorteada e dá um bônus: vermelho +dano de ataque; ciano +15% de velocidade de corrida; violeta +15% de chance de deflexão; magenta -25% de gravidade; verde +25% de velocidade de mineração; preto +10% de roubo de vida; azul +25% de velocidade de natação."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Vaso Extradimensional (desligado)$()$(br)O mod guardaria seus itens e XP num vaso depois da morte. No Mysthéria isso foi desligado: quem guarda o que você perdeu na morte é o $(bold)Corpse$() (veja a página Corpse). Procure o corpo no local da morte."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Anel das Sete Maldições$()$(br)Um item poderoso e perigoso: dobra o dano que você recebe, enfraquece a armadura, deixa neutros hostis, tira vida máxima a cada morte e impede dormir para pular a noite. Em troca dá muito XP, Fortuna e Saque. $(bold)No Mysthéria ele não vem nos itens iniciais$(): é opcional, leia o livro do mod antes de usar. Uma vez vestido, não dá para tirar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Outros itens$()$(br)Anel Magnético (atrai itens), Anel do Ender (baú do Ender no inventário), Olho Extradimensional, Etherium (minério, ferramentas e armadura), Coração do Golem, Coração do Guardião, Pérola do Vazio, Vontade do Oceano e muitos outros, que o livro do mod descreve."
+    }
+  ]
+}
