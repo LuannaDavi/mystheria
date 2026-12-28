@@ -1,4 +1,3 @@
-.connector
 150kb_dragoncolonies_1.20.1_1.1.105.jar
 ad_astra-forge-1.20.1-1.15.21.jar
 ad_astra_extra_additions-1.20.1-1.1.1.jar
@@ -32,7 +31,6 @@ attributesetter-2.1.1-forge.jar
 azurelib-neo-1.20.1-3.2.17.jar
 baguettelib-1.20.1-Forge-2.0.9.jar
 balm-forge-1.20.1-7.3.41-all.jar
-berkbrain-0.4.0.jar
 BetterAdvancements-Forge-1.20.1-0.6.0.73.jar
 bettercombat-forge-1.9.0+1.20.1.jar
 BetterF3-7.0.2-Forge-1.20.1.jar
@@ -48,7 +46,7 @@ block_factorys_bosses-2.1.2-forge-1.20.1.jar
 blueprint-1.20.1-7.1.5.jar
 blue_skies-1.20.1-1.3.31.jar
 bodtame-1.1.6.jar
-bookofdragons-1.4.3-1.20.1.jar
+bookofdragons-1.4.2-1.20.1.jar
 Bookshelf-Forge-1.20.1-20.2.15.jar
 born_in_chaos_[Forge]1.20.1_1.7.5.jar
 bossominium-18.6.jar
@@ -110,7 +108,6 @@ DarkPaintings-Forge-1.20.1-17.0.6.jar
 Data_Anchor-forge-1.20.1-1.0.0.24.jar
 DefaultWorldType-1.20.1-4.0.4.jar
 deltaboxlib-forge-2.2.0+1.20.1.jar
-dh_dimension_toggler-1.0.2.jar
 DiagonalFences-v8.1.5-1.20.1-Forge.jar
 diegesis-forge-1.20.1-1.0.0-beta.34.jar
 diffs_tools-1.0.0-forge-1.20.1.jar
@@ -119,13 +116,13 @@ domesticationinnovation-1.7.1-1.20.1.jar
 domum_ornamentum-1.20.1-1.0.303-snapshot-universal.jar
 doubledoors-1.20.1-7.6.jar
 do_a_barrel_roll-forge-3.5.6+1.20.1.jar
-draggletailutils-2.4.1-1.20.1.jar
+draggletailutils-2.3.1.jar
 dragonbond-1.20.1-1.3.0.jar
 dragonseeker-1.2.0-1.20.1.jar
 dreamcraftnetworkirongolemsregen-1.1-1.20.1-Beta.jar
 dummmmmmy-1.20-2.0.12-forge.jar
 DungeonsArise-1.20.x-2.1.58-release.jar
-DungeonsAriseSevenSeas-1.19.2-1.0.2-forge.jar
+DungeonsAriseSevenSeas-1.20.x-1.0.2-forge.jar
 dungeons_and_combat-1.2.2-forge-1.20.1.jar
 dynamiclights-1.20.1.2.jar
 easy_model_entities-forge-1.20.1-2.8.0.jar
@@ -148,7 +145,7 @@ emi_loot-0.7.10-1.20.1-forge.jar
 emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar
 EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar
 endersdelight-1.1.4.jar
-Enhanced-Celestials-forge-1.20.1-5.0.3.3.jar
+Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4 .jar
 EnhancedCats-Forge-1.20.1-1.0.1.jar
 EnigmaticLegacy-2.30.1.jar
 entityculling-forge-1.12.3-mc1.20.1.jar
@@ -171,7 +168,7 @@ FallingTree-1.20.1-4.3.4.jar
 FantasiaCraft-0_1_0.jar
 fantasy-weapons-1.0-1.20.1-forge.jar
 FarmersDelight-1.20.1-1.3.4.jar
-faunaengine-1.4-1.20.1-forge.jar
+faunaengine-1.3-1.20.1-forge-DRAGONGUARD.jar
 fdbosses-3.2-1.20.1.jar
 fdlib-1.0.9-1.20.1.jar
 ferritecore-6.0.1-forge.jar
@@ -202,7 +199,6 @@ handson_letsdo-forge-1.20.1-1.4.0.jar
 Hard Mobs-1.0.1-1.20.1-forge.jar
 hardcorerevival-forge-1.20.1-12.0.14.jar
 hearth_and_home-forge-1.20.1-2.0.3.jar
-HWGMod-connector-1.20.1-2.0.2.jar
 iaf_dragons-1.0.6d.jar
 iceandfire-2.1.13-1.20.1-beta-5.jar
 iceandfire_curios-1.3.0-forge-1.20.1.jar
@@ -250,8 +246,7 @@ letsdo-bakery-forge-2.0.6.jar
 letsdo-farm_and_charm-forge-1.0.14.jar
 libIPN-forge-1.20-4.0.2.jar
 libraryferret-forge-1.20.1-4.0.0.jar
-lionfishapi-3.0.jar
-lista-de-mods.txt
+lionfishapi-2.8.jar
 lithostitched-forge-1.20.1-1.4.12.jar
 lootjs-forge-1.20.1-2.13.1.jar
 lost_aether_content-1.20.1-1.2.3.jar
@@ -259,7 +254,7 @@ lradd-1.20.1-0.3.0.jar
 lucky-block-forge-1.20.1-13.0.jar
 luggage-1.20-1.6.2.jar
 lukis-grand-capitals-1.1.3.jar
-L_Enders_Cataclysm-3.31.jar
+L_Enders_Cataclysm-3.16.jar
 Mantle-1.20.1-1.11.128.jar
 man_of_many_planes-0.2.1+1.20.1-forge.jar
 mcw-bridges-3.1.2-mc1.20.1forge.jar
@@ -287,7 +282,7 @@ morejs-forge-1.20.1-0.10.1.jar
 morestructurecontrol-forge-1.3.jar
 morevillagers-forge-1.20.1-5.0.0.jar
 mowziesmobs-1.8.2.jar
-mysth_fix-0.19.0.jar
+mysth_fix-0.21.0.jar
 mysth_opt-0.1.0.jar
 mysti-1_20_1-0_3-fixed.jar
 MysticalAgradditions-1.20.1-7.0.12.jar
