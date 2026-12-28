@@ -1,144 +1,367 @@
 {
-	default_hide_dependency_lines: false
+	default_hide_dependency_lines: true
 	default_quest_shape: "circle"
 	filename: "31_dungeons_e_combate"
 	group: "69F31F625754AE1E"
-	icon: "dungeons_and_combat:titanium_sword"
+	icon: "minecraft:iron_sword"
 	id: "03A35DC87C69E8B6"
-	order_index: 20
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["§7Encontre uma taverna."]
-			id: "5F034EA53050D101"
-			rewards: [{
-				id: "0DE87096A7B18463"
-				type: "xp"
-				xp: 50
+			description: [
+				"§7Masmorras, torres e os senhores que vivem nelas."
+				""
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
+				""
+				"§eEntregue: 1x Espada de Ferro."
+			]
+			icon: "minecraft:iron_sword"
+			id: "285783DF7F7A01F2"
+			rewards: [
+				{
+					id: "4E940FCC76A1778C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				consume_items: true
+				id: "377521A6E316AE1C"
+				item: "minecraft:iron_sword"
+				type: "item"
 			}]
+			title: "Abrir Capítulo"
+			x: 0.0d
+			y: 10.4d
+		}
+		{
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7Um lugar para respirar antes"
+				"§7de se meter em encrenca."
+				""
+				"§eEncontre: A Taverna."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:barrel"
+			id: "5F034EA53050D101"
+			rewards: [
+				{
+					count: 6
+					id: "7A5EEC8035FF5FAC"
+					item: "farmersdelight:dumplings"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2CD52BD17B9753C3"
+					item: "alcocraftplus:mug"
+					type: "item"
+				}
+				{
+					id: "4364C5CC6F62AA7C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "33C5936F5AD8FE52"
 				structure: "dungeons_and_combat:tavern"
 				type: "structure"
 			}]
-			title: "A taverna"
-			x: 0.0d
-			y: 0.0d
+			title: "A Taverna"
+			x: 4.8d
+			y: 9.2d
 		}
 		{
-			description: ["§7Encontre a casa do ferreiro."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7Quem vive de metal costuma"
+				"§7ter o que ensinar sobre ele."
+				""
+				"§eEncontre: Casa do Ferreiro."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:anvil"
 			id: "5B01FE265D1E90FC"
-			rewards: [{
-				id: "3D17B318495569FC"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 16
+					id: "50A71D7E91C3C7F1"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "6D62ECC95719791E"
+					item: "sophisticatedbackpacks:smelting_upgrade"
+					type: "item"
+				}
+				{
+					id: "145D5F402F9EB710"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "14E7101C07ECD11A"
 				structure: "dungeons_and_combat:the_blacksmith_house"
 				type: "structure"
 			}]
-			title: "Casa do ferreiro"
-			x: 2.0d
-			y: 0.0d
+			title: "Casa do Ferreiro"
+			x: 8.6d
+			y: 5.9d
 		}
 		{
-			dependencies: ["5B01FE265D1E90FC"]
-			description: ["§7Consiga um escudo de aço."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7Antes dos chefes, um escudo decente."
+				"§7Não depende de nenhuma outra missão."
+				""
+				"§eConsiga um Escudo de Aço."
+			]
+			hide_until_deps_complete: true
+			icon: "dungeons_and_combat:steel_shield"
 			id: "3C5A2BBAA801FA52"
-			rewards: [{
-				id: "568B2A50512608DA"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "5087E4C64F6E788F"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "23B2892D87288A44"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+				{
+					id: "03FAE9455ADC24F6"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "470DE71277B790DB"
 				item: "dungeons_and_combat:steel_shield"
 				type: "item"
 			}]
-			title: "Escudo de aço"
-			x: 4.0d
-			y: 0.0d
+			title: "Escudo de Aço"
+			x: 10.3d
+			y: 1.3d
 		}
 		{
-			description: ["§7Encontre a torre de Eldrich."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7Quanto mais alto se sobe,"
+				"§7pior fica a vizinhança."
+				""
+				"§eEncontre: Torre de Eldrich."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:ender_eye"
 			id: "01445D3F63A5C838"
-			rewards: [{
-				id: "521D406A7581BAC9"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 3
+					id: "5A0FC5EA15AA3FBE"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0A7E2E0D963A86B0"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					id: "419E438ABD0FDC39"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "33F0C4CC5B98C13D"
 				structure: "dungeons_and_combat:the_tower_of_eldrich"
 				type: "structure"
 			}]
 			title: "Torre de Eldrich"
-			x: 6.0d
-			y: 0.0d
+			x: 9.7d
+			y: -3.7d
 		}
 		{
-			description: ["§7Encontre as catacumbas."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7Silêncio demais lá embaixo"
+				"§7nunca é bom sinal."
+				""
+				"§eEncontre: Catacumbas Lúgubres."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:skeleton_skull"
 			id: "7F43531A5273C9E5"
-			rewards: [{
-				id: "386406D23178087C"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "1EA6842C2669AA69"
+					item: "born_in_chaos_v1:dark_metal_nugget"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4B19DAA743A084A5"
+					item: "waystones:return_scroll"
+					type: "item"
+				}
+				{
+					id: "413B8E1A70D60F51"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "5B3CB48BF66CEC49"
 				structure: "dungeons_and_combat:the_catacumbs_lugubrious"
 				type: "structure"
 			}]
-			title: "Catacumbas lúgubres"
-			x: 0.0d
-			y: 2.0d
+			title: "Catacumbas Lúgubres"
+			x: 6.9d
+			y: -7.8d
 		}
 		{
-			dependencies: ["7F43531A5273C9E5"]
-			description: ["§7Derrote o Vigia dos Túmulos."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7Ele guarda os mortos e não gosta"
+				"§7de visitas."
+				""
+				"§eDerrote: Vigia dos Túmulos."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:soul_lantern"
 			id: "2F5D26C2A1B1E903"
-			rewards: [{
-				id: "6E4D8B2DAEE90E53"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 3
+					id: "798777691C4A4A38"
+					item: "born_in_chaos_v1:dark_metal_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6B9CCA6CA892FEC1"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "308D057E8DAFA26A"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					id: "520710C83B9249F1"
+					type: "xp"
+					xp: 900
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "53318B53AF4F1B5D"
 				entity: "dungeons_and_combat:the_grave_watcher"
 				type: "kill"
 				value: 1L
 			}]
-			title: "Vigia dos túmulos"
-			x: 2.0d
-			y: 2.0d
+			title: "Vigia dos Túmulos"
+			x: 2.5d
+			y: -10.1d
 		}
 		{
-			description: ["§7Encontre a caverna de Ernos."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7Uma entrada na pedra e um nome"
+				"§7que ninguém quer repetir."
+				""
+				"§eEncontre: Caverna de Ernos."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:deepslate"
 			id: "10EE9088C84F79F5"
-			rewards: [{
-				id: "0A9769D6B39B916F"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 6
+					id: "25D220EF942733DB"
+					item: "twilightforest:ironwood_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "09807E7C3F5A57E9"
+					item: "supplementaries:sack"
+					type: "item"
+				}
+				{
+					id: "00E32CEA235E208F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "46A706C8606CE2F5"
 				structure: "dungeons_and_combat:ernos_cave"
 				type: "structure"
 			}]
 			title: "Caverna de Ernos"
-			x: 4.0d
-			y: 2.0d
+			x: -2.5d
+			y: -10.1d
 		}
 		{
-			dependencies: ["10EE9088C84F79F5"]
-			description: ["§7Derrote Ernos."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7O dono da caverna recebe"
+				"§7os visitantes pessoalmente."
+				""
+				"§eDerrote: Ernos."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:iron_axe"
 			id: "164903AF8AF87D3D"
-			rewards: [{
-				id: "14C3FA42B39FE46A"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "2A08926D0082B8E3"
+					item: "twilightforest:knightmetal_ingot"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "687686037812082E"
+					item: "relics:rage_glove"
+					type: "item"
+				}
+				{
+					id: "6FC3E06680E04E37"
+					type: "xp"
+					xp: 900
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "0C26F4CFA4FAAA88"
 				entity: "dungeons_and_combat:ernos"
@@ -146,35 +369,87 @@
 				value: 1L
 			}]
 			title: "Ernos"
-			x: 6.0d
-			y: 2.0d
+			x: -6.9d
+			y: -7.8d
 		}
 		{
-			description: ["§7Encontre o panteão."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7Um templo ao sol, onde a luz"
+				"§7não é exatamente acolhedora."
+				""
+				"§eEncontre: Panteão de Sunleia."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:glowstone"
 			id: "0DB169A27E8B0240"
-			rewards: [{
-				id: "2F95E8BA6CFAF9BB"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 16
+					id: "6136B56E08968746"
+					item: "ars_nouveau:sourcestone"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "71B9A28F3431C91A"
+					item: "braziliandelight:guarana_soda"
+					type: "item"
+				}
+				{
+					id: "730200AF6DFD5825"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "0B769B5AD7F60C32"
 				structure: "dungeons_and_combat:the_pantheon_of_sunleia"
 				type: "structure"
 			}]
 			title: "Panteão de Sunleia"
-			x: 0.0d
-			y: 4.0d
+			x: -9.7d
+			y: -3.7d
 		}
 		{
-			dependencies: ["0DB169A27E8B0240"]
-			description: ["§7Derrote Sunleia."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7A anfitriã do panteão."
+				""
+				"§eDerrote: Sunleia."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:sunflower"
 			id: "4B581318476EBDF7"
-			rewards: [{
-				id: "111FEBDB1B638C76"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "11989A3BF8FBDCEE"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "233D1730CE4C0D8A"
+					item: "relics:magic_mirror"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2C0CA08A054D7453"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+				{
+					id: "6A0C8704CA771232"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "0F882F063B6F5769"
 				entity: "dungeons_and_combat:sunleia"
@@ -182,35 +457,88 @@
 				value: 1L
 			}]
 			title: "Sunleia"
-			x: 2.0d
-			y: 4.0d
+			x: -10.3d
+			y: 1.3d
 		}
 		{
-			description: ["§7Encontre as ruínas."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7O que sobrou de um reino"
+				"§7ainda tem guarda."
+				""
+				"§eEncontre: Ruínas de Kamath."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:cracked_stone_bricks"
 			id: "539A2BF2458927EC"
-			rewards: [{
-				id: "3261F5CB393596DE"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 12
+					id: "4C74B0EDF0D39138"
+					item: "apotheosis:gem_dust"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6B4BC4093EDC7C5C"
+					item: "born_in_chaos_v1:elixirof_wither_resistance"
+					type: "item"
+				}
+				{
+					id: "4FC59BAAE790A4E2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "5695B9CC7A8C63D2"
 				structure: "dungeons_and_combat:the_ruins_of_kamath"
 				type: "structure"
 			}]
 			title: "Ruínas de Kamath"
-			x: 4.0d
-			y: 4.0d
+			x: -8.6d
+			y: 5.9d
 		}
 		{
-			dependencies: ["539A2BF2458927EC"]
-			description: ["§7Derrote Kamath."]
+			dependencies: ["285783DF7F7A01F2"]
+			description: [
+				"§7O último a sair das ruínas"
+				"§7foi ele. Faça-o voltar ao chão."
+				""
+				"§eDerrote: Kamath."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:netherite_scrap"
 			id: "3135017F14820C43"
-			rewards: [{
-				id: "204A4751B04DC5A9"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "38D03A208A21FF8A"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "08788CDE0FAFB0EE"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "07D7A8F8B1DB50FF"
+					item: "twilightforest:fiery_ingot"
+					type: "item"
+				}
+				{
+					id: "5D861499531588BF"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "799F720250700A2F"
 				entity: "dungeons_and_combat:kamath"
@@ -218,8 +546,8 @@
 				value: 1L
 			}]
 			title: "Kamath"
-			x: 6.0d
-			y: 4.0d
+			x: -4.8d
+			y: 9.2d
 		}
 	]
 	title: "Dungeons e Chefes"

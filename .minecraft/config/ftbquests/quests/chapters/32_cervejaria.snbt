@@ -1,155 +1,369 @@
 {
-	default_hide_dependency_lines: false
+	default_hide_dependency_lines: true
 	default_quest_shape: "circle"
 	filename: "32_cervejaria"
-	group: "65468EFE603FC446"
-	icon: "alcocraftplus:mug"
+	group: "7E445E30196C8ACF"
+	icon: "minecraft:wheat"
 	id: "333C271559836560"
-	order_index: 30
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["§7Consiga sementes de lúpulo."]
-			id: "431DE4531A6F3439"
-			rewards: [{
-				id: "38624CDC7EF5659C"
-				type: "xp"
-				xp: 50
+			description: [
+				"§7Do lúpulo à caneca: monte a sua própria cervejaria."
+				""
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
+				""
+				"§eEntregue: 1x Trigo."
+			]
+			icon: "minecraft:wheat"
+			id: "5446F681B8D95173"
+			rewards: [
+				{
+					id: "322DA87A15C5D9B4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				consume_items: true
+				id: "2651E5D09F47E8D7"
+				item: "minecraft:wheat"
+				type: "item"
 			}]
+			title: "Abrir Capítulo"
+			x: 0.0d
+			y: 7.2d
+		}
+		{
+			dependencies: ["5446F681B8D95173"]
+			description: [
+				"§7Toda grande cervejaria começa"
+				"§7num canteiro pequeno."
+				""
+				"§eConsiga sementes de lúpulo."
+			]
+			hide_until_deps_complete: true
+			icon: "alcocraftplus:hop_seeds"
+			id: "431DE4531A6F3439"
+			rewards: [
+				{
+					count: 8
+					id: "255778CF34D8FEF5"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7A384D8AD57514D0"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+				{
+					id: "66F8BB2B2AF95601"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "3051580DDA14C396"
 				item: "alcocraftplus:hop_seeds"
 				type: "item"
 			}]
-			title: "Sementes de lúpulo"
-			x: 0.0d
-			y: 0.0d
+			title: "Sementes de Lúpulo"
+			x: 4.6d
+			y: 5.5d
 		}
 		{
-			dependencies: ["431DE4531A6F3439"]
-			description: ["§7Colha o lúpulo."]
+			dependencies: ["5446F681B8D95173"]
+			description: [
+				"§7O ingrediente que dá o amargor"
+				"§7e a fama."
+				""
+				"§eColha lúpulo."
+			]
+			hide_until_deps_complete: true
+			icon: "alcocraftplus:hop"
 			id: "51C6F631560A6239"
-			rewards: [{
-				id: "573D742F0E8FD1D4"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "6845C581F015E17C"
+					item: "farm_and_charm:flour_bag"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "3F1A6413FE75BEE4"
+					item: "farmersdelight:wheat_dough"
+					type: "item"
+				}
+				{
+					id: "0D49B08AFEF920C5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "7727A435E5824B1F"
 				item: "alcocraftplus:hop"
 				type: "item"
 			}]
 			title: "Colheita"
-			x: 2.0d
-			y: 0.0d
+			x: 7.1d
+			y: 1.3d
 		}
 		{
-			dependencies: ["51C6F631560A6239"]
-			description: ["§7Monte um barril."]
+			dependencies: ["5446F681B8D95173"]
+			description: [
+				"§7Sem ele, você só tem um monte"
+				"§7de plantas."
+				""
+				"§eMonte um barril de fermentação."
+			]
+			hide_until_deps_complete: true
+			icon: "alcocraftplus:keg"
 			id: "1A8E4C5BD6B936E9"
-			rewards: [{
-				id: "59F04D90641A8BFF"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 8
+					id: "2A1BAA1AE92711FD"
+					item: "create:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "602B2BBA955230D7"
+					item: "supplementaries:sack"
+					type: "item"
+				}
+				{
+					id: "3054E746EB986307"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "6257E2038A4FE128"
 				item: "alcocraftplus:keg"
 				type: "item"
 			}]
-			title: "O barril"
-			x: 4.0d
-			y: 0.0d
+			title: "O Barril"
+			x: 6.2d
+			y: -3.6d
 		}
 		{
-			dependencies: ["1A8E4C5BD6B936E9"]
-			description: ["§7Faça uma caneca."]
+			dependencies: ["5446F681B8D95173"]
+			description: [
+				"§7Beber direto do barril é feio."
+				""
+				"§eFaça uma caneca."
+			]
+			hide_until_deps_complete: true
+			icon: "alcocraftplus:mug"
 			id: "0BA4591593546989"
-			rewards: [{
-				id: "5BF93C586D80B8D8"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "0A0694DDA20BD8A8"
+					item: "braziliandelight:guarana_soda"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3DF1DAD2D256845A"
+					item: "hearth_and_home:blue_paper_lantern"
+					type: "item"
+				}
+				{
+					id: "506B2BB4D019EFEB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "214DEF6B1E697AA1"
 				item: "alcocraftplus:mug"
 				type: "item"
 			}]
-			title: "A caneca"
-			x: 6.0d
-			y: 0.0d
+			title: "A Caneca"
+			x: 2.5d
+			y: -6.8d
 		}
 		{
-			dependencies: ["0BA4591593546989"]
-			description: ["§7Prepare um kvass."]
+			dependencies: ["5446F681B8D95173"]
+			description: [
+				"§7Feito de pão, leve e antigo."
+				""
+				"§ePrepare um kvass."
+				""
+				"§8§oPão líquido ainda conta como refeição?"
+			]
+			hide_until_deps_complete: true
+			icon: "alcocraftplus:kvass"
 			id: "7ED0435174B0B7CC"
-			rewards: [{
-				id: "0B6E1BFC125A768D"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "680BC95CE56BD7AB"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1A6967908A0596FB"
+					item: "alcocraftplus:mug"
+					type: "item"
+				}
+				{
+					id: "2F5D3537DC51C802"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "062842B29A2844D0"
 				item: "alcocraftplus:kvass"
 				type: "item"
 			}]
 			title: "Kvass"
-			x: 0.0d
-			y: 2.0d
+			x: -2.5d
+			y: -6.8d
 		}
 		{
-			dependencies: ["0BA4591593546989"]
-			description: ["§7Prepare a cidra."]
+			dependencies: ["5446F681B8D95173"]
+			description: [
+				"§7Dizem que traz sorte."
+				"§7Dizem."
+				""
+				"§ePrepare a Cidra do Duende."
+			]
+			hide_until_deps_complete: true
+			icon: "alcocraftplus:leprechaun_cider"
 			id: "180D5F787DED1A93"
-			rewards: [{
-				id: "4CC41845C5A45FC5"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "3A08FB12D730C947"
+					item: "create:honeyed_apple"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "4E70E9523A94353B"
+					item: "artifacts:lucky_scarf"
+					type: "item"
+				}
+				{
+					id: "1B2C751DCF8D3A0F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "15F56266D6FA4FE5"
 				item: "alcocraftplus:leprechaun_cider"
 				type: "item"
 			}]
-			title: "Cidra do duende"
-			x: 2.0d
-			y: 2.0d
+			title: "Cidra do Duende"
+			x: -6.2d
+			y: -3.6d
 		}
 		{
-			dependencies: ["0BA4591593546989"]
-			description: ["§7Prepare uma cerveja gelada."]
+			dependencies: ["5446F681B8D95173"]
+			description: [
+				"§7Para o calor do sertão"
+				"§7e do Nether."
+				""
+				"§ePrepare uma cerveja gelada."
+			]
+			hide_until_deps_complete: true
+			icon: "alcocraftplus:ice_beer"
 			id: "4DEEC00305BE432D"
-			rewards: [{
-				id: "1E9127BB801D85D8"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "6F3D36FC7E5184F7"
+					item: "artifacts:umbrella"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4F0956C02553D357"
+					item: "aquaculturedelight:jellyfish_jelly"
+					type: "item"
+				}
+				{
+					id: "684ACE9A49E22082"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "2E187660ADC6669D"
 				item: "alcocraftplus:ice_beer"
 				type: "item"
 			}]
-			title: "Cerveja gelada"
-			x: 4.0d
-			y: 2.0d
+			title: "Cerveja Gelada"
+			x: -7.1d
+			y: 1.3d
 		}
 		{
-			dependencies: ["0BA4591593546989"]
-			description: ["§7Prepare a stout."]
+			dependencies: ["5446F681B8D95173"]
+			description: [
+				"§7Escura, forte e de nome"
+				"§7pouco convidativo."
+				""
+				"§ePrepare a Wither Stout."
+				""
+				"§8§oBeba com moderação. E com leite por perto."
+			]
+			hide_until_deps_complete: true
+			icon: "alcocraftplus:wither_stout"
 			id: "0B5F58FDA1BDCD22"
-			rewards: [{
-				id: "57659B4FD10F4533"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "2AC9EF55AD01F0E3"
+					item: "irons_spellbooks:ice_upgrade_orb"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "441AF873FECBFB79"
+					item: "born_in_chaos_v1:elixirof_wither_resistance"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "007851D8AFC8A016"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "1DFF565319963907"
+					type: "xp"
+					xp: 500
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "4633C0934E333497"
 				item: "alcocraftplus:wither_stout"
 				type: "item"
 			}]
 			title: "Stout do Wither"
-			x: 6.0d
-			y: 2.0d
+			x: -4.6d
+			y: 5.5d
 		}
 	]
 	title: "Cervejaria"

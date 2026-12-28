@@ -1,39 +1,123 @@
 {
-	default_hide_dependency_lines: false
+	default_hide_dependency_lines: true
 	default_quest_shape: "circle"
 	filename: "30_lendas_brasileiras"
 	group: "7AE9512640318D11"
-	icon: "brazil_legends:cachimbo"
+	icon: "minecraft:compass"
 	id: "5AD9459B14DFFB54"
-	order_index: 20
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["§7Encontre a cabana da Cuca."]
-			id: "602CCFABE83588B8"
-			rewards: [{
-				id: "34222F374D4D0684"
-				type: "xp"
-				xp: 50
+			description: [
+				"§7As histórias que a sua avó contava resolveram aparecer."
+				""
+				"§7Esse capítulo começa trancado até você decidir abri-lo."
+				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
+				""
+				"§eEntregue: 1x Bússola."
+			]
+			icon: "minecraft:compass"
+			id: "4E33AADFF27907C3"
+			rewards: [
+				{
+					id: "699F7E7043320605"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				consume_items: true
+				id: "3210137C1DB38E3F"
+				item: "minecraft:compass"
+				type: "item"
 			}]
+			title: "Abrir Capítulo"
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Uma cabana onde ninguém deveria"
+				"§7bater à porta."
+				""
+				"§eEncontre a cabana da Cuca."
+				""
+				"§8§oNana, neném. Ou não."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:cachimbo"
+			id: "602CCFABE83588B8"
+			rewards: [
+				{
+					count: 4
+					id: "7B693C09A4A99CE6"
+					item: "braziliandelight:brigadeiro_cream"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "486B7D7A542E357A"
+					item: "ars_nouveau:source_berry_roll"
+					type: "item"
+				}
+				{
+					id: "58DBB3AC4B934AD0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "60886DDBF0DD8DC9"
 				structure: "brazil_legends:cuca_hut"
 				type: "structure"
 			}]
 			title: "A cabana da Cuca"
-			x: 0.0d
-			y: 0.0d
+			x: 4.8d
+			y: 7.4d
 		}
 		{
-			dependencies: ["602CCFABE83588B8"]
-			description: ["§7Derrote a Cuca."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Ela não dorme há sete anos"
+				"§7e não está de bom humor."
+				""
+				"§eDerrote a Cuca."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:cachimbo"
 			id: "4283BA6E698744A7"
-			rewards: [{
-				id: "1065EE206F445920"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "22AB2DCBC5D14020"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "680955A4404A82B8"
+					item: "ars_nouveau:amulet_of_mana_boost"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5FCCADDBBA4FF0DC"
+					item: "born_in_chaos_v1:bagof_candy"
+					type: "item"
+				}
+				{
+					id: "0AA467FF2CF2F7CB"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "2FEF119DC68B3BDB"
 				entity: "brazil_legends:cuca"
@@ -41,87 +125,219 @@
 				value: 1L
 			}]
 			title: "Cuca"
-			x: 2.0d
-			y: 0.0d
+			x: 8.0d
+			y: 3.7d
 		}
 		{
-			description: ["§7Encontre o depósito do Saci."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Tudo o que sumiu da sua casa"
+				"§7pode estar aqui."
+				""
+				"§eEncontre o depósito do Saci."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:bottle_with_saci"
 			id: "2EB730AC57DBAEF2"
-			rewards: [{
-				id: "49B31294A5BB792D"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 4
+					id: "58ADE1B263140F72"
+					item: "braziliandelight:guarana_soda"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "72167BD2AC137D17"
+					item: "waystones:warp_dust"
+					type: "item"
+				}
+				{
+					id: "399E157FF9F2FE65"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "7C7A8FA8E8B084FC"
 				structure: "brazil_legends:saci_deposit"
 				type: "structure"
 			}]
 			title: "O depósito do Saci"
-			x: 4.0d
-			y: 0.0d
+			x: 8.7d
+			y: -1.3d
 		}
 		{
-			dependencies: ["2EB730AC57DBAEF2"]
-			description: ["§7Consiga uma garrafa com o Saci."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Peneira, rolha e muita paciência:"
+				"§7a receita tradicional."
+				""
+				"§eConsiga uma garrafa com o Saci."
+				""
+				"§8§oEle discorda deste método."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:bottle_with_saci"
 			id: "6DBB7F590E1C718C"
-			rewards: [{
-				id: "53DF56D810E0093D"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "3617CECED5887B9F"
+					item: "artifacts:running_shoes"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7169CE1DB670AFA3"
+					item: "waystones:warp_scroll"
+					type: "item"
+				}
+				{
+					id: "5272683244EB8671"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "3F16F86C80FAE50D"
 				item: "brazil_legends:bottle_with_saci"
 				type: "item"
 			}]
 			title: "Saci na garrafa"
-			x: 6.0d
-			y: 0.0d
+			x: 6.7d
+			y: -5.8d
 		}
 		{
-			description: ["§7Encontre a catedral perdida."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Uma construção esquecida, grande"
+				"§7demais para ter sido esquecida."
+				""
+				"§eEncontre a catedral perdida."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:bell"
 			id: "7E61BACDDA2DBEC0"
-			rewards: [{
-				id: "0C9D4B4FADCE0BE2"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 12
+					id: "13F93A1C3178A772"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "30D12ACDFBE21317"
+					item: "hearth_and_home:red_paper_lantern"
+					type: "item"
+				}
+				{
+					id: "1BDF32FF9C13F791"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
 			tasks: [{
 				id: "392C0A8AE0A77707"
 				structure: "brazil_legends:lost_cathedral"
 				type: "structure"
 			}]
 			title: "A catedral perdida"
-			x: 0.0d
-			y: 2.0d
+			x: 2.5d
+			y: -8.4d
 		}
 		{
-			description: ["§7Derrote a Mula sem Cabeça."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Galope pesado, fogo no lugar"
+				"§7da cabeça. Você vai ouvir antes de ver."
+				""
+				"§eDerrote a Mula sem Cabeça."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:fire_charge"
 			id: "02ABDE9F3E277D98"
-			rewards: [{
-				id: "39007EF2A172D5FB"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "74AA7019D1837D14"
+					item: "relics:horse_flute"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "7DF2A58B5DD86476"
+					item: "irons_spellbooks:fire_upgrade_orb"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "34F2336458908C5C"
+					item: "braziliandelight:acai_cream"
+					type: "item"
+				}
+				{
+					id: "2D6E467BF351CC62"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "4C4B9B659D7A3DF9"
 				entity: "brazil_legends:headless_mule"
 				type: "kill"
 				value: 1L
 			}]
-			title: "Mula sem cabeça"
-			x: 2.0d
-			y: 2.0d
+			title: "Mula sem Cabeça"
+			x: -2.5d
+			y: -8.4d
 		}
 		{
-			description: ["§7Derrote o Capelobo."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Focinho comprido, garras longas"
+				"§7e fome de sobra."
+				""
+				"§eDerrote o Capelobo."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:capelobo_claw"
 			id: "579321E3C39299C6"
-			rewards: [{
-				id: "033A50682C4B026D"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 6
+					id: "4D829BB8B8E2703B"
+					item: "alexsmobs:shark_tooth"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "06ABDE274FA8AF9E"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6DA2965288E8B58C"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					id: "30A966C63B75C5BB"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "63C6A495996BF260"
 				entity: "brazil_legends:capelobo"
@@ -129,35 +345,89 @@
 				value: 1L
 			}]
 			title: "Capelobo"
-			x: 4.0d
-			y: 2.0d
+			x: -6.7d
+			y: -5.8d
 		}
 		{
-			dependencies: ["579321E3C39299C6"]
-			description: ["§7Guarde uma garra do Capelobo."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7A prova de que você esteve perto"
+				"§7o bastante e voltou."
+				""
+				"§eGuarde uma Garra do Capelobo."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:capelobo_claw"
 			id: "183A8CE1C6A89947"
-			rewards: [{
-				id: "0E316DDA464A3ABF"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "5678AA7E77B265B4"
+					item: "relics:hunter_belt"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "695218DBCEEDB7E8"
+					item: "apotheosis:sigil_of_socketing"
+					type: "item"
+				}
+				{
+					id: "1F5606ACF2403067"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "40609BCD3D7B3F1E"
 				item: "brazil_legends:capelobo_claw"
 				type: "item"
 			}]
 			title: "Garra do Capelobo"
-			x: 6.0d
-			y: 2.0d
+			x: -8.7d
+			y: -1.3d
 		}
 		{
-			description: ["§7Derrote o Mapinguari."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7O dono da mata. Grande, lento"
+				"§7para perdoar e rápido para bater."
+				""
+				"§eDerrote o Mapinguari."
+				""
+				"§8§oLeve comida. Muita."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:mapinguari_fang"
 			id: "4D44E6FE7A7C4D43"
-			rewards: [{
-				id: "7036704A269B693E"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "2D86A8AF3EA2D705"
+					item: "artifacts:crystal_heart"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "484817918DE8E063"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "1339847A36902B4A"
+					item: "irons_spellbooks:upgrade_orb"
+					type: "item"
+				}
+				{
+					id: "15035F5CE7D62170"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
 				id: "596D14D757F9346B"
 				entity: "brazil_legends:mapinguari"
@@ -165,26 +435,47 @@
 				value: 1L
 			}]
 			title: "Mapinguari"
-			x: 0.0d
-			y: 4.0d
+			x: -8.0d
+			y: 3.7d
 		}
 		{
-			dependencies: ["4D44E6FE7A7C4D43"]
-			description: ["§7Consiga uma presa do Mapinguari."]
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Um troféu que poucos podem mostrar."
+				""
+				"§eConsiga uma Presa do Mapinguari."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:mapinguari_fang"
 			id: "33DE93D5C72FA668"
-			rewards: [{
-				id: "172876D9F1E36404"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					count: 1
+					id: "0F973E726060D652"
+					item: "apotheosis:sigil_of_enhancement"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1FC6A395DFC3B30B"
+					item: "braziliandelight:brigadeiro_cream"
+					type: "item"
+				}
+				{
+					id: "11EC0F475AA30DB3"
+					type: "xp"
+					xp: 500
+				}
+			]
+			size: 1.5d
 			tasks: [{
 				id: "7EBF069B4415816C"
 				item: "brazil_legends:mapinguari_fang"
 				type: "item"
 			}]
 			title: "Presa do Mapinguari"
-			x: 2.0d
-			y: 4.0d
+			x: -4.8d
+			y: 7.4d
 		}
 	]
 	title: "Lendas Brasileiras"
