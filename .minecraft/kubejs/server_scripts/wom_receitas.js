@@ -59,4 +59,32 @@ ServerEvents.recipes(event => {
 
     shaped('tormented_mind', ['NDN', 'TSV', ' B '],
         { N: 'minecraft:netherite_ingot', D: 'wom:demon_seal', T: 'minecraft:totem_of_undying', S: 'minecraft:nether_star', V: 'irons_spellbooks:divine_soulshard', B: 'minecraft:stick' })
+
+    // ---------------- ACESSORIOS QUE FALTAVAM ----------------
+    shaped('demon_bracelet', ['NDN', 'R R'],
+        { N: 'minecraft:netherite_ingot', D: 'wom:demon_seal', R: 'irons_spellbooks:blood_rune' })
+
+    shaped('celerity_bracelet', ['PRP', 'M M'],
+        { P: 'irons_spellbooks:pyrium_ingot', R: 'irons_spellbooks:lightning_rune', M: 'minecraft:phantom_membrane' })
+
+    shaped('obsidian_bracelet', ['OPO', 'O O'],
+        { O: 'minecraft:obsidian', P: 'irons_spellbooks:protection_rune' })
+
+    shaped('cursed_mask', ['CKC', 'CVC'],
+        { C: 'minecraft:crying_obsidian', K: 'minecraft:wither_skeleton_skull', V: 'irons_spellbooks:blood_vial' })
+
+    event.smithing(Item.of('wom:unholy_cursed_mask'), TEMPLATE,
+        'wom:cursed_mask', 'wom:demon_seal')
+        .id('mysth:wom/unholy_cursed_mask')
+
+    // ---------------- MATERIAIS-CHAVE (antes so por drop) ----------------
+    // Ficam mais baratos que o nether_star usado nas armas que os consomem.
+    shaped('demon_seal', ['CBC', 'BKB', 'CBC'],
+        { C: 'minecraft:crying_obsidian', B: 'irons_spellbooks:blood_vial', K: 'minecraft:wither_skeleton_skull' })
+
+    shaped('eternal_fire_arcane', ['BRB', 'CKC', 'BRB'],
+        { B: 'minecraft:blaze_rod', R: 'irons_spellbooks:fire_rune', C: 'irons_spellbooks:cinder_essence', K: 'minecraft:book' })
+
+    shaped('overly_large_cylinder', ['III', 'P P', 'III'],
+        { I: 'minecraft:iron_block', P: 'irons_spellbooks:pyrium_ingot' })
 })
