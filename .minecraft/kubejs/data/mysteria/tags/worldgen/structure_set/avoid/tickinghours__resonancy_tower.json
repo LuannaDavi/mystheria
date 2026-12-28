@@ -170,10 +170,6 @@
       "required": false
     },
     {
-      "id": "tickinghours:thread_library",
-      "required": false
-    },
-    {
       "id": "tickinghours:dream_castle",
       "required": false
     }

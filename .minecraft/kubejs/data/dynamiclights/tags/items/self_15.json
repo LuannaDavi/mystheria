@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:lantern",
+    "minecraft:glowstone",
+    "minecraft:sea_lantern",
+    "minecraft:shroomlight",
+    "minecraft:jack_o_lantern",
+    "minecraft:campfire",
+    "minecraft:lava_bucket",
+    "minecraft:ochre_froglight",
+    "minecraft:verdant_froglight",
+    "minecraft:pearlescent_froglight",
+    "minecraft:conduit",
+    "minecraft:beacon"
+  ]
+}

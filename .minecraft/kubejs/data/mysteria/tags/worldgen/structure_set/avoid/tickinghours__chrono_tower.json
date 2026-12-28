@@ -164,18 +164,6 @@
     {
       "id": "tickinghours:bloom_tower",
       "required": false
-    },
-    {
-      "id": "tickinghours:resonancy_tower",
-      "required": false
-    },
-    {
-      "id": "tickinghours:thread_library",
-      "required": false
-    },
-    {
-      "id": "tickinghours:dream_castle",
-      "required": false
     }
   ]
 }
