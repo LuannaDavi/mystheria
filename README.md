@@ -1,6 +1,6 @@
 # 🐉 Mysthéria
 
-Um modpack de Minecraft de **fantasia, aventura e tecnologia**. São centenas de mods sobre civilização, magia, exploração, combate, culinária e construção, ligados por uma progressão própria de missões.
+Um modpack de Minecraft de **fantasia, aventura e tecnologia**. São cerca de 400 mods sobre civilização, magia, exploração, combate, culinária e construção, ligados por uma progressão própria de missões.
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A?style=flat-square)
 ![Forge](https://img.shields.io/badge/Forge-47.4.20-3C5A99?style=flat-square)
@@ -65,11 +65,11 @@ O pack tem uma progressão própria no FTB Quests. Cada capítulo começa tranca
 
 | Grupo | Capítulos |
 |---|---|
-| 🌱 **Fundamentos** | Primeiros Passos (o tutorial) |
+| 🌱 **Fundamentos** | Primeiros Passos (o tutorial), Cervejaria |
 | ⚙️ **Tecnologia** | Engenharia Mecânica (Create), Leis da Física Quântica (Mekanism), A Colheita Impossível |
-| 🔮 **Magia** | Magia Arcana (Ars Nouveau), Magia de Batalha, Tintas e Tempestades |
-| 🧭 **Exploração** | O Mundo e seus Biomas, Civilizações, Estruturas do Mundo |
-| ⚔️ **Combate** | Criaturas e Bosses, Arsenal e Equipamento, Bestiário Selvagem, Horrores e Golens, Ferreiro Modular, Arsenal Avançado, Gelo e Fogo, Dragões de Berk |
+| 🔮 **Magia** | Magia Arcana (Ars Nouveau), Magia de Batalha, Tintas e Tempestades, Apoteose Arcana (Apotheosis), Legado Enigmático (opcional) |
+| 🧭 **Exploração** | O Mundo e seus Biomas, Civilizações, Estruturas do Mundo, Lendas Brasileiras |
+| ⚔️ **Combate** | Criaturas e Bosses, Arsenal e Equipamento, Bestiário Selvagem, Horrores e Golens, Ferreiro Modular, Arsenal Avançado, Gelo e Fogo, Dragões de Berk, Dungeons e Combate |
 | 🌌 **Dimensões** | Nether, Floresta Crepuscular, O Fim e Além, Paraíso Celestial (Aether), Além das Nuvens (Blue Skies), Fronteira Estelar |
 | 🏡 **Vida e Lazer** | Extras, Culinária do Mundo, Construção e Decoração |
 | 🏆 **Desafios** | O Caminho do Lendário |
@@ -78,13 +78,14 @@ O pack tem uma progressão própria no FTB Quests. Cada capítulo começa tranca
 
 ## 🎒 O que tem para fazer
 
-Os mods que mais moldam a experiência. A lista completa está em [`LISTA-DE-MODS-POR-CATEGORIA.pdf`](LISTA-DE-MODS-POR-CATEGORIA.pdf).
+Os mods que mais moldam a experiência. A lista completa, por categoria, está em [`LISTA-DE-MODS-POR-CATEGORIA.pdf`](LISTA-DE-MODS-POR-CATEGORIA.pdf) (e em [`.md`](LISTA-DE-MODS-POR-CATEGORIA.md), para consulta rápida).
 
 **🌍 Mundos e exploração**
 - **Ad Astra:** construa um foguete e visite a Lua, Marte e além. Cuidado com o oxigênio.
 - **Aether:** ilhas flutuantes e um paraíso que também quer te matar.
 - **Blue Skies e Twilight Forest:** dimensões inteiras, com biomas, mobs e chefes próprios.
 - **Dungeons Arise, Repurposed Structures e Incendium:** masmorras, fortalezas e estruturas novas pelo mundo e pelo Nether.
+- **Brazil Legends:** estruturas e criaturas do folclore brasileiro, como a cabana da Cuca. Junto com o **Brazilian Delight**, é o conteúdo nacional do pack.
 
 **🐉 Criaturas**
 - **Ice and Fire:** dragões, ciclopes, górgonas, hidras e um bestiário de mitologia.
@@ -95,16 +96,20 @@ Os mods que mais moldam a experiência. A lista completa está em [`LISTA-DE-MOD
 - **MineColonies:** construa e gerencie uma colônia inteira, com colonos que têm profissão.
 - **Chisels and Bits, Domum Ornamentum, Handcrafted e Supplementaries:** blocos e móveis para construir do seu jeito.
 - **Waystones:** pedras de teleporte espalhadas pelo mundo.
+- **Wares, Envelope e Monobank:** contratos de entrega, cartas e encomendas, e um cofre pessoal.
 
 **⚔️ Combate e magia**
 - **Epic Fight e Better Combat:** combate com combos, esquiva e golpes mais naturais.
 - **Iron's Spellbooks, Ars Nouveau e Necronomicon:** magia por grimórios, glifos e rituais.
 - **TACZ e Weapons of Miracles:** armas de fogo e armas estilizadas com habilidades próprias.
-- **Relics e Artifacts:** itens lendários para caçar como objetivo de longo prazo.
+- **Relics, Artifacts e Enigmatic Legacy:** itens lendários para caçar como objetivo de longo prazo.
+- **Apotheosis:** encantamentos, afixos e gemas para deixar o equipamento único.
 
 **🍲 Comida e agricultura**
 - **Farmer's Delight e seus addons:** culinária de verdade, com um ecossistema enorme de pratos.
 - **Mystical Agriculture:** plante essência de ferro e colha lingote.
+- **Hands-On Delight e Hands-On Fishing:** cozinhar e pescar com as próprias mãos, em interfaces dentro do mundo.
+- **Alcocraft Plus:** bebidas e cervejaria (o capítulo *Cervejaria* das missões).
 
 **⚙️ Tecnologia**
 - **Create:** engrenagens, esteiras e contraptions montadas peça por peça.
