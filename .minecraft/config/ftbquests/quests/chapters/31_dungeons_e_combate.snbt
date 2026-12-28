@@ -1,0 +1,226 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "31_dungeons_e_combate"
+	group: "69F31F625754AE1E"
+	icon: "dungeons_and_combat:titanium_sword"
+	id: "03A35DC87C69E8B6"
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["§7Encontre uma taverna."]
+			id: "5F034EA53050D101"
+			rewards: [{
+				id: "0DE87096A7B18463"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "33C5936F5AD8FE52"
+				structure: "dungeons_and_combat:tavern"
+				type: "structure"
+			}]
+			title: "A taverna"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["§7Encontre a casa do ferreiro."]
+			id: "5B01FE265D1E90FC"
+			rewards: [{
+				id: "3D17B318495569FC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "14E7101C07ECD11A"
+				structure: "dungeons_and_combat:the_blacksmith_house"
+				type: "structure"
+			}]
+			title: "Casa do ferreiro"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B01FE265D1E90FC"]
+			description: ["§7Consiga um escudo de aço."]
+			id: "3C5A2BBAA801FA52"
+			rewards: [{
+				id: "568B2A50512608DA"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "470DE71277B790DB"
+				item: "dungeons_and_combat:steel_shield"
+				type: "item"
+			}]
+			title: "Escudo de aço"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["§7Encontre a torre de Eldrich."]
+			id: "01445D3F63A5C838"
+			rewards: [{
+				id: "521D406A7581BAC9"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "33F0C4CC5B98C13D"
+				structure: "dungeons_and_combat:the_tower_of_eldrich"
+				type: "structure"
+			}]
+			title: "Torre de Eldrich"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["§7Encontre as catacumbas."]
+			id: "7F43531A5273C9E5"
+			rewards: [{
+				id: "386406D23178087C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5B3CB48BF66CEC49"
+				structure: "dungeons_and_combat:the_catacumbs_lugubrious"
+				type: "structure"
+			}]
+			title: "Catacumbas lúgubres"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7F43531A5273C9E5"]
+			description: ["§7Derrote o Vigia dos Túmulos."]
+			id: "2F5D26C2A1B1E903"
+			rewards: [{
+				id: "6E4D8B2DAEE90E53"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "53318B53AF4F1B5D"
+				entity: "dungeons_and_combat:the_grave_watcher"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Vigia dos túmulos"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["§7Encontre a caverna de Ernos."]
+			id: "10EE9088C84F79F5"
+			rewards: [{
+				id: "0A9769D6B39B916F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "46A706C8606CE2F5"
+				structure: "dungeons_and_combat:ernos_cave"
+				type: "structure"
+			}]
+			title: "Caverna de Ernos"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["10EE9088C84F79F5"]
+			description: ["§7Derrote Ernos."]
+			id: "164903AF8AF87D3D"
+			rewards: [{
+				id: "14C3FA42B39FE46A"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0C26F4CFA4FAAA88"
+				entity: "dungeons_and_combat:ernos"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ernos"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["§7Encontre o panteão."]
+			id: "0DB169A27E8B0240"
+			rewards: [{
+				id: "2F95E8BA6CFAF9BB"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0B769B5AD7F60C32"
+				structure: "dungeons_and_combat:the_pantheon_of_sunleia"
+				type: "structure"
+			}]
+			title: "Panteão de Sunleia"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0DB169A27E8B0240"]
+			description: ["§7Derrote Sunleia."]
+			id: "4B581318476EBDF7"
+			rewards: [{
+				id: "111FEBDB1B638C76"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "0F882F063B6F5769"
+				entity: "dungeons_and_combat:sunleia"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sunleia"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			description: ["§7Encontre as ruínas."]
+			id: "539A2BF2458927EC"
+			rewards: [{
+				id: "3261F5CB393596DE"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5695B9CC7A8C63D2"
+				structure: "dungeons_and_combat:the_ruins_of_kamath"
+				type: "structure"
+			}]
+			title: "Ruínas de Kamath"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["539A2BF2458927EC"]
+			description: ["§7Derrote Kamath."]
+			id: "3135017F14820C43"
+			rewards: [{
+				id: "204A4751B04DC5A9"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "799F720250700A2F"
+				entity: "dungeons_and_combat:kamath"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kamath"
+			x: 6.0d
+			y: 4.0d
+		}
+	]
+	title: "Dungeons e Chefes"
+}

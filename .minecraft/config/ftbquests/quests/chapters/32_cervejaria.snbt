@@ -1,0 +1,156 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "32_cervejaria"
+	group: "65468EFE603FC446"
+	icon: "alcocraftplus:mug"
+	id: "333C271559836560"
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["§7Consiga sementes de lúpulo."]
+			id: "431DE4531A6F3439"
+			rewards: [{
+				id: "38624CDC7EF5659C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "3051580DDA14C396"
+				item: "alcocraftplus:hop_seeds"
+				type: "item"
+			}]
+			title: "Sementes de lúpulo"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["431DE4531A6F3439"]
+			description: ["§7Colha o lúpulo."]
+			id: "51C6F631560A6239"
+			rewards: [{
+				id: "573D742F0E8FD1D4"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7727A435E5824B1F"
+				item: "alcocraftplus:hop"
+				type: "item"
+			}]
+			title: "Colheita"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51C6F631560A6239"]
+			description: ["§7Monte um barril."]
+			id: "1A8E4C5BD6B936E9"
+			rewards: [{
+				id: "59F04D90641A8BFF"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "6257E2038A4FE128"
+				item: "alcocraftplus:keg"
+				type: "item"
+			}]
+			title: "O barril"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A8E4C5BD6B936E9"]
+			description: ["§7Faça uma caneca."]
+			id: "0BA4591593546989"
+			rewards: [{
+				id: "5BF93C586D80B8D8"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "214DEF6B1E697AA1"
+				item: "alcocraftplus:mug"
+				type: "item"
+			}]
+			title: "A caneca"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0BA4591593546989"]
+			description: ["§7Prepare um kvass."]
+			id: "7ED0435174B0B7CC"
+			rewards: [{
+				id: "0B6E1BFC125A768D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "062842B29A2844D0"
+				item: "alcocraftplus:kvass"
+				type: "item"
+			}]
+			title: "Kvass"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0BA4591593546989"]
+			description: ["§7Prepare a cidra."]
+			id: "180D5F787DED1A93"
+			rewards: [{
+				id: "4CC41845C5A45FC5"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "15F56266D6FA4FE5"
+				item: "alcocraftplus:leprechaun_cider"
+				type: "item"
+			}]
+			title: "Cidra do duende"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0BA4591593546989"]
+			description: ["§7Prepare uma cerveja gelada."]
+			id: "4DEEC00305BE432D"
+			rewards: [{
+				id: "1E9127BB801D85D8"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2E187660ADC6669D"
+				item: "alcocraftplus:ice_beer"
+				type: "item"
+			}]
+			title: "Cerveja gelada"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0BA4591593546989"]
+			description: ["§7Prepare a stout."]
+			id: "0B5F58FDA1BDCD22"
+			rewards: [{
+				id: "57659B4FD10F4533"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4633C0934E333497"
+				item: "alcocraftplus:wither_stout"
+				type: "item"
+			}]
+			title: "Stout do Wither"
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+	title: "Cervejaria"
+}

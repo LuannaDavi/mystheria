@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "30_lendas_brasileiras"
+	group: "7AE9512640318D11"
+	icon: "brazil_legends:cachimbo"
+	id: "5AD9459B14DFFB54"
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["§7Encontre a cabana da Cuca."]
+			id: "602CCFABE83588B8"
+			rewards: [{
+				id: "34222F374D4D0684"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "60886DDBF0DD8DC9"
+				structure: "brazil_legends:cuca_hut"
+				type: "structure"
+			}]
+			title: "A cabana da Cuca"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["602CCFABE83588B8"]
+			description: ["§7Derrote a Cuca."]
+			id: "4283BA6E698744A7"
+			rewards: [{
+				id: "1065EE206F445920"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2FEF119DC68B3BDB"
+				entity: "brazil_legends:cuca"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Cuca"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["§7Encontre o depósito do Saci."]
+			id: "2EB730AC57DBAEF2"
+			rewards: [{
+				id: "49B31294A5BB792D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7C7A8FA8E8B084FC"
+				structure: "brazil_legends:saci_deposit"
+				type: "structure"
+			}]
+			title: "O depósito do Saci"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EB730AC57DBAEF2"]
+			description: ["§7Consiga uma garrafa com o Saci."]
+			id: "6DBB7F590E1C718C"
+			rewards: [{
+				id: "53DF56D810E0093D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "3F16F86C80FAE50D"
+				item: "brazil_legends:bottle_with_saci"
+				type: "item"
+			}]
+			title: "Saci na garrafa"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["§7Encontre a catedral perdida."]
+			id: "7E61BACDDA2DBEC0"
+			rewards: [{
+				id: "0C9D4B4FADCE0BE2"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "392C0A8AE0A77707"
+				structure: "brazil_legends:lost_cathedral"
+				type: "structure"
+			}]
+			title: "A catedral perdida"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			description: ["§7Derrote a Mula sem Cabeça."]
+			id: "02ABDE9F3E277D98"
+			rewards: [{
+				id: "39007EF2A172D5FB"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4C4B9B659D7A3DF9"
+				entity: "brazil_legends:headless_mule"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Mula sem cabeça"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["§7Derrote o Capelobo."]
+			id: "579321E3C39299C6"
+			rewards: [{
+				id: "033A50682C4B026D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "63C6A495996BF260"
+				entity: "brazil_legends:capelobo"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Capelobo"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["579321E3C39299C6"]
+			description: ["§7Guarde uma garra do Capelobo."]
+			id: "183A8CE1C6A89947"
+			rewards: [{
+				id: "0E316DDA464A3ABF"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "40609BCD3D7B3F1E"
+				item: "brazil_legends:capelobo_claw"
+				type: "item"
+			}]
+			title: "Garra do Capelobo"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			description: ["§7Derrote o Mapinguari."]
+			id: "4D44E6FE7A7C4D43"
+			rewards: [{
+				id: "7036704A269B693E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "596D14D757F9346B"
+				entity: "brazil_legends:mapinguari"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Mapinguari"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4D44E6FE7A7C4D43"]
+			description: ["§7Consiga uma presa do Mapinguari."]
+			id: "33DE93D5C72FA668"
+			rewards: [{
+				id: "172876D9F1E36404"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7EBF069B4415816C"
+				item: "brazil_legends:mapinguari_fang"
+				type: "item"
+			}]
+			title: "Presa do Mapinguari"
+			x: 2.0d
+			y: 4.0d
+		}
+	]
+	title: "Lendas Brasileiras"
+}

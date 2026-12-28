@@ -1,0 +1,141 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "33_legado_enigmatico"
+	group: "6A1D97ECF9A7FC71"
+	icon: "enigmaticlegacy:enigmatic_amulet"
+	id: "214000449F66C76E"
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["§7Consiga o anel de ferro."]
+			id: "7DF199992785DEB3"
+			optional: true
+			rewards: [{
+				id: "450D535F4688AC38"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "587D7F1226B4E412"
+				item: "enigmaticlegacy:iron_ring"
+				type: "item"
+			}]
+			title: "Anel de ferro"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DF199992785DEB3"]
+			description: ["§7Consiga o anel magnético."]
+			id: "0BC4C1FB8D3A8185"
+			optional: true
+			rewards: [{
+				id: "787FAF84D126A42F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4DA3A0107A831200"
+				item: "enigmaticlegacy:magnet_ring"
+				type: "item"
+			}]
+			title: "Anel magnético"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["§7Consiga o coração de golem."]
+			id: "456D3E0725AEA83E"
+			optional: true
+			rewards: [{
+				id: "278E689A29B89554"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "3CD037F251B00055"
+				item: "enigmaticlegacy:golem_heart"
+				type: "item"
+			}]
+			title: "Coração de golem"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DF199992785DEB3"]
+			description: ["§7Consiga o anel do ender."]
+			id: "09B520C12BC183F1"
+			optional: true
+			rewards: [{
+				id: "496197CEA0FD6971"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "374C4816654ED033"
+				item: "enigmaticlegacy:ender_ring"
+				type: "item"
+			}]
+			title: "Anel do ender"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["§7Consiga o pergaminho."]
+			id: "622B4513DB7FFA20"
+			optional: true
+			rewards: [{
+				id: "20D974D4CFC8A3BC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "092F1A7B4D30DF0B"
+				item: "enigmaticlegacy:xp_scroll"
+				type: "item"
+			}]
+			title: "Pergaminho de experiência"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			description: ["§7Consiga a poção de retorno."]
+			id: "01751B86E53D5C44"
+			optional: true
+			rewards: [{
+				id: "02D15A9BD446D0C4"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "040BED1C2FCEF4C6"
+				item: "enigmaticlegacy:recall_potion"
+				type: "item"
+			}]
+			title: "Poção de retorno"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["§7§cATENÇÃO: equipar este anel deixa o jogo muito mais difícil e ele não sai facilmente. Esta missão é opcional; ter o item já a completa, não precisa equipar."]
+			id: "7BC36BD642E8CEE8"
+			optional: true
+			rewards: [{
+				id: "171AA1D304FC0D48"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "37813593476C50A1"
+				item: "enigmaticlegacy:cursed_ring"
+				type: "item"
+			}]
+			title: "Anel das Sete Maldições"
+			x: 4.0d
+			y: 2.0d
+		}
+	]
+	title: "Legado Enigmático (opcional)"
+}
