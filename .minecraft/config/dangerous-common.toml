@@ -13,13 +13,13 @@
 	baseHealthMultiplier = 1.0
 	#Maximum health multiplier for enemies.
 	#Range: 0.1 ~ 10.0
-	maxHealthMultiplier = 2.0
+	maxHealthMultiplier = 5.0
 	#Increment to increase health multiplier after reaching certain amount of days.
 	#Range: 0.1 ~ 10.0
 	healthMultiplierIncrement = 0.2
 	#How many in-game days it takes for the health multiplier to increment.
 	#Range: 0 ~ 100
-	daysPerIncrement = 24
+	daysPerIncrement = 30
 
 ["Gear Spawn Chances"]
 	#List of armor mobs can spawn with near the surface.
