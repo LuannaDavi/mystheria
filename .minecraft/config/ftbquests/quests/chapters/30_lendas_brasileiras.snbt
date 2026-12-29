@@ -3,7 +3,7 @@
 	default_quest_shape: "circle"
 	filename: "30_lendas_brasileiras"
 	group: "7AE9512640318D11"
-	icon: "minecraft:compass"
+	icon: "brazil_legends:sieve"
 	id: "5AD9459B14DFFB54"
 	order_index: 3
 	quest_links: [ ]
@@ -12,12 +12,16 @@
 			description: [
 				"§7As histórias que a sua avó contava resolveram aparecer."
 				""
+				"§fA Peneira é o primeiro passo: faça-a"
+				"§fcom gravetos e linha."
+				"§fO EMI mostra a posição de cada um."
+				""
 				"§7Esse capítulo começa trancado até você decidir abri-lo."
 				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
-				"§eEntregue: 1x Bússola."
+				"§eEntregue: 1x Peneira."
 			]
-			icon: "minecraft:compass"
+			icon: "brazil_legends:sieve"
 			id: "4E33AADFF27907C3"
 			rewards: [
 				{
@@ -30,18 +34,22 @@
 			tasks: [{
 				consume_items: true
 				id: "3210137C1DB38E3F"
-				item: "minecraft:compass"
+				item: "brazil_legends:sieve"
 				type: "item"
 			}]
 			title: "Abrir Capítulo"
-			x: 0.0d
-			y: 8.8d
+			x: -1.8d
+			y: 7.6d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7Uma cabana onde ninguém deveria"
 				"§7bater à porta."
+				""
+				"§fUse a Bússola do Explorador, escolha"
+				"§fa estrutura e siga a direção."
+				"§fVá preparado: a dona costuma estar."
 				""
 				"§eEncontre a cabana da Cuca."
 				""
@@ -70,21 +78,23 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.5d
 			tasks: [{
 				id: "60886DDBF0DD8DC9"
 				structure: "brazil_legends:cuca_hut"
 				type: "structure"
 			}]
 			title: "A cabana da Cuca"
-			x: 4.8d
-			y: 7.4d
+			x: 0d
+			y: 8d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7Ela não dorme há sete anos"
 				"§7e não está de bom humor."
+				""
+				"§fProcure perto da cabana dela. Entre"
+				"§fcom armadura, arma boa e comida."
 				""
 				"§eDerrote a Cuca."
 			]
@@ -117,7 +127,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 1.5d
 			tasks: [{
 				id: "2FEF119DC68B3BDB"
 				entity: "brazil_legends:cuca"
@@ -125,14 +135,17 @@
 				value: 1L
 			}]
 			title: "Cuca"
-			x: 8.0d
-			y: 3.7d
+			x: 1.5d
+			y: 8.3d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7Tudo o que sumiu da sua casa"
 				"§7pode estar aqui."
+				""
+				"§fUse a Bússola do Explorador, escolha"
+				"§fa estrutura e siga a direção."
 				""
 				"§eEncontre o depósito do Saci."
 			]
@@ -159,21 +172,23 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.5d
 			tasks: [{
 				id: "7C7A8FA8E8B084FC"
 				structure: "brazil_legends:saci_deposit"
 				type: "structure"
 			}]
 			title: "O depósito do Saci"
-			x: 8.7d
-			y: -1.3d
+			x: 3d
+			y: 8.6d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7Peneira, rolha e muita paciência:"
 				"§7a receita tradicional."
+				""
+				"§fO Saci pode ser capturado numa"
+				"§fgarrafa. Leve garrafas vazias."
 				""
 				"§eConsiga uma garrafa com o Saci."
 				""
@@ -201,21 +216,24 @@
 					xp: 400
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				id: "3F16F86C80FAE50D"
 				item: "brazil_legends:bottle_with_saci"
 				type: "item"
 			}]
 			title: "Saci na garrafa"
-			x: 6.7d
-			y: -5.8d
+			x: 4.5d
+			y: 8.9d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7Uma construção esquecida, grande"
 				"§7demais para ter sido esquecida."
+				""
+				"§fUse a Bússola do Explorador, escolha"
+				"§fa estrutura e siga a direção."
+				"§fÉ grande: leve tochas e comida."
 				""
 				"§eEncontre a catedral perdida."
 			]
@@ -242,21 +260,23 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.5d
 			tasks: [{
 				id: "392C0A8AE0A77707"
 				structure: "brazil_legends:lost_cathedral"
 				type: "structure"
 			}]
 			title: "A catedral perdida"
-			x: 2.5d
-			y: -8.4d
+			x: 6d
+			y: 9.2d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7Galope pesado, fogo no lugar"
 				"§7da cabeça. Você vai ouvir antes de ver."
+				""
+				"§fChefe móvel e agressivo. Leve arco"
+				"§fe não lute em lugar apertado."
 				""
 				"§eDerrote a Mula sem Cabeça."
 			]
@@ -289,7 +309,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 1.5d
 			tasks: [{
 				id: "4C4B9B659D7A3DF9"
 				entity: "brazil_legends:headless_mule"
@@ -297,14 +317,17 @@
 				value: 1L
 			}]
 			title: "Mula sem Cabeça"
-			x: -2.5d
-			y: -8.4d
+			x: 7.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7Focinho comprido, garras longas"
 				"§7e fome de sobra."
+				""
+				"§fPara invocar: segure o Dog Blood e"
+				"§fclique numa fogueira das almas."
 				""
 				"§eDerrote o Capelobo."
 			]
@@ -337,7 +360,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 1.5d
 			tasks: [{
 				id: "63C6A495996BF260"
 				entity: "brazil_legends:capelobo"
@@ -345,14 +368,16 @@
 				value: 1L
 			}]
 			title: "Capelobo"
-			x: -6.7d
-			y: -5.8d
+			x: 9d
+			y: 9.5d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7A prova de que você esteve perto"
 				"§7o bastante e voltou."
+				""
+				"§fCai do Capelobo quando derrotado."
 				""
 				"§eGuarde uma Garra do Capelobo."
 			]
@@ -378,21 +403,23 @@
 					xp: 400
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				id: "40609BCD3D7B3F1E"
 				item: "brazil_legends:capelobo_claw"
 				type: "item"
 			}]
 			title: "Garra do Capelobo"
-			x: -8.7d
-			y: -1.3d
+			x: 10d
+			y: 10.7d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7O dono da mata. Grande, lento"
 				"§7para perdoar e rápido para bater."
+				""
+				"§fChefe resistente. Ataque e recue,"
+				"§fsem ficar parado na frente dele."
 				""
 				"§eDerrote o Mapinguari."
 				""
@@ -427,7 +454,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 1.5d
 			tasks: [{
 				id: "596D14D757F9346B"
 				entity: "brazil_legends:mapinguari"
@@ -435,13 +462,15 @@
 				value: 1L
 			}]
 			title: "Mapinguari"
-			x: -8.0d
-			y: 3.7d
+			x: 11.5d
+			y: 11.2d
 		}
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
 				"§7Um troféu que poucos podem mostrar."
+				""
+				"§fCai do Mapinguari quando derrotado."
 				""
 				"§eConsiga uma Presa do Mapinguari."
 			]
@@ -467,15 +496,846 @@
 					xp: 500
 				}
 			]
-			size: 1.5d
 			tasks: [{
 				id: "7EBF069B4415816C"
 				item: "brazil_legends:mapinguari_fang"
 				type: "item"
 			}]
 			title: "Presa do Mapinguari"
-			x: -4.8d
-			y: 7.4d
+			x: 13d
+			y: 11.2d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Quem fuma na mata costuma"
+				"§7saber de coisas."
+				""
+				"§fPasse o mouse sobre o item no EMI e"
+				"§faperte R para ver como consegui-lo."
+				""
+				"§eConsiga o Cachimbo."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:cachimbo"
+			id: "0A47C37383713A9A"
+			rewards: [
+				{
+					count: 4
+					id: "1587565A23F52E85"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "56E768FA7EE58722"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+				{
+					id: "159C84FC24864EF0"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "3C08E602B774830C"
+				item: "brazil_legends:cachimbo"
+				type: "item"
+			}]
+			title: "O Cachimbo"
+			x: 14.5d
+			y: 10.7d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Uma lembrança nada agradável"
+				"§7de quem falava demais."
+				""
+				"§fCai do Capelobo quando derrotado."
+				""
+				"§eConsiga uma Big Tongue."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:big_tongue"
+			id: "64DD266234B12B79"
+			rewards: [
+				{
+					count: 4
+					id: "04536DE23CD5A324"
+					item: "braziliandelight:guarana_soda"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "136DDA4DF2E45FD2"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					id: "6DA913B4CD3860BA"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "6C7AB421EAF45259"
+				item: "brazil_legends:big_tongue"
+				type: "item"
+			}]
+			title: "A Língua Grande"
+			x: 15.2d
+			y: 9.3d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Coragem é pré-requisito"
+				"§7para esta receita."
+				""
+				"§fPonha a Big Tongue e dois gravetos"
+				"§fna bancada, em qualquer posição."
+				""
+				"§ePrepare Tongue Slices."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:tongue_slices"
+			id: "5544C431F29CBA86"
+			rewards: [
+				{
+					count: 8
+					id: "35118E9C2F7F40B0"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3BA9ABA35A480E9F"
+					item: "waystones:warp_dust"
+					type: "item"
+				}
+				{
+					id: "2C854CD73B571D21"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "2CFBE92DB460A488"
+				item: "brazil_legends:tongue_slices"
+				type: "item"
+			}]
+			title: "No Espeto"
+			x: 15.2d
+			y: 7.8d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Se é para comer isso,"
+				"§7que seja assado."
+				""
+				"§fAsse as fatias na fornalha ou"
+				"§fnuma fogueira de acampamento."
+				""
+				"§eAsse as Tongue Slices."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:cooked_tongue_slices"
+			id: "2E8F18670AF439B1"
+			rewards: [
+				{
+					count: 6
+					id: "7CAEC4CB8C541905"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "125984153B09C701"
+					item: "braziliandelight:brigadeiro_cream"
+					type: "item"
+				}
+				{
+					id: "2A1769FBBFFBD88D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "6A0888861B40735C"
+				item: "brazil_legends:cooked_tongue_slices"
+				type: "item"
+			}]
+			title: "Bem Passada"
+			x: 15.2d
+			y: 6.3d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Ingrediente de feitiço"
+				"§7que ninguém pede em voz alta."
+				""
+				"§fPasse o mouse sobre o item no EMI e"
+				"§faperte R para ver como consegui-lo."
+				"§fGuarde: ele invoca o Capelobo."
+				""
+				"§eConsiga Dog Blood."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:dog_blood"
+			id: "41445C9713E48D68"
+			rewards: [
+				{
+					count: 6
+					id: "0B6416E76FD7FD07"
+					item: "ars_nouveau:source_berry_roll"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "63F3472B00845FAC"
+					item: "alexsmobs:shark_tooth"
+					type: "item"
+				}
+				{
+					id: "13A58797CE6389BE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "0BA1F0E097FF598C"
+				item: "brazil_legends:dog_blood"
+				type: "item"
+			}]
+			title: "Sangue de Cão"
+			x: 9d
+			y: 7.9d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Luz presa em pedra."
+				""
+				"§fCacos de âmbar caem da Cuca."
+				""
+				"§eJunte um Amber Shard."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:amber_shard"
+			id: "2B6A588B0B1DCF1F"
+			rewards: [
+				{
+					count: 4
+					id: "15EBC69BC988401F"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "09974DB9BA000888"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+				{
+					id: "03C1841FFEED6EF8"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "3D563AC9DAD4FB5B"
+				item: "brazil_legends:amber_shard"
+				type: "item"
+			}]
+			title: "Cacos de Âmbar"
+			x: 9d
+			y: 6.3d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7O âmbar ganha forma"
+				"§7com o calor certo."
+				""
+				"§fNa bancada: quatro cacos de âmbar"
+				"§fe um creme de magma."
+				""
+				"§eFaça uma Amber Pearl."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:amber_pearl"
+			id: "659B0592FA360A18"
+			rewards: [
+				{
+					count: 4
+					id: "6AF5B8A6CCAB9E0B"
+					item: "braziliandelight:guarana_soda"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "12E210BD3E05A0F5"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					id: "2B5A1EC1230C73DE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "2155277FACE86A2A"
+				item: "brazil_legends:amber_pearl"
+				type: "item"
+			}]
+			title: "Pérola de Âmbar"
+			x: 10.6d
+			y: 6.1d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Ainda está quente."
+				"§7Sempre vai estar."
+				""
+				"§fCai da Mula sem Cabeça."
+				""
+				"§eConsiga Flaming Leather."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:flaming_leather"
+			id: "541EBC12CE48C8D8"
+			rewards: [
+				{
+					count: 8
+					id: "6F81EB1ED9D79873"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "67988EDEBCAD49AB"
+					item: "waystones:warp_dust"
+					type: "item"
+				}
+				{
+					id: "00CA8E8B449DB9E2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "2F6AD03DFBA33B3A"
+				item: "brazil_legends:flaming_leather"
+				type: "item"
+			}]
+			title: "Couro em Chamas"
+			x: 12.1d
+			y: 6.1d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Ele via tudo. Agora"
+				"§7é você quem olha."
+				""
+				"§fTambém cai do Mapinguari."
+				""
+				"§eConsiga um Mapinguari Eye."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:mapinguari_eye"
+			id: "6B09D1E490E8FE69"
+			rewards: [
+				{
+					count: 6
+					id: "7F8F9AA12828CFE8"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7EBFDF5CD2DFF78D"
+					item: "braziliandelight:brigadeiro_cream"
+					type: "item"
+				}
+				{
+					id: "0F3128E254EA05C2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "604BA943779E39EF"
+				item: "brazil_legends:mapinguari_eye"
+				type: "item"
+			}]
+			title: "O Olho da Mata"
+			x: 13.6d
+			y: 6.1d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Vista o troféu."
+				""
+				"§fNa bancada: uma presa, três penas,"
+				"§fdois lápis-lazúli e dois ouros."
+				""
+				"§eFaça a Carved Mapinguari Fang."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:carved_mapinguari_fang_helmet"
+			id: "135743A930F07FB2"
+			rewards: [
+				{
+					count: 6
+					id: "145585B9A962CFF1"
+					item: "ars_nouveau:source_berry_roll"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5F80965690FFA92F"
+					item: "alexsmobs:shark_tooth"
+					type: "item"
+				}
+				{
+					id: "4A0BA9336107E3A2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "19E93ED5D20D9747"
+				item: "brazil_legends:carved_mapinguari_fang_helmet"
+				type: "item"
+			}]
+			title: "Presa Entalhada"
+			x: 12d
+			y: 4.6d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7O mesmo troféu,"
+				"§7agora com respeito."
+				""
+				"§fNa mesa de ferraria: molde de"
+				"§fnetherita, a presa entalhada e"
+				"§fuma barra de netherita."
+				""
+				"§eAprimore a presa entalhada."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:upgraded_carved_mapinguari_fang_helmet"
+			id: "480067E7CFEC276F"
+			rewards: [
+				{
+					count: 4
+					id: "2036208EED313380"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "449A1A55DF46FADC"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+				{
+					id: "76C5D38612C43FCE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "36C73A5E2C6A5B6D"
+				item: "brazil_legends:upgraded_carved_mapinguari_fang_helmet"
+				type: "item"
+			}]
+			title: "Presa Aprimorada"
+			x: 13d
+			y: 3.3d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Uma arma com nome honesto."
+				""
+				"§fNa bancada: uma presa do Mapinguari,"
+				"§fdois ferros, uma pepita e um graveto."
+				""
+				"§eFaça o Tooth Breaker."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:tooth_breaker"
+			id: "51CF02076DD91144"
+			rewards: [
+				{
+					count: 4
+					id: "6C0964F90F6B9AB6"
+					item: "braziliandelight:guarana_soda"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "5BB799F15A73F6A1"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					id: "0A31CB286C7A0285"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "17135534DCC926A0"
+				item: "brazil_legends:tooth_breaker"
+				type: "item"
+			}]
+			title: "Quebra-Dentes"
+			x: 12d
+			y: 2d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Feita de língua, garra e osso."
+				"§7Não pergunte."
+				""
+				"§fNa bancada: garra do Capelobo,"
+				"§fBig Tongue e um osso."
+				""
+				"§eFaça a Bloodmoon Sickle."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:bloodmoon_sickle"
+			id: "4C80C30D48B324BF"
+			rewards: [
+				{
+					count: 8
+					id: "56BFEA7E309A0EA2"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "31315978C3B65484"
+					item: "waystones:warp_dust"
+					type: "item"
+				}
+				{
+					id: "743B8E4272204AD5"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "3B6EEE06FB077AF5"
+				item: "brazil_legends:bloodmoon_sickle"
+				type: "item"
+			}]
+			title: "Foice da Lua de Sangue"
+			x: 10.6d
+			y: 1.1d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Um chapéu que sabe mais"
+				"§7do que deveria."
+				""
+				"§fPasse o mouse sobre o item no EMI e"
+				"§faperte R para ver como consegui-lo."
+				""
+				"§eConsiga o Magic Hat."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:magic_hat_helmet"
+			id: "65B49985E7AF42B1"
+			rewards: [
+				{
+					count: 6
+					id: "7B5CDFD8D89D64B0"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "41DFD7F9519586CA"
+					item: "braziliandelight:brigadeiro_cream"
+					type: "item"
+				}
+				{
+					id: "643E19EFA4211FD1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "37EE77BB3F56ECB1"
+				item: "brazil_legends:magic_hat_helmet"
+				type: "item"
+			}]
+			title: "Chapéu Encantado"
+			x: 11d
+			y: -0.4d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Leia as letras miúdas."
+				""
+				"§fPasse o mouse sobre o item no EMI e"
+				"§faperte R para ver como consegui-lo."
+				"§fLeia a dica do item antes de usar."
+				""
+				"§eConsiga o Strange Trade Scroll."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:strange_trade_scroll"
+			id: "1A17C461FEF4746A"
+			rewards: [
+				{
+					count: 6
+					id: "334932D2737A4E90"
+					item: "ars_nouveau:source_berry_roll"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "710CFF209314E765"
+					item: "alexsmobs:shark_tooth"
+					type: "item"
+				}
+				{
+					id: "319ADF348008976A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "77DFDBE7FFF5D188"
+				item: "brazil_legends:strange_trade_scroll"
+				type: "item"
+			}]
+			title: "Proposta Estranha"
+			x: 12.4d
+			y: -1.2d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Alguém está esperando"
+				"§7essa criança voltar."
+				""
+				"§fA Cuca sequestra crianças. Enfrente-a"
+				"§fpara trazer uma de volta."
+				""
+				"§eResgate o bebê."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:rescued_baby"
+			id: "38A5882F3907A1B3"
+			rewards: [
+				{
+					count: 4
+					id: "6422CDDCCFA7C679"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7009458CD9779255"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+				{
+					id: "62818437DF27EC72"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "6F01BEAD468730E1"
+				item: "brazil_legends:rescued_baby"
+				type: "item"
+			}]
+			title: "Resgate"
+			x: 14d
+			y: -1.6d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Páginas que cheiram a fumaça."
+				""
+				"§fOs livros em branco são ativados"
+				"§fcom a Cuca. Este é o do fogo."
+				""
+				"§eConsiga o Fire Spell Book."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:fire_spell_book"
+			id: "0F54BB8B185254CB"
+			rewards: [
+				{
+					count: 4
+					id: "142C444E43EA4315"
+					item: "braziliandelight:guarana_soda"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4F7EDA5BC019C7F5"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+				{
+					id: "53EACF6422A28773"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "0EB491CD23C67FAE"
+				item: "brazil_legends:fire_spell_book"
+				type: "item"
+			}]
+			title: "Livro do Fogo"
+			x: 15.2d
+			y: -2.8d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Melhor não ler de mau humor."
+				""
+				"§fOs livros em branco são ativados"
+				"§fcom a Cuca. Este é o da fúria."
+				""
+				"§eConsiga o Rage Spell Book."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:rage_spell_book"
+			id: "5CC3047EDEC5CE27"
+			rewards: [
+				{
+					count: 8
+					id: "0E669A34EDC97F04"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6230C7D830FBDECC"
+					item: "waystones:warp_dust"
+					type: "item"
+				}
+				{
+					id: "3E4E71ADBC24DB5F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "727A21A1D2040C9E"
+				item: "brazil_legends:rage_spell_book"
+				type: "item"
+			}]
+			title: "Livro da Fúria"
+			x: 15d
+			y: -4.4d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Para enxergar o que"
+				"§7se esconde na mata."
+				""
+				"§fOs livros em branco são ativados"
+				"§fcom a Cuca. Este é o da visão."
+				""
+				"§eConsiga o Vision Spell Book."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:vision_spell_book"
+			id: "7D605CAA67E32578"
+			rewards: [
+				{
+					count: 6
+					id: "788E8455C0FF16AA"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4BE8F47A1D3EA66B"
+					item: "braziliandelight:brigadeiro_cream"
+					type: "item"
+				}
+				{
+					id: "670D4CB313CF1961"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "25F650609EED6BF5"
+				item: "brazil_legends:vision_spell_book"
+				type: "item"
+			}]
+			title: "Livro da Visão"
+			x: 13.6d
+			y: -5.2d
+		}
+		{
+			dependencies: ["4E33AADFF27907C3"]
+			description: [
+				"§7Nem tudo volta a ser o que era."
+				""
+				"§fOs livros em branco são ativados"
+				"§fcom a Cuca. Este é o da alteração."
+				""
+				"§eConsiga o Alteration Spell Book."
+			]
+			hide_until_deps_complete: true
+			icon: "brazil_legends:alteration_spell_book"
+			id: "372418B76402D368"
+			rewards: [
+				{
+					count: 6
+					id: "5C7D5F9E7C1EA06A"
+					item: "ars_nouveau:source_berry_roll"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7F5A1AD24DD0F8C8"
+					item: "alexsmobs:shark_tooth"
+					type: "item"
+				}
+				{
+					id: "4042896FEEEF24C1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "58E726939C3B6763"
+				item: "brazil_legends:alteration_spell_book"
+				type: "item"
+			}]
+			title: "Livro da Alteração"
+			x: 12.2d
+			y: -4.8d
 		}
 	]
 	title: "Lendas Brasileiras"

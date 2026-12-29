@@ -1899,6 +1899,89 @@
 			x: 0.0d
 			y: -39.0d
 		}
+		{
+			dependencies: ["1C60DB2B8E20699D"]
+			description: [
+				"§7Antes dos chefes, um escudo decente."
+				"§7Não depende de nenhuma outra missão."
+				""
+				"§fNa bancada: quatro tábuas e uma"
+				"§fbarra de aço."
+				""
+				"§eConsiga um Escudo de Aço."
+			]
+			hide_until_deps_complete: true
+			icon: "dungeons_and_combat:steel_shield"
+			id: "3C5A2BBAA801FA52"
+			rewards: [
+				{
+					count: 8
+					id: "5087E4C64F6E788F"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "23B2892D87288A44"
+					item: "apotheosis:uncommon_material"
+					type: "item"
+				}
+				{
+					id: "03FAE9455ADC24F6"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "470DE71277B790DB"
+				item: "dungeons_and_combat:steel_shield"
+				type: "item"
+			}]
+			title: "Escudo de Aço"
+			x: -10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1C60DB2B8E20699D"]
+			description: [
+				"§7Leve e difícil de quebrar."
+				""
+				"§fNa bancada: duas barras de titânio"
+				"§fe um graveto, como uma espada."
+				""
+				"§eConsiga uma Espada de Titânio."
+			]
+			hide_until_deps_complete: true
+			icon: "dungeons_and_combat:titanium_sword"
+			id: "6BD9C6E9FD0D415F"
+			rewards: [
+				{
+					count: 8
+					id: "0B130801FCF50A3C"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "44B4BB6807D2D760"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+				{
+					id: "36590BD6B676E421"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "47212AC09C77A421"
+				item: "dungeons_and_combat:titanium_sword"
+				type: "item"
+			}]
+			title: "Espada de Titânio"
+			x: 10.5d
+			y: -3.0d
+		}
 	]
 	title: "§7§lArsenal e Equipamento"
 }

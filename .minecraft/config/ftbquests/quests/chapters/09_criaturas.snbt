@@ -4432,6 +4432,203 @@
 			x: 6.5d
 			y: 17.5d
 		}
+		{
+			dependencies: ["0028DC3943F492EA"]
+			description: [
+				"§7Ele guarda os mortos e não gosta"
+				"§7de visitas."
+				""
+				"§fProcure nas catacumbas. Leve comida"
+				"§fe um escudo."
+				""
+				"§eDerrote: Vigia dos Túmulos."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:soul_lantern"
+			id: "2F5D26C2A1B1E903"
+			rewards: [
+				{
+					count: 3
+					id: "798777691C4A4A38"
+					item: "born_in_chaos_v1:dark_metal_ingot"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6B9CCA6CA892FEC1"
+					item: "apotheosis:rare_material"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "308D057E8DAFA26A"
+					item: "irons_spellbooks:rare_ink"
+					type: "item"
+				}
+				{
+					id: "520710C83B9249F1"
+					type: "xp"
+					xp: 900
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "53318B53AF4F1B5D"
+				entity: "dungeons_and_combat:the_grave_watcher"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Vigia dos Túmulos"
+			x: -13.9d
+			y: -14.4d
+		}
+		{
+			dependencies: ["0028DC3943F492EA"]
+			description: [
+				"§7O dono da caverna recebe"
+				"§7os visitantes pessoalmente."
+				""
+				"§fProcure na caverna dele. Luta de"
+				"§fperto: tenha armadura boa."
+				""
+				"§eDerrote: Ernos."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:iron_axe"
+			id: "164903AF8AF87D3D"
+			rewards: [
+				{
+					count: 4
+					id: "2A08926D0082B8E3"
+					item: "twilightforest:knightmetal_ingot"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "687686037812082E"
+					item: "relics:rage_glove"
+					type: "item"
+				}
+				{
+					id: "6FC3E06680E04E37"
+					type: "xp"
+					xp: 900
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0C26F4CFA4FAAA88"
+				entity: "dungeons_and_combat:ernos"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ernos"
+			x: 14.9d
+			y: -14.4d
+		}
+		{
+			dependencies: ["0028DC3943F492EA"]
+			description: [
+				"§7A anfitriã do panteão."
+				""
+				"§fProcure no panteão. Vá com poções"
+				"§fe o melhor equipamento."
+				""
+				"§eDerrote: Sunleia."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:sunflower"
+			id: "4B581318476EBDF7"
+			rewards: [
+				{
+					count: 2
+					id: "11989A3BF8FBDCEE"
+					item: "irons_spellbooks:epic_ink"
+					type: "item"
+				}
+				{
+					count: 1
+					id: "233D1730CE4C0D8A"
+					item: "relics:magic_mirror"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2C0CA08A054D7453"
+					item: "apotheosis:epic_material"
+					type: "item"
+				}
+				{
+					id: "6A0C8704CA771232"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0F882F063B6F5769"
+				entity: "dungeons_and_combat:sunleia"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sunleia"
+			x: -13.9d
+			y: 14.4d
+		}
+		{
+			dependencies: ["0028DC3943F492EA"]
+			description: [
+				"§7O último a sair das ruínas"
+				"§7foi ele. Faça-o voltar ao chão."
+				""
+				"§fProcure nas ruínas. Explore antes"
+				"§fde lutar, para saber por onde fugir."
+				""
+				"§eDerrote: Kamath."
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:netherite_scrap"
+			id: "3135017F14820C43"
+			rewards: [
+				{
+					count: 1
+					id: "38D03A208A21FF8A"
+					item: "irons_spellbooks:legendary_ink"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "08788CDE0FAFB0EE"
+					item: "apotheosis:mythic_material"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "07D7A8F8B1DB50FF"
+					item: "twilightforest:fiery_ingot"
+					type: "item"
+				}
+				{
+					id: "5D861499531588BF"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "799F720250700A2F"
+				entity: "dungeons_and_combat:kamath"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kamath"
+			x: 14.9d
+			y: 14.4d
+		}
 	]
 	title: "§c§lCriaturas e Bosses"
 }
