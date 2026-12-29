@@ -2,23 +2,24 @@
     "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": {
         "buttonHints": {
             "MOVE_TO_PLAYER": {
-                "horizontalOffset": 71,
-                "top": 158
+                "horizontalOffset": 230,
+                "top": 128
             },
             "SORT": {
-                "horizontalOffset": 84,
-                "top": 158
+                "horizontalOffset": 194,
+                "top": 141
             },
             "SORT_COLUMNS": {
-                "horizontalOffset": 84,
-                "top": 158
+                "horizontalOffset": 206,
+                "top": 92
             },
             "SORT_ROWS": {
-                "horizontalOffset": 84,
-                "top": 158
+                "horizontalOffset": 218,
+                "top": 104
             },
             "MOVE_TO_CONTAINER": {
-                "horizontalOffset": 84
+                "horizontalOffset": 230,
+                "bottom": 42
             },
             "SHOW_EDITOR": {
                 "horizontalOffset": 2,
