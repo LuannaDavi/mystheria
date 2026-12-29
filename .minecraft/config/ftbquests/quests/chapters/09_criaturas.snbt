@@ -4435,13 +4435,11 @@
 		{
 			dependencies: ["0028DC3943F492EA"]
 			description: [
-				"§7Ele guarda os mortos e não gosta"
-				"§7de visitas."
-				""
-				"§fProcure nas catacumbas. Leve comida"
-				"§fe um escudo."
+				"§7Ele guarda os mortos e não gosta de visitas."
 				""
 				"§eDerrote: Vigia dos Túmulos."
+				""
+				"§6Dica: §7Procure nas §ecatacumbas§7. Leve comida e um escudo."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:soul_lantern"
@@ -4486,13 +4484,11 @@
 		{
 			dependencies: ["0028DC3943F492EA"]
 			description: [
-				"§7O dono da caverna recebe"
-				"§7os visitantes pessoalmente."
-				""
-				"§fProcure na caverna dele. Luta de"
-				"§fperto: tenha armadura boa."
+				"§7O dono da caverna recebe os visitantes pessoalmente."
 				""
 				"§eDerrote: Ernos."
+				""
+				"§6Dica: §7Procure na caverna dele. Luta de perto: tenha armadura boa."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:iron_axe"
@@ -4531,12 +4527,11 @@
 		{
 			dependencies: ["0028DC3943F492EA"]
 			description: [
-				"§7A anfitriã do panteão."
-				""
-				"§fProcure no panteão. Vá com poções"
-				"§fe o melhor equipamento."
+				"§7A anfitriã do §epanteão§7."
 				""
 				"§eDerrote: Sunleia."
+				""
+				"§6Dica: §7Procure no §epanteão§7. Vá com poções e o melhor equipamento."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:sunflower"
@@ -4581,13 +4576,12 @@
 		{
 			dependencies: ["0028DC3943F492EA"]
 			description: [
-				"§7O último a sair das ruínas"
-				"§7foi ele. Faça-o voltar ao chão."
-				""
-				"§fProcure nas ruínas. Explore antes"
-				"§fde lutar, para saber por onde fugir."
+				"§7O último a sair das §eruínas§7 foi ele. Faça-o voltar ao chão."
 				""
 				"§eDerrote: Kamath."
+				""
+				"§6Dica: §7Procure nas §eruínas§7. Explore antes de lutar, para saber por onde"
+				"§7fugir."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:netherite_scrap"

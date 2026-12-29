@@ -10,16 +10,16 @@
 	quests: [
 		{
 			description: [
-				"§7As histórias que a sua avó contava resolveram aparecer."
-				""
-				"§fA Peneira é o primeiro passo: faça-a"
-				"§fcom gravetos e linha."
-				"§fO EMI mostra a posição de cada um."
+				"§7O folclore brasileiro está solto pelo mundo: §eCuca§7, §eSaci§7,"
+				"§eMula sem Cabeça§7, §eCapelobo§7 e o §eMapinguari§7."
 				""
 				"§7Esse capítulo começa trancado até você decidir abri-lo."
 				"§7Entregue o item abaixo pra revelar todas as missões de uma vez."
 				""
 				"§eEntregue: 1x Peneira."
+				""
+				"§6Dica: §7a §ePeneira§7 é feita com gravetos e linha."
+				"§7O §eEMI§7 mostra a posição de cada um."
 			]
 			icon: "brazil_legends:sieve"
 			id: "4E33AADFF27907C3"
@@ -44,16 +44,14 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Uma cabana onde ninguém deveria"
-				"§7bater à porta."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
-				"§fVá preparado: a dona costuma estar."
+				"§7Uma cabana onde ninguém deveria bater à porta."
 				""
 				"§eEncontre a cabana da Cuca."
 				""
-				"§8§oNana, neném. Ou não."
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
+				"§7Vá preparado: a dona costuma estar."
+				""
+				"§8§oSe ouvir uma canção de ninar, finja que não ouviu."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:cachimbo"
@@ -90,13 +88,12 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Ela não dorme há sete anos"
-				"§7e não está de bom humor."
-				""
-				"§fProcure perto da cabana dela. Entre"
-				"§fcom armadura, arma boa e comida."
+				"§7Ela não dorme há sete anos e não está de bom humor."
 				""
 				"§eDerrote a Cuca."
+				""
+				"§6Dica: §7Procure perto da cabana dela. Entre com armadura, arma boa e"
+				"§7comida."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:cachimbo"
@@ -141,13 +138,13 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Tudo o que sumiu da sua casa"
-				"§7pode estar aqui."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
+				"§7Tudo o que sumiu da sua casa pode estar aqui."
 				""
 				"§eEncontre o depósito do Saci."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
+				""
+				"§8§oAchou aquele pé de meia sumido? Ninguém nunca acha."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:bottle_with_saci"
@@ -184,13 +181,11 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Peneira, rolha e muita paciência:"
-				"§7a receita tradicional."
-				""
-				"§fO Saci pode ser capturado numa"
-				"§fgarrafa. Leve garrafas vazias."
+				"§7§ePeneira§7, rolha e muita paciência: a receita tradicional."
 				""
 				"§eConsiga uma garrafa com o Saci."
+				""
+				"§6Dica: §7O §eSaci§7 pode ser capturado numa §egarrafa§7. Leve garrafas vazias."
 				""
 				"§8§oEle discorda deste método."
 			]
@@ -228,14 +223,12 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Uma construção esquecida, grande"
-				"§7demais para ter sido esquecida."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
-				"§fÉ grande: leve tochas e comida."
+				"§7Uma construção esquecida, grande demais para ter sido esquecida."
 				""
 				"§eEncontre a catedral perdida."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
+				"§7É grande: leve tochas e comida."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:bell"
@@ -272,13 +265,14 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Galope pesado, fogo no lugar"
-				"§7da cabeça. Você vai ouvir antes de ver."
-				""
-				"§fChefe móvel e agressivo. Leve arco"
-				"§fe não lute em lugar apertado."
+				"§7Galope pesado, fogo no lugar da cabeça. Você vai ouvir antes de"
+				"§7ver."
 				""
 				"§eDerrote a Mula sem Cabeça."
+				""
+				"§6Dica: §7Chefe móvel e agressivo. Leve arco e não lute em lugar apertado."
+				""
+				"§8§oNão adianta tentar olhar nos olhos."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:fire_charge"
@@ -323,13 +317,13 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Focinho comprido, garras longas"
-				"§7e fome de sobra."
-				""
-				"§fPara invocar: segure o Dog Blood e"
-				"§fclique numa fogueira das almas."
+				"§7Focinho comprido, garras longas e fome de sobra."
 				""
 				"§eDerrote o Capelobo."
+				""
+				"§6Dica: §7Para invocar: segure o §eDog Blood§7 e clique numa §efogueira das almas§7."
+				""
+				"§8§oChamar é a parte fácil. Difícil é mandar embora."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:capelobo_claw"
@@ -374,12 +368,11 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7A prova de que você esteve perto"
-				"§7o bastante e voltou."
-				""
-				"§fCai do Capelobo quando derrotado."
+				"§7A prova de que você esteve perto o bastante e voltou."
 				""
 				"§eGuarde uma Garra do Capelobo."
+				""
+				"§6Dica: §7Cai do §eCapelobo§7 quando derrotado."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:capelobo_claw"
@@ -415,13 +408,11 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7O dono da mata. Grande, lento"
-				"§7para perdoar e rápido para bater."
-				""
-				"§fChefe resistente. Ataque e recue,"
-				"§fsem ficar parado na frente dele."
+				"§7O dono da mata. Grande, lento para perdoar e rápido para bater."
 				""
 				"§eDerrote o Mapinguari."
+				""
+				"§6Dica: §7Chefe resistente. Ataque e recue, sem ficar parado na frente dele."
 				""
 				"§8§oLeve comida. Muita."
 			]
@@ -470,9 +461,9 @@
 			description: [
 				"§7Um troféu que poucos podem mostrar."
 				""
-				"§fCai do Mapinguari quando derrotado."
-				""
 				"§eConsiga uma Presa do Mapinguari."
+				""
+				"§6Dica: §7Cai do §eMapinguari§7 quando derrotado."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:mapinguari_fang"
@@ -508,13 +499,12 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Quem fuma na mata costuma"
-				"§7saber de coisas."
-				""
-				"§fPasse o mouse sobre o item no EMI e"
-				"§faperte R para ver como consegui-lo."
+				"§7Quem fuma na mata costuma saber de coisas."
 				""
 				"§eConsiga o Cachimbo."
+				""
+				"§6Dica: §7Passe o mouse sobre o item no §eEMI§7 e aperte R para ver como"
+				"§7consegui-lo."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:cachimbo"
@@ -550,12 +540,11 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Uma lembrança nada agradável"
-				"§7de quem falava demais."
-				""
-				"§fCai do Capelobo quando derrotado."
+				"§7Uma lembrança nada agradável de quem falava demais."
 				""
 				"§eConsiga uma Big Tongue."
+				""
+				"§6Dica: §7Cai do §eCapelobo§7 quando derrotado."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:big_tongue"
@@ -591,13 +580,12 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Coragem é pré-requisito"
-				"§7para esta receita."
-				""
-				"§fPonha a Big Tongue e dois gravetos"
-				"§fna bancada, em qualquer posição."
+				"§7Coragem é pré-requisito para esta receita."
 				""
 				"§ePrepare Tongue Slices."
+				""
+				"§6Dica: §7Ponha a §eBig Tongue§7 e dois gravetos na §ebancada§7, em qualquer"
+				"§7posição."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:tongue_slices"
@@ -633,13 +621,13 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Se é para comer isso,"
-				"§7que seja assado."
-				""
-				"§fAsse as fatias na fornalha ou"
-				"§fnuma fogueira de acampamento."
+				"§7Se é para comer isso, que seja assado."
 				""
 				"§eAsse as Tongue Slices."
+				""
+				"§6Dica: §7Asse as fatias na §efornalha§7 ou numa fogueira de acampamento."
+				""
+				"§8§oO cheiro é melhor que a origem. Pouco melhor."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:cooked_tongue_slices"
@@ -675,14 +663,14 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Ingrediente de feitiço"
-				"§7que ninguém pede em voz alta."
-				""
-				"§fPasse o mouse sobre o item no EMI e"
-				"§faperte R para ver como consegui-lo."
-				"§fGuarde: ele invoca o Capelobo."
+				"§7Ingrediente de feitiço que ninguém pede em voz alta."
 				""
 				"§eConsiga Dog Blood."
+				""
+				"§6Dica: §7Passe o mouse sobre o item no §eEMI§7 e aperte R para ver como"
+				"§7consegui-lo. Guarde: ele invoca o §eCapelobo§7."
+				""
+				"§8§oNenhum vizinho vai entender o que você anda guardando."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:dog_blood"
@@ -720,9 +708,9 @@
 			description: [
 				"§7Luz presa em pedra."
 				""
-				"§fCacos de âmbar caem da Cuca."
-				""
 				"§eJunte um Amber Shard."
+				""
+				"§6Dica: §7Cacos de âmbar caem da §eCuca§7."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:amber_shard"
@@ -758,13 +746,13 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7O âmbar ganha forma"
-				"§7com o calor certo."
-				""
-				"§fNa bancada: quatro cacos de âmbar"
-				"§fe um creme de magma."
+				"§7O âmbar ganha forma com o calor certo."
 				""
 				"§eFaça uma Amber Pearl."
+				""
+				"§6Dica: §7Na §ebancada§7: quatro cacos de âmbar e um §ecreme de magma§7."
+				""
+				"§8§oBonita demais para quem a deixou cair."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:amber_pearl"
@@ -800,12 +788,13 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Ainda está quente."
-				"§7Sempre vai estar."
-				""
-				"§fCai da Mula sem Cabeça."
+				"§7Ainda está quente. Sempre vai estar."
 				""
 				"§eConsiga Flaming Leather."
+				""
+				"§6Dica: §7Cai da §eMula sem Cabeça§7."
+				""
+				"§8§oNão guarde junto com os pergaminhos."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:flaming_leather"
@@ -841,12 +830,11 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Ele via tudo. Agora"
-				"§7é você quem olha."
-				""
-				"§fTambém cai do Mapinguari."
+				"§7Ele via tudo. Agora é você quem olha."
 				""
 				"§eConsiga um Mapinguari Eye."
+				""
+				"§6Dica: §7Também cai do §eMapinguari§7."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:mapinguari_eye"
@@ -884,10 +872,9 @@
 			description: [
 				"§7Vista o troféu."
 				""
-				"§fNa bancada: uma presa, três penas,"
-				"§fdois lápis-lazúli e dois ouros."
-				""
 				"§eFaça a Carved Mapinguari Fang."
+				""
+				"§6Dica: §7Na §ebancada§7: uma presa, três penas, dois lápis-lazúli e dois ouros."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:carved_mapinguari_fang_helmet"
@@ -923,14 +910,12 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7O mesmo troféu,"
-				"§7agora com respeito."
-				""
-				"§fNa mesa de ferraria: molde de"
-				"§fnetherita, a presa entalhada e"
-				"§fuma barra de netherita."
+				"§7O mesmo troféu, agora com respeito."
 				""
 				"§eAprimore a presa entalhada."
+				""
+				"§6Dica: §7Na §emesa de ferraria§7: molde de netherita, a presa entalhada e uma"
+				"§7barra de netherita."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:upgraded_carved_mapinguari_fang_helmet"
@@ -968,10 +953,12 @@
 			description: [
 				"§7Uma arma com nome honesto."
 				""
-				"§fNa bancada: uma presa do Mapinguari,"
-				"§fdois ferros, uma pepita e um graveto."
-				""
 				"§eFaça o Tooth Breaker."
+				""
+				"§6Dica: §7Na §ebancada§7: uma presa do §eMapinguari§7, dois ferros, uma pepita e um"
+				"§7graveto."
+				""
+				"§8§oDentistas não recomendam."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:tooth_breaker"
@@ -1007,13 +994,11 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Feita de língua, garra e osso."
-				"§7Não pergunte."
-				""
-				"§fNa bancada: garra do Capelobo,"
-				"§fBig Tongue e um osso."
+				"§7Feita de língua, garra e osso. Não pergunte."
 				""
 				"§eFaça a Bloodmoon Sickle."
+				""
+				"§6Dica: §7Na §ebancada§7: garra do §eCapelobo§7, §eBig Tongue§7 e um osso."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:bloodmoon_sickle"
@@ -1049,13 +1034,14 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Um chapéu que sabe mais"
-				"§7do que deveria."
-				""
-				"§fPasse o mouse sobre o item no EMI e"
-				"§faperte R para ver como consegui-lo."
+				"§7Um chapéu que sabe mais do que deveria."
 				""
 				"§eConsiga o Magic Hat."
+				""
+				"§6Dica: §7Passe o mouse sobre o item no §eEMI§7 e aperte R para ver como"
+				"§7consegui-lo."
+				""
+				"§8§oServe em qualquer cabeça. Isso deveria preocupar."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:magic_hat_helmet"
@@ -1093,11 +1079,12 @@
 			description: [
 				"§7Leia as letras miúdas."
 				""
-				"§fPasse o mouse sobre o item no EMI e"
-				"§faperte R para ver como consegui-lo."
-				"§fLeia a dica do item antes de usar."
-				""
 				"§eConsiga o Strange Trade Scroll."
+				""
+				"§6Dica: §7Passe o mouse sobre o item no §eEMI§7 e aperte R para ver como"
+				"§7consegui-lo. Leia a dica do item antes de usar."
+				""
+				"§8§oToda oferta boa demais tem um asterisco."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:strange_trade_scroll"
@@ -1133,13 +1120,13 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Alguém está esperando"
-				"§7essa criança voltar."
-				""
-				"§fA Cuca sequestra crianças. Enfrente-a"
-				"§fpara trazer uma de volta."
+				"§7Alguém está esperando essa criança voltar."
 				""
 				"§eResgate o bebê."
+				""
+				"§6Dica: §7A §eCuca§7 sequestra crianças. Enfrente-a para trazer uma de volta."
+				""
+				"§8§oNão, você não pode ficar com ele."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:rescued_baby"
@@ -1177,10 +1164,9 @@
 			description: [
 				"§7Páginas que cheiram a fumaça."
 				""
-				"§fOs livros em branco são ativados"
-				"§fcom a Cuca. Este é o do fogo."
-				""
 				"§eConsiga o Fire Spell Book."
+				""
+				"§6Dica: §7Os livros em branco são ativados com a §eCuca§7. Este é o do fogo."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:fire_spell_book"
@@ -1218,10 +1204,9 @@
 			description: [
 				"§7Melhor não ler de mau humor."
 				""
-				"§fOs livros em branco são ativados"
-				"§fcom a Cuca. Este é o da fúria."
-				""
 				"§eConsiga o Rage Spell Book."
+				""
+				"§6Dica: §7Os livros em branco são ativados com a §eCuca§7. Este é o da fúria."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:rage_spell_book"
@@ -1257,13 +1242,11 @@
 		{
 			dependencies: ["4E33AADFF27907C3"]
 			description: [
-				"§7Para enxergar o que"
-				"§7se esconde na mata."
-				""
-				"§fOs livros em branco são ativados"
-				"§fcom a Cuca. Este é o da visão."
+				"§7Para enxergar o que se esconde na mata."
 				""
 				"§eConsiga o Vision Spell Book."
+				""
+				"§6Dica: §7Os livros em branco são ativados com a §eCuca§7. Este é o da visão."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:vision_spell_book"
@@ -1301,10 +1284,10 @@
 			description: [
 				"§7Nem tudo volta a ser o que era."
 				""
-				"§fOs livros em branco são ativados"
-				"§fcom a Cuca. Este é o da alteração."
-				""
 				"§eConsiga o Alteration Spell Book."
+				""
+				"§6Dica: §7Os livros em branco são ativados com a §eCuca§7. Este é o da"
+				"§7alteração."
 			]
 			hide_until_deps_complete: true
 			icon: "brazil_legends:alteration_spell_book"
@@ -1338,5 +1321,5 @@
 			y: -4.8d
 		}
 	]
-	title: "Lendas Brasileiras"
+	title: "§2§lLendas Brasileiras"
 }

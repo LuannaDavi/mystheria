@@ -1098,13 +1098,11 @@
 		{
 			dependencies: ["0138F0FE80024B05"]
 			description: [
-				"§7Simples, discreto, e o começo"
-				"§7de uma coleção."
-				""
-				"§fNa bancada: quatro barras e"
-				"§fquatro pepitas de ferro, em anel."
+				"§7Simples, discreto, e o começo de uma coleção."
 				""
 				"§eConsiga o Anel de Ferro."
+				""
+				"§6Dica: §7Na §ebancada§7: quatro barras e quatro pepitas de ferro, em anel."
 			]
 			hide_until_deps_complete: true
 			icon: "enigmaticlegacy:iron_ring"
@@ -1141,14 +1139,14 @@
 		{
 			dependencies: ["0138F0FE80024B05"]
 			description: [
-				"§7Para quem cansou de correr"
-				"§7atrás de item no chão."
-				""
-				"§fNa bancada, a partir do anel de ferro,"
-				"§fcom diamante, ouro, ferro e redstone."
-				"§fEquipe no espaço de anel."
+				"§7Para quem cansou de correr atrás de item no chão."
 				""
 				"§eConsiga o Anel Magnético."
+				""
+				"§6Dica: §7Na §ebancada§7, a partir do §eanel de ferro§7, com diamante, ouro, ferro e"
+				"§7redstone. Equipe no espaço de anel."
+				""
+				"§8§oAdeus, correr atrás de pedregulho."
 			]
 			hide_until_deps_complete: true
 			icon: "enigmaticlegacy:magnet_ring"
@@ -1185,13 +1183,12 @@
 		{
 			dependencies: ["0138F0FE80024B05"]
 			description: [
-				"§7Pesado, frio e ainda batendo,"
-				"§7de certo modo."
-				""
-				"§fPasse o mouse sobre o item no EMI e"
-				"§faperte R para ver como consegui-lo."
+				"§7Pesado, frio e ainda batendo, de certo modo."
 				""
 				"§eConsiga o Coração de Golem."
+				""
+				"§6Dica: §7Passe o mouse sobre o item no §eEMI§7 e aperte R para ver como"
+				"§7consegui-lo."
 			]
 			hide_until_deps_complete: true
 			icon: "enigmaticlegacy:golem_heart"
@@ -1230,10 +1227,9 @@
 			description: [
 				"§7Seu baú do End, sempre à mão."
 				""
-				"§fNa bancada: anel de ferro, baú do"
-				"§fEnd, pérola do End e ouro."
-				""
 				"§eConsiga o Anel do Ender."
+				""
+				"§6Dica: §7Na §ebancada§7: §eanel de ferro§7, baú do End, pérola do End e ouro."
 			]
 			hide_until_deps_complete: true
 			icon: "enigmaticlegacy:ender_ring"
@@ -1270,14 +1266,14 @@
 		{
 			dependencies: ["0138F0FE80024B05"]
 			description: [
-				"§7Guarde o que aprendeu antes"
-				"§7que um creeper leve tudo."
-				""
-				"§fExige um pergaminho reforçado, olho"
-				"§fdo End, frascos de XP e mais."
-				"§fUse com Shift e botão direito."
+				"§7Guarde o que aprendeu antes que um creeper leve tudo."
 				""
 				"§eConsiga o pergaminho."
+				""
+				"§6Dica: §7Exige um §epergaminho reforçado§7, olho do End, frascos de XP e mais."
+				"§7Use com §eShift§7 e §ebotão direito§7."
+				""
+				"§8§oO seguro de vida que o creeper não esperava."
 			]
 			hide_until_deps_complete: true
 			icon: "enigmaticlegacy:xp_scroll"
@@ -1314,13 +1310,11 @@
 		{
 			dependencies: ["0138F0FE80024B05"]
 			description: [
-				"§7Um atalho para casa"
-				"§7quando a caminhada é longa."
-				""
-				"§fÉ feita no suporte de poções."
-				"§fVeja os ingredientes no EMI."
+				"§7Um atalho para casa quando a caminhada é longa."
 				""
 				"§eConsiga a Poção de Retorno."
+				""
+				"§6Dica: §7É feita no §esuporte de poções§7. Veja os ingredientes no §eEMI§7."
 			]
 			hide_until_deps_complete: true
 			icon: "enigmaticlegacy:recall_potion"
@@ -1357,15 +1351,16 @@
 		{
 			dependencies: ["0138F0FE80024B05"]
 			description: [
-				"§7§cATENÇÃO: equipar este anel deixa"
-				"§7§co jogo muito mais difícil, e ele"
-				"§7§cnão sai facilmente."
+				"§7§cATENÇÃO: equipar este anel deixa §co jogo muito mais difícil, e"
+				"§7ele §cnão sai facilmente."
 				""
-				"§fPasse o mouse sobre o item no EMI e"
-				"§faperte R para ver como consegui-lo."
+				"§c§lATENÇÃO: §cequipar este anel deixa o jogo muito mais difícil,"
+				"§ce ele não sai facilmente."
 				""
-				"§eMissão opcional. Ter o item já completa,"
-				"§enão precisa equipar."
+				"§eMissão opcional: ter o item já completa, não precisa equipar."
+				""
+				"§6Dica: §7Passe o mouse sobre o item no §eEMI§7 e aperte R para ver como"
+				"§7consegui-lo."
 				""
 				"§8§oSete. Não é força de expressão."
 			]

@@ -1902,13 +1902,12 @@
 		{
 			dependencies: ["1C60DB2B8E20699D"]
 			description: [
-				"§7Antes dos chefes, um escudo decente."
-				"§7Não depende de nenhuma outra missão."
-				""
-				"§fNa bancada: quatro tábuas e uma"
-				"§fbarra de aço."
+				"§7Antes dos chefes, um escudo decente. Não depende de nenhuma outra"
+				"§7missão."
 				""
 				"§eConsiga um Escudo de Aço."
+				""
+				"§6Dica: §7Na §ebancada§7: quatro tábuas e uma barra de aço."
 			]
 			hide_until_deps_complete: true
 			icon: "dungeons_and_combat:steel_shield"
@@ -1946,10 +1945,9 @@
 			description: [
 				"§7Leve e difícil de quebrar."
 				""
-				"§fNa bancada: duas barras de titânio"
-				"§fe um graveto, como uma espada."
-				""
 				"§eConsiga uma Espada de Titânio."
+				""
+				"§6Dica: §7Na §ebancada§7: duas barras de titânio e um graveto, como uma espada."
 			]
 			hide_until_deps_complete: true
 			icon: "dungeons_and_combat:titanium_sword"

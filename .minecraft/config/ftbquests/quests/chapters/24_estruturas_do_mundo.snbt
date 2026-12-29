@@ -2496,13 +2496,13 @@
 		{
 			dependencies: ["57B16D1E22F8B706"]
 			description: [
-				"§7Um lugar para respirar antes"
-				"§7de se meter em encrenca."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
+				"§7Um lugar para respirar antes de se meter em encrenca."
 				""
 				"§eEncontre: A Taverna."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
+				""
+				"§8§oA primeira rodada nunca é de graça."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:barrel"
@@ -2539,13 +2539,11 @@
 		{
 			dependencies: ["57B16D1E22F8B706"]
 			description: [
-				"§7Quem vive de metal costuma"
-				"§7ter o que ensinar sobre ele."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
+				"§7Quem vive de metal costuma ter o que ensinar sobre ele."
 				""
 				"§eEncontre: Casa do Ferreiro."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:anvil"
@@ -2582,14 +2580,12 @@
 		{
 			dependencies: ["57B16D1E22F8B706"]
 			description: [
-				"§7Quanto mais alto se sobe,"
-				"§7pior fica a vizinhança."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
-				"§fSuba com cuidado, andar por andar."
+				"§7Quanto mais alto se sobe, pior fica a vizinhança."
 				""
 				"§eEncontre: Torre de Eldrich."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
+				"§7Suba com cuidado, andar por andar."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:ender_eye"
@@ -2626,14 +2622,14 @@
 		{
 			dependencies: ["57B16D1E22F8B706"]
 			description: [
-				"§7Silêncio demais lá embaixo"
-				"§7nunca é bom sinal."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
-				"§fLeve tochas: é escuro lá embaixo."
+				"§7Silêncio demais lá embaixo nunca é bom sinal."
 				""
 				"§eEncontre: Catacumbas Lúgubres."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
+				"§7Leve tochas: é escuro lá embaixo."
+				""
+				"§8§oOs moradores não pediram visita."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:skeleton_skull"
@@ -2670,13 +2666,13 @@
 		{
 			dependencies: ["57B16D1E22F8B706"]
 			description: [
-				"§7Uma entrada na pedra e um nome"
-				"§7que ninguém quer repetir."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
+				"§7Uma entrada na pedra e um nome que ninguém quer repetir."
 				""
 				"§eEncontre: Caverna de Ernos."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
+				""
+				"§8§oO nome está na porta. Mais ou menos."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:deepslate"
@@ -2713,13 +2709,11 @@
 		{
 			dependencies: ["57B16D1E22F8B706"]
 			description: [
-				"§7Um templo ao sol, onde a luz"
-				"§7não é exatamente acolhedora."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
+				"§7Um templo ao sol, onde a luz não é exatamente acolhedora."
 				""
 				"§eEncontre: Panteão de Sunleia."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:glowstone"
@@ -2756,13 +2750,11 @@
 		{
 			dependencies: ["57B16D1E22F8B706"]
 			description: [
-				"§7O que sobrou de um reino"
-				"§7ainda tem guarda."
-				""
-				"§fUse a Bússola do Explorador, escolha"
-				"§fa estrutura e siga a direção."
+				"§7O que sobrou de um reino ainda tem guarda."
 				""
 				"§eEncontre: Ruínas de Kamath."
+				""
+				"§6Dica: §7Use a §eBússola do Explorador§7, escolha a estrutura e siga a direção."
 			]
 			hide_until_deps_complete: true
 			icon: "minecraft:cracked_stone_bricks"

@@ -1353,14 +1353,14 @@
 		{
 			dependencies: ["6FF849C911BA222A"]
 			description: [
-				"§7Toda grande cervejaria começa"
-				"§7num canteiro pequeno."
-				""
-				"§fUm lúpulo na bancada vira sementes."
-				"§fPlante em terra arada, com água."
-				"§fPara o primeiro lúpulo, veja o EMI."
+				"§7Toda grande cervejaria começa num canteiro pequeno."
 				""
 				"§eConsiga sementes de lúpulo."
+				""
+				"§6Dica: §7Um lúpulo na §ebancada§7 vira sementes. Plante em terra arada, com"
+				"§7água. Para o primeiro lúpulo, veja o §eEMI§7."
+				""
+				"§8§oPaciência: cerveja boa começa na terra."
 			]
 			hide_until_deps_complete: true
 			icon: "alcocraftplus:hop_seeds"
@@ -1396,13 +1396,12 @@
 		{
 			dependencies: ["6FF849C911BA222A"]
 			description: [
-				"§7O ingrediente que dá o amargor"
-				"§7e a fama."
-				""
-				"§fPlante as sementes, espere crescer"
-				"§fe colha. Guarde parte para replantar."
+				"§7O ingrediente que dá o amargor e a fama."
 				""
 				"§eColha lúpulo."
+				""
+				"§6Dica: §7Plante as sementes, espere crescer e colha. Guarde parte para"
+				"§7replantar."
 			]
 			hide_until_deps_complete: true
 			icon: "alcocraftplus:hop"
@@ -1438,13 +1437,14 @@
 		{
 			dependencies: ["6FF849C911BA222A"]
 			description: [
-				"§7Sem ele, você só tem um monte"
-				"§7de plantas."
-				""
-				"§fNa bancada: quatro lajes de madeira,"
-				"§fquatro ferros e um lúpulo no meio."
+				"§7Sem ele, você só tem um monte de plantas."
 				""
 				"§eMonte um barril de fermentação."
+				""
+				"§6Dica: §7Na §ebancada§7: quatro lajes de madeira, quatro ferros e um lúpulo no"
+				"§7meio."
+				""
+				"§8§oO móvel mais importante da casa, segundo os anões."
 			]
 			hide_until_deps_complete: true
 			icon: "alcocraftplus:keg"
@@ -1480,11 +1480,13 @@
 		{
 			dependencies: ["6FF849C911BA222A"]
 			description: [
-				"§7Beber direto do barril é feio."
-				""
-				"§fNa bancada: cinco tábuas."
+				"§7Beber direto do §ebarril§7 é feio."
 				""
 				"§eFaça uma caneca."
+				""
+				"§6Dica: §7Na §ebancada§7: cinco tábuas."
+				""
+				"§8§oUma para você, outra para a visita que sempre aparece."
 			]
 			hide_until_deps_complete: true
 			icon: "alcocraftplus:mug"
@@ -1522,10 +1524,9 @@
 			description: [
 				"§7Feito de pão, leve e antigo."
 				""
-				"§fOs ingredientes vão no barril: açúcar,"
-				"§fmaçã, favo de mel e pão."
-				""
 				"§ePrepare um kvass."
+				""
+				"§6Dica: §7Os ingredientes vão no §ebarril§7: açúcar, maçã, favo de mel e pão."
 				""
 				"§8§oPão líquido ainda conta como refeição?"
 			]
@@ -1563,14 +1564,12 @@
 		{
 			dependencies: ["6FF849C911BA222A"]
 			description: [
-				"§7Dizem que traz sorte."
-				"§7Dizem."
-				""
-				"§fOs ingredientes vão no barril: lúpulo,"
-				"§fsementes secas, esmeralda"
-				"§fe pé de coelho."
+				"§7Dizem que traz sorte. Dizem."
 				""
 				"§ePrepare a Cidra do Duende."
+				""
+				"§6Dica: §7Os ingredientes vão no §ebarril§7: lúpulo, §esementes secas§7, esmeralda e"
+				"§7pé de coelho."
 			]
 			hide_until_deps_complete: true
 			icon: "alcocraftplus:leprechaun_cider"
@@ -1606,14 +1605,14 @@
 		{
 			dependencies: ["6FF849C911BA222A"]
 			description: [
-				"§7Para o calor do sertão"
-				"§7e do Nether."
-				""
-				"§fOs ingredientes vão no barril: lúpulo,"
-				"§fsementes secas, neve e gelo"
-				"§fcompactado."
+				"§7Para o calor do sertão e do Nether."
 				""
 				"§ePrepare uma cerveja gelada."
+				""
+				"§6Dica: §7Os ingredientes vão no §ebarril§7: lúpulo, §esementes secas§7, neve e gelo"
+				"§7compactado."
+				""
+				"§8§oEstupidamente gelada, como manda a tradição."
 			]
 			hide_until_deps_complete: true
 			icon: "alcocraftplus:ice_beer"
@@ -1649,14 +1648,12 @@
 		{
 			dependencies: ["6FF849C911BA222A"]
 			description: [
-				"§7Escura, forte e de nome"
-				"§7pouco convidativo."
-				""
-				"§fOs ingredientes vão no barril: lúpulo,"
-				"§fsementes secas, fungo do Nether e"
-				"§fcrânio de esqueleto wither."
+				"§7Escura, forte e de nome pouco convidativo."
 				""
 				"§ePrepare a Wither Stout."
+				""
+				"§6Dica: §7Os ingredientes vão no §ebarril§7: lúpulo, §esementes secas§7, fungo do"
+				"§7Nether e crânio de esqueleto wither."
 				""
 				"§8§oBeba com moderação. E com leite por perto."
 			]
