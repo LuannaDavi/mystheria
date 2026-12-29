@@ -16,7 +16,7 @@
     <!-- (Mekanism, Create, Mystical Agriculture, etc)        -->
     <!-- 1000x o vanilla                                      -->
     <!-- ================================================= -->
-    <rule stacksize="6400">
+    <rule stacksize="640">
         <or>
             <condition>tag forge:ores</condition>
             <condition>tag forge:ingots</condition>
@@ -32,7 +32,7 @@
     <!-- Blocos de construcao em geral (pedra, madeira, etc)  -->
     <!-- 100x o vanilla                                        -->
     <!-- ================================================= -->
-    <rule stacksize="6400">
+    <rule stacksize="640">
         <condition>is_block</condition>
         <condition>stacksize gt 1</condition>
     </rule>
