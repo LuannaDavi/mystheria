@@ -1,0 +1,27 @@
+{
+  "//": "These settings are easier to change in-game! Mod List -> Biome Spawn Point -> Config",
+  "Enable Biome Spawn Point": {
+    "//": "Whether Biome Spawn Point is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+    "value": true
+  },
+  "spawnBiomes": {
+    "//": "The biomes new worlds spawn in, a higher weight is picked more often. A biome from another dimension, modded ones included, moves the spawn there.",
+    "value": "minecraft:badlands=1,minecraft:bamboo_jungle=1,minecraft:beach=1,minecraft:birch_forest=1,minecraft:cherry_grove=1,minecraft:dark_forest=1,minecraft:desert=1,minecraft:eroded_badlands=1,minecraft:flower_forest=1,minecraft:forest=1,minecraft:frozen_peaks=1,minecraft:grove=1,minecraft:ice_spikes=1,minecraft:jagged_peaks=1,minecraft:jungle=1,minecraft:mangrove_swamp=1,minecraft:meadow=1,minecraft:mushroom_fields=1,minecraft:old_growth_birch_forest=1,minecraft:old_growth_pine_taiga=1,minecraft:old_growth_spruce_taiga=1,minecraft:plains=1,minecraft:savanna=1,minecraft:savanna_plateau=1,minecraft:snowy_beach=1,minecraft:snowy_plains=1,minecraft:snowy_slopes=1,minecraft:snowy_taiga=1,minecraft:sparse_jungle=1,minecraft:stony_peaks=1,minecraft:stony_shore=1,minecraft:sunflower_plains=1,minecraft:swamp=1,minecraft:taiga=1,minecraft:windswept_forest=1,minecraft:windswept_gravelly_hills=1,minecraft:windswept_hills=1,minecraft:windswept_savanna=1,minecraft:wooded_badlands=1,biomeswevegone:allium_shrubland=1,biomeswevegone:amaranth_grassland=1,biomeswevegone:araucaria_savanna=1,biomeswevegone:aspen_boreal=1,biomeswevegone:atacama_outback=1,biomeswevegone:baobab_savanna=1,biomeswevegone:bayou=1,biomeswevegone:black_forest=1,biomeswevegone:canadian_shield=1,biomeswevegone:cika_woods=1,biomeswevegone:coconino_meadow=1,biomeswevegone:coniferous_forest=1,biomeswevegone:crag_gardens=1,biomeswevegone:cypress_swamplands=1,biomeswevegone:cypress_wetlands=1,biomeswevegone:dacite_ridges=1,biomeswevegone:dacite_shore=1,biomeswevegone:ebony_woods=1,biomeswevegone:enchanted_tangle=1,biomeswevegone:eroded_borealis=1,biomeswevegone:firecracker_chaparral=1,biomeswevegone:forgotten_forest=1,biomeswevegone:fragment_jungle=1,biomeswevegone:frosted_coniferous_forest=1,biomeswevegone:frosted_taiga=1,biomeswevegone:howling_peaks=1,biomeswevegone:ironwood_gour=1,biomeswevegone:jacaranda_jungle=1,biomeswevegone:lush_stacks=1,biomeswevegone:maple_taiga=1,biomeswevegone:mojave_desert=1,biomeswevegone:orchard=1,biomeswevegone:overgrowth_woodlands=1,biomeswevegone:prairie=1,biomeswevegone:pumpkin_valley=1,biomeswevegone:rainbow_beach=1,biomeswevegone:red_rock_peaks=1,biomeswevegone:red_rock_valley=1,biomeswevegone:redwood_thicket=1,biomeswevegone:rose_fields=1,biomeswevegone:rugged_badlands=1,biomeswevegone:sakura_grove=1,biomeswevegone:shattered_glacier=1,biomeswevegone:sierra_badlands=1,biomeswevegone:skyris_vale=1,biomeswevegone:temperate_grove=1,biomeswevegone:tropical_rainforest=1,biomeswevegone:white_mangrove_marshes=1,biomeswevegone:windswept_desert=1,biomeswevegone:zelkova_forest=1,goodending:marshy_swamp=1,goodending:oak_hammock_forest=1"
+  },
+  "biomeSearchRadius": {
+    "//": "How far from the center of the world (x=0, z=0), in blocks, the mod searches for one of the spawn biomes. A larger radius finds rarer biomes, but makes creating a new world take longer. min: 256, max: 30,000",
+    "value": 6400
+  },
+  "minimumDistanceFromBiomeEdge": {
+    "//": "How far inside the biome, in blocks, the spawn point should be, so players don't spawn just outside of it. When no spot that far inside the biome is found, a spot closer to the edge is used. min: 0, max: 128",
+    "value": 16
+  },
+  "preferSpawningOnLand": {
+    "//": "Whether the spawn point should be on land when the chosen biome also exists under water, like beaches that continue into the sea. A spot in water is only used when the biome has no land nearby.",
+    "value": true
+  },
+  "spawnNewPlayersInsideUndergroundBiomes": {
+    "//": "Whether new players are teleported into the spawn biome when it is underground, like the lush caves.",
+    "value": false
+  }
+}

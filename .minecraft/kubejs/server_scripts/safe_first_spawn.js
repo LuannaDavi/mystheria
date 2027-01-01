@@ -35,10 +35,36 @@ let SS_ANGULOS = 24                 // direcoes por anel
 let SS_RAIO_FINAL = 24              // raio do spreadplayers final (pequeno de proposito)
 // Biomas aceitos como destino = os ligados em config/biomespawnpoint/spawnbiomes.txt
 let SS_TERRA = [
-    'minecraft:birch_forest', 'minecraft:flower_forest', 'minecraft:forest',
-    'minecraft:meadow', 'biomeswevegone:orchard', 'minecraft:plains',
-    'biomeswevegone:prairie', 'biomeswevegone:rose_fields', 'minecraft:savanna',
-    'minecraft:sunflower_plains', 'minecraft:taiga', 'biomeswevegone:temperate_grove'
+    'minecraft:badlands', 'minecraft:bamboo_jungle', 'minecraft:beach',
+    'minecraft:birch_forest', 'minecraft:cherry_grove', 'minecraft:dark_forest',
+    'minecraft:desert', 'minecraft:eroded_badlands', 'minecraft:flower_forest',
+    'minecraft:forest', 'minecraft:frozen_peaks', 'minecraft:grove',
+    'minecraft:ice_spikes', 'minecraft:jagged_peaks', 'minecraft:jungle',
+    'minecraft:mangrove_swamp', 'minecraft:meadow', 'minecraft:mushroom_fields',
+    'minecraft:old_growth_birch_forest', 'minecraft:old_growth_pine_taiga', 'minecraft:old_growth_spruce_taiga',
+    'minecraft:plains', 'minecraft:savanna', 'minecraft:savanna_plateau',
+    'minecraft:snowy_beach', 'minecraft:snowy_plains', 'minecraft:snowy_slopes',
+    'minecraft:snowy_taiga', 'minecraft:sparse_jungle', 'minecraft:stony_peaks',
+    'minecraft:stony_shore', 'minecraft:sunflower_plains', 'minecraft:swamp',
+    'minecraft:taiga', 'minecraft:windswept_forest', 'minecraft:windswept_gravelly_hills',
+    'minecraft:windswept_hills', 'minecraft:windswept_savanna', 'minecraft:wooded_badlands',
+    'biomeswevegone:allium_shrubland', 'biomeswevegone:amaranth_grassland', 'biomeswevegone:araucaria_savanna',
+    'biomeswevegone:aspen_boreal', 'biomeswevegone:atacama_outback', 'biomeswevegone:baobab_savanna',
+    'biomeswevegone:bayou', 'biomeswevegone:black_forest', 'biomeswevegone:canadian_shield',
+    'biomeswevegone:cika_woods', 'biomeswevegone:coconino_meadow', 'biomeswevegone:coniferous_forest',
+    'biomeswevegone:crag_gardens', 'biomeswevegone:cypress_swamplands', 'biomeswevegone:cypress_wetlands',
+    'biomeswevegone:dacite_ridges', 'biomeswevegone:dacite_shore', 'biomeswevegone:ebony_woods',
+    'biomeswevegone:enchanted_tangle', 'biomeswevegone:eroded_borealis', 'biomeswevegone:firecracker_chaparral',
+    'biomeswevegone:forgotten_forest', 'biomeswevegone:fragment_jungle', 'biomeswevegone:frosted_coniferous_forest',
+    'biomeswevegone:frosted_taiga', 'biomeswevegone:howling_peaks', 'biomeswevegone:ironwood_gour',
+    'biomeswevegone:jacaranda_jungle', 'biomeswevegone:lush_stacks', 'biomeswevegone:maple_taiga',
+    'biomeswevegone:mojave_desert', 'biomeswevegone:orchard', 'biomeswevegone:overgrowth_woodlands',
+    'biomeswevegone:prairie', 'biomeswevegone:pumpkin_valley', 'biomeswevegone:rainbow_beach',
+    'biomeswevegone:red_rock_peaks', 'biomeswevegone:red_rock_valley', 'biomeswevegone:redwood_thicket',
+    'biomeswevegone:rose_fields', 'biomeswevegone:rugged_badlands', 'biomeswevegone:sakura_grove',
+    'biomeswevegone:shattered_glacier', 'biomeswevegone:sierra_badlands', 'biomeswevegone:skyris_vale',
+    'biomeswevegone:temperate_grove', 'biomeswevegone:tropical_rainforest', 'biomeswevegone:white_mangrove_marshes',
+    'biomeswevegone:windswept_desert', 'biomeswevegone:zelkova_forest', 'goodending:marshy_swamp', 'goodending:oak_hammock_forest'
 ]
 let SS_FILA = []
 
