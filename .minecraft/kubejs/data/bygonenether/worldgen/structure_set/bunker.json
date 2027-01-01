@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "bygonenether:bunker",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "bygonenether:bunker",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "spacing": 98,
+    "separation": 45,
+    "salt": 718205493,
+    "exclusion_zone": {
+      "chunk_count": 6,
+      "other_set": "minecraft:nether_complexes"
+    },
+    "super_exclusion_zone": {
+      "chunk_count": 3,
+      "other_set": "#mysteria:avoid/bygonenether__bunker"
+    }
   }
- ],
- "placement": {
-  "type": "integrated_api:advanced_random_spread",
-  "spacing": 70,
-  "separation": 32,
-  "salt": 718205493,
-  "exclusion_zone": {
-   "chunk_count": 6,
-   "other_set": "minecraft:nether_complexes"
-  },
-  "super_exclusion_zone": {
-   "chunk_count": 3,
-   "other_set": "#mysteria:avoid/bygonenether__bunker"
-  }
- }
 }

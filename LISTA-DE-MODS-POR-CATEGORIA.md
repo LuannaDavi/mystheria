@@ -1,6 +1,6 @@
 # Mysthéria — Lista de mods por categoria
 
-Minecraft 1.20.1 | Forge 47.4.20 | **398 mods** | conferido no repositório em 28/12/2026
+Minecraft 1.20.1 | Forge 47.4.20 | **398 mods** | conferido no repositório em 01/01/2027
 
 Itens com `*` foram classificados por nome de arquivo e precisam de conferência.
 
@@ -102,7 +102,7 @@ Itens com `*` foram classificados por nome de arquivo e precisam de conferência
 - **Apotheosis** — `Apotheosis-1.20.1-7.4.8.jar`
 - **Create Enchantment Industry** — `create_enchantment_industry-1.4.1-for-create-6.0.8.jar`
 - **EnchantmentDescriptions** — `EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar`
-- **Expanded Enchantments** — `Expanded Enchantments Forge 1.20.1 - 1.0.0.jar`
+- **Expanded Enchantments** — `expanded-enchantments-forge-1.20.1-1.1.0.jar`
 - **Universal Enchants** — `UniversalEnchants-v8.0.0-1.20.1-Forge.jar`
 
 ### Relíquias, artefatos e tomos (5)
@@ -272,16 +272,15 @@ Itens com `*` foram classificados por nome de arquivo e precisam de conferência
 - **Man of Many Planes** — `man_of_many_planes-0.2.1+1.20.1-forge.jar`
 - **Zipline** — `zipline-forge-1.20.1-1.3.0.jar`
 
-## 07. ESTRUTURAS E GERAÇÃO DE MUNDO (23)
+## 07. ESTRUTURAS E GERAÇÃO DE MUNDO (22)
 
 
-### Dungeons e ruínas (9)
+### Dungeons e ruínas (8)
 
 - **Brazil Legends (lendas do folclore brasileiro)** — `brazil_legends-1.7.0-forge-1.20.1.jar`
 - **Five Celestial Pillars** — `fivecelestialpillars-1.29.0-forge-1.20.1.jar`
 - **Immersive Structures** — `immersivesttructure-2.1.0.jar`
 - **Integrated Dungeons and Structures** — `idas_forge-1.13.0+1.20.1.jar`
-- **Medieval Structures** — `medieval_structures-1.1.4.jar`
 - **Repurposed Structures** — `repurposed_structures-7.1.25+1.20.1-forge.jar`
 - **The Graveyard** — `The_Graveyard_3.1_(FORGE)_for_1.20.1.jar`
 - **When Dungeons Arise** — `DungeonsArise-1.20.x-2.1.58-release.jar`
@@ -474,7 +473,7 @@ Itens com `*` foram classificados por nome de arquivo e precisam de conferência
 - **Pick Up Notifier** — `PickUpNotifier-v8.0.0-1.20.1-Forge.jar`
 - **Traveler's Titles** — `TravelersTitles-1.20-Forge-4.0.2.jar`
 
-## 14. VISUAL, ÁUDIO E ANIMAÇÕES (20)
+## 14. VISUAL, ÁUDIO E ANIMAÇÕES (21)
 
 
 ### Renderização e iluminação (7)
@@ -487,10 +486,11 @@ Itens com `*` foram classificados por nome de arquivo e precisam de conferência
 - **Night Lights** * — `nightlights-1.20.1-1.1.jar`
 - **Subtle Effects** — `SubtleEffects-forge-1.20.1-1.15.3.jar`
 
-### Céu e nuvens (3)
+### Céu e nuvens (4)
 
 - **Billow** — `billow-forge-1.0.0+mc1.20.1.jar`
-- **Enhanced Celestials** — `Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4 .jar`
+- **Enhanced Celestials** — `Enhanced-Celestials-2-Core-Forge-1.20.1-1.0.3.4.jar`
+- **Enhanced Celestials: Default Lunar Events** — `Enhanced-Celestials-2-Default-Lunar-Events-Forge-1.20.1-1.0.0.7.jar`
 - **Starlit** — `starlit-forge-1.2.1-mc1.20.1.jar`
 
 ### Personagem e animações (8)
@@ -531,7 +531,7 @@ Itens com `*` foram classificados por nome de arquivo e precisam de conferência
 ### Diagnóstico e servidor (3)
 
 - **Chunky (pré-geração de mundo)** — `Chunky-1.3.146.jar`
-- **Mystheria Fix (correções próprias do pack)** — `mysth_fix-0.21.0.jar`
+- **Mystheria Fix (correções próprias do pack)** — `mysth_fix-0.22.2.jar`
 - **spark** — `spark-1.10.53-forge.jar`
 
 ## 16. KUBEJS E SCRIPTING (8)

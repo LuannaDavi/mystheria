@@ -11,8 +11,8 @@
   ],
   "placement": {
     "salt": 169481692,
-    "spacing": 112,
-    "separation": 65,
+    "spacing": 157,
+    "separation": 91,
     "type": "integrated_api:advanced_random_spread",
     "super_exclusion_zone": {
       "chunk_count": 2,

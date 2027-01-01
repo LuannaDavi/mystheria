@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "goblins_tyranny:goblins_spot",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "goblins_tyranny:goblins_spot",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "spacing": 50,
+    "separation": 25,
+    "salt": 1675431567,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 5
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/goblins_tyranny__goblins_spot",
+      "chunk_count": 5
+    }
   }
- ],
- "placement": {
-  "type": "integrated_api:advanced_random_spread",
-  "spacing": 36,
-  "separation": 18,
-  "salt": 1675431567,
-  "exclusion_zone": {
-   "other_set": "minecraft:villages",
-   "chunk_count": 5
-  },
-  "super_exclusion_zone": {
-   "other_set": "#mysteria:avoid/goblins_tyranny__goblins_spot",
-   "chunk_count": 5
-  }
- }
 }

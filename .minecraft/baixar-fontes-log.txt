@@ -1,0 +1,5 @@
+Vigiando as pastas: C:\Users\LUANNA\Downloads | C:\Users\LUANNA\Downloads | C:\Users\LUANNA\OneDrive\Downloads | C:\Users\LUANNA\Transferências | C:\Users\LUANNA\Descargas
+27 link(s). O navegador vai abrir uma aba por mod e o download comeca sozinho.
+Se o navegador pedir para permitir varios downloads, clique em Permitir. Nao mexa na pasta Downloads enquanto roda.
+
+[1/27] Animalistic_mod_1.2.2_1.20.1.jar

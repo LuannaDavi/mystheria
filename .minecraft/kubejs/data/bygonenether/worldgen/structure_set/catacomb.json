@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "bygonenether:catacomb",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "bygonenether:catacomb",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "spacing": 84,
+    "separation": 39,
+    "salt": 1163018812,
+    "exclusion_zone": {
+      "chunk_count": 8,
+      "other_set": "minecraft:nether_complexes"
+    },
+    "super_exclusion_zone": {
+      "chunk_count": 3,
+      "other_set": "#mysteria:avoid/bygonenether__catacomb"
+    }
   }
- ],
- "placement": {
-  "type": "integrated_api:advanced_random_spread",
-  "spacing": 60,
-  "separation": 28,
-  "salt": 1163018812,
-  "exclusion_zone": {
-   "chunk_count": 8,
-   "other_set": "minecraft:nether_complexes"
-  },
-  "super_exclusion_zone": {
-   "chunk_count": 3,
-   "other_set": "#mysteria:avoid/bygonenether__catacomb"
-  }
- }
 }

@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "infectious:crashed_helicopter",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "infectious:crashed_helicopter",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "spacing": 123,
+    "separation": 56,
+    "salt": 176082327,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 6
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/infectious__crashed_helicopter",
+      "chunk_count": 3
+    }
   }
- ],
- "placement": {
-  "type": "integrated_api:advanced_random_spread",
-  "spacing": 88,
-  "separation": 40,
-  "salt": 176082327,
-  "exclusion_zone": {
-   "other_set": "minecraft:villages",
-   "chunk_count": 6
-  },
-  "super_exclusion_zone": {
-   "other_set": "#mysteria:avoid/infectious__crashed_helicopter",
-   "chunk_count": 3
-  }
- }
 }

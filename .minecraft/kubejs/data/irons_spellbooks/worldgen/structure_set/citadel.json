@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "irons_spellbooks:citadel",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "irons_spellbooks:citadel",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 199995600,
+    "spacing": 167,
+    "separation": 118,
+    "type": "integrated_api:advanced_random_spread",
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 5
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/irons_spellbooks__citadel",
+      "chunk_count": 4
+    }
   }
- ],
- "placement": {
-  "salt": 199995600,
-  "spacing": 119,
-  "separation": 84,
-  "type": "integrated_api:advanced_random_spread",
-  "exclusion_zone": {
-   "other_set": "minecraft:villages",
-   "chunk_count": 5
-  },
-  "super_exclusion_zone": {
-   "other_set": "#mysteria:avoid/irons_spellbooks__citadel",
-   "chunk_count": 4
-  }
- }
 }

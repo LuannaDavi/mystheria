@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "irons_spellbooks:evoker_fort",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "irons_spellbooks:evoker_fort",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 684512,
+    "spacing": 154,
+    "separation": 92,
+    "type": "integrated_api:advanced_random_spread",
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 5
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/irons_spellbooks__evoker_fort",
+      "chunk_count": 4
+    }
   }
- ],
- "placement": {
-  "salt": 684512,
-  "spacing": 110,
-  "separation": 66,
-  "type": "integrated_api:advanced_random_spread",
-  "exclusion_zone": {
-   "other_set": "minecraft:villages",
-   "chunk_count": 5
-  },
-  "super_exclusion_zone": {
-   "other_set": "#mysteria:avoid/irons_spellbooks__evoker_fort",
-   "chunk_count": 4
-  }
- }
 }

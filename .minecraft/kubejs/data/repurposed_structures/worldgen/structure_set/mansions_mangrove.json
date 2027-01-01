@@ -8,8 +8,8 @@
   "placement": {
     "type": "repurposed_structures:advanced_random_spread",
     "salt": 512456965,
-    "spacing": 384,
-    "separation": 159,
+    "spacing": 538,
+    "separation": 223,
     "spread_type": "triangular",
     "super_exclusion_zone": {
       "chunk_count": 4,

@@ -16,8 +16,8 @@
   "placement": {
     "type": "repurposed_structures:advanced_random_spread",
     "salt": 1224747205,
-    "spacing": 67,
-    "separation": 38,
+    "spacing": 94,
+    "separation": 53,
     "super_exclusion_zone": {
       "chunk_count": 2,
       "other_set": "#repurposed_structures:nether_shipwreck_avoid"

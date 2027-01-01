@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "irons_spellbooks:catacombs",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "irons_spellbooks:catacombs",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1794563212,
+    "spacing": 129,
+    "separation": 81,
+    "type": "integrated_api:advanced_random_spread",
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 5
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/irons_spellbooks__catacombs",
+      "chunk_count": 3
+    }
   }
- ],
- "placement": {
-  "salt": 1794563212,
-  "spacing": 92,
-  "separation": 58,
-  "type": "integrated_api:advanced_random_spread",
-  "exclusion_zone": {
-   "other_set": "minecraft:villages",
-   "chunk_count": 5
-  },
-  "super_exclusion_zone": {
-   "other_set": "#mysteria:avoid/irons_spellbooks__catacombs",
-   "chunk_count": 3
-  }
- }
 }

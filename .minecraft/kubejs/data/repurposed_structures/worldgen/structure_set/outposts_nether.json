@@ -1,26 +1,26 @@
 {
- "structures": [
-  {
-   "structure": "repurposed_structures:outpost_nether_brick",
-   "weight": 1
-  },
-  {
-   "structure": "repurposed_structures:outpost_warped",
-   "weight": 100
-  },
-  {
-   "structure": "repurposed_structures:outpost_crimson",
-   "weight": 100
+  "structures": [
+    {
+      "structure": "repurposed_structures:outpost_nether_brick",
+      "weight": 1
+    },
+    {
+      "structure": "repurposed_structures:outpost_warped",
+      "weight": 100
+    },
+    {
+      "structure": "repurposed_structures:outpost_crimson",
+      "weight": 100
+    }
+  ],
+  "placement": {
+    "type": "repurposed_structures:advanced_random_spread",
+    "salt": 1104219583,
+    "spacing": 291,
+    "separation": 108,
+    "super_exclusion_zone": {
+      "chunk_count": 3,
+      "other_set": "#mysteria:avoid/repurposed_structures__outposts_nether"
+    }
   }
- ],
- "placement": {
-  "type": "repurposed_structures:advanced_random_spread",
-  "salt": 1104219583,
-  "spacing": 208,
-  "separation": 77,
-  "super_exclusion_zone": {
-   "chunk_count": 3,
-   "other_set": "#mysteria:avoid/repurposed_structures__outposts_nether"
-  }
- }
 }

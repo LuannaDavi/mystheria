@@ -9,8 +9,8 @@
     "frequency": 0.75,
     "frequency_reduction_method": "legacy_type_1",
     "type": "integrated_api:advanced_random_spread",
-    "spacing": 140,
-    "separation": 80,
+    "spacing": 196,
+    "separation": 112,
     "salt": 8570437,
     "exclusion_zone": {
       "other_set": "minecraft:villages",

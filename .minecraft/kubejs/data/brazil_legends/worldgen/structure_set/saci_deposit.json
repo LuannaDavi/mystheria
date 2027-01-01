@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "brazil_legends:saci_deposit",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "brazil_legends:saci_deposit",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "salt": 1376275126,
+    "spacing": 28,
+    "separation": 11,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 5
+    },
+    "super_exclusion_zone": {
+      "other_set": "#mysteria:avoid/brazil_legends__saci_deposit",
+      "chunk_count": 3
+    }
   }
- ],
- "placement": {
-  "type": "integrated_api:advanced_random_spread",
-  "salt": 1376275126,
-  "spacing": 20,
-  "separation": 8,
-  "exclusion_zone": {
-   "other_set": "minecraft:villages",
-   "chunk_count": 5
-  },
-  "super_exclusion_zone": {
-   "other_set": "#mysteria:avoid/brazil_legends__saci_deposit",
-   "chunk_count": 3
-  }
- }
 }

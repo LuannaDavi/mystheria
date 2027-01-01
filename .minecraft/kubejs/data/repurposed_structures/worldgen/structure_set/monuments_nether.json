@@ -8,8 +8,8 @@
   "placement": {
     "type": "repurposed_structures:advanced_random_spread",
     "salt": 322115398,
-    "spacing": 1024,
-    "separation": 445,
+    "spacing": 1434,
+    "separation": 623,
     "super_exclusion_zone": {
       "chunk_count": 3,
       "other_set": "#repurposed_structures:nether_monument_avoid"

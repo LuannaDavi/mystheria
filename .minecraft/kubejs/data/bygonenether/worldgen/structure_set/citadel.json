@@ -1,22 +1,22 @@
 {
- "structures": [
-  {
-   "structure": "bygonenether:citadel",
-   "weight": 1
+  "structures": [
+    {
+      "structure": "bygonenether:citadel",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "integrated_api:advanced_random_spread",
+    "spacing": 45,
+    "separation": 20,
+    "salt": 1621815507,
+    "exclusion_zone": {
+      "chunk_count": 4,
+      "other_set": "minecraft:nether_complexes"
+    },
+    "super_exclusion_zone": {
+      "chunk_count": 3,
+      "other_set": "#mysteria:avoid/bygonenether__citadel"
+    }
   }
- ],
- "placement": {
-  "type": "integrated_api:advanced_random_spread",
-  "spacing": 32,
-  "separation": 14,
-  "salt": 1621815507,
-  "exclusion_zone": {
-   "chunk_count": 4,
-   "other_set": "minecraft:nether_complexes"
-  },
-  "super_exclusion_zone": {
-   "chunk_count": 3,
-   "other_set": "#mysteria:avoid/bygonenether__citadel"
-  }
- }
 }
